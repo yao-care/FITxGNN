@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 406
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Sodium Oxybate: ennustettu uusi käyttöaihe Unettomuus (insomnia) (näytön taso L2). Alkuperäinen käyttöaihe: Kataplexia"
 monitor_inn: "SODIUM OXYBATE"
 predicted_indications: ["insomnia (disease)", "obsolete neurogenic bladder (disease)", "sleep disorder, initiating and maintaining sleep", "cauda equina syndrome", "Wernicke-Korsakoff syndrome", "restless legs syndrome"]
@@ -52,8 +52,8 @@ Tätä suuntaa tukee tällä hetkellä **3 kliinistä tutkimusta** (joista yksi 
 | Ennustettu uusi käyttöaihe | Unettomuus (insomnia) |
 | TxGNN-ennustepistemäärä | 1,0000 |
 | Näytön taso | L2 |
-| Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
-| Myyntilupien määrä | 1 (voimassa: 1) |
+| Markkinatilanne Suomessa | Keskitetty EU-myyntilupa (EMA) peruttu (1/1) – kansallisia myyntilupia (Fimea) ei ole tässä käytetyissä tiedoissa |
+| Myyntilupien määrä | 1 (voimassa: 0) |
 | Suositeltu päätös | Hold (odota) |
 
 ---
@@ -108,7 +108,7 @@ Huomattavaa: unettomuudesta ei ole satunnaistettua isoa tutkimusta, ja suurin os
 
 | Myyntiluvan numero | Valmisteen nimi (EMA) | Vaikuttavat aineet (EMA, englanniksi) | Terapeuttinen alue (EMA, englanniksi) | Tila |
 |------|------|------|------|------|
-| EMEA/H/C/000593 | Xyrem | sodium oxybate | Cataplexy; Narcolepsy | Voimassa |
+| EMEA/H/C/000593 | Xyrem | sodium oxybate | Cataplexy; Narcolepsy | Peruttu |
 
 Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tarkoitetut lääkkeet); valmisteen nimi, vaikuttavat aineet ja terapeuttinen alue alkuperäisinä englanninkielisinä. Kansalliset myyntiluvat (Fimea) ja eläinlääkkeet eivät sisälly näihin tietoihin.
 

@@ -96,7 +96,7 @@ Huomattavaa: unettomuudesta ei ole satunnaistettua isoa tutkimusta, ja suurin os
 
 <!-- review:begin fi-lic-20261106-sodium_oxybate-1 -->
 
-> **Tarkistuskorjaus (2026-11-06)**: Alun perin tässä luki: ”Tämä myyntilupa on peruutettu, eikä Suomessa ole voimassa olevaa myyntilupaa.” Poistettu: väite, että myyntiluvat olisivat peruttuja, lakanneita tai mitättömiä, ei vastannut myyntilupatietoja (EMA:n keskitetysti myönnetyt myyntiluvat, tilanne 2026-11-06). Ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Tarkistuskorjaus (2026-11-30)**: Alun perin tässä luki: ”Tämä myyntilupa on peruutettu, eikä Suomessa ole voimassa olevaa myyntilupaa.” Poistettu 2026-11-06: väite, että myyntilupa olisi peruutettu eikä Suomessa olisi voimassa olevaa myyntilupaa, ei tuolloin vastannut EMA:n tietoja (Xyrem oli voimassa). EMA:n tietojen (tilanne 2026-11-30) mukaan Xyremin (EMEA/H/C/000593) keskitetty myyntilupa on sittemmin peruttu (21.9.2026). Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa, joten Suomen tilanteesta ei esitetä väitettä; ajantasainen tila on pikakatsauksessa ja markkinatietojen taulukossa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end fi-lic-20261106-sodium_oxybate-1 -->
 
@@ -142,7 +142,7 @@ Muuten turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
 
 <!-- review:begin fi-lic-20261106-sodium_oxybate-2 -->
 
-> **Tarkistuskorjaus (2026-11-06)**: Alun perin tässä luki: ”Unettomuudesta on yksi pieni vaiheen 2 satunnaistettu tutkimus (n = 48), joten näyttö on rajallista. Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa, ja valmisteen väärinkäyttöriski, hengityslama ja runsaat keskushermostoa lamaavat yhteisvaikutukset rajoittavat laajaa käyttöä unettomuuspotilailla.” Poistettu: väite, että myyntiluvat olisivat peruttuja, lakanneita tai mitättömiä, ei vastannut myyntilupatietoja (EMA:n keskitetysti myönnetyt myyntiluvat, tilanne 2026-11-06). Ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Tarkistuskorjaus (2026-11-30)**: Alun perin tässä luki: ”Unettomuudesta on yksi pieni vaiheen 2 satunnaistettu tutkimus (n = 48), joten näyttö on rajallista. Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa, ja valmisteen väärinkäyttöriski, hengityslama ja runsaat keskushermostoa lamaavat yhteisvaikutukset rajoittavat laajaa käyttöä unettomuuspotilailla.” Poistettu 2026-11-06: maininta, ettei Suomessa ole voimassa olevaa myyntilupaa, ei tuolloin vastannut EMA:n tietoja (Xyrem oli voimassa). EMA:n tietojen (tilanne 2026-11-30) mukaan Xyremin (EMEA/H/C/000593) keskitetty myyntilupa on sittemmin peruttu (21.9.2026). Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa; ajantasainen tila on pikakatsauksessa ja markkinatietojen taulukossa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end fi-lic-20261106-sodium_oxybate-2 -->
 
@@ -162,8 +162,8 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
-| 2026-11-06 | Poistettu: ”Tämä myyntilupa on peruutettu, eikä Suomessa ole voimassa olevaa myyntilupaa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-06 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa, ja valmisteen väärinkäyttöriski, hengityslama ja runsaat keskushermostoa lamaavat yhtei” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-11-30 | Poistettu: ”Tämä myyntilupa on peruutettu, eikä Suomessa ole voimassa olevaa myyntilupaa” | Korjattu (päivitetty 2026-11-30; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-11-30 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa, ja valmisteen väärinkäyttöriski, hengityslama ja runsaat keskushermostoa lamaavat yhtei” | Korjattu (päivitetty 2026-11-30; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Xyrem (sodium oxybate) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca) |
 
 <!-- review:end log -->

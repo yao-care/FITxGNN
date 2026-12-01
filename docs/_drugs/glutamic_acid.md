@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "glutamic acid"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
-last_modified_at: 2026-11-24
-description: "Glutamic Acid: ennustettu uusi käyttöaihe Postmenopausaalinen osteoporoosi (postmenopausal osteoporosis) (näytön taso L5). Alkuperäinen käyttöaihe: Maple Syrup Urine Disease"
+last_modified_at: 2026-12-01
+description: "Glutamic Acid: ennustettu uusi käyttöaihe Postmenopausaalinen osteoporoosi (postmenopausal osteoporosis) (näytön taso L5). Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)"
 ---
 
 # Glutamic Acid
@@ -44,13 +44,19 @@ Glutamiinihappo on aminohappo, jota käytetään lääkevalmisteena Suomessa myy
 
 | Kohta | Sisältö |
 |------|------|
-| Alkuperäinen käyttöaihe | Maple Syrup Urine Disease |
+| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |
 | Ennustettu uusi käyttöaihe | Postmenopausaalinen osteoporoosi (postmenopausal osteoporosis) |
 | TxGNN-ennusteen pistemäärä | 0,9934 |
 | Näytön taso | L5 |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
 | Suositeltu päätös | Hold (odota) |
+
+<!-- review:begin fi-lic-20261201y-glutamic_acid-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Alkuperäinen käyttöaihe / Maple Syrup Urine Disease” Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Glutamic Acid on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201y-glutamic_acid-1 -->
 
 ## Miksi ennuste voi olla perusteltu?
 
@@ -119,6 +125,20 @@ Pakkausselosteen varoitus- ja vasta-aihetietoja ei ollut tämän raportin aineis
 - prekliinistä näyttöä glutamiinihaposta luun tiheyden ja luunmurtumien suhteen
 - valmisteyhteenvedon turvallisuustietojen kokoamista, erityisesti munuais-, sydän- ja kalsiumaineenvaihdunnan riskit
 - tarvittaessa pienen kontrolloidun tutkimuksen suunnittelua vasta, kun edellä mainittu tuki on olemassa
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-01 | Alkuperäinen käyttöaihe: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

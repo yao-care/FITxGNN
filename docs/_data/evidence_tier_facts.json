@@ -441,8 +441,8 @@
     "i": "Levottomien jalkojen oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”ja valmisteen myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "note: Alkuperäinen käyttöaihe (vaahterasiirapp",
     "x": 0
    },
    {
@@ -766,7 +766,7 @@
   "with_current": 366,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 364,
+  "with_reviews": 365,
   "rows": [
    {
     "t": "Denosumab",
@@ -2315,8 +2315,8 @@
     "i": "Munuaistiehyeiden asidoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Peruutetun myyntiluvan syyn ja markkinatilanteen selvittäminen”",
+    "r": 5,
+    "rs": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
     "x": 0
    },
    {
@@ -3173,8 +3173,8 @@
     "i": "Postmenopausaalinen osteoporoosi",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
     "x": 0
    },
    {
@@ -3184,8 +3184,8 @@
     "i": "Nenäontelon sairaus",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi valmisteen myyntiluvat Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
     "x": 0
    },
    {
@@ -3206,8 +3206,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
     "x": 0
    },
    {
@@ -4284,8 +4284,8 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Selvitys peruutetun myyntiluvan syistä”",
+    "r": 6,
+    "rs": "note: Seriini on aminohappo, jonka Maapliv-val",
     "x": 0
    },
    {

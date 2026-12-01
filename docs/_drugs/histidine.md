@@ -5,8 +5,8 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 214
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
-description: "Histidine: ennustettu uusi käyttöaihe Gastropareesi (näytön taso L5). Alkuperäinen käyttöaihe: Vaahterasiirappitauti (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Histidine: ennustettu uusi käyttöaihe Gastropareesi (näytön taso L5). Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)"
 monitor_inn: "histidine"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
 ---
@@ -46,13 +46,19 @@ Histidiini on aminohappo, jonka valmiste (Maapliv) oli alun perin tarkoitettu va
 
 | Kohta | Sisältö |
 |------|------|
-| Alkuperäinen käyttöaihe | Vaahterasiirappitauti (Maple Syrup Urine Disease) |
+| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |
 | Ennustettu uusi käyttöaihe | Gastropareesi |
 | TxGNN-ennusteen pistemäärä | 0,9955 |
 | Näytön taso | L5 |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
 | Suositeltu päätös | Hold (odota) |
+
+<!-- review:begin fi-lic-20261201y-histidine-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Alkuperäinen käyttöaihe / Vaahterasiirappitauti (Maple Syrup Urine Disease)” Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Histidine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201y-histidine-1 -->
 
 ---
 
@@ -151,6 +157,8 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa ainoa myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Maapliv (EMEA/H/C/005557) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Alkuperäinen käyttöaihe: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

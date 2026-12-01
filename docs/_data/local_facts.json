@@ -21,11 +21,12 @@
   "items_current": 957
  },
  "reviews": {
-  "records": 1227,
-  "pages": 446,
-  "public_pages_with_records": 429,
+  "records": 1241,
+  "pages": 447,
+  "public_pages_with_records": 430,
   "by_action": {
-   "correct": 827,
+   "annotate": 2,
+   "correct": 839,
    "mechanism": 400
   }
  },
@@ -175,6 +176,15 @@
    "i": "opsismodysplasia"
   },
   {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "familial visceral myopathy"
+  },
+  {
    "t": "Alpelisib",
    "u": "/drugs/alpelisib/",
    "l": "L5",
@@ -182,6 +192,15 @@
    "lv": 2,
    "r": 5,
    "i": "Keuhkoverenpainetauti"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "Munuaistiehyeiden asidoosi"
   },
   {
    "t": "Atosiban",
@@ -200,24 +219,6 @@
    "lv": 1,
    "r": 5,
    "i": "mantle cell lymphoma"
-  },
-  {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 3,
-   "r": 5,
-   "i": "autoimmune oophoritis"
-  },
-  {
-   "t": "Insulin Glulisine",
-   "u": "/drugs/insulin-glulisine/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "thiamine-responsive dysfunction syndrome"
   }
  ],
  "example": {
@@ -230,6 +231,42 @@
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Alkuperäinen käyttöaihe (vaahterasiirapp",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "note: Seriini on aminohappo, jonka Maapliv-val",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
   {
    "t": "Vonicog Alfa",
    "u": "/drugs/vonicog-alfa/",
@@ -337,45 +374,45 @@
    "u": "/drugs/lidocaine/",
    "s": "„ Tilanne Suomessa  Markkinoilla   Lupien määrä  1 myyntilupa (keskitetty EMA-lupa) “ → „(poistettu)“",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Lenvatinib",
-   "u": "/drugs/lenvatinib/",
-   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Imipenem",
-   "u": "/drugs/imipenem/",
-   "s": "„Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.“ → „Taulukon…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Icatibant",
-   "u": "/drugs/icatibant/",
-   "s": "„Kummankin myyntiluvan tila on voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Eltrombopag",
-   "u": "/drugs/eltrombopag/",
-   "s": "„Eltrombopagin markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Certolizumab Pegol",
-   "u": "/drugs/certolizumab-pegol/",
-   "s": "„, jonka paikallisissa lupatiedoissa on yksi lupa.“ → „; sen myyntiluvat ja niiden tila ovat markkinatietojen…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aprepitant",
-   "u": "/drugs/aprepitant/",
-   "s": "„Valmisteen markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „Myyntiluvat ja niiden tila ovat…",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Alkuperäinen käyttöaihe (vaahterasiirapp",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "note: Seriini on aminohappo, jonka Maapliv-val",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "d": "2026-12-01"
+  },
   {
    "t": "Vonicog Alfa",
    "u": "/drugs/vonicog-alfa/",
@@ -386,42 +423,6 @@
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
    "s": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vestronidase Alfa",
-   "u": "/drugs/vestronidase-alfa/",
-   "s": "„Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vandetanib",
-   "u": "/drugs/vandetanib/",
-   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tipiracil",
-   "u": "/drugs/tipiracil/",
-   "s": "„Myyntilupa on voimassa (1 lupa, joka on voimassa).“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tenofovir Alafenamide",
-   "u": "/drugs/tenofovir-alafenamide/",
-   "s": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sirolimus",
-   "u": "/drugs/sirolimus/",
-   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ruxolitinib",
-   "u": "/drugs/ruxolitinib/",
-   "s": "„ Lupien määrä  2 (molemmat peruutettu) “ → „(poistettu)“",
    "d": "2026-12-01"
   }
  ],

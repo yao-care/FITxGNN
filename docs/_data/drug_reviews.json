@@ -42024,6 +42024,290 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-glutamic_acid-1",
+   "action": "correct",
+   "claim": "| Alkuperäinen käyttöaihe | Maple Syrup Urine Disease |",
+   "replacement": "| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |",
+   "summary": "Alkuperäinen käyttöaihe: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Glutamic Acid on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-glutamic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Maple Syrup Urine Disease",
+   "replacement": "Ei kirjattu paikallisiin tietoihin",
+   "summary": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Glutamic Acid on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-aspartic_acid-1",
+   "action": "correct",
+   "claim": "| Alkuperäinen käyttöaihe | Maple Syrup Urine Disease |",
+   "replacement": "| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |",
+   "summary": "Alkuperäinen käyttöaihe: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Aspartic Acid on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-aspartic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Maple Syrup Urine Disease",
+   "replacement": "Ei kirjattu paikallisiin tietoihin",
+   "summary": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Aspartic Acid on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-glycine-1",
+   "action": "correct",
+   "claim": "| Alkuperäinen käyttöaihe | Maple Syrup Urine Disease |",
+   "replacement": "| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |",
+   "summary": "Alkuperäinen käyttöaihe: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Glycine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-glycine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Maple Syrup Urine Disease",
+   "replacement": "Ei kirjattu paikallisiin tietoihin",
+   "summary": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Glycine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-serine-1",
+   "action": "correct",
+   "claim": "| Alkuperäinen käyttöaihe | Maple Syrup Urine Disease |",
+   "replacement": "| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |",
+   "summary": "Alkuperäinen käyttöaihe: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Serine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-serine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Maple Syrup Urine Disease",
+   "replacement": "Ei kirjattu paikallisiin tietoihin",
+   "summary": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Serine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "fi-lic-20261201y-serine-3",
+   "action": "annotate",
+   "claim": "Seriini on aminohappo, jonka Maapliv-valmiste oli alun perin hyväksytty **vaahterasiirappitaudin (Maple Syrup Urine Disease)** hoitoon.",
+   "summary": "note: Seriini on aminohappo, jonka Maapliv-val",
+   "note": "Tässä mainittu alkuperäinen käyttöaihe on monikomponenttivalmisteen (Maapliv) käyttöaihe, jossa Serine on vain yksi aineosa; se ei ole aineen oma hyväksytty käyttöaihe (ks. pikakatsaus)."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-tryptophan-1",
+   "action": "correct",
+   "claim": "| Alkuperäinen käyttöaihe | Vaahterasiirappitauti (Maple Syrup Urine Disease) |",
+   "replacement": "| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |",
+   "summary": "Alkuperäinen käyttöaihe: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Tryptophan on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-tryptophan-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Vaahterasiirappitauti (Maple Syrup Urine Disease)",
+   "replacement": "Ei kirjattu paikallisiin tietoihin",
+   "summary": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Tryptophan on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "fi-lic-20261201y-tryptophan-3",
+   "action": "annotate",
+   "claim": "Alkuperäinen käyttöaihe (vaahterasiirappitauti) on aminohappoaineenvaihdunnan sairaus, kun taas levottomat jalat on neurologinen häiriö.",
+   "summary": "note: Alkuperäinen käyttöaihe (vaahterasiirapp",
+   "note": "Tässä mainittu alkuperäinen käyttöaihe on monikomponenttivalmisteen (Maapliv) käyttöaihe, jossa Tryptophan on vain yksi aineosa; se ei ole aineen oma hyväksytty käyttöaihe (ks. pikakatsaus)."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-histidine-1",
+   "action": "correct",
+   "claim": "| Alkuperäinen käyttöaihe | Vaahterasiirappitauti (Maple Syrup Urine Disease) |",
+   "replacement": "| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |",
+   "summary": "Alkuperäinen käyttöaihe: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Histidine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "fi-lic-20261201y-histidine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Vaahterasiirappitauti (Maple Syrup Urine Disease)",
+   "replacement": "Ei kirjattu paikallisiin tietoihin",
+   "summary": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+   "note": "Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Histidine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti."
   }
  ]
 }

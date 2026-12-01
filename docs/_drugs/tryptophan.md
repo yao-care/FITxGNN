@@ -5,8 +5,8 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 456
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-24
-description: "Tryptophan: ennustettu uusi käyttöaihe Levottomien jalkojen oireyhtymä (restless legs syndrome) (näytön taso L3). Alkuperäinen käyttöaihe: Vaahterasiirappitauti (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Tryptophan: ennustettu uusi käyttöaihe Levottomien jalkojen oireyhtymä (restless legs syndrome) (näytön taso L3). Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)"
 monitor_inn: "tryptophan"
 predicted_indications: ["restless legs syndrome", "primary hereditary glaucoma", "open-angle glaucoma", "insomnia (disease)", "methemoglobinemia", "methemoglobinemia, alpha type", "methemoglobin reductase deficiency", "congenital prothrombin deficiency"]
 ---
@@ -46,13 +46,19 @@ Tryptofaani on välttämätön aminohappo, jolle on myönnetty myyntilupa (Maapl
 
 | Kohde | Sisältö |
 |------|------|
-| Alkuperäinen käyttöaihe | Vaahterasiirappitauti (Maple Syrup Urine Disease) |
+| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |
 | Ennustettu uusi käyttöaihe | Levottomien jalkojen oireyhtymä (restless legs syndrome) |
 | TxGNN-ennusteen pistemäärä | 0,9972 |
 | Näytön taso | L3 |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
 | Suositeltu päätös | Hold (odota) |
+
+<!-- review:begin fi-lic-20261201y-tryptophan-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Alkuperäinen käyttöaihe / Vaahterasiirappitauti (Maple Syrup Urine Disease)” Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Tryptophan on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201y-tryptophan-1 -->
 
 ---
 
@@ -61,6 +67,12 @@ Tryptofaani on välttämätön aminohappo, jolle on myönnetty myyntilupa (Maapl
 Tarkkaa vaikutusmekanismia ei ole tällä hetkellä saatavilla. Tryptofaani on kuitenkin serotoniinin ja melatoniinin esiaste. Serotonerginen ja dopaminerginen järjestelmä vaikuttavat toisiinsa, ja niiden uskotaan liittyvän levottomien jalkojen oireyhtymään ja jaksottaisiin raajaliikkeisiin.
 
 Alkuperäinen käyttöaihe (vaahterasiirappitauti) on aminohappoaineenvaihdunnan sairaus, kun taas levottomat jalat on neurologinen häiriö. Yhteys on siis lähinnä välillinen ja perustuu välittäjäainetasolle. Pienet historialliset tutkimukset (1986–1987) selvittivät L-tryptofaania levottomissa jaloissa ja jaksottaisissa raajaliikkeissä, mutta nykyaikaiset kontrolloidut tutkimukset puuttuvat.
+
+<!-- review:begin fi-lic-20261201y-tryptophan-3 -->
+
+> **Tarkistushuomautus (2026-12-01)**: Tässä mainittu alkuperäinen käyttöaihe on monikomponenttivalmisteen (Maapliv) käyttöaihe, jossa Tryptophan on vain yksi aineosa; se ei ole aineen oma hyväksytty käyttöaihe (ks. pikakatsaus). Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201y-tryptophan-3 -->
 
 Vaikutussuunta on lisäksi epävarma: antidepressantteja (serotonergisiä lääkkeitä) koskeva lääketurvatoiminnan aineisto viittaa siihen, että serotoniinireitin vahvistaminen voi myös pahentaa levottomia jalkoja.
 
@@ -146,6 +158,9 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”ja valmisteen myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Maapliv (EMEA/H/C/005557) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Alkuperäinen käyttöaihe: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Alkuperäinen käyttöaihe (vaahterasiirapp | Huomautus lisätty | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

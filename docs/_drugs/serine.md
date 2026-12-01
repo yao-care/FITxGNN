@@ -5,10 +5,10 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 400
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "serine"
 predicted_indications: ["familial visceral myopathy", "intestinal obstruction", "myopathic intestinal pseudoobstruction", "unclassified intestinal pseudoobstruction", "neuronal intestinal dysplasia, type B", "intestinal pseudoobstruction, neuronal, chronic idiopathic, X-linked", "exercise-induced malignant hyperthermia", "aqueous misdirection"]
-description: "Serine: ennustettu uusi käyttöaihe Familial visceral myopathy (näytön taso L5). Alkuperäinen käyttöaihe: Maple Syrup Urine Disease"
+description: "Serine: ennustettu uusi käyttöaihe Familial visceral myopathy (näytön taso L5). Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)"
 ---
 
 # Serine
@@ -40,19 +40,31 @@ Näytön taso: **L5** | Ennustetut käyttöaiheet: **8** kpl
 
 Seriini on aminohappo, jonka Maapliv-valmiste oli alun perin hyväksytty **vaahterasiirappitaudin (Maple Syrup Urine Disease)** hoitoon. TxGNN-malli ennustaa sen voivan tehota **familiaaliseen viskeraaliseen myopatiaan**, mutta ennustetta tukevia kliinisiä tutkimuksia tai kirjallisuutta ei ole **lainkaan**. Ennuste perustuu pelkästään mallin tuottamaan tietämysgraafiin.
 
+<!-- review:begin fi-lic-20261201y-serine-3 -->
+
+> **Tarkistushuomautus (2026-12-01)**: Tässä mainittu alkuperäinen käyttöaihe on monikomponenttivalmisteen (Maapliv) käyttöaihe, jossa Serine on vain yksi aineosa; se ei ole aineen oma hyväksytty käyttöaihe (ks. pikakatsaus). Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201y-serine-3 -->
+
 ---
 
 ## Pikakatsaus
 
 | Kohta | Sisältö |
 |------|------|
-| Alkuperäinen käyttöaihe | Maple Syrup Urine Disease |
+| Alkuperäinen käyttöaihe | Ei kirjattu paikallisiin tietoihin |
 | Ennustettu uusi käyttöaihe | Familial visceral myopathy |
 | TxGNN-ennustepisteet | 0.9999 |
 | Näytön taso | L5 (vain mallin ennuste) |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
 | Suositeltu päätös | Hold (odota) |
+
+<!-- review:begin fi-lic-20261201y-serine-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Alkuperäinen käyttöaihe / Maple Syrup Urine Disease” Aiempi teksti oli monikomponenttivalmisteen (Maapliv) käyttöaihe, ja Serine on siinä vain yksi aineosa; paikallisissa tiedoissa ei ole tämän aineen omaa valmistetta, jolla olisi käyttöaiheteksti. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201y-serine-1 -->
 
 ---
 
@@ -144,6 +156,9 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomen myyntiluvat on peruutettu ja t” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Selvitys peruutetun myyntiluvan syistä” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Maapliv (EMEA/H/C/005557) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Alkuperäinen käyttöaihe: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Seriini on aminohappo, jonka Maapliv-val | Huomautus lisätty | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

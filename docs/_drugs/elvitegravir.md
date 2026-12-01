@@ -56,7 +56,7 @@ Tätä ennustetta tukevia kliinisiä tutkimuksia tai julkaisuja ei ole: näyttö
 
 ## Miksi ennuste on perusteltu?
 
-Elvitegraviiri estää HIV-1:n integraasientsyymiä ja siten viruksen cDNA:n liittymistä isäntäsolun genomiin. Yhdysvaltain FDA:n hyväksymän valmistetiedon (Prescribing Information) kohdan ”Mechanism of Action” mukaan valmisteesta elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (yhdistelmävalmiste, joka sisältää aineen Elvitegravir) (epävirallinen käännös): ”STRIBILD on antiretroviraalisten lääkkeiden elvitegraviirin (jonka vaikutusta tehostaa CYP3A:n estäjä kobisistaatti), emtrisitabiinin ja TDF:n kiinteäannoksinen yhdistelmä.” Englanninkielinen alkuteksti: "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF." ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), versio 2025-02-04; haettu 2026-11-20).
+Elvitegraviiri estää HIV-1:n integraasientsyymiä ja siten viruksen cDNA:n liittymistä isäntäsolun genomiin. ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Elvitegravir vaikutusmekanismiksi (epävirallinen käännös): ”Ihmisen immuunikatoviruksen tyypin 1 integraasin estäjä”. Englanninkielinen alkuteksti: "Human immunodeficiency virus type 1 integrase inhibitor" ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; haettu 2026-12-01).
 
 Kissan immuunikatovirus (FIV) on HIV:n tavoin lentivirus, ja sen integraasientsyymi on rakenteellisesti sukua HIV-1-integraasille. Teoriassa vaikutus on siksi mahdollinen. Elvitegraviirin ristireaktiivisuutta FIV-integraasin kanssa ei kuitenkaan ole osoitettu käytettävissä olevassa aineistossa.
 
@@ -111,11 +111,11 @@ Ennuste perustuu pelkästään mallin laskennalliseen pistemäärään, eikä kl
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
-| 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee) |
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-12-01; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656) |
 
 <!-- review:end log -->
 

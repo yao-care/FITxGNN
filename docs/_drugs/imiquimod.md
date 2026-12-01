@@ -60,7 +60,7 @@ Imikimodi on paikallisesti iholle levitettävä immuunivastetta muokkaava lääk
 
 ## Miksi ennuste on järkevä?
 
-Yhdysvaltain FDA:n hyväksymän valmistetiedon (Prescribing Information) kohdan ”Mechanism of Action” mukaan valmisteesta Imiquimod (epävirallinen käännös): ”ZYCLARA-valmisteen vaikutusmekanismia AK:n ja EGW:n hoidossa ei tunneta.” Englanninkielinen alkuteksti: "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown." ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), versio 2025-05-23; haettu 2026-11-19). Yleisen farmakologian perusteella imikimodi on TLR7-agonisti, joka käynnistää paikallisen synnynnäisen ja hankitun immuunivasteen (mm. interferoni-alfa, TNF-alfa ja IL-12). Tämä immuunivaste voi poistaa dysplastista epiteeliä. Tämä päätelmä perustuu yleiseen tietoon, ei toimitettuun tietueeseen.
+ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Imiquimod vaikutusmekanismiksi (epävirallinen käännös): ”Tollin kaltaisen reseptori 7:n agonisti”. Englanninkielinen alkuteksti: "Toll-like receptor 7 agonist" ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; haettu 2026-12-01). Yleisen farmakologian perusteella imikimodi on TLR7-agonisti, joka käynnistää paikallisen synnynnäisen ja hankitun immuunivasteen (mm. interferoni-alfa, TNF-alfa ja IL-12). Tämä immuunivaste voi poistaa dysplastista epiteeliä. Tämä päätelmä perustuu yleiseen tietoon, ei toimitettuun tietueeseen.
 
 Alkuperäinen käyttöaihe, aktiininen keratoosi, on itsessään esisyövällinen ihomuutos. Ennuste laajentaa siis jo hyväksyttyä käyttöaihetta lähisukuisiin intraepiteliaalisiin neoplasioihin, kuten kohdunkaulan, ulkosynnyttimien ja peräaukon alueen muutoksiin.
 
@@ -160,14 +160,14 @@ Valmisteyhteenvedon varoitukset ja vasta-aiheet eivät ole tässä aineistossa s
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta (epävirallisen käännöksen kera).
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Molemmat myyntiluvat ovat peruutettuja, joten voimassa olevaa myyntilupaa Suomessa ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”(kaikki luvat peruutettu)” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Zyclara (EMEA/H/C/002387), Aldara (EMEA/H/C/000179)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d) |
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-12-01; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
 
 <!-- review:end log -->
 

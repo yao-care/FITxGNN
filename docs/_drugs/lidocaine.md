@@ -50,8 +50,6 @@ Lidokaiini on paikallispuudute, jonka Suomessa myyntiluvan saanut valmiste Forta
 | Ennustettu uusi käyttöaihe | Punctate epithelial keratoconjunctivitis |
 | TxGNN-ennustepiste | 0.9999 |
 | Näytön taso | L5 |
-| Tilanne Suomessa | Markkinoilla |
-| Lupien määrä | 1 myyntilupa (keskitetty EMA-lupa) |
 | Suositeltu päätös | Hold (odota) |
 
 Huom. sijalla 6 oleva "sidekalvon sairaus" -ennuste on tutkituin, mutta sen näyttö koskee pääosin puudutuskäyttöä (ks. alla). Tämä raportti keskittyy pääasiassa ensisijaiseen ennusteeseen.
@@ -99,7 +97,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
-Luettelo on tämän raportin tietojen mukaan täydellinen (1 lupa).
+<!-- review:begin fi-lic-20261201s-lidocaine-2 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Tilanne Suomessa / Markkinoilla; Lupien määrä / 1 myyntilupa (keskitetty EMA-lupa)” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-lidocaine-2 -->
+
+Luettelo on tämän raportin tietojen mukaan täydellinen.
+
+<!-- review:begin fi-lic-20261201s-lidocaine-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Luettelo on tämän raportin tietojen mukaan täydellinen (1 lupa).” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-lidocaine-1 -->
 
 ## Turvallisuusnäkökohdat
 
@@ -126,11 +136,13 @@ Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ole tässä aineistossa sa
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
+| 2026-12-01 | „Luettelo on tämän raportin tietojen mukaan täydellinen (1 lupa).“ → „Luettelo on tämän raportin tietojen mukaan täydellinen.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „&#124; Tilanne Suomessa &#124; Markkinoilla &#124; &#124; Lupien määrä &#124; 1 myyntilupa (keskitetty EMA-lupa) &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

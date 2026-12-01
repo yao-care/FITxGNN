@@ -109,7 +109,13 @@ Valmisteyhteenvedon varoitukset ja vasta-aiheet puuttuvat aineistosta, joten ne 
 - Vaikutusmekanismitietojen täydentämistä (DrugBank).
 - Kirjallisuushaun ja prekliinisten tutkimusten tekemistä siitä, vähentääkö orlistaatti kliinisesti merkittävästi rasvaliukoisten vitamiinien (A, D) kertymistä.
 - Turvallisuuden arviointia sairailla potilailla, erityisesti maksa- ja sappivaivoissa.
-- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoilla Suomessa.
+- Myyntilupatilanteen ja saatavuuden selvittämistä Suomessa.
+
+<!-- review:begin fi-lic-20261201s-orlistat-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoilla Suomessa.” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-orlistat-1 -->
 
 <!-- review:begin log -->
 
@@ -122,6 +128,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja kaikki myyntiluvat Suomessa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Alli (EMEA/H/C/000854), Xenical (EMEA/H/C/000154)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
+| 2026-12-01 | „- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoill…“ → „- Myyntilupatilanteen ja saatavuuden selvittämistä Suomessa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -111,7 +111,33 @@
    "checked": "2026-11-06",
    "summary": "Poistettu: ”Acalabrutinib ei ole tällä hetkellä markkinoilla Taiwanissa. TFDA-lisenssejä ei löytynyt”",
    "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：60471841（2026-11-06）",
-   "anchor": "> **Huomio:** Acalabrutinib on markkinoilla kansainvälisesti brändin nimellä **Calquence®** (AstraZeneca) ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle."
+   "anchor": "> **Huomio:** Acalabrutinibin kauppanimi on **Calquence®** (AstraZeneca), ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle.",
+   "history": [
+    {
+     "id": "fi-lic-20261106-acalabrutinib-1",
+     "drug": "acalabrutinib",
+     "file": "acalabrutinib.md",
+     "action": "correct",
+     "claim": "Acalabrutinib ei ole tällä hetkellä markkinoilla Taiwanissa. TFDA-lisenssejä ei löytynyt.",
+     "replacement": "",
+     "note": "Poistettu: Taiwanin mallipohjasta (TFDA) jäänyt teksti, joka ei koske tätä sivua.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：tw）",
+     "sources": [
+      {
+       "title": "EMA – Medicines output (European public assessment reports)",
+       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Poistettu: ”Acalabrutinib ei ole tällä hetkellä markkinoilla Taiwanissa. TFDA-lisenssejä ei löytynyt”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：60471841（2026-11-06）",
+     "anchor": "> **Huomio:** Acalabrutinib on markkinoilla kansainvälisesti brändin nimellä **Calquence®** (AstraZeneca) ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle.",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
+    }
+   ]
   },
   {
    "id": "fi-lic-20261106-acalabrutinib-2",
@@ -24829,7 +24855,7 @@
    "checked": "2026-11-06",
    "summary": "Poistettu: ”Kaikki 8 myyntilupaa on peruutettu”",
    "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：60471841（2026-11-06）",
-   "anchor": "Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).",
+   "anchor": "Lisäksi taulukossa ovat Genvoya, Symtuza ja Biktarvy (HIV-infektio); niiden ajantasainen tila näkyy taulukossa.",
    "history": [
     {
      "id": "fi-lic-20261106-tenofovir_alafenamide-1",
@@ -24853,6 +24879,30 @@
      "anchor": "Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明框裡寫死的總數／有效數（已有 6 筆跟現行事實不符）改成指向概覽表與程式表"
+    },
+    {
+     "id": "fi-lic-20261106-tenofovir_alafenamide-1",
+     "drug": "tenofovir_alafenamide",
+     "file": "tenofovir_alafenamide.md",
+     "action": "correct",
+     "claim": "Kaikki 8 myyntilupaa on peruutettu.",
+     "replacement": "",
+     "note": "Poistettu: väite, että myyntiluvat olisivat peruttuja, lakanneita tai mitättömiä, ei vastannut myyntilupatietoja (EMA:n keskitetysti myönnetyt myyntiluvat, tilanne 2026-11-06). Ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "EMA – Medicines output (European public assessment reports)",
+       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Poistettu: ”Kaikki 8 myyntilupaa on peruutettu”",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：60471841（2026-11-06）",
+     "anchor": "Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).",
+     "retired": "2026-12-01",
+     "reason": "錨點句改寫（寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法））",
+     "reanchored": true
     }
    ]
   },
@@ -28465,7 +28515,9 @@
     }
    ],
    "checked": "2026-11-12",
-   "method": "2026-11-12 人工查核（正文許可證狀態對事實層與證據包）"
+   "method": "2026-11-12 人工查核（正文許可證狀態對事實層與證據包）",
+   "status": "superseded",
+   "superseded_by": "fi-lic-20261201s-vildagliptin-1"
   },
   {
    "id": "fi-lic-20261106-vismodegib-1",
@@ -40977,6 +41029,974 @@
    ],
    "checked": "2026-11-24",
    "method": "2026-11-24 程式許可證表上線時的寬偵測全量掃描（正文寫許可狀態而跟事實層相反）"
+  },
+  {
+   "id": "fi-lic-20261201s-abatacept-1",
+   "drug": "abatacept",
+   "file": "abatacept.md",
+   "action": "correct",
+   "claim": " Markkinatilanne: markkinoilla.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Markkinatilanne: markkinoilla.“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "'markkinoilla' ei kuulu EMA-tietoihin ja kumoutuu yhden luvan muutoksella; kappaleen seuraava lause viittaa jo ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-acalabrutinib-1",
+   "drug": "acalabrutinib",
+   "file": "acalabrutinib.md",
+   "action": "correct",
+   "claim": "> **Huomio:** Acalabrutinib on markkinoilla kansainvälisesti brändin nimellä **Calquence®** (AstraZeneca) ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle.",
+   "replacement": "> **Huomio:** Acalabrutinibin kauppanimi on **Calquence®** (AstraZeneca), ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle.",
+   "summary": "„> **Huomio:** Acalabrutinib on markkinoilla kansainvälisesti brändin nimellä **Calquence®*…“ → „> **Huomio:** Acalabrutinibin kauppanimi on **Calquence®** (AstraZeneca), ja se on saanut …“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "kansainvälinen 'markkinoilla'-väite on tietojen ulkopuolella ja checker lukee sen markkinatilaksi; kauppanimi ja (aiemmat) hyväksynnät säilytetty",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-amlodipine-1",
+   "drug": "amlodipine",
+   "file": "amlodipine.md",
+   "action": "correct",
+   "claim": "Kaikki 8 myyntilupaa 8:sta on voimassa, ja valmiste on markkinoilla.",
+   "replacement": "Myyntiluvat ja niiden tila ovat alla olevassa taulukossa.",
+   "summary": "„Kaikki 8 myyntilupaa 8:sta on voimassa, ja valmiste on markkinoilla.“ → „Myyntiluvat ja niiden tila ovat alla olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-aprepitant-1",
+   "drug": "aprepitant",
+   "file": "aprepitant.md",
+   "action": "correct",
+   "claim": "Valmisteen markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".",
+   "replacement": "Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.",
+   "summary": "„Valmisteen markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-eltrombopag-1",
+   "drug": "eltrombopag",
+   "file": "eltrombopag.md",
+   "action": "correct",
+   "claim": "Eltrombopagin markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Eltrombopagin markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "kiinteä markkinatila; kappaleen seuraava lause viittaa jo ohjelman lupatietoihin",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-imipenem-1",
+   "drug": "imipenem",
+   "file": "imipenem.md",
+   "action": "correct",
+   "claim": "Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.",
+   "replacement": "Taulukon myyntilupatiedot koskevat yhdistelmävalmistetta Recarbrio (imipeneemi, silastatiini ja relebaktaami); ajantasainen tila on yllä olevassa taulukossa.",
+   "summary": "„Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.“ → „Taulukon myyntilupatiedot koskevat yhdistelmävalmistetta Recarbrio (imipeneemi, silastatii…“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-lusutrombopag-1",
+   "drug": "lusutrombopag",
+   "file": "lusutrombopag.md",
+   "action": "correct",
+   "claim": "Myyntilupa on tilassa \"peruutettu\", eikä voimassa olevia myyntilupia ole.",
+   "replacement": "Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.",
+   "summary": "„Myyntilupa on tilassa \"peruutettu\", eikä voimassa olevia myyntilupia ole.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-lusutrombopag-2",
+   "drug": "lusutrombopag",
+   "file": "lusutrombopag.md",
+   "action": "correct",
+   "claim": "- Ennuste perustuu vain laskennalliseen malliin (näytön taso L5): kliinisiä tutkimuksia ja julkaisuja ei ole, ja Suomessa lääkkeellä on vain peruutettu myyntilupa.",
+   "replacement": "- Ennuste perustuu vain laskennalliseen malliin (näytön taso L5): kliinisiä tutkimuksia ja julkaisuja ei ole.",
+   "summary": "„- Ennuste perustuu vain laskennalliseen malliin (näytön taso L5): kliinisiä tutkimuksia ja…“ → „- Ennuste perustuu vain laskennalliseen malliin (näytön taso L5): kliinisiä tutkimuksia ja…“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "päätöksen perustelu: vain myyntilupatilaa koskeva premissi poistettu; päätös ja näytön taso ennallaan",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-reteplase-1",
+   "drug": "reteplase",
+   "file": "reteplase.md",
+   "action": "correct",
+   "claim": "Myyntilupa on peruutettu, eikä voimassa olevia myyntilupia ole.",
+   "replacement": "Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.",
+   "summary": "„Myyntilupa on peruutettu, eikä voimassa olevia myyntilupia ole.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-reteplase-2",
+   "drug": "reteplase",
+   "file": "reteplase.md",
+   "action": "correct",
+   "claim": " Ainoa valmiste on peruutettu markkinoilta Suomessa.",
+   "replacement": "",
+   "anchor": "Kohde on lisäksi jo hyväksytyn käyttöaiheen alatyyppi.",
+   "summary": "„Ainoa valmiste on peruutettu markkinoilta Suomessa.“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "päätöksen perustelu: myyntilupatilaa koskeva premissi poistettu (ajantasainen tila taulukossa); päätös ennallaan",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-riluzole-1",
+   "drug": "riluzole",
+   "file": "riluzole.md",
+   "action": "correct",
+   "claim": "Molemmat myyntiluvat ovat voimassa.",
+   "replacement": "Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.",
+   "summary": "„Molemmat myyntiluvat ovat voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-acetylsalicylic_acid-1",
+   "drug": "acetylsalicylic_acid",
+   "file": "acetylsalicylic_acid.md",
+   "action": "correct",
+   "claim": "Seuraavat valmisteet ovat voimassa olevia myyntilupia.",
+   "replacement": "Myyntiluvat ja niiden tila ovat alla olevassa taulukossa.",
+   "summary": "„Seuraavat valmisteet ovat voimassa olevia myyntilupia.“ → „Myyntiluvat ja niiden tila ovat alla olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon; yksikin muutos kumoaa väitteen",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-icatibant-1",
+   "drug": "icatibant",
+   "file": "icatibant.md",
+   "action": "correct",
+   "claim": "Kummankin myyntiluvan tila on voimassa.",
+   "replacement": "Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.",
+   "summary": "„Kummankin myyntiluvan tila on voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-lidocaine-1",
+   "drug": "lidocaine",
+   "file": "lidocaine.md",
+   "action": "correct",
+   "claim": "Luettelo on tämän raportin tietojen mukaan täydellinen (1 lupa).",
+   "replacement": "Luettelo on tämän raportin tietojen mukaan täydellinen.",
+   "summary": "„Luettelo on tämän raportin tietojen mukaan täydellinen (1 lupa).“ → „Luettelo on tämän raportin tietojen mukaan täydellinen.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "kiinteä lupamäärä poistettu",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-methionine-1",
+   "drug": "methionine",
+   "file": "methionine.md",
+   "action": "correct",
+   "claim": "Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).",
+   "replacement": "Taulukon valmiste Maapliv on aminohappojen yhdistelmävalmiste (keskitetty EU-myyntilupa); ajantasainen tila on yllä olevassa taulukossa.",
+   "summary": "„Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).“ → „Taulukon valmiste Maapliv on aminohappojen yhdistelmävalmiste (keskitetty EU-myyntilupa); …“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "kiinteä määrä ja tila poistettu; 'yksiaineinen' oli väärin (Maapliv sisältää useita aminohappoja, ks. taulukko)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-certolizumab_pegol-1",
+   "drug": "certolizumab_pegol",
+   "file": "certolizumab_pegol.md",
+   "action": "correct",
+   "claim": ", jonka paikallisissa lupatiedoissa on yksi lupa.",
+   "replacement": "; sen myyntiluvat ja niiden tila ovat markkinatietojen taulukossa.",
+   "summary": "„, jonka paikallisissa lupatiedoissa on yksi lupa.“ → „; sen myyntiluvat ja niiden tila ovat markkinatietojen taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "tiivistelmä: kiinteä lupamäärä poistettu, viittaus taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-orlistat-1",
+   "drug": "orlistat",
+   "file": "orlistat.md",
+   "action": "correct",
+   "claim": "- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoilla Suomessa.",
+   "replacement": "- Myyntilupatilanteen ja saatavuuden selvittämistä Suomessa.",
+   "summary": "„- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoill…“ → „- Myyntilupatilanteen ja saatavuuden selvittämistä Suomessa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "jatkotoimi: tilapremissi poistettu (EMA-luvat Xenical ja Alli ovat taulukossa; markkinoilla oloa ei ole tiedoissa); suositus säilytetty",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-tenofovir_alafenamide-1",
+   "drug": "tenofovir_alafenamide",
+   "file": "tenofovir_alafenamide.md",
+   "action": "correct",
+   "claim": "Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).",
+   "replacement": "Lisäksi taulukossa ovat Genvoya, Symtuza ja Biktarvy (HIV-infektio); niiden ajantasainen tila näkyy taulukossa.",
+   "summary": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat Genvoya, Symtuza ja Biktarvy (HIV-infektio); niiden ajantasainen t…“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "väite 'peruutettuina' on jo nyt väärä (taulukossa Voimassa) ja tilaväite; korvattu viittauksella",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-tipiracil-1",
+   "drug": "tipiracil",
+   "file": "tipiracil.md",
+   "action": "correct",
+   "claim": "Myyntilupa on voimassa (1 lupa, joka on voimassa).",
+   "replacement": "Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.",
+   "summary": "„Myyntilupa on voimassa (1 lupa, joka on voimassa).“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-vestronidase_alfa-1",
+   "drug": "vestronidase_alfa",
+   "file": "vestronidase_alfa.md",
+   "action": "correct",
+   "claim": "Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.",
+   "replacement": "Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.",
+   "summary": "„Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon; valmistajaa ei näy ohjelman taulukossa, joten se jätettiin pois",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-vildagliptin-1",
+   "drug": "vildagliptin",
+   "file": "vildagliptin.md",
+   "action": "correct",
+   "claim": "Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmistetta: Icandra ja Vildagliptin / Metformin hydrochloride Accord.",
+   "replacement": "Lisäksi luettelossa on muita metformiinin kanssa yhdistettyjä valmisteita, kuten Icandra ja Vildagliptin / Metformin hydrochloride Accord; niiden ajantasainen tila on yllä olevassa taulukossa.",
+   "summary": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi luettelossa on muita metformiinin kanssa yhdistettyjä valmisteita, kuten Icandra j…“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-vonicog_alfa-1",
+   "drug": "vonicog_alfa",
+   "file": "vonicog_alfa.md",
+   "action": "correct",
+   "claim": "Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.",
+   "replacement": "Myyntilupa on keskitetty EU-lupa; sen ajantasainen tila on yllä olevassa taulukossa.",
+   "summary": "„Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on keskitetty EU-lupa; sen ajantasainen tila on yllä olevassa taulukossa.“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "markkinatiedot: kiinteä lupamäärä/tila (tai EMA-tietojen ulkopuolinen 'markkinoilla'-väite) korvattu viittauksella ohjelman taulukkoon; valmistajaa ei näy ohjelman taulukossa, joten se jätettiin pois",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-lenvatinib-1",
+   "drug": "lenvatinib",
+   "file": "lenvatinib.md",
+   "action": "correct",
+   "claim": "| Tilanne Suomessa | Markkinoilla |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Tilanne Suomessa | Markkinoilla |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-lidocaine-2",
+   "drug": "lidocaine",
+   "file": "lidocaine.md",
+   "action": "correct",
+   "claim": "| Tilanne Suomessa | Markkinoilla |\n| Lupien määrä | 1 myyntilupa (keskitetty EMA-lupa) |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Tilanne Suomessa | Markkinoilla | | Lupien määrä | 1 myyntilupa (keskitetty EMA-lupa) |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-sirolimus-1",
+   "drug": "sirolimus",
+   "file": "sirolimus.md",
+   "action": "correct",
+   "claim": "| Tilanne Suomessa | Markkinoilla |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Tilanne Suomessa | Markkinoilla |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-vandetanib-1",
+   "drug": "vandetanib",
+   "file": "vandetanib.md",
+   "action": "correct",
+   "claim": "| Tilanne Suomessa | Markkinoilla |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Tilanne Suomessa | Markkinoilla |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-methotrexate-1",
+   "drug": "methotrexate",
+   "file": "methotrexate.md",
+   "action": "correct",
+   "claim": "| Tilanne Suomessa | Vain peruutettuja myyntilupia |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Tilanne Suomessa | Vain peruutettuja myyntilupia |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (taulukossa molemmat Voimassa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-nitric_oxide-1",
+   "drug": "nitric_oxide",
+   "file": "nitric_oxide.md",
+   "action": "correct",
+   "claim": "| Tilanne Suomessa | Vain peruutettuja myyntilupia |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Tilanne Suomessa | Vain peruutettuja myyntilupia |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (taulukossa Voimassa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-ritonavir-1",
+   "drug": "ritonavir",
+   "file": "ritonavir.md",
+   "action": "correct",
+   "claim": "| Tilanne Suomessa | Vain peruutettuja myyntilupia |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Tilanne Suomessa | Vain peruutettuja myyntilupia |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (taulukossa kaikki Voimassa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-ruxolitinib-1",
+   "drug": "ruxolitinib",
+   "file": "ruxolitinib.md",
+   "action": "correct",
+   "claim": "| Lupien määrä | 2 (molemmat peruutettu) |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Lupien määrä | 2 (molemmat peruutettu) |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (taulukossa molemmat Voimassa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-ofatumumab-1",
+   "drug": "ofatumumab",
+   "file": "ofatumumab.md",
+   "action": "correct",
+   "claim": "| Lupien määrä | 1 keskitetty myyntilupa (EMEA/H/C) |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Lupien määrä | 1 keskitetty myyntilupa (EMEA/H/C) |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-artesunate-1",
+   "drug": "artesunate",
+   "file": "artesunate.md",
+   "action": "correct",
+   "claim": "| Suomen markkinoiden asema | Ei markkinoilla |\n| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Suomen markkinoiden asema | Ei markkinoilla | | Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-apalutamide-1",
+   "drug": "apalutamide",
+   "file": "apalutamide.md",
+   "action": "correct",
+   "claim": "| Suomen markkinoiden asema | Ei markkinoitu |\n| Lupakäsittelyjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Suomen markkinoiden asema | Ei markkinoitu | | Lupakäsittelyjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-acalabrutinib-2",
+   "drug": "acalabrutinib",
+   "file": "acalabrutinib.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-basiliximab-1",
+   "drug": "basiliximab",
+   "file": "basiliximab.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„| Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-angiotensin_ii_acetate-1",
+   "drug": "angiotensin_ii_acetate",
+   "file": "angiotensin_ii_acetate.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-anidulafungin-1",
+   "drug": "anidulafungin",
+   "file": "anidulafungin.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-axicabtagene_ciloleucel-1",
+   "drug": "axicabtagene_ciloleucel",
+   "file": "axicabtagene_ciloleucel.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-azacitidine-1",
+   "drug": "azacitidine",
+   "file": "azacitidine.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 6 voimassa olevaa lupaa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-baloxavir_marboxil-1",
+   "drug": "baloxavir_marboxil",
+   "file": "baloxavir_marboxil.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyntöjen lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-apremilast-1",
+   "drug": "apremilast",
+   "file": "apremilast.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen määrä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyntöjen määrä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 2 voimassa olevaa lupaa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-azilsartan_medoxomil-1",
+   "drug": "azilsartan_medoxomil",
+   "file": "azilsartan_medoxomil.md",
+   "action": "correct",
+   "claim": "| Hyväksyntöjen määrä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyntöjen määrä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-abiraterone_acetate-1",
+   "drug": "abiraterone_acetate",
+   "file": "abiraterone_acetate.md",
+   "action": "correct",
+   "claim": "| Lupien lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Lupien lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 5 voimassa olevaa lupaa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-anifrolumab-1",
+   "drug": "anifrolumab",
+   "file": "anifrolumab.md",
+   "action": "correct",
+   "claim": "| Lupien lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Lupien lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-lebrikizumab-1",
+   "drug": "lebrikizumab",
+   "file": "lebrikizumab.md",
+   "action": "correct",
+   "claim": "| Lupien lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Lupien lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-artenimol-1",
+   "drug": "artenimol",
+   "file": "artenimol.md",
+   "action": "correct",
+   "claim": "| Lupien määrä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Lupien määrä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "fi-lic-20261201s-lecanemab-1",
+   "drug": "lecanemab",
+   "file": "lecanemab.md",
+   "action": "correct",
+   "claim": "| Hyväksyttyjen lupien lukumäärä | 0 |\n",
+   "replacement": "",
+   "anchor": "## Vastuuvapauslauseke",
+   "summary": "„| Hyväksyttyjen lupien lukumäärä | 0 |“ → „(poistettu)“",
+   "note": "Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa.",
+   "finding": "pikakatsauksen ylimääräinen tekoälyn kirjoittama rivi (ei ohjelman ylläpitämä) toistaa tai kumoaa ohjelman rivit; jo nyt ristiriidassa tietojen kanssa tai kumoutuu yhdellä muutoksella; ajantasaiset luvut ovat ohjelman riveillä (tiedoissa 1 voimassa oleva lupa)",
+   "sources": [
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

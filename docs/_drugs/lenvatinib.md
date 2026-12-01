@@ -50,7 +50,6 @@ Lenvatinibi on useiden reseptorityrosiinikinaasien estäjä, jota käytetään S
 | Ennustettu uusi käyttöaihe | Liposarkooma (liposarcoma) |
 | TxGNN-ennustepistemäärä | 0.9951 |
 | Näyttötaso | L3 |
-| Tilanne Suomessa | Markkinoilla |
 | Suositeltu päätös | Hold |
 
 ## Miksi ennuste on perusteltu?
@@ -86,6 +85,12 @@ Eribuliini on mikrotubulusten estäjä, ja prekliinisissä tutkimuksissa sillä 
 Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tarkoitetut lääkkeet); valmisteen nimi, vaikuttavat aineet ja terapeuttinen alue alkuperäisinä englanninkielisinä. Kansalliset myyntiluvat (Fimea) ja eläinlääkkeet eivät sisälly näihin tietoihin.
 
 <!-- licenses:end -->
+
+<!-- review:begin fi-lic-20261201s-lenvatinib-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Tilanne Suomessa / Markkinoilla” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-lenvatinib-1 -->
 
 ## Kemoterapian tyyppiset ominaisuudet (sytotoksisuus)
 
@@ -130,6 +135,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Lenvima (EMEA/H/C/003727), Kisplyx (EMEA/H/C/004224)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
+| 2026-12-01 | „&#124; Tilanne Suomessa &#124; Markkinoilla &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

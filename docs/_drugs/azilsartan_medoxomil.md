@@ -53,7 +53,6 @@ Azilsartan-medoksoomiili (DrugBank: DB08822) on lääkekandidaatti, jota arvioid
 | Näyttötaso | — |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
-| Hyväksyntöjen määrä | 0 |
 | Suositeltu päätös | **Pidätys** |
 
 ---
@@ -107,10 +106,17 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”TFDA-verkkosivustolta” | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „&#124; Hyväksyntöjen määrä &#124; 0 &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 
 ## Vastuuvapauslauseke
+
+<!-- review:begin fi-lic-20261201s-azilsartan_medoxomil-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Hyväksyntöjen määrä / 0” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-azilsartan_medoxomil-1 -->
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.
 Kliininen validointi vaaditaan ennen kliinistä käyttöä.

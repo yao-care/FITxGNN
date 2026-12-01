@@ -68,7 +68,13 @@ Tälle käyttöaiheelle ei ole saatavilla kirjallisuutta.
 
 ## Myyntiluvat Suomessa
 
-Seuraavat valmisteet ovat voimassa olevia myyntilupia. Kaikki ovat yhdistelmävalmisteita, joissa asetyylisalisyylihappo on yhdessä klopidogreelin kanssa. Niiden perusteella ei voi päätellä, miten pelkkä asetyylisalisyylihappo on hyväksytty tai markkinoilla.
+Myyntiluvat ja niiden tila ovat alla olevassa taulukossa. Kaikki ovat yhdistelmävalmisteita, joissa asetyylisalisyylihappo on yhdessä klopidogreelin kanssa. Niiden perusteella ei voi päätellä, miten pelkkä asetyylisalisyylihappo on hyväksytty tai markkinoilla.
+
+<!-- review:begin fi-lic-20261201s-acetylsalicylic_acid-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Seuraavat valmisteet ovat voimassa olevia myyntilupia.” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-acetylsalicylic_acid-1 -->
 
 <!-- licenses:begin -->
 
@@ -119,11 +125,12 @@ Ennuste perustuu pelkästään malliin. Siihen ei liity kliinisiä tutkimuksia e
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Aspirin And Extended - Release Dipyridamole Capsules, 25 Mg / 200 Mg (aspirin and extended - release dipyridamole) prescribing information, Major Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6e652e1-b2e4-47ba-bed2-c5e902f8b8f1) |
+| 2026-12-01 | „Seuraavat valmisteet ovat voimassa olevia myyntilupia.“ → „Myyntiluvat ja niiden tila ovat alla olevassa taulukossa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

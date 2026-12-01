@@ -50,7 +50,6 @@ Sirolimuusi on mTOR-estäjä, jolle on Suomessa myönnetty myyntilupia. TxGNN-ma
 | Ennustettu uusi käyttöaihe | Liposarkooma (liposarcoma) |
 | TxGNN-ennustepistemäärä | 0.9989 |
 | Näytön taso | L5 |
-| Tilanne Suomessa | Markkinoilla |
 | Suositeltu päätös | Hold (odotettava) |
 
 ## Miksi ennuste on perusteltu?
@@ -90,6 +89,12 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lic-20261201s-sirolimus-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Tilanne Suomessa / Markkinoilla” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-sirolimus-1 -->
+
 ## Turvallisuushuomioita
 
 **Lääkkeiden yhteisvaikutukset:** Yhteisvaikutustietokannassa on yhteensä 100 kirjattua yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat muun muassa:
@@ -125,6 +130,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Hyftor (EMEA/H/C/005896), Rapamune (EMEA/H/C/000273)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
+| 2026-12-01 | „&#124; Tilanne Suomessa &#124; Markkinoilla &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -21,11 +21,11 @@
   "items_current": 957
  },
  "reviews": {
-  "records": 1179,
-  "pages": 432,
-  "public_pages_with_records": 428,
+  "records": 1226,
+  "pages": 446,
+  "public_pages_with_records": 429,
   "by_action": {
-   "correct": 780,
+   "correct": 827,
    "mechanism": 399
   }
  },
@@ -132,7 +132,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 3,
    "i": "hereditary thrombocytopenia with normal platelets"
   },
   {
@@ -150,7 +150,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 3,
    "i": "congenital coronary artery anomaly"
   },
   {
@@ -231,198 +231,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Sodium Oxybate",
-   "u": "/drugs/sodium-oxybate/",
-   "s": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa, ja valmisteen väärinkäyttöriski…",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Inclisiran",
-   "u": "/drugs/inclisiran/",
-   "s": "Seuraavat vaiheet: myyntilupa ei ole peruttu (Leqvio EMEA/H/C/005333 voimassa)",
-   "d": "2026-11-24"
+   "t": "Vonicog Alfa",
+   "u": "/drugs/vonicog-alfa/",
+   "s": "„Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on…",
+   "d": "2026-12-01"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "Icandra ja Vildagliptin / Metformin hydrochloride Accord: voimassa, ei peruutettu",
-   "d": "2026-11-12"
+   "s": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tezacaftor",
-   "u": "/drugs/tezacaftor/",
-   "s": "Poistettu: ”sekä peruutettujen myyntilupien tilanteesta Suomessa”",
-   "d": "2026-11-12"
+   "t": "Vestronidase Alfa",
+   "u": "/drugs/vestronidase-alfa/",
+   "s": "„Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ramucirumab",
-   "u": "/drugs/ramucirumab/",
-   "s": "Poistettu: ”ramusirumabin myyntilupa Suomessa on mitätöity”",
-   "d": "2026-11-12"
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Mometasone",
-   "u": "/drugs/mometasone/",
-   "s": "Poistettu: ”nykyisin peruutettu”",
-   "d": "2026-11-12"
+   "t": "Tipiracil",
+   "u": "/drugs/tipiracil/",
+   "s": "„Myyntilupa on voimassa (1 lupa, joka on voimassa).“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Leflunomide",
-   "u": "/drugs/leflunomide/",
-   "s": "Poistettu: ”peruutettujen myyntilupien syistä”",
-   "d": "2026-11-12"
+   "t": "Tenofovir Alafenamide",
+   "u": "/drugs/tenofovir-alafenamide/",
+   "s": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Crizotinib",
-   "u": "/drugs/crizotinib/",
-   "s": "Poistettu: ”Suomen myyntilupa on mitätöity”",
-   "d": "2026-11-12"
+   "t": "Sirolimus",
+   "u": "/drugs/sirolimus/",
+   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Bictegravir",
-   "u": "/drugs/bictegravir/",
-   "s": "Poistettu: ”Peruutettujen myyntilupien tilanteen selvittäminen”",
-   "d": "2026-11-12"
+   "t": "Ruxolitinib",
+   "u": "/drugs/ruxolitinib/",
+   "s": "„ Lupien määrä  2 (molemmat peruutettu) “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Anagrelide",
-   "u": "/drugs/anagrelide/",
-   "s": "Poistettu: ”peruutettujen myyntilupien syistä”",
-   "d": "2026-11-12"
+   "t": "Ritonavir",
+   "u": "/drugs/ritonavir/",
+   "s": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "Poistettu: ”Lisäksi lääkkeellä ei ole voimassa olevaa myyntilupaa Suomessa”",
-   "d": "2026-11-06"
+   "t": "Riluzole",
+   "u": "/drugs/riluzole/",
+   "s": "„Molemmat myyntiluvat ovat voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "Poistettu: ”Lisäksi molemmat Suomen myyntiluvat on peruutettu”",
-   "d": "2026-11-06"
+   "t": "Reteplase",
+   "u": "/drugs/reteplase/",
+   "s": "„Ainoa valmiste on peruutettu markkinoilta Suomessa.“ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ziconotide",
-   "u": "/drugs/ziconotide/",
-   "s": "Poistettu: ”koska myyntilupa on peruutettu”",
-   "d": "2026-11-06"
+   "t": "Orlistat",
+   "u": "/drugs/orlistat/",
+   "s": "„- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoill…“ → „-…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zanubrutinib",
-   "u": "/drugs/zanubrutinib/",
-   "s": "Poistettu: ”Selvitys Brukinsan myyntiluvan peruutuksen syistä ja nykyisestä saatavuudesta Suomessa”",
-   "d": "2026-11-06"
+   "t": "Ofatumumab",
+   "u": "/drugs/ofatumumab/",
+   "s": "„ Lupien määrä  1 keskitetty myyntilupa (EMEA/H/C) “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zanamivir",
-   "u": "/drugs/zanamivir/",
-   "s": "Poistettu: ”Arviota siitä, onko valmiste ylipäätään saatavilla Suomessa myyntiluvan peruutuksen jälkeen”",
-   "d": "2026-11-06"
+   "t": "Nitric Oxide",
+   "u": "/drugs/nitric-oxide/",
+   "s": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "Poistettu: ”Selvitys valmisteen saatavuudesta Suomessa myyntiluvan peruutuksen jälkeen”",
-   "d": "2026-11-06"
+   "t": "Methotrexate",
+   "u": "/drugs/methotrexate/",
+   "s": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vortioxetine",
-   "u": "/drugs/vortioxetine/",
-   "s": "Poistettu: ”Peruutetun myyntiluvan tilan ja syyn selvitys sekä nykyisen markkinasaatavuuden vahvistus”",
-   "d": "2026-11-06"
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "„Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).“ → „Taulukon valmiste…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vismodegib",
-   "u": "/drugs/vismodegib/",
-   "s": "Poistettu: ”Suomessa vismodegibin myyntiluvat on peruutettu, ja t”",
-   "d": "2026-11-06"
+   "t": "Lusutrombopag",
+   "u": "/drugs/lusutrombopag/",
+   "s": "„- Ennuste perustuu vain laskennalliseen malliin (näytön taso L5): kliinisiä tutkimuksia ja…“ → „- Ennuste…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vilanterol",
-   "u": "/drugs/vilanterol/",
-   "s": "Poistettu: ”miksi molemmat suomalaiset myyntiluvat on peruutettu ja”",
-   "d": "2026-11-06"
+   "t": "Lidocaine",
+   "u": "/drugs/lidocaine/",
+   "s": "„ Tilanne Suomessa  Markkinoilla   Lupien määrä  1 myyntilupa (keskitetty EMA-lupa) “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Verteporfin",
-   "u": "/drugs/verteporfin/",
-   "s": "Poistettu: ”Lisäksi Suomessa on vain peruutettu myyntilupa ja y”",
-   "d": "2026-11-06"
+   "t": "Lenvatinib",
+   "u": "/drugs/lenvatinib/",
+   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vernakalant",
-   "u": "/drugs/vernakalant/",
-   "s": "Poistettu: ”ja ainoa Suomen myyntilupa on peruutettu”",
-   "d": "2026-11-06"
+   "t": "Imipenem",
+   "u": "/drugs/imipenem/",
+   "s": "„Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.“ → „Taulukon…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "Poistettu: ”Suomen myyntiluvan tilan selvitys: nykyinen myyntilupa on peruutettu, joten saatavuus ja…",
-   "d": "2026-11-06"
+   "t": "Icatibant",
+   "u": "/drugs/icatibant/",
+   "s": "„Kummankin myyntiluvan tila on voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Velpatasvir",
-   "u": "/drugs/velpatasvir/",
-   "s": "Poistettu: ”Selvitys myyntilupien peruuttamisen syistä ja nykyisestä saatavuudesta Suomessa”",
-   "d": "2026-11-06"
+   "t": "Eltrombopag",
+   "u": "/drugs/eltrombopag/",
+   "s": "„Eltrombopagin markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "Poistettu: ”Valmisteen myyntilupa Suomessa on peruutettu, ja t”",
-   "d": "2026-11-06"
+   "t": "Certolizumab Pegol",
+   "u": "/drugs/certolizumab-pegol/",
+   "s": "„, jonka paikallisissa lupatiedoissa on yksi lupa.“ → „; sen myyntiluvat ja niiden tila ovat markkinatietojen…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aprepitant",
+   "u": "/drugs/aprepitant/",
+   "s": "„Valmisteen markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „Myyntiluvat ja niiden tila ovat…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Sodium Oxybate",
-   "u": "/drugs/sodium-oxybate/",
-   "s": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa, ja valmisteen väärinkäyttöriski…",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Inclisiran",
-   "u": "/drugs/inclisiran/",
-   "s": "Seuraavat vaiheet: myyntilupa ei ole peruttu (Leqvio EMEA/H/C/005333 voimassa)",
-   "d": "2026-11-24"
+   "t": "Vonicog Alfa",
+   "u": "/drugs/vonicog-alfa/",
+   "s": "„Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on…",
+   "d": "2026-12-01"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "Icandra ja Vildagliptin / Metformin hydrochloride Accord: voimassa, ei peruutettu",
-   "d": "2026-11-12"
+   "s": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tezacaftor",
-   "u": "/drugs/tezacaftor/",
-   "s": "Poistettu: ”sekä peruutettujen myyntilupien tilanteesta Suomessa”",
-   "d": "2026-11-12"
+   "t": "Vestronidase Alfa",
+   "u": "/drugs/vestronidase-alfa/",
+   "s": "„Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ramucirumab",
-   "u": "/drugs/ramucirumab/",
-   "s": "Poistettu: ”ramusirumabin myyntilupa Suomessa on mitätöity”",
-   "d": "2026-11-12"
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+   "d": "2026-12-01"
   },
   {
-   "t": "Mometasone",
-   "u": "/drugs/mometasone/",
-   "s": "Poistettu: ”nykyisin peruutettu”",
-   "d": "2026-11-12"
+   "t": "Tipiracil",
+   "u": "/drugs/tipiracil/",
+   "s": "„Myyntilupa on voimassa (1 lupa, joka on voimassa).“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Leflunomide",
-   "u": "/drugs/leflunomide/",
-   "s": "Poistettu: ”peruutettujen myyntilupien syistä”",
-   "d": "2026-11-12"
+   "t": "Tenofovir Alafenamide",
+   "u": "/drugs/tenofovir-alafenamide/",
+   "s": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Crizotinib",
-   "u": "/drugs/crizotinib/",
-   "s": "Poistettu: ”Suomen myyntilupa on mitätöity”",
-   "d": "2026-11-12"
+   "t": "Sirolimus",
+   "u": "/drugs/sirolimus/",
+   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ruxolitinib",
+   "u": "/drugs/ruxolitinib/",
+   "s": "„ Lupien määrä  2 (molemmat peruutettu) “ → „(poistettu)“",
+   "d": "2026-12-01"
   }
  ],
  "files": {

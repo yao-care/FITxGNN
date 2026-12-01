@@ -51,7 +51,6 @@ TxGNN-malli ennustaa sen voivan tehota ensisijaisesti sairauteen **kohdunrungon 
 | Näytön taso | L5 (ensimmäinen ennuste); parhaiten tuettu ehdokas: infektioon liittyvä HLH, L3 |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 2/2) |
 | Myyntilupien määrä | 2 (voimassa: 2) |
-| Lupien määrä | 2 (molemmat peruutettu) |
 | Suositeltu päätös | Hold (ensimmäinen ennuste); Proceed with Guardrails (infektioon liittyvä HLH) |
 
 Huomio: ennusteet on listattu TxGNN-pisteiden mukaan. Kymmenestä ennustetusta käyttöaiheesta vain kahdella (liposarkooma ja HLH-ryhmä) on mitään näyttöä. Raportin loppuosa keskittyy ensimmäiseen ennusteeseen ja nostaa esiin HLH:n, koska se on näytön perusteella lupaavin.
@@ -102,6 +101,12 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lic-20261201s-ruxolitinib-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Lupien määrä / 2 (molemmat peruutettu)” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-ruxolitinib-1 -->
+
 ## Sytotoksisuus
 
 Ruksolitinibi on kohdennettu hoito (JAK-estäjä), ei perinteinen sytotoksinen solunsalpaaja. Sytotoksisuuteen liittyvää tietoa ei ole koottu; katso valmisteyhteenvedon varoitukset ja varotoimet. Hematologinen seuranta (verenkuva) on kuitenkin perusteltua, sillä HLH-aineistossa korostetaan sytopenioiden ja infektioriskin seurantaa.
@@ -147,6 +152,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”koska kaikki luvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Opzelura (EMEA/H/C/005843), Jakavi (EMEA/H/C/002464)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
+| 2026-12-01 | „&#124; Lupien määrä &#124; 2 (molemmat peruutettu) &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

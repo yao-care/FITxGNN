@@ -81,7 +81,13 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
-Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).
+Taulukon valmiste Maapliv on aminohappojen yhdistelmävalmiste (keskitetty EU-myyntilupa); ajantasainen tila on yllä olevassa taulukossa.
+
+<!-- review:begin fi-lic-20261201s-methionine-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-methionine-1 -->
 
 ## Turvallisuushuomioita
 
@@ -122,6 +128,19 @@ Aineistossa oli myös muita ennusteita, jotka ovat kaikki päätökseltään Hol
 | Diabeettinen kaihi | 1,0000 | L5 | Katso alla |
 
 Huomio näytön tasosta: ydinkaihin, aivokuorikaihin ja diabeettisen kaihin kohdalla löytyneet julkaisut ovat prekliinisiä tai mekanistisia (linssiproteiinien hapettuminen, metioniinisulfoksidireduktaasi MsrB1, homokysteiinikatsaus), eikä yksikään tutkinut suoraan metioniinia hoitona kyseisessä sairaudessa. Siksi kaikkien näiden taso on tässä raportissa L5, vaikka alkuperäisessä aineistossa oli annettu L4. Metioniinin hapettuminen linssiproteiineissa on vauriomerkki, eikä se osoita, että metioniinin lisääminen olisi hyödyllistä; se voisi jopa olla haitallista. Diabeettinen kaihi on näistä johdonmukaisimmin perusteltu jatkotutkimuksen aihe (Research Question), mutta kliinistä näyttöä ei ole.
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-01 | „Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).“ → „Taulukon valmiste Maapliv on aminohappojen yhdistelmävalmiste (keskitetty EU-myyntilupa); …“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

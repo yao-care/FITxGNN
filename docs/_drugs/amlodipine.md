@@ -93,7 +93,13 @@ Muut ennusteet (mm. pahanlaatuinen hypertensiivinen munuaissairaus, Braddockin o
 
 ## Suomen markkinatiedot
 
-Kaikki 8 myyntilupaa 8:sta on voimassa, ja valmiste on markkinoilla. Lääkemuotoa ei ole ilmoitettu. Luvat ovat EU:n keskitettyjä myyntilupia (EMEA), ja tuotteet ovat amlodipiinin yhdistelmävalmisteita.
+Myyntiluvat ja niiden tila ovat alla olevassa taulukossa. Lääkemuotoa ei ole ilmoitettu. Luvat ovat EU:n keskitettyjä myyntilupia (EMEA), ja tuotteet ovat amlodipiinin yhdistelmävalmisteita.
+
+<!-- review:begin fi-lic-20261201s-amlodipine-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Kaikki 8 myyntilupaa 8:sta on voimassa, ja valmiste on markkinoilla.” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-amlodipine-1 -->
 
 <!-- licenses:begin -->
 
@@ -155,6 +161,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruttu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
+| 2026-12-01 | „Kaikki 8 myyntilupaa 8:sta on voimassa, ja valmiste on markkinoilla.“ → „Myyntiluvat ja niiden tila ovat alla olevassa taulukossa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

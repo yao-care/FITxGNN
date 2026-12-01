@@ -238,8 +238,8 @@
     "i": "follicular lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "„ Lupien määrä  1 keskitetty myyntilupa (EMEA/H/C) “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -375,8 +375,8 @@
     "i": "Selkärankareuma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "„Markkinatilanne: markkinoilla.“ → „(poistettu)“",
     "x": 0
    },
    {
@@ -408,8 +408,8 @@
     "i": "Liposarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -452,8 +452,8 @@
     "i": "renal cell carcinoma (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -766,7 +766,7 @@
   "with_current": 366,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 363,
+  "with_reviews": 364,
   "rows": [
    {
     "t": "Denosumab",
@@ -940,8 +940,8 @@
     "i": "brain stem infarction",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruttu”",
+    "r": 3,
+    "rs": "„Kaikki 8 myyntilupaa 8:sta on voimassa, ja valmiste on markkinoilla.“ → „Myyntiluvat ja niiden tila ovat…",
     "x": 0
    },
    {
@@ -995,8 +995,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 8,
     "lv": 8,
-    "r": 3,
-    "rs": "Poistettu: ”Selvitetään, miksi kaikki Suomen myyntiluvat on merkitty peruutetuiksi, ja t”",
+    "r": 4,
+    "rs": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat…",
     "x": 0
    },
    {
@@ -1039,8 +1039,8 @@
     "i": "classic stiff person syndrome",
     "lt": 7,
     "lv": 7,
-    "r": 4,
-    "rs": "Icandra ja Vildagliptin / Metformin hydrochloride Accord: voimassa, ei peruutettu",
+    "r": 5,
+    "rs": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi…",
     "x": 0
    },
    {
@@ -1248,8 +1248,8 @@
     "i": "Kissan hankinnainen immuunikatooireyhtymä",
     "lt": 5,
     "lv": 5,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntilupien peruuntumisen syistä ja nykyisestä saatavuudesta”",
+    "r": 5,
+    "rs": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -1358,8 +1358,8 @@
     "i": "Matomainen ihoatrofia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "„Seuraavat valmisteet ovat voimassa olevia myyntilupia.“ → „Myyntiluvat ja niiden tila ovat alla olevassa…",
     "x": 0
    },
    {
@@ -1919,8 +1919,8 @@
     "i": "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "„Kummankin myyntiluvan tila on voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
     "x": 0
    },
    {
@@ -1952,8 +1952,8 @@
     "i": "pulmonary blastoma",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Suomessa ei ole voimassa olevaa myyntilupaa, ja v”",
+    "r": 5,
+    "rs": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -2018,8 +2018,8 @@
     "i": "hypervitaminosis",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”ja kaikki myyntiluvat Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "„- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoill…“ → „-…",
     "x": 0
    },
    {
@@ -2073,8 +2073,8 @@
     "i": "Kahdenvälinen parasagittaalinen parieto-oksipitaalinen polymikrogyria",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„Molemmat myyntiluvat ovat voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
     "x": 0
    },
    {
@@ -2084,8 +2084,8 @@
     "i": "uterine corpus perivascular epithelioid cell tumor",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”koska kaikki luvat on peruutettu”",
+    "r": 4,
+    "rs": "„ Lupien määrä  2 (molemmat peruutettu) “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -2117,8 +2117,8 @@
     "i": "Liposarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -2282,8 +2282,8 @@
     "i": "Nefrogeeninen antidiureesin epäasianmukaisen erityksen oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "„Valmisteen markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „Myyntiluvat ja niiden tila ovat…",
     "x": 0
    },
    {
@@ -2634,8 +2634,8 @@
     "i": "Häntäluun liikahypermobiliteetti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "„, jonka paikallisissa lupatiedoissa on yksi lupa.“ → „; sen myyntiluvat ja niiden tila ovat markkinatietojen…",
     "x": 0
    },
    {
@@ -2876,8 +2876,8 @@
     "i": "HIV-infektio",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Lääkkeen alkuperäistä vaikutusmekanismia koskevaa tietoa ei ole tähän raporttiin kerätyssä aineistossa.…",
+    "r": 2,
+    "rs": "„Eltrombopagin markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „(poistettu)“",
     "x": 0
    },
    {
@@ -3272,8 +3272,8 @@
     "i": "Diffuusi skleroderma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.“ → „Taulukon…",
     "x": 0
    },
    {
@@ -3437,8 +3437,8 @@
     "i": "punctate epithelial keratoconjunctivitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„ Tilanne Suomessa  Markkinoilla   Lupien määrä  1 myyntilupa (keskitetty EMA-lupa) “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -3613,8 +3613,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).“ → „Taulukon valmiste…",
     "x": 0
    },
    {
@@ -3712,8 +3712,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja myyntilupakin on peruutettu”",
+    "r": 4,
+    "rs": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
     "x": 0
    },
    {
@@ -4515,8 +4515,8 @@
     "i": "Umpisuolen villoosi adenooma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„Myyntilupa on voimassa (1 lupa, joka on voimassa).“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
     "x": 0
    },
    {
@@ -4713,8 +4713,8 @@
     "i": "Scheien oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
     "x": 0
    },
    {
@@ -4735,8 +4735,8 @@
     "i": "Primaarinen verihiutaleiden vapautumishäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "„Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on…",
     "x": 0
    },
    {
@@ -4823,8 +4823,8 @@
     "i": "hereditary thrombocytopenia with normal platelets",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„- Ennuste perustuu vain laskennalliseen malliin (näytön taso L5): kliinisiä tutkimuksia ja…“ → „- Ennuste…",
     "x": 0
    },
    {
@@ -4834,8 +4834,8 @@
     "i": "congenital coronary artery anomaly",
     "lt": 1,
     "lv": 0,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "„Ainoa valmiste on peruutettu markkinoilta Suomessa.“ → „(poistettu)“",
     "x": 0
    }
   ],

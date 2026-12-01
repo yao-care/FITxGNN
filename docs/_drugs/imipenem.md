@@ -78,7 +78,13 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
-Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla. Tämän myyntiluvan perusteella ei voi päätellä yksittäisen vaikuttavan aineen asemaa.
+Taulukon myyntilupatiedot koskevat yhdistelmävalmistetta Recarbrio (imipeneemi, silastatiini ja relebaktaami); ajantasainen tila on yllä olevassa taulukossa. Tämän myyntiluvan perusteella ei voi päätellä yksittäisen vaikuttavan aineen asemaa.
+
+<!-- review:begin fi-lic-20261201s-imipenem-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-imipenem-1 -->
 
 ## Turvallisuusnäkökohdat
 
@@ -110,6 +116,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-12 | Taulukko: Recarbrio (EMEA/H/C/004808) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708) |
+| 2026-12-01 | „Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.“ → „Taulukon myyntilupatiedot koskevat yhdistelmävalmistetta Recarbrio (imipeneemi, silastatii…“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

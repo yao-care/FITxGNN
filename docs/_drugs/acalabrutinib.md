@@ -50,7 +50,6 @@ Acalabrutinib on valikoiva Brutonin tyrosiinikinaasin (BTK) estäjä, joka on hy
 | Ennustettu uusi indikaatio | — (ei TxGNN-ennustusta saatavilla) |
 | TxGNN-ennustuspistemäärä | — |
 | Näytön taso | L5 (ei ennustusta tai tukevia tutkimuksia) |
-| Hyväksyntöjen lukumäärä | 0 |
 | Suositeltu päätös | **Odota** |
 
 ---
@@ -88,13 +87,19 @@ Tällä hetkellä tähän näyttöpakettiin ei ole liittyvää kirjallisuutta.
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
 
-> **Huomio:** Acalabrutinib on markkinoilla kansainvälisesti brändin nimellä **Calquence®** (AstraZeneca) ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle.
+> **Huomio:** Acalabrutinibin kauppanimi on **Calquence®** (AstraZeneca), ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle.
 
 <!-- review:begin fi-lic-20261106-acalabrutinib-1 -->
 
 > **Tarkistuskorjaus (2026-11-06)**: Alun perin tässä luki: ”Acalabrutinib ei ole tällä hetkellä markkinoilla Taiwanissa. TFDA-lisenssejä ei löytynyt.” Poistettu: Taiwanin mallipohjasta (TFDA) jäänyt teksti, joka ei koske tätä sivua. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end fi-lic-20261106-acalabrutinib-1 -->
+
+<!-- review:begin fi-lic-20261201s-acalabrutinib-1 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”> **Huomio:** Acalabrutinib on markkinoilla kansainvälisesti brändin nimellä **Calquence®** (AstraZeneca) ja se on saanut hyväksynnän Yhdysvaltain FDA:lta, EMA:lta ja muista sääntelyviranomaisista CLL/SLL:lle ja MCL:lle.” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-acalabrutinib-1 -->
 
 <!-- licenses:begin -->
 
@@ -105,6 +110,12 @@ Tällä hetkellä tähän näyttöpakettiin ei ole liittyvää kirjallisuutta.
 Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tarkoitetut lääkkeet); valmisteen nimi, vaikuttavat aineet ja terapeuttinen alue alkuperäisinä englanninkielisinä. Kansalliset myyntiluvat (Fimea) ja eläinlääkkeet eivät sisälly näihin tietoihin.
 
 <!-- licenses:end -->
+
+<!-- review:begin fi-lic-20261201s-acalabrutinib-2 -->
+
+> **Tarkistuskorjaus (2026-12-01)**: Alun perin tässä luki: ”Hyväksyntöjen lukumäärä / 0” Kiinteät myyntilupien määrät ja tilat poistettiin (tarkistus 2026-12-01), koska ne muuttuvat EMA:n viikoittain päivittyvien tietojen mukana; ajantasaiset myyntilupien määrät ja tilat ovat pikakatsauksessa ja markkinatietojen taulukossa. Kansallisia myyntilupia (Fimea) ei ole näissä tiedoissa. Lähde: [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end fi-lic-20261201s-acalabrutinib-2 -->
 
 ---
 
@@ -183,11 +194,13 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
-| 2026-11-06 | Poistettu: ”Acalabrutinib ei ole tällä hetkellä markkinoilla Taiwanissa. TFDA-lisenssejä ei löytynyt” | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-11-06 | Poistettu: ”Acalabrutinib ei ole tällä hetkellä markkinoilla Taiwanissa. TFDA-lisenssejä ei löytynyt” | Korjattu (päivitetty 2026-12-01; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”näyttöpaketti ei sisältänyt TFDA-kohtaisia turvallisuustietoja” | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Lisäksi lääkettä ei ole markkinoilla Taiwanissa (0 TFDA-lupaa), eikä ydinturvallisuustiedot (pakkauksen varoitukset, vasta-aiheet, lääkeyhte” | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”**TFDA-pakkauksen tiedot** — Hanki ja jäsennä Taiwanin pakkauksen tiedot varoituksista, vasta-aiheista ja turvallisuustiedoista (vastaa tiet” | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”**Taiwanin sääntelyreittiarvio** — Koska lääkettä ei ole markkinoilla Taiwanissa, arvioi, soveltuisiko tuontiin tai hyväntahtoisen käytön re” | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „> **Huomio:** Acalabrutinib on markkinoilla kansainvälisesti brändin nimellä **Calquence®*…“ → „> **Huomio:** Acalabrutinibin kauppanimi on **Calquence®** (AstraZeneca), ja se on saanut …“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | „&#124; Hyväksyntöjen lukumäärä &#124; 0 &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

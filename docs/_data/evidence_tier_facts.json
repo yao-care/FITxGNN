@@ -249,8 +249,8 @@
     "i": "Myeloinen leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
     "x": 0
    },
    {
@@ -766,7 +766,7 @@
   "with_current": 366,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 365,
+  "with_reviews": 367,
   "rows": [
    {
     "t": "Denosumab",
@@ -962,7 +962,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 10,
     "lv": 8,
-    "r": 2,
+    "r": 3,
     "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu, joten kaupallinen ja sääntelyllinen tilanne on…",
     "x": 0
    },
@@ -1677,8 +1677,8 @@
     "i": "Uretertuberkuloosi",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
     "x": 0
    },
    {
@@ -2590,8 +2590,8 @@
     "i": "Gonokokki-uretriitti",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
     "x": 0
    },
    {
@@ -3404,7 +3404,7 @@
     "i": "leishmaniasis, diffuse cutaneous",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Poistettu: ”Lääkkeellä on Suomessa vain peruutettu myyntilupa”",
     "x": 0
    },
@@ -3998,7 +3998,7 @@
     "i": "Nenäontelon sairaus",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Poistettu: ”Valmisteen myyntilupa on lisäksi peruutettu, ja turvallisuustiedot puuttuvat”",
     "x": 0
    },
@@ -4691,7 +4691,7 @@
     "i": "Aivohalvaussairaus",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Poistettu: ”ja ainoa Suomen myyntilupa on peruutettu”",
     "x": 0
    },

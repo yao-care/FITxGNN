@@ -60,7 +60,7 @@ Näyttö on siis vielä esikliinisellä tasolla.
 
 ## Miksi ennuste on perusteltu?
 
-Pseudoefedriini on sympatomimeetti, joka vapauttaa norepinefriiniä (epäsuora vaikutus) ja stimuloi suoraan alfa-adrenergisiä reseptoreja. Seurauksena nenän limakalvon verisuonet supistuvat ja nenän tukkoisuus vähenee. Tämä mekanismi on päätelty yleisen farmakologian pohjalta, sillä tähän raporttiin koottu aineisto ei sisällä virallista vaikutusmekanismikuvausta.
+Pseudoefedriini on sympatomimeetti, joka vapauttaa norepinefriiniä (epäsuora vaikutus) ja stimuloi suoraan alfa-adrenergisiä reseptoreja. Seurauksena nenän limakalvon verisuonet supistuvat ja nenän tukkoisuus vähenee. ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Pseudoephedrine vaikutusmekanismiksi (epävirallinen käännös): ”Noradrenaliinin kuljettajan kautta vapauttava aine”. Englanninkielinen alkuteksti: "Norepinephrine transporter releasing agent" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; haettu 2026-12-01).
 
 Alkuperäinen käyttöaihe (kausiluontoinen allerginen nuha) ja ennustettu käyttöaihe (nenäontelon sairaudet laajasti) liittyvät molemmat nenän limakalvon turvotukseen ja tukkoisuuteen. Verisuonia supistava vaikutus voisi siksi lievittää oireita myös muissa nenän sairauksissa, esimerkiksi ei-allergisessa nuhassa. Korkea pistemäärä (0,9975) heijastaa todennäköisesti tätä päällekkäisyyttä.
 
@@ -136,12 +136,13 @@ Valmisteyhteenvedon varoituksia ja vasta-aiheita ei ole saatavilla, joten niihin
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Valmisteen myyntilupa on lisäksi peruutettu, ja turvallisuustiedot puuttuvat” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Aerinaze (EMEA/H/C/000772) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 

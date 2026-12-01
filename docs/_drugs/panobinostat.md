@@ -56,7 +56,7 @@ Panobinostaatti on histonideasetylaasin (HDAC) estäjä, jota käytetään Suome
 
 Panobinostaatti on pan-HDAC-estäjä. Myeloisissa leukemioissa (AML, myelodysplastinen oireyhtymä, CML) epigeneettinen vaimennus ja onkogeenisten fuusioproteiinien rekrytoimat HDAC-entsyymit estävät solujen erilaistumista. HDAC:n esto palauttaa histonien asetylaation, aktivoi uudelleen kasvainsuppressorigeenejä sekä edistää erilaistumista ja apoptoosia.
 
-Tarkkaa vaikutusmekanismia ei ole saatavilla koottujen tietojen perusteella, joten yhteys on päätelty lääkeaineluokan tunnetuista ominaisuuksista. Prekliiniset tutkimukset viittaavat lisäksi siihen, että panobinostaatti voi aktivoida plasmasytoidisia dendriittisoluja ja IFNAR-signalointia, mikä tukee leukemiasolujen erilaistumista. Lääkkeen on havaittu toimivan yhdessä hypometyloivien aineiden (atsasitidiini), solunsalpaajien (idarubisiini/sytarabiini, fludarabiini/sytarabiini) ja tyrosiinikinaasi-inhibiittorien (imatinibi) kanssa.
+ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Panobinostat vaikutusmekanismiksi (epävirallinen käännös): ”Histonideasetylaasin estäjä”. Englanninkielinen alkuteksti: "Histone deacetylase inhibitor" ([ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368), CC BY-SA 3.0; haettu 2026-12-01). Prekliiniset tutkimukset viittaavat lisäksi siihen, että panobinostaatti voi aktivoida plasmasytoidisia dendriittisoluja ja IFNAR-signalointia, mikä tukee leukemiasolujen erilaistumista. Lääkkeen on havaittu toimivan yhdessä hypometyloivien aineiden (atsasitidiini), solunsalpaajien (idarubisiini/sytarabiini, fludarabiini/sytarabiini) ja tyrosiinikinaasi-inhibiittorien (imatinibi) kanssa.
 
 Korkea pistemäärä (0,9970) on linjassa kliinisen näytön kanssa, mutta ei korvaa sitä.
 
@@ -149,11 +149,12 @@ Kohtalaisia (Moderate) ovat mm. famotidiini, loperamidi, aprepitantti, deksameta
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-12 | Taulukko: Farydak (EMEA/H/C/003725) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
 
 <!-- review:end log -->
 

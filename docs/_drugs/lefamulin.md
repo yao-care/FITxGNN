@@ -60,7 +60,7 @@ Ennuste perustuu siis pelkästään mallilaskentaan (todistetaso **L5**).
 
 ## Miksi ennuste on perusteltu – tai ei?
 
-Lefamuliini estää bakteerien proteiinisynteesiä sitoutumalla 50S-ribosomialayksikön peptidyylitransferaasikeskukseen. Yksityiskohtaisia mekanismitietoja (MOA) ei ole tässä raportissa käytettävissä olevassa aineistossa.
+Lefamuliini estää bakteerien proteiinisynteesiä sitoutumalla 50S-ribosomialayksikön peptidyylitransferaasikeskukseen. ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Lefamulin vaikutusmekanismiksi (epävirallinen käännös): ”Bakteerin 70S-ribosomin estäjä”. Englanninkielinen alkuteksti: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309), CC BY-SA 3.0; haettu 2026-12-01).
 
 Leishmania on aitotumallinen alkueläin, joten bakteeriribosomiin kohdistuva vaikutus ei suoraan sovi siihen. Mahdollinen teho edellyttäisi vaikutusta loisen mitokondrio- tai muiden soluelinten ribosomeihin. Tämä on spekulatiivista, eikä käytettävissä oleva aineisto tue sitä. Korkea TxGNN-pistemäärä (0,9924) on tietämysgraafiin perustuva ennuste, ei biologinen todiste.
 
@@ -134,12 +134,13 @@ Muiden turvallisuustietojen osalta tutustu valmisteyhteenvetoon.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Lääkkeellä on Suomessa vain peruutettu myyntilupa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Xenleta (EMEA/H/C/005048) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
 
 <!-- review:end log -->
 

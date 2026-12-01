@@ -62,7 +62,7 @@ Tutkimukset kuitenkin koskevat pääosin jo hyväksyttyjä käyttöaiheita, jote
 
 ## Miksi ennuste on perusteltu?
 
-Indakaterolli on ultrapitkävaikutteinen beeta-2-agonisti. Se rentouttaa keuhkoputkien sileää lihasta cAMP-välitteisen signaloinnin kautta, ja sen vaikutus kestää yli 24 tuntia, joten annostelu kerran vuorokaudessa riittää. Tarkkaa vaikutusmekanismia koskevat tiedot eivät ole tällä hetkellä saatavilla kokonaisuudessaan, mutta lääkeryhmän tunnettu farmakologia riittää mekanistiseen arviointiin.
+Indakaterolli on ultrapitkävaikutteinen beeta-2-agonisti. Se rentouttaa keuhkoputkien sileää lihasta cAMP-välitteisen signaloinnin kautta, ja sen vaikutus kestää yli 24 tuntia, joten annostelu kerran vuorokaudessa riittää. ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Indacaterol vaikutusmekanismiksi (epävirallinen käännös): ”Beeta-2-adrenergisen reseptorin agonisti”. Englanninkielinen alkuteksti: "Beta-2 adrenergic receptor agonist" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; haettu 2026-12-01).
 
 Keuhkoputkisairaus kattaa sairauksia, joihin liittyy hengitysteiden ahtautuminen, ja lääkkeen hyväksytyt käyttöaiheet (COPD ja astma) ovat juuri tällaisia. Mekanistinen yhteys on siis suora. Tästä syystä ennuste on uskottava, mutta se ei tuo uutta terapeuttista käyttöaihetta, vaan kuvaa pitkälti jo tunnettua käyttöä.
 
@@ -178,12 +178,13 @@ Täydelliset turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Kaikki 10 myyntilupaa on peruutettu, eikä voimassa olevia lupia ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu, joten kaupallinen ja sääntelyllinen tilanne on epäselvä” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

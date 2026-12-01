@@ -55,7 +55,7 @@ TxGNN-malli ennustaa sen voivan tehota **uretertuberkuloosiin**, mutta ennustett
 
 ## Miksi ennuste voisi olla perusteltu?
 
-Tämän raportin tietoihin ei sisälly yksityiskohtaista vaikutusmekanismia. Avibaktaami on diatsabisyklo-oktaaniryhmän, ei-beetalaktaamirakenteinen beetalaktamaasin estäjä, jota markkinoidaan yhdistelmänä keftatsidiimin kanssa. Sen teho on osoitettu gramnegatiivisissa bakteeri-infektioissa, myös virtsatieinfektioissa.
+ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Avibactam vaikutusmekanismiksi (epävirallinen käännös): ”Bakteerin TEM-beetalaktamaasin estäjä”. Englanninkielinen alkuteksti: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; haettu 2026-12-01). Avibaktaami on diatsabisyklo-oktaaniryhmän, ei-beetalaktaamirakenteinen beetalaktamaasin estäjä, jota markkinoidaan yhdistelmänä keftatsidiimin kanssa. Sen teho on osoitettu gramnegatiivisissa bakteeri-infektioissa, myös virtsatieinfektioissa.
 
 Mahdollinen, mutta todistamaton yhteys: avibaktaamin tiedetään yleisen tietämyksen perusteella estävän *Mycobacterium tuberculosis* -bakteerin luokan A beetalaktamaasia (BlaC), ja prekliinisessä tutkimuksessa on selvitetty beetalaktaami–estäjä-yhdistelmiä tuberkuloosia vastaan. Virtsatieindikaatio antaa jonkin farmakokineettisen perustelun altistukselle virtsateissä. Uretertuberkuloosi on kuitenkin harvinainen virtsaelinten tuberkuloosin muoto, joka vaatii usean mykobakteerilääkkeen hoitoa. Ennuste on laskennallinen, eikä sitä tue mikään tähän ennusteeseen liittyvä tutkimus.
 
@@ -104,6 +104,19 @@ Muut ennusteet ovat heikommin perusteltuja, ja kaikilla näyttötaso on L5 sekä
 - **Virtsatieskistosomiaasi** (pistemäärä 0,9906): ei selkeää mekanistista perustetta; avibaktaamilla ei tunneta lois-vaikutusta. Ennuste heijastaa todennäköisesti verkkoyhteyttä virtsatieinfektioihin.
 - **Hyperamylasemia** (0.9901): laboratoriolöydös, johon ei ole uskottavaa mekanismia; ennuste on todennäköisesti tietämysgraafin artefakti.
 - **Polyklonaalinen hyperviskositeettioireyhtymä** (0.9901): avibaktaamilla ei ole immuunivastetta tai veren juoksevuutta muuttavaa vaikutusta.
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

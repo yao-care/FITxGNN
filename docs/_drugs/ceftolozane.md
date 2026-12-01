@@ -54,7 +54,7 @@ Keftolotsaani on kefalosporiiniryhmän antibiootti, jonka paikallisissa lupatied
 
 ## Miksi ennuste on perusteltu?
 
-Yksityiskohtaisia tietoja vaikutusmekanismista ei tällä hetkellä ole saatavilla. Tiedossa olevan perusteella keftolotsaani on kefalosporiini, jonka teho useita gramnegatiivisia bakteereja vastaan on osoitettu. Mekanistisesti se voisi siksi soveltua myös bakteerin aiheuttamaan virtsaputken tulehdukseen.
+ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Ceftolozane vaikutusmekanismiksi (epävirallinen käännös): ”Bakteerien penisilliiniä sitovan proteiinin estäjä”. Englanninkielinen alkuteksti: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; haettu 2026-12-01). Tiedossa olevan perusteella keftolotsaani on kefalosporiini, jonka teho useita gramnegatiivisia bakteereja vastaan on osoitettu. Mekanistisesti se voisi siksi soveltua myös bakteerin aiheuttamaan virtsaputken tulehdukseen.
 
 Ennusteen uskottavuutta heikentää kuitenkin se, että keftolotsaanin tehoa Neisseria gonorrhoeae -bakteeria vastaan ei ole varmistettu. Lääke ei myöskään ole gonorrean vakiohoito, vaan siihen käytetään keftriaksonia. Pistemäärä on pelkkä mallin ennuste, eikä sille ole tutkimus- tai kirjallisuustukea käytettävissä olevissa tiedoissa.
 
@@ -99,6 +99,19 @@ Muista turvallisuustiedoista, kuten varoituksista ja vasta-aiheista, katso valmi
 - Vaikutusmekanismitietojen täydentämistä
 - Valmisteyhteenvedon varoitusten ja vasta-aiheiden kokoamista ja turvallisuusarviota
 - Kliinisten tutkimusten tai tapaustietojen kartoitusta ennen jatkopäätöstä
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

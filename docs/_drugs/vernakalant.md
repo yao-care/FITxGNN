@@ -59,7 +59,7 @@ TxGNN-malli ennustaa sen voivan olla tehokas **aivohalvaussairauteen (stroke dis
 
 ## Miksi ennuste on perusteltu?
 
-Yksityiskohtaista vaikutusmekanismitietoa ei ole tämän raportin aineistossa saatavilla. Tunnetun tiedon mukaan vernakalantti on eteisselektiivinen rytmihäiriölääke, joka estää eteisvaltaisia kaliumvirtoja (kuten IKur ja IK,ACh) ja salpaa natriumkanavia taajuudesta riippuvaisesti. Sen teho eteisvärinän rytmin palauttamisessa on osoitettu.
+ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Vernakalant vaikutusmekanismiksi (epävirallinen käännös): ”Kir3.1/Kir3.4-salpaaja; jänniteohjatun kaliumkanavan Kv1.5-alayksikön salpaaja; HERG-salpaaja; jänniteohjatun kaliumkanavan Kv4.3-alayksikön salpaaja”. Englanninkielinen alkuteksti: "Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker" ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; haettu 2026-12-01). Tunnetun tiedon mukaan vernakalantti on eteisselektiivinen rytmihäiriölääke, joka estää eteisvaltaisia kaliumvirtoja (kuten IKur ja IK,ACh) ja salpaa natriumkanavia taajuudesta riippuvaisesti. Sen teho eteisvärinän rytmin palauttamisessa on osoitettu.
 
 Yhteys aivohalvaukseen on epäsuora. Eteisvärinä on merkittävä sydänperäisen aivohalvauksen syy, joten sinusrytmin palauttaminen voisi teoriassa vähentää tromboembolian riskiä. Mikään aineisto ei kuitenkaan osoita, että vernakalantti ehkäisee tai hoitaa aivohalvausta. Rytmin palauttaminen ei myöskään ole osoitettu korvaavan antikoagulaatiota.
 
@@ -132,12 +132,13 @@ Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”ja ainoa Suomen myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Brinavess (EMEA/H/C/001215) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
 
 <!-- review:end log -->
 

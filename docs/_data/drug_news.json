@@ -1,1 +1,218 @@
-{}
+{
+  "/drugs/clofarabine/": [
+    {
+      "url": "/news/clofarabine/",
+      "title": "Clofarabine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Cytarabine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Dasatinib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Docetaxel – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Doxorubicin – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Everolimus – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/idelalisib/": [
+    {
+      "url": "/news/idelalisib/",
+      "title": "Idelalisib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Lenalidomide – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/maraviroc/": [
+    {
+      "url": "/news/maraviroc/",
+      "title": "Maraviroc – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/memantine/": [
+    {
+      "url": "/news/memantine/",
+      "title": "Memantine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Alzheimer (alzheimer disease) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Mercaptopurine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/ofatumumab/": [
+    {
+      "url": "/news/ofatumumab/",
+      "title": "Ofatumumab – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/panobinostat/": [
+    {
+      "url": "/news/panobinostat/",
+      "title": "Panobinostat – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/pazopanib/": [
+    {
+      "url": "/news/pazopanib/",
+      "title": "Pazopanib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/plerixafor/": [
+    {
+      "url": "/news/plerixafor/",
+      "title": "Plerixafor – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/regorafenib/": [
+    {
+      "url": "/news/regorafenib/",
+      "title": "Regorafenib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Rivastigmine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Alzheimer (alzheimer disease) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Sunitinib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ]
+}

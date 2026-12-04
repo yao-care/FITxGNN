@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T05:44:53.382847+00:00",
-  "count": 2,
+  "generated": "2026-12-04T00:16:38.310521+00:00",
+  "count": 5,
   "news": [
     {
       "id": "8e5500733b07",
@@ -18,6 +18,185 @@
           "name": "alzheimer disease",
           "keyword": "Alzheimer",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f4cf4188e4b9",
+      "title": "Saija Varjuksen luultiin olevan humalassa keikoilla – todellisuudessa oireiden taustalla oli MS-tauti",
+      "published": "2026-11-30T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzN2eGRWaFZWX3hZMnVZRlFzcm9uWFNjM2JrdmR0UE03dmNYUDdROWE5Y0NnbVVSajJhRGpqSVpJX1dJeXhpMDZXdUJIaWhMS0ZfR2dzQTdZSE00ZDM5WG93d2R5RmhxTm5KSFBlSTZ0MHQ4QTBESnZZSVhtZkFIWXZnZGRjQ2pMMVV1TW45a3NVUVk5WkNhYmJXNzhXM1J3b1FNSFJmZEV4ZTBhYUtwREZBQnlIY2UyR0Ezd1A1SDBDMDFQS2paV2tSc2ZQajNnbVBITDROb0RwMkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "MS-tauti",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "325f081cde6c",
+      "title": "Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää - Järviseudun sanomat",
+      "published": "2026-11-29T06:53:02+00:00",
+      "sources": [
+        {
+          "name": "Järviseudun sanomat",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migreeni",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9cba42a529bb",
+      "title": "Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa - Satakunnan Kansa",
+      "published": "2026-11-27T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migreeni",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
         }
       ]
     },

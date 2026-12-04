@@ -1,4 +1,28 @@
 {
+  "/drugs/apixaban/": [
+    {
+      "url": "/news/apixaban/",
+      "title": "Apixaban – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
+  "/drugs/cladribine/": [
+    {
+      "url": "/news/cladribine/",
+      "title": "Cladribine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "MS-tauti (multiple sclerosis) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
@@ -9,6 +33,18 @@
       "url": "/news/cancer/",
       "title": "kasvain (cancer) – uutiset",
       "count": 1
+    }
+  ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Clopidogrel – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
     }
   ],
   "/drugs/cytarabine/": [
@@ -83,6 +119,30 @@
       "count": 1
     }
   ],
+  "/drugs/inclisiran/": [
+    {
+      "url": "/news/inclisiran/",
+      "title": "Inclisiran – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
+  "/drugs/lacosamide/": [
+    {
+      "url": "/news/lacosamide/",
+      "title": "Lacosamide – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
@@ -111,7 +171,12 @@
     {
       "url": "/news/memantine/",
       "title": "Memantine – uutiset",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
     },
     {
       "url": "/news/alzheimer-disease/",
@@ -131,16 +196,57 @@
       "count": 1
     }
   ],
+  "/drugs/natalizumab/": [
+    {
+      "url": "/news/natalizumab/",
+      "title": "Natalizumab – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "MS-tauti (multiple sclerosis) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/ocrelizumab/": [
+    {
+      "url": "/news/ocrelizumab/",
+      "title": "Ocrelizumab – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "MS-tauti (multiple sclerosis) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "MS-tauti (multiple sclerosis) – uutiset",
       "count": 1
     },
     {
       "url": "/news/cancer/",
       "title": "kasvain (cancer) – uutiset",
       "count": 1
+    }
+  ],
+  "/drugs/palonosetron/": [
+    {
+      "url": "/news/palonosetron/",
+      "title": "Palonosetron – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
     }
   ],
   "/drugs/panobinostat/": [
@@ -179,6 +285,42 @@
       "count": 1
     }
   ],
+  "/drugs/prasugrel/": [
+    {
+      "url": "/news/prasugrel/",
+      "title": "Prasugrel – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "Pregabalin – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
+  "/drugs/prilocaine/": [
+    {
+      "url": "/news/prilocaine/",
+      "title": "Prilocaine – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
@@ -203,6 +345,18 @@
       "count": 1
     }
   ],
+  "/drugs/selpercatinib/": [
+    {
+      "url": "/news/selpercatinib/",
+      "title": "Selpercatinib – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
@@ -213,6 +367,30 @@
       "url": "/news/cancer/",
       "title": "kasvain (cancer) – uutiset",
       "count": 1
+    }
+  ],
+  "/drugs/varenicline/": [
+    {
+      "url": "/news/varenicline/",
+      "title": "Varenicline – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
+    }
+  ],
+  "/drugs/ziconotide/": [
+    {
+      "url": "/news/ziconotide/",
+      "title": "Ziconotide – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 2
     }
   ]
 }

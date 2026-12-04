@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Prasugrel on?">
-Lääkkeestä <strong>Prasugrel</strong> on tällä hetkellä <strong>2 uutista</strong> ja 9 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Prasugrel</strong> on tällä hetkellä <strong>3 uutista</strong> ja 9 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Tämä sivu yhdistää lääkkeen Prasugrel tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (2)
+## Aiheeseen liittyvät uutiset (3)
+
+### [Lepra ei ole täysin "kadonnut" ja se on helposti erehtyvästi sekoittunut ihottumaan.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lqaWdPcW1UQ1J5TUdJNnlJVlRoc3VNSWh0YkluQUt6UzZoLTcyVVM1OFJmU3VsLWdLQ2tsVmhKQVJNR2RIQjRIdmRVNHlnbExQT21ZVFRvd0hmdlEtTVVDR0laU21ZemVOQ2FHT1paajZyZmRMNWpCYS1rWXJJMEMxa0xPeTQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Yhteys: “Lepra” → ennustettu käyttöaihe ”Lepra (leprosy)” (L5)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lqaWdPcW1UQ1J5TUdJNnlJVlRoc3VNSWh0YkluQUt6UzZoLTcyVVM1OFJmU3VsLWdLQ2tsVmhKQVJNR2RIQjRIdmRVNHlnbExQT21ZVFRvd0hmdlEtTVVDR0laU21ZemVOQ2FHT1paajZyZmRMNWpCYS1rWXJJMEMxa0xPeTQ?oc=5)
+
+---
 
 ### [Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää - Järviseudun sanomat](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5)
 

@@ -1,7 +1,62 @@
 {
-  "generated": "2026-12-04T13:45:32.319097+00:00",
-  "count": 5,
+  "generated": "2026-12-04T21:42:20.251677+00:00",
+  "count": 6,
   "news": [
+    {
+      "id": "cc9c38a8573d",
+      "title": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.",
+      "published": "2026-12-03T08:44:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lqaWdPcW1UQ1J5TUdJNnlJVlRoc3VNSWh0YkluQUt6UzZoLTcyVVM1OFJmU3VsLWdLQ2tsVmhKQVJNR2RIQjRIdmRVNHlnbExQT21ZVFRvd0hmdlEtTVVDR0laU21ZemVOQ2FHT1paajZyZmRMNWpCYS1rWXJJMEMxa0xPeTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "fosaprepitant",
+              "name": "Fosaprepitant",
+              "url": "/drugs/fosaprepitant/"
+            },
+            {
+              "slug": "lonafarnib",
+              "name": "Lonafarnib",
+              "url": "/drugs/lonafarnib/"
+            },
+            {
+              "slug": "lumacaftor",
+              "name": "Lumacaftor",
+              "url": "/drugs/lumacaftor/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "tezacaftor",
+              "name": "Tezacaftor",
+              "url": "/drugs/tezacaftor/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8e5500733b07",
       "title": "Tyly linjaus Alzheimer-hoidoista",

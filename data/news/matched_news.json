@@ -1,8 +1,53 @@
 {
-  "last_updated": "2026-12-04T13:45:32.223568+00:00",
-  "total_count": 8,
-  "matched_count": 5,
+  "last_updated": "2026-12-04T21:42:20.151842+00:00",
+  "total_count": 16,
+  "matched_count": 6,
   "news": [
+    {
+      "id": "1cd2a0f1102f",
+      "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
+      "published": "2026-12-04T13:58:10+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hyvä Terveys",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjdlZ3VVZGNJQUxwZEVKR0hob3JYM0JPTFV2TnZyS3hzekFpTjctc3F5SU0wTWZsS1daNVpIQVd1aEsxMzJTckc4cjBjdGlpVndoOF9KZGREdFNVUVRfcW55bTBIV2huYktGanA4WDZVRWxmRjlsOGV4OUgzNm9OQ0pJbFF6eWNrWTJEWWNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cc9c38a8573d",
+      "title": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.",
+      "published": "2026-12-03T08:44:13+00:00",
+      "summary": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lqaWdPcW1UQ1J5TUdJNnlJVlRoc3VNSWh0YkluQUt6UzZoLTcyVVM1OFJmU3VsLWdLQ2tsVmhKQVJNR2RIQjRIdmRVNHlnbExQT21ZVFRvd0hmdlEtTVVDR0laU21ZemVOQ2FHT1paajZyZmRMNWpCYS1rWXJJMEMxa0xPeTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra"
+        }
+      ]
+    },
+    {
+      "id": "e2d4b13c6020",
+      "title": "“Euroopan laajin epidemia” – Pelätty tauti jyllää Venäjällä",
+      "published": "2026-12-01T19:36:12+00:00",
+      "summary": "“Euroopan laajin epidemia” – Pelätty tauti jyllää Venäjällä&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LT3lqdVU0WnNSVUtpQ1FxOUJhNVZGN0tOQW91NjFOQ1gxUGk1aEd2ZnR3WHd5RWNuUXREZWIzM2YxMldaeWpGUkZLd3BhWDBYNFRIX3B3Z1NmVkF3T3dwYXZudm1xYVo1TmE4WUVaWG9TbWozdzR6TkduckE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "a9f092b11fed",
       "title": "Asiantuntija varoittaa: Älä ota alkoholia näiden tavallisten lääkkeiden kanssa",
@@ -12,6 +57,19 @@
         {
           "name": "Iltalehti",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVdGQkxqMFp3TXkzcEcwaHBVckEySjdwWmNEaS10Y0dNaEcxUnN4R1ZtQ05ZTDg3czZSWERTb09lY0g3bWJmazg5SFFWT0NmYkktVFJ4NkI3Z2hRV1B6Z0NwV3VYWFM4R3RMWlowSmNaUDJDNEFYYmFzZ3haWGtyNDBzcFQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1ba40f8642e7",
+      "title": "HIV-positiivisilla naisilla on kaikki mahdollisuudet saada terveitä lapsia.",
+      "published": "2026-12-01T07:05:21+00:00",
+      "summary": "HIV-positiivisilla naisilla on kaikki mahdollisuudet saada terveitä lapsia.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFBvUXhncHRHeEwwal9TQjhjSU5oS1dyaTM0anhTNl8zTFFnRzQxOWd5QW5JUTB0Y01yTDRQYVNXNnl1cWU5eE1qWFpKRkxkb0NleExXQmIwRjl3NUNBS3VrcTFJTWpEZFdyWm5Cem52TzIyRWJfMUtrUHJxQnlTYUtvZDdPZFZL?oc=5"
         }
       ],
       "matched_keywords": []
@@ -36,14 +94,40 @@
       ]
     },
     {
-      "id": "c3d512e986ea",
-      "title": "Vaihdevuosilääkkeiden kysyntä räjähti – Orion viisinkertaistaa tuotantonsa",
-      "published": "2026-11-23T08:00:00+00:00",
+      "id": "4fe78b767dc0",
+      "title": "Kuivien silmien taustalla voi olla hoidettava ongelma - Lapin Kansa",
+      "published": "2026-11-30T04:00:00+00:00",
+      "summary": "Kuivien silmien taustalla voi olla hoidettava ongelma&nbsp;&nbsp;Lapin Kansa",
+      "sources": [
+        {
+          "name": "Lapin Kansa",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1A0eDg2WmJVeUZBcmRIUGc3V2EzRDUtS0hMblhGSk1kd1o5cmZCbENDRzdCU3o3NGJUZFFoUnBPRk1xWHoxR1Z2ZS02dG81TGNCa0xxdXg0RXRMeGJ4RGVkbWFwU3RNaFRDTURqV05tOUF2YmN4WHVLSldGSm1VeHRLQnVzcWlHQVZOVEV3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6379e690f9a3",
+      "title": "Näin rajusti uusien lääkkeiden hinnat nousivat",
+      "published": "2026-11-27T04:01:36+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8tYUZRcGdmMUNhOTV0TFpXdy0yOGhfT1QzNzdueUpBYmtwczZUQ1ZEdWt0RlBOQWxIWm5LSldHV3QyQQ?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjNuS0hXek1RTnlXbmw2RDlhUzZpUjlHMU5hQUVDX0RIRExJUVE4ZG5aTTRhaks2RVpkcWlfeWUtTHBLS1p6aGJyZUhwdnA0aGRUeUR5dVBpVzhZZFlyTTd2RkRpNU1WUUJkODJSYWk5aGJkWjB2OV9QTUhTMXl6WU41WDI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e871db225fa",
+      "title": "Tarkista, että nämä asiat löytyvät lääkekaapistasi – suositus lääkkeiden kotivarasta julki",
+      "published": "2026-11-26T08:04:26+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90ekpnVjlMTVg5S1ZjN0Jyb3pwcEpmenYyUncyTTdBMHJmbFJaMVZOek5jVktyYmUxay1YdG1UcF9NZVlLNnZKUlNDbEpDU3pqOHc3RDJVd21YZ3VlNlR3Y1dueG1WSEx4V3hEVXh3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -57,6 +141,32 @@
         {
           "name": "Ilta-Sanomat",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jYUxxQkxUN0xSeUxWQ0p4MklTYTJFN2dnM3lmTGE5TTc3TWotV20zWGVkUmRUejBJbTM4UUdtYkFnX25iRFl2Wnloa0RWZGg0eFpKaC1IVVg5cDVv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8ddc0faf734c",
+      "title": "Ruotsi haluaa vahvistaa kriisivarautumista – Viranomaisilta ehdotus lääkkeiden varastoinnin kehittämisestä",
+      "published": "2026-11-13T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Apteekkari",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUQ2Sm1iVU1WeHFoTHc4Yl82Rm85Q3BMcVRpLVkwUE9kMmRGQ1dLbFVjTExZUFVkSGF6UjE4a2tRZzB5eXZXaEFGWEtTUjFpaHVOSWpta0huOHVxUHRfZTN6SmFWYzVTWUVkWmcwT2RUY2p2SmlzZDdtbndwbkc2ZHRWYVd0ZEVOVkNaUjhmdXZRS1dKSlpvSjhuM0tEX21waE4ybG4yRHVTQkk5TG9rREFTVUU1TklqN2lRdXBLb2lPU3VvZERhSHpXS3lEUjNwLW1CLWhB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0f1d654831ad",
+      "title": "Lihavuuslääkkeet vievät mediahuomion – Uudet verenohennuslääkkeet eivät kiinnosta",
+      "published": "2026-11-13T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUJYTFBNbXJEWXd5RlVkU2t6aFozX1pxODhQaW44Z1NQcHdsR2NCS3MzUXpkNGNPTVJxMHdhOGd2T0tUQzA1YzlJOVZzcndOd2hBYXNxd0pfMy1UX1p2cTR4eHBLWllUdVFMZXlNOThiNm12dHUyUHllM2FNMHJQRGdxX0t3eDdYU0x4ZXExTi1IUzcwY2xpRnFXVHd0WjNLcDFSdFhycE1IU2w5cHc?oc=5"
         }
       ],
       "matched_keywords": []

@@ -11,6 +11,18 @@
       "count": 2
     }
   ],
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "Aprepitant – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Lepra (leprosy) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/cladribine/": [
     {
       "url": "/news/cladribine/",
@@ -107,6 +119,18 @@
       "count": 1
     }
   ],
+  "/drugs/fosaprepitant/": [
+    {
+      "url": "/news/fosaprepitant/",
+      "title": "Fosaprepitant – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Lepra (leprosy) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
@@ -152,6 +176,30 @@
     {
       "url": "/news/cancer/",
       "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/lonafarnib/": [
+    {
+      "url": "/news/lonafarnib/",
+      "title": "Lonafarnib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Lepra (leprosy) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/lumacaftor/": [
+    {
+      "url": "/news/lumacaftor/",
+      "title": "Lumacaftor – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Lepra (leprosy) – uutiset",
       "count": 1
     }
   ],
@@ -289,12 +337,17 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Lepra (leprosy) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/pregabalin/": [
@@ -307,6 +360,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    }
+  ],
+  "/drugs/pretomanid/": [
+    {
+      "url": "/news/pretomanid/",
+      "title": "Pretomanid – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Lepra (leprosy) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/prilocaine/": [
@@ -366,6 +431,18 @@
     {
       "url": "/news/cancer/",
       "title": "kasvain (cancer) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/tezacaftor/": [
+    {
+      "url": "/news/tezacaftor/",
+      "title": "Tezacaftor – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Lepra (leprosy) – uutiset",
       "count": 1
     }
   ],

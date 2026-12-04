@@ -1,226 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-04T00:15:56.264067+00:00",
-  "count": 12,
+  "fetched_at": "2026-12-04T13:44:44.959215+00:00",
+  "count": 0,
   "queries": [
-    "Lewyn kappaleiden tauti",
-    "Liposarkooma",
-    "Luminaalinen A- tai B-rintakasvain",
-    "Luokittelematon munuaissolusyöpä",
-    "Lymen tauti",
-    "Lääkkeen aiheuttama osteoporoosi",
-    "MALS",
-    "MEN-oireyhtymä",
-    "MGUS",
-    "MS-tauti",
-    "Maksainfarkti",
-    "Maksaporfyria",
-    "Manian kaksisuuntainen mielialahäiriö",
-    "Matomainen ihoatrofia",
-    "May-Thurnerin oireyhtymä",
-    "Migreeni",
-    "Mitokondrion oksidatiivisen fosforylaation häiriö",
-    "Monirauhasneoplasia",
-    "Multippeli endokriininen neoplasia",
-    "Munuaisluustotauti",
-    "Munuaisperäinen hypourikemia",
-    "Munuaistiehyeiden asidoosi",
-    "Myelodysplastinen oireyhtymä",
-    "Mönckebergin skleroosi",
-    "Naisen rintasyöpä",
-    "Nefrogeeninen antidiureesioireyhtymä",
-    "Nenänielun teratoomaa",
-    "Nenäontelon sairaus",
-    "Neuroottinen häiriö",
-    "Nikamasairaus",
-    "Obstruktiivinen keuhkosairaus",
-    "Omskin verenvuotokuume",
-    "PCP-keuhkokuume",
-    "PLA2G6-liitännäinen neurodegeneraatio",
-    "POTS",
-    "PPHN",
-    "Pagetin tauti",
-    "Pancoastin kasvain",
-    "Parameningeaalinen alkioperäinen rabdomyosarkooma",
-    "Paratyfoidikuume",
-    "Phelan-McDermidin oireyhtymä",
-    "Pienisoluinen keuhkosyöpä",
-    "Pistemäinen epiteelin keratokonjunktiviitti",
-    "Pohjukaissuolen haavauma",
-    "Postmenopausaalinen osteoporoosi",
-    "Primaarinen ihon T-solulymfooma",
-    "Primaarinen perinnöllinen glaukooma",
-    "Primaarinen verihiutaleiden vapautumishäiriö",
-    "Prinzmetalin angina",
-    "Progesteronireseptoripositiivinen rintasyöpä",
-    "Proksimaalinen 16p11.2-mikrodeleetiosyndrooma",
-    "Pseudo-von Willebrandin tauti",
-    "Pälvikaljuus",
-    "Päänahan yksinkertainen hypotrikoosi",
-    "Päänsärkyhäiriö",
-    "Quincken edeema",
-    "Rapykkä",
-    "Rasmussenin enkefaliitti",
-    "Rasmussenin subakuutti enkefaliitti",
-    "Raynaud'n oireyhtymä"
+    "allerginen astma",
+    "alopekia",
+    "ammatti-ihottuma",
+    "amyloidosis",
+    "anafylaktinen reaktio",
+    "anafylaktinen sokki",
+    "analbuminemia",
+    "angioedeema",
+    "angiolipooma",
+    "angioödeema",
+    "antisyntetaasioireyhtymä",
+    "arginaasin puutos",
+    "artroosi",
+    "atooppinen sidekalvotulehdus",
+    "atrofoderma vermiculata",
+    "autoimmuunitrombosytopenia",
+    "avokulmaglaukooma",
+    "bakteeriartriitti",
+    "bakteeriperäinen niveltulehdus",
+    "borrelia",
+    "borrelioosi",
+    "botulismi",
+    "bronchial neoplasm",
+    "bronkiitti",
+    "bulloosi impetigo",
+    "central core -myopatia",
+    "congenital Horner syndrome",
+    "cor pulmonale",
+    "delirium tremens",
+    "dermatofibrosarkooma",
+    "diabeettinen munuaistauti",
+    "diabeettinen nefropatia",
+    "diabeettinen retinopatia",
+    "diabeettiset silmänpohjamuutokset",
+    "dystymia",
+    "ekinokokkoosi",
+    "eksokriininen haiman vajaatoiminta",
+    "ekstrapyramidaalioireet",
+    "emätinsieni",
+    "emättimen hiivatulehdus",
+    "endogeeninen depressio",
+    "endogeeninen masennus",
+    "endometriumpolyyppi",
+    "enkondrooma",
+    "eosinofilia-myalgiaoireyhtymä",
+    "epideeminen keratokonjunktiviitti",
+    "epiglottiitti",
+    "epäluuloinen persoonallisuushäiriö",
+    "erectile dysfunction",
+    "eristäytyvä persoonallisuushäiriö",
+    "esisyöpä",
+    "etäpesäke",
+    "etäpesäkkeet",
+    "exanthem",
+    "falciparum-malaria",
+    "familiaalinen välimerenkuume",
+    "familiaalinen yhdistynyt hyperlipidemia",
+    "faskioliaasi",
+    "fibroepiteliaalinen polyyppi",
+    "fototoksinen ihottuma"
   ],
-  "failed": 17,
-  "news": [
-    {
-      "id": "237493459b90",
-      "title": "Auri Kananen: Ulostulo harvinaisesta sairaudesta - Seiska.fi",
-      "published": "2026-11-29T10:58:05+00:00",
-      "summary": "Auri Kananen: Ulostulo harvinaisesta sairaudesta&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV19PTDNsTlJYbFl5dFAxNHc5VzVnbHhLLXFoQVpaNnVxa0MyVmsxYjZUM054S1ZZNzNJOG1sUTBJQWpJZ2pDUzN5cFYxUHZSYWd6aWpCcUx2RWc2YmVuUVpCRlNScXk4Um9Dd0Nka0lta1RFSTdMS2VZZHpFYVN1TzY1WGxlbVJtSTZLQUFB?oc=5"
-        }
-      ],
-      "query": "MEN-oireyhtymä"
-    },
-    {
-      "id": "47b5aff14620",
-      "title": "Mielipide: MS-tautia sairastava ymmärtää, että kiire todella on etuoikeus - SSS.fi",
-      "published": "2026-12-02T02:15:00+00:00",
-      "summary": "Mielipide: MS-tautia sairastava ymmärtää, että kiire todella on etuoikeus&nbsp;&nbsp;SSS.fi",
-      "sources": [
-        {
-          "name": "SSS.fi",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUMwdUZyUGszMjY3Slp4NWZ0SktIdDVvRVFCN1FiUHlLeS0ydy0yYm1leDhBa0JKOVIxUU90TndjT2ptUXBxeC12SVVzNURPaFN0LThHVklvUkt6cENhUTN0aEczUElyd0NSYUh2U0x6X3h3QUpFeHRKd2FhbDRlaGU5N1JTS0NBam1MeVRLa240X0xnYkNMYjNjQmJ0blQ1?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "e9ce05f530d2",
-      "title": "MTV: Vakavasti sairas Saija Varjus avoimena voinnistaan: “Piruuttanikaan en kuole” - Ilta-Sanomat",
-      "published": "2026-11-30T19:40:00+00:00",
-      "summary": "MTV: Vakavasti sairas Saija Varjus avoimena voinnistaan: “Piruuttanikaan en kuole”&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxREQxdWpYOEl2R3NaQjhRejB6dUlBakNhZmxURk5KNlVoX0NiU1hicjRyVVc3Zk4zVjVIc3FBSmZuVjlZckJIY0k0NTdVVWRYZ0lqSVFIbUU4bzQ?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "f4cf4188e4b9",
-      "title": "Saija Varjuksen luultiin olevan humalassa keikoilla – todellisuudessa oireiden taustalla oli MS-tauti - mtvuutiset.fi",
-      "published": "2026-11-30T16:30:00+00:00",
-      "summary": "Saija Varjuksen luultiin olevan humalassa keikoilla – todellisuudessa oireiden taustalla oli MS-tauti&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzN2eGRWaFZWX3hZMnVZRlFzcm9uWFNjM2JrdmR0UE03dmNYUDdROWE5Y0NnbVVSajJhRGpqSVpJX1dJeXhpMDZXdUJIaWhMS0ZfR2dzQTdZSE00ZDM5WG93d2R5RmhxTm5KSFBlSTZ0MHQ4QTBESnZZSVhtZkFIWXZnZGRjQ2pMMVV1TW45a3NVUVk5WkNhYmJXNzhXM1J3b1FNSFJmZEV4ZTBhYUtwREZBQnlIY2UyR0Ezd1A1SDBDMDFQS2paV2tSc2ZQajNnbVBITDROb0RwMkk?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "490b3c56f9b2",
-      "title": "Rajaton tuo joulun studioon – \"Tonttu\" 3 min 17 s - MTV Katsomo",
-      "published": "2026-11-29T07:12:25+00:00",
-      "summary": "Rajaton tuo joulun studioon – \"Tonttu\" 3 min 17 s&nbsp;&nbsp;MTV Katsomo",
-      "sources": [
-        {
-          "name": "MTV Katsomo",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMndQa2VzNjlLUWpzTWtkU2hVUlNQemYzRzFfMUI5RzdEbmVmZTZVWWxocXR0UzFQbWpCZnNXeVF5Q2huX2ZSZTZYODI4ckd3aDhvM1hhbFg2UGZ2dGoyREUzRFFiVW96a1o3WVJkaUJfOHlVRnVHYnlFSzVpZkN4X0JVcy1BMVF2ZnNhMXFlVks?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "325f081cde6c",
-      "title": "Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää - Järviseudun sanomat",
-      "published": "2026-11-29T06:53:02+00:00",
-      "summary": "Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää&nbsp;&nbsp;Järviseudun sanomat",
-      "sources": [
-        {
-          "name": "Järviseudun sanomat",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "fc6bb821b050",
-      "title": "Missin päivä | Iris Alénin matka missiksi alkoi vessan lattialta ja päättyi Hesburgeriin - HS.fi",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "Missin päivä | Iris Alénin matka missiksi alkoi vessan lattialta ja päättyi Hesburgeriin&nbsp;&nbsp;HS.fi",
-      "sources": [
-        {
-          "name": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ekVSTXZhQ3FYV3lGaG00N0p6SkI4ZURpZ0xXTUZuWHplUHRZUWZvVUVyenpMUUhNc3Bja1g1M3JfYkJzeHRURmM4bVlzMUZ2RmF0eDBTOU1tVklHWHJLVy1qY2w2VFk2LWxacVRn?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "8cea5fb2f3c3",
-      "title": "Missin päivä | Iris Alénin matka missiksi alkoi vessan lattialta ja päättyi Hesburgeriin - HS.fi",
-      "published": "2026-11-28T08:00:00+00:00",
-      "summary": "Missin päivä | Iris Alénin matka missiksi alkoi vessan lattialta ja päättyi Hesburgeriin&nbsp;&nbsp;HS.fi",
-      "sources": [
-        {
-          "name": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PZjYzcTdrZm9JczF1SzNnU204TDhoY3NWT3pyVUFJNDFSWE5ONVZFMm5nM0xzT1lxdWxYcm5vNlFFU0VPVmJreXhpRkZ1bVgxMjhPY3dLa1k5SkZy?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "9cba42a529bb",
-      "title": "Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa - Satakunnan Kansa",
-      "published": "2026-11-27T16:00:00+00:00",
-      "summary": "Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa&nbsp;&nbsp;Satakunnan Kansa",
-      "sources": [
-        {
-          "name": "Satakunnan Kansa",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "6b4981b04be0",
-      "title": "How It's Made To 21.01.2027 klo 19.30 - Ilta-Sanomat",
-      "published": "2026-12-03T17:32:02+00:00",
-      "summary": "How It's Made To 21.01.2027 klo 19.30&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4dmQ0b0NNUUlST3lTQVl5TkJBeTI5cnMyTHRXdXY2b1dtSzJIcUJ5dmdUbGlaVEk5VWF0ZWRKQ1RGX2ZIR1BFTnhXcm5MV3N6dW81djBudmNyQ2tNOXY2NENrZnI0Zw?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "4a2122d33872",
-      "title": "Illuminan TruSight-testille laajennettu FDA-hyväksyntä Retevmoa varten - Securities.io",
-      "published": "2026-12-02T14:45:02+00:00",
-      "summary": "Illuminan TruSight-testille laajennettu FDA-hyväksyntä Retevmoa varten&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSnJIUnpFVEl6bWNBeFRNdk1MdkF2Nlc1TThVSTExVmdnaldUOTg4LXJYY3hkUzhlSzZzSDBZSW9PWkNNbURpdVNQMTV4N0twc2hUVExoR0gwYXBZUHVndm15aFZLbUVmTFN5aUxXOVBIR2VKUDJ1cnJIRm5QbzJSbzRnbTVDTEpPX25ZVUlsTDdMeDl2Mndn?oc=5"
-        }
-      ],
-      "query": "Pienisoluinen keuhkosyöpä"
-    },
-    {
-      "id": "d5dd0c1d6c73",
-      "title": "FDA myöntää AstraZenecan Orpathys–Tagrisso-hakemukselle ensisijaisen arvioinnin - Securities.io",
-      "published": "2026-11-30T07:19:00+00:00",
-      "summary": "FDA myöntää AstraZenecan Orpathys–Tagrisso-hakemukselle ensisijaisen arvioinnin&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFNMRlZRbWpfQU0wTWEtT0x5SFZ0QmdoM2xybklKMU9zY1AwcUlKVWJtOEJfWVZHQm1RVmNnZXJMQlU3dm9RNU1CSnNjQVFFSWkxVk1adWtwblktZ21JVW1ZaVI4WDBaZ2k3a3IyQVJBdE56aUlEazJhc3lTOU4wbUM2Y3lkd3hCcmxlSVQ3Z2VHQ09PT3hjZFdOekN0UQ?oc=5"
-        }
-      ],
-      "query": "Pienisoluinen keuhkosyöpä"
-    }
-  ]
+  "failed": 1,
+  "news": []
 }

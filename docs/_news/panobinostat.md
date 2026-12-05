@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Panobinostat liittyvät terveysuutiset. 1 ennustettua käyttöaihetta."
 permalink: /news/panobinostat/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Panobinostat – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Panobinostat on?">
-Lääkkeestä <strong>Panobinostat</strong> on tällä hetkellä <strong>1 uutista</strong> ja 1 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Panobinostat</strong> on tällä hetkellä <strong>4 uutista</strong> ja 1 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ Tämä sivu yhdistää lääkkeen Panobinostat tekoälyn ennustamat käyttöaihe
 <p><a href="{{ '/drugs/panobinostat/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (4)
+
+### [Kimmo Vehviläiseltä leikattiin syöpä, myös tytär sairastui: ”Kaksi syöpää 10 minuutissa”](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWUZ0c0VkdkRFTzJWUzkxN2laQllmeC1fQ3BiZ2xMU1lsSWk0RmdjTTljWXAtZlZGRlFjbXlfekIwSHlVRjcxRnduME5UUFJsN3E3amMwTHZXX0k?oc=5)
+
+2026-12-04 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWUZ0c0VkdkRFTzJWUzkxN2laQllmeC1fQ3BiZ2xMU1lsSWk0RmdjTTljWXAtZlZGRlFjbXlfekIwSHlVRjcxRnduME5UUFJsN3E3amMwTHZXX0k?oc=5)
+
+---
+
+### [Koska ulostaminen tapahtui vain kerran kolmessa päivässä, lääkärintutkimuksessa paljastui syöpä 32-vuotiaana.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jemlla1ZFUHZZUWRJTG54c3IyUjRYV2VrOFdSVC1xcUxoQzBFU3JLWEdwbC1HTVBRcXh4LWlLaGJUQXBWNVNRLWZyYjcwOXl4bUhxdC03RTFqcHV3NThnOUJ3eUlyQXMzbTc3OGtpdkdxS1ZXTUFKc09aZTVmbXNWdFpkTFQ1bGFkaWJB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jemlla1ZFUHZZUWRJTG54c3IyUjRYV2VrOFdSVC1xcUxoQzBFU3JLWEdwbC1HTVBRcXh4LWlLaGJUQXBWNVNRLWZyYjcwOXl4bUhxdC03RTFqcHV3NThnOUJ3eUlyQXMzbTc3OGtpdkdxS1ZXTUFKc09aZTVmbXNWdFpkTFQ1bGFkaWJB?oc=5)
+
+---
+
+### [Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5)
+
+2026-12-03 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5)
+
+---
 
 ### [Siivousguru Auri Kanasen aivolisäkkeestä löytyi kasvain](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQm1ZUDJTVnhGaEduUUFQV093MnEtWi1URE01MXJDTkdaRG1GNjZlVE9rRWlUd3dpcU5kN1JESThvVW5OU1hVbkZfajNVMHpPZC12UHcxaGc3dE4wbUYwTlBlSVFQb3Y4eGpKUURFaml0R3pSMHJFSUlHbjJGRDRwYmRWOHJaX0RjQjM0?oc=5)
 

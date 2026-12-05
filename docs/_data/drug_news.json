@@ -39,12 +39,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Clofarabine – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/clopidogrel/": [
@@ -63,60 +63,60 @@
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Everolimus – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -147,12 +147,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/inclisiran/": [
@@ -183,12 +183,12 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/lonafarnib/": [
@@ -219,12 +219,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/memantine/": [
@@ -248,12 +248,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/natalizumab/": [
@@ -284,16 +284,16 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab – uutiset",
-      "count": 2
+      "count": 5
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "MS-tauti (multiple sclerosis) – uutiset",
-      "count": 1
-    },
-    {
-      "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
       "count": 1
     }
   ],
@@ -325,36 +325,36 @@
     {
       "url": "/news/panobinostat/",
       "title": "Panobinostat – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Pazopanib – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/plerixafor/": [
     {
       "url": "/news/plerixafor/",
       "title": "Plerixafor – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/prasugrel/": [
@@ -414,12 +414,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Regorafenib – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/rivastigmine/": [
@@ -462,12 +462,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Sunitinib – uutiset",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cancer/",
-      "title": "kasvain (cancer) – uutiset",
-      "count": 1
+      "title": "syöpä (cancer) – uutiset",
+      "count": 4
     }
   ],
   "/drugs/tezacaftor/": [

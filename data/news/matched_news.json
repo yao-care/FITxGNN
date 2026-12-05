@@ -1,8 +1,27 @@
 {
-  "last_updated": "2026-12-05T03:09:04.459234+00:00",
-  "total_count": 15,
-  "matched_count": 7,
+  "last_updated": "2026-12-05T12:40:02.951422+00:00",
+  "total_count": 29,
+  "matched_count": 10,
   "news": [
+    {
+      "id": "14e0a3ce8d78",
+      "title": "Kimmo Vehviläiseltä leikattiin syöpä, myös tytär sairastui: ”Kaksi syöpää 10 minuutissa”",
+      "published": "2026-12-04T19:07:00+00:00",
+      "summary": "Kimmo Vehviläiseltä leikattiin syöpä, myös tytär sairastui: ”Kaksi syöpää 10 minuutissa”&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWUZ0c0VkdkRFTzJWUzkxN2laQllmeC1fQ3BiZ2xMU1lsSWk0RmdjTTljWXAtZlZGRlFjbXlfekIwSHlVRjcxRnduME5UUFJsN3E3amMwTHZXX0k?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
+    },
     {
       "id": "1cd2a0f1102f",
       "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
@@ -17,23 +36,94 @@
       "matched_keywords": []
     },
     {
-      "id": "588fadd9dadf",
-      "title": "Levottomat jalat riivaavat öisin – mikä avuksi?",
-      "published": "2026-12-03T08:05:00+00:00",
-      "summary": "Levottomat jalat riivaavat öisin – mikä avuksi?&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "153aecd0a9ca",
+      "title": "Koska ulostaminen tapahtui vain kerran kolmessa päivässä, lääkärintutkimuksessa paljastui syöpä 32-vuotiaana.",
+      "published": "2026-12-04T02:59:21+00:00",
+      "summary": "Koska ulostaminen tapahtui vain kerran kolmessa päivässä, lääkärintutkimuksessa paljastui syöpä 32-vuotiaana.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jemlla1ZFUHZZUWRJTG54c3IyUjRYV2VrOFdSVC1xcUxoQzBFU3JLWEdwbC1HTVBRcXh4LWlLaGJUQXBWNVNRLWZyYjcwOXl4bUhxdC03RTFqcHV3NThnOUJ3eUlyQXMzbTc3OGtpdkdxS1ZXTUFKc09aZTVmbXNWdFpkTFQ1bGFkaWJB?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat"
+          "name": "cancer",
+          "keyword": "syöpä"
         }
       ]
+    },
+    {
+      "id": "0dcc875c1e46",
+      "title": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.",
+      "published": "2026-12-03T18:56:11+00:00",
+      "summary": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
+    },
+    {
+      "id": "652da92fe0ea",
+      "title": "Ca Mau suorittaa onnistuneesti laparoskooppisen leikkauksen kahdelle paksusuolensyöpätapaukselle.",
+      "published": "2026-12-03T16:07:03+00:00",
+      "summary": "Ca Mau suorittaa onnistuneesti laparoskooppisen leikkauksen kahdelle paksusuolensyöpätapaukselle.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGRiOTZJR2JwdVRIbkgzbzlOZ1p6S2dia3lDVVg3YTlSOWt3dE96dWxCamo2RXg1UnJqSExYU2htSkNlTmhpYTVZN0hSdmpTYlNpUkF0Q3BzV0htV0ZXMFQyNmVOSTh0bTEtYjdSaWYwOU16LTJVMUhMU25YRWhBWjlxQ0FqSWcwbmhYUUp3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cf9d302e6c98",
+      "title": "Keuhkoahtaumataudin oireet tulevat hiipien – tietyt merkit kertovat, että sairaus on jo edennyt",
+      "published": "2026-12-02T04:15:00+00:00",
+      "summary": "Keuhkoahtaumataudin oireet tulevat hiipien – tietyt merkit kertovat, että sairaus on jo edennyt&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WNTdpNG5KcTkxelY3cXZ4TFZjQzdDOUZYbWUwTHVodGx2NDhXTng5WXhnYmxIWHlSUWNnY3h1MkVyOGw4Y3pKeVNhaVZvYVVReG5FaEdMeUpCZW9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f4f2b6d1e57c",
+      "title": "Hengenvaarallinen saalis To 24.12.2026 klo 16.40",
+      "published": "2026-12-02T03:10:52+00:00",
+      "summary": "Hengenvaarallinen saalis To 24.12.2026 klo 16.40&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DblRkaTE1YTF2amV3OURsdmpJTWFfRnUxUTJHOWFGUFA3SmRWWU1nZEVURnNkUm9md2dUWU9PX2ZqUG92WGgwSkE1S1ZCb0ljUVFaRnJQLXUzY3FKUE9ubnEwM3R6RlRZLVFUUlhRS0hBNm9w?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "27ae80e5f8a3",
+      "title": "Verikokeet ennen biologisten lääkkeiden aloittamista: mitä tarkistaa - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-01T17:24:25+00:00",
+      "summary": "Verikokeet ennen biologisten lääkkeiden aloittamista: mitä tarkistaa&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEVyUlUtSmxXMmJLUHNnTTJNVkg1ZnpydFVtNl8yQ0t1b0xDeThBNVpvTGVqVDVQSlNQNnRqWVYteDZMcm5sOGNCNkJ2dTZNaGVMOFlhR0kyMmltV1otdmIyMVJnd2JwOXY3Vm1BNWhsUWp2ai1DSk5xRXZMV0VuZWNkbW9NNkd4REdDZzRBdUJhb0JnRlpOd2hVMEc?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "a9f092b11fed",
@@ -44,6 +134,45 @@
         {
           "name": "Iltalehti",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVdGQkxqMFp3TXkzcEcwaHBVckEySjdwWmNEaS10Y0dNaEcxUnN4R1ZtQ05ZTDg3czZSWERTb09lY0g3bWJmazg5SFFWT0NmYkktVFJ4NkI3Z2hRV1B6Z0NwV3VYWFM4R3RMWlowSmNaUDJDNEFYYmFzZ3haWGtyNDBzcFQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b20f62c2e825",
+      "title": "Auri Salminen kertoo aivokasvaimensa hämmentävistä oireista – jopa nenä, sormet ja kengänkoko kasvoivat",
+      "published": "2026-12-01T14:35:18+00:00",
+      "summary": "Auri Salminen kertoo aivokasvaimensa hämmentävistä oireista – jopa nenä, sormet ja kengänkoko kasvoivat&nbsp;&nbsp;Uuno.fi",
+      "sources": [
+        {
+          "name": "Uuno.fi",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWHV0Vzh6MW1iSV9wV1RmYW5OSDRtRkJhS2ZtNklPYlk1QWhYb1hZQ2tkMldzczVrX0EzRTRUakI2QVJpT0JaU2UxdzR0dC1xSGJjYjdaZXlETk9GZ3lmZDFWQjNaYXpodXAyR2NiRkNlSFJMcjdCZjBHLV91NmN6eDVyb0NxbGtGZFNwTVdOdDh4WldreHBHWmhnQWI0TDZZUVBxbmhUSUh3RnoxZGk2b1VvTGNzWGh2WmVsakFR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1ba40f8642e7",
+      "title": "HIV-positiivisilla naisilla on kaikki mahdollisuudet saada terveitä lapsia.",
+      "published": "2026-12-01T07:05:21+00:00",
+      "summary": "HIV-positiivisilla naisilla on kaikki mahdollisuudet saada terveitä lapsia.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZFBvUXhncHRHeEwwal9TQjhjSU5oS1dyaTM0anhTNl8zTFFnRzQxOWd5QW5JUTB0Y01yTDRQYVNXNnl1cWU5eE1qWFpKRkxkb0NleExXQmIwRjl3NUNBS3VrcTFJTWpEZFdyWm5Cem52TzIyRWJfMUtrUHJxQnlTYUtvZDdPZFZL?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ef67d3373013",
+      "title": "Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen",
+      "published": "2026-12-01T06:30:00+00:00",
+      "summary": "Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen&nbsp;&nbsp;Aamulehti",
+      "sources": [
+        {
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jQldRTTZZZy1MS2s2cnQ5a3hnTmtISk9TM1VVVVNzT0tSRWJ2eHhuOGtHMW15bjV0SF92dEU1MHhJRE9kQzhKUHBmLVpnNmdya3lDdnl6bC1LYU85dk8xVjl3Mlhfdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -68,14 +197,66 @@
       ]
     },
     {
-      "id": "5089f8f09ff6",
-      "title": "Vanhempien tulee olla valppaina, jos lapsella on kuumetta ja jalkakipuja, mutta hän kieltäytyy kävelemästä.",
-      "published": "2026-11-30T15:57:26+00:00",
-      "summary": "Vanhempien tulee olla valppaina, jos lapsella on kuumetta ja jalkakipuja, mutta hän kieltäytyy kävelemästä.&nbsp;&nbsp;Vietnam.vn",
+      "id": "60f1f143622c",
+      "title": "Tamperelainen somesiivooja kärsi oudoista oireista vuosia ennen diagnoosia – nyt selitys löytyi",
+      "published": "2026-11-30T13:32:00+00:00",
+      "summary": "Tamperelainen somesiivooja kärsi oudoista oireista vuosia ennen diagnoosia – nyt selitys löytyi&nbsp;&nbsp;Aamulehti",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeURkOHI3cUNlVFdUZWtUdVFTZ2txM195MkpzclZ1WFRDRXloR29zT0dTNVhmLWV1UHoxcF9rMk00OGRZaV9IcU5TbkFmLU9WMmdrUjNkdGpUNVdnazNkWU44MjVNeWJidzdQNWRSOHNHMkVCTTBXb0FhX0dCa0o4YjBxRldwXy1MaUFhTw?oc=5"
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FaG9UeWlfLWRESW9rVmlkUVdiWU05YTBVMGthb2ZxLWZDb0FOY1gtLTVmM1dWX3hDZVptaHBUNU1BZVRwRlZJVzJUVlZOT1Qxd1hXaTJQQm1ZN0VLSGhERnFWUlloQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3be20d83f978",
+      "title": "Kuva: Näin aivokasvain on muuttanut Auri Kanasen ulkonäköä",
+      "published": "2026-11-30T11:00:38+00:00",
+      "summary": "Kuva: Näin aivokasvain on muuttanut Auri Kanasen ulkonäköä&nbsp;&nbsp;Gekkonen",
+      "sources": [
+        {
+          "name": "Gekkonen",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnpYa1l2Z3M1cDhPSFgwdDZPSXpXd1o3TmsxMzNlSkFOeDNJX3dVZUplQUFqQXdxOVcyZUpvSk1mbGpQRE14WHlsUktFY2Vza05XUzhXVi1CV3l5YnM1V0xrQmlSa0luY2kybG9PRExiOWw4aU80SXIzdzI4azlCcTAzX20tUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3d2cfc194aa0",
+      "title": "Auri Kanaselta löydettiin aivokasvain – näin Sami-rakas reagoi",
+      "published": "2026-11-30T09:03:51+00:00",
+      "summary": "Auri Kanaselta löydettiin aivokasvain – näin Sami-rakas reagoi&nbsp;&nbsp;Seiska.fi",
+      "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG1aTHNzSC1ZTHdUTGZCVjgtRS1jUkdKQ1JSWG1vNVpMX21mVFhDcXV0OS03N3FvZUk3bjgzLWEtWXgzLTFrOXp2Qmo2QzB5UHYzVlBWUzBYMlpra0t0VnF2MkFFSExZTmIzVEVnSDdYM3FJbjBxYWdXSDNmcXNyZjVybWRHNG96N215VGQwNG9DMWhJWU9tOFR1eWJHYmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "42105ca809d5",
+      "title": "Auri Kanaselta uutta tietoa aivokasvaimen oireista – jalan koko kasvoi hälyttävästi",
+      "published": "2026-11-30T07:20:00+00:00",
+      "summary": "Auri Kanaselta uutta tietoa aivokasvaimen oireista – jalan koko kasvoi hälyttävästi&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02V1ZILWFKRXJ4LUZEY0xuMzRFZVRtRkZjd1JzNmlJWUJ1Yk9QUzBLNWVYWDQyTWZkZkRsYlpQWC0wYWp6b1hTajlmTGFWTVRBaHdkOF8xdHdDXzA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8beca29aae2a",
+      "title": "Tällainen on Auri Kanasen sairaus",
+      "published": "2026-11-29T14:12:00+00:00",
+      "summary": "Tällainen on Auri Kanasen sairaus&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwS3ZfYUJkZ2N3SGZkQndndExfeDl5cnpwQVkyZHh4dXVuckpRMU1nSm56T0h2WDhXWnQyUDA1alJmVEVvNGhKMzU5dUxlTTBIU0JFS0k1Zk1uQnpm?oc=5"
         }
       ],
       "matched_keywords": []
@@ -144,6 +325,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "588fadd9dadf",
+      "title": "Levottomat jalat riivaavat öisin – mikä avuksi?",
+      "published": "2026-12-03T08:05:00+00:00",
+      "summary": "Levottomat jalat riivaavat öisin – mikä avuksi?&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat"
+        }
+      ]
     },
     {
       "id": "cc9c38a8573d",

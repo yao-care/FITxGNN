@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "kasvain (cancer) – uutiset"
+title: "syöpä (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta kasvain (cancer). 1 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta syöpä (cancer). 4 uutista, 17 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
-# kasvain (cancer) – uutiset
+# syöpä (cancer) – uutiset
 
 [← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Mitä uutisia lääkkeestä kasvain (cancer) on?">
-Aiheesta <strong>kasvain (cancer)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 17 siihen liittyvää lääkettä.
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä syöpä (cancer) on?">
+Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>4 uutista</strong> ja 17 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
-Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”kasvain” ja listaa erikseen FITxGNN-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu, sekä lääkkeet, joiden alkuperäinen käyttöaihe mainitsee sen.
+Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa erikseen FITxGNN-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu, sekä lääkkeet, joiden alkuperäinen käyttöaihe mainitsee sen.
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,31 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”kasvain” ja listaa er
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (4)
+
+### [Kimmo Vehviläiseltä leikattiin syöpä, myös tytär sairastui: ”Kaksi syöpää 10 minuutissa”](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWUZ0c0VkdkRFTzJWUzkxN2laQllmeC1fQ3BiZ2xMU1lsSWk0RmdjTTljWXAtZlZGRlFjbXlfekIwSHlVRjcxRnduME5UUFJsN3E3amMwTHZXX0k?oc=5)
+
+2026-12-04
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWUZ0c0VkdkRFTzJWUzkxN2laQllmeC1fQ3BiZ2xMU1lsSWk0RmdjTTljWXAtZlZGRlFjbXlfekIwSHlVRjcxRnduME5UUFJsN3E3amMwTHZXX0k?oc=5)
+
+---
+
+### [Koska ulostaminen tapahtui vain kerran kolmessa päivässä, lääkärintutkimuksessa paljastui syöpä 32-vuotiaana.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jemlla1ZFUHZZUWRJTG54c3IyUjRYV2VrOFdSVC1xcUxoQzBFU3JLWEdwbC1HTVBRcXh4LWlLaGJUQXBWNVNRLWZyYjcwOXl4bUhxdC03RTFqcHV3NThnOUJ3eUlyQXMzbTc3OGtpdkdxS1ZXTUFKc09aZTVmbXNWdFpkTFQ1bGFkaWJB?oc=5)
+
+2026-12-04
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jemlla1ZFUHZZUWRJTG54c3IyUjRYV2VrOFdSVC1xcUxoQzBFU3JLWEdwbC1HTVBRcXh4LWlLaGJUQXBWNVNRLWZyYjcwOXl4bUhxdC03RTFqcHV3NThnOUJ3eUlyQXMzbTc3OGtpdkdxS1ZXTUFKc09aZTVmbXNWdFpkTFQ1bGFkaWJB?oc=5)
+
+---
+
+### [Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5)
+
+2026-12-03
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5)
+
+---
 
 ### [Siivousguru Auri Kanasen aivolisäkkeestä löytyi kasvain](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQm1ZUDJTVnhGaEduUUFQV093MnEtWi1URE01MXJDTkdaRG1GNjZlVE9rRWlUd3dpcU5kN1JESThvVW5OU1hVbkZfajNVMHpPZC12UHcxaGc3dE4wbUYwTlBlSVFQb3Y4eGpKUURFaml0R3pSMHJFSUlHbjJGRDRwYmRWOHJaX0RjQjM0?oc=5)
 

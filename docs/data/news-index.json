@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-04T21:42:20.251677+00:00",
-  "count": 6,
+  "generated": "2026-12-05T03:09:04.554423+00:00",
+  "count": 7,
   "news": [
+    {
+      "id": "588fadd9dadf",
+      "title": "Levottomat jalat riivaavat öisin – mikä avuksi?",
+      "published": "2026-12-03T08:05:00+00:00",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e5500733b07",
+      "title": "Tyly linjaus Alzheimer-hoidoista",
+      "published": "2026-11-30T18:29:40+00:00",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnNsdzJwWmhyTEZ1a05RLWlxX2dmZGgzc1Z5aWxlVk9Ub2I0UU5zS2dwVUZxMXFadm9ycTFMVjJhdHgxZUdRY0FjcGZ1Mm5GbTNtTWxKWUVoSUtFckM5dWxsSDlzM3lMOWlYRVU5cElPRWYzcmpZbXU5b25ZbkVmN0JQTmw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "cc9c38a8573d",
       "title": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.",
@@ -54,25 +108,6 @@
               "url": "/drugs/tezacaftor/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8e5500733b07",
-      "title": "Tyly linjaus Alzheimer-hoidoista",
-      "published": "2026-11-30T18:29:40+00:00",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnNsdzJwWmhyTEZ1a05RLWlxX2dmZGgzc1Z5aWxlVk9Ub2I0UU5zS2dwVUZxMXFadm9ycTFMVjJhdHgxZUdRY0FjcGZ1Mm5GbTNtTWxKWUVoSUtFckM5dWxsSDlzM3lMOWlYRVU5cElPRWYzcmpZbXU5b25ZbkVmN0JQTmw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer",
-          "related_drugs": []
         }
       ]
     },

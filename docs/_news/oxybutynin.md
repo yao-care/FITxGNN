@@ -1,16 +1,94 @@
 ---
-layout: id_redirect
-permalink: /news/oxybutynin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Oxybutynin – uutiset"
+parent: Terveysuutiset
 nav_exclude: true
+description: "Lääkkeeseen Oxybutynin liittyvät terveysuutiset. 3 ennustettua käyttöaihetta."
+permalink: /news/oxybutynin/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/oxybutynin/">
-<meta http-equiv="refresh" content="0; url=/drugs/oxybutynin/">
-<script>location="/drugs/oxybutynin/"</script>
-<a href="/drugs/oxybutynin/">/drugs/oxybutynin/</a>
-</html>
+
+# Oxybutynin – uutiset
+
+[← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä Oxybutynin on?">
+Lääkkeestä <strong>Oxybutynin</strong> on tällä hetkellä <strong>1 uutista</strong> ja 3 ennustettua käyttöaihetta.
+</p>
+
+<div class="key-takeaway">
+Tämä sivu yhdistää lääkkeen Oxybutynin tekoälyn ennustamat käyttöaiheet tuoreimpiin terveysuutisiin. Oranssilla korostetuista käyttöaiheista on hiljattain uutisoitu.
+</div>
+
+<div class="drug-info-card">
+<strong>Lääketiedot</strong>
+<ul>
+<li><strong>Näytön taso</strong>: L5</li>
+<li><strong>Ennustetut käyttöaiheet (3)</strong>:<ul>
+<li>Levottomien jalkojen oireyhtymä (restless legs syndrome)</li>
+<li>Gastroduodeniitti (gastroduodenitis)</li>
+<li>peptic ulcer disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Katso koko lääkeraportti →</a></p>
+</div>
+
+## Aiheeseen liittyvät uutiset (1)
+
+### [Levottomat jalat riivaavat öisin – mikä avuksi?](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5)
+
+2026-12-03 <span class="news-indication-tag">levottomat jalat</span>
+
+<span class="news-basis">Yhteys: “levottomat jalat” → ennustettu käyttöaihe ”Levottomien jalkojen oireyhtymä (restless legs syndrome)” (L5)</span>
+
+Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Vastuuvapauslauseke</strong>: Tämän sivun uutiset kerätään automaattisesti ja ne on tarkoitettu vain tutkimuskäyttöön; ne eivät ole lääketieteellistä neuvontaa.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

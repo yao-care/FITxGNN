@@ -131,6 +131,18 @@
       "count": 1
     }
   ],
+  "/drugs/guanfacine/": [
+    {
+      "url": "/news/guanfacine/",
+      "title": "Guanfacine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "levottomat jalat (restless legs syndrome) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
@@ -285,6 +297,18 @@
       "count": 1
     }
   ],
+  "/drugs/oxybutynin/": [
+    {
+      "url": "/news/oxybutynin/",
+      "title": "Oxybutynin – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "levottomat jalat (restless legs syndrome) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/palonosetron/": [
     {
       "url": "/news/palonosetron/",
@@ -410,6 +434,18 @@
       "count": 1
     }
   ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Rotigotine – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "levottomat jalat (restless legs syndrome) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/selpercatinib/": [
     {
       "url": "/news/selpercatinib/",
@@ -443,6 +479,18 @@
     {
       "url": "/news/leprosy/",
       "title": "Lepra (leprosy) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Tryptophan – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "levottomat jalat (restless legs syndrome) – uutiset",
       "count": 1
     }
   ],

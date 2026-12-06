@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/zonisamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Zonisamide – uutiset"
+parent: Terveysuutiset
 nav_exclude: true
+description: "Lääkkeeseen Zonisamide liittyvät terveysuutiset. 9 ennustettua käyttöaihetta."
+permalink: /news/zonisamide/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/zonisamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/zonisamide/">
-<script>location="/drugs/zonisamide/"</script>
-<a href="/drugs/zonisamide/">/drugs/zonisamide/</a>
-</html>
+
+# Zonisamide – uutiset
+
+[← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä Zonisamide on?">
+Lääkkeestä <strong>Zonisamide</strong> on tällä hetkellä <strong>1 uutista</strong> ja 9 ennustettua käyttöaihetta.
+</p>
+
+<div class="key-takeaway">
+Tämä sivu yhdistää lääkkeen Zonisamide tekoälyn ennustamat käyttöaiheet tuoreimpiin terveysuutisiin. Oranssilla korostetuista käyttöaiheista on hiljattain uutisoitu.
+</div>
+
+<div class="drug-info-card">
+<strong>Lääketiedot</strong>
+<ul>
+<li><strong>Näytön taso</strong>: L5</li>
+<li><strong>Ennustetut käyttöaiheet (9)</strong>:<ul>
+<li>Tourette syndrome</li>
+<li>trichotillomania</li>
+<li>methemoglobinemia, alpha type</li>
+<li>methemoglobinemia</li>
+<li>Prinzmetal angina</li>
+<li>methemoglobin reductase deficiency</li>
+<li>Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder)</li>
+<li>fibromyalgia</li>
+<li>conjunctivitis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/zonisamide/' | relative_url }}">Katso koko lääkeraportti →</a></p>
+</div>
+
+## Aiheeseen liittyvät uutiset (1)
+
+### [Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
+
+2026-12-05 <span class="news-indication-tag">mania</span>
+
+<span class="news-basis">Yhteys: “mania” → ennustettu käyttöaihe ”Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder)” (L5)</span>
+
+Lähde: [365Scores](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Vastuuvapauslauseke</strong>: Tämän sivun uutiset kerätään automaattisesti ja ne on tarkoitettu vain tutkimuskäyttöön; ne eivät ole lääketieteellistä neuvontaa.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

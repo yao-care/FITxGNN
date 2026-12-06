@@ -3,9 +3,9 @@ layout: default
 title: "levottomat jalat (restless legs syndrome) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta levottomat jalat (restless legs syndrome). 1 uutista, 5 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta levottomat jalat (restless legs syndrome). 2 uutista, 5 liittyvää lääkettä."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # levottomat jalat (restless legs syndrome) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä levottomat jalat (restless legs syndrome) on?">
-Aiheesta <strong>levottomat jalat (restless legs syndrome)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 5 siihen liittyvää lääkettä.
+Aiheesta <strong>levottomat jalat (restless legs syndrome)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 5 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”levottomat jalat” ja 
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (2)
+
+### [Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
+
+2026-12-03
+
+Lähde: [MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
+
+---
 
 ### [Levottomat jalat riivaavat öisin – mikä avuksi?](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5)
 

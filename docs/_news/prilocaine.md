@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Prilocaine liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Prilocaine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Prilocaine on?">
-Lääkkeestä <strong>Prilocaine</strong> on tällä hetkellä <strong>2 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Prilocaine</strong> on tällä hetkellä <strong>3 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Prilocaine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (2)
+## Aiheeseen liittyvät uutiset (3)
+
+### [Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
+
+2026-12-05 <span class="news-indication-tag">mania</span>
+
+<span class="news-basis">Yhteys: “mania” → ennustettu käyttöaihe ”Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder)” (L5)</span>
+
+Lähde: [365Scores](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
+
+---
 
 ### [Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää - Järviseudun sanomat](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5)
 

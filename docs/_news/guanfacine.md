@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Guanfacine liittyvät terveysuutiset. 7 ennustettua käyttöaihetta."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Guanfacine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Guanfacine on?">
-Lääkkeestä <strong>Guanfacine</strong> on tällä hetkellä <strong>1 uutista</strong> ja 7 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Guanfacine</strong> on tällä hetkellä <strong>3 uutista</strong> ja 7 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Tämä sivu yhdistää lääkkeen Guanfacine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/guanfacine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (3)
+
+### [Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
+
+2026-12-05 <span class="news-indication-tag">mania</span>
+
+<span class="news-basis">Yhteys: “mania” → ennustettu käyttöaihe ”Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder)” (L5)</span>
+
+Lähde: [365Scores](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
+
+---
+
+### [Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">levottomat jalat</span>
+
+<span class="news-basis">Yhteys: “levottomat jalat” → ennustettu käyttöaihe ”Levottomien jalkojen oireyhtymä (restless legs syndrome)” (L5)</span>
+
+Lähde: [MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
+
+---
 
 ### [Levottomat jalat riivaavat öisin – mikä avuksi?](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5)
 

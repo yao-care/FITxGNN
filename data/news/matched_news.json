@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-06T02:47:33.722720+00:00",
-  "total_count": 18,
-  "matched_count": 11,
+  "last_updated": "2026-12-06T12:40:06.270637+00:00",
+  "total_count": 23,
+  "matched_count": 13,
   "news": [
     {
-      "id": "4e6d53e44142",
-      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään",
-      "published": "2026-12-05T12:01:14+00:00",
-      "summary": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään&nbsp;&nbsp;Kotiliesi.fi",
+      "id": "8f6a3b4443b8",
+      "title": "Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H",
+      "published": "2026-12-05T11:41:23+00:00",
+      "summary": "Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
       "sources": [
         {
-          "name": "Kotiliesi.fi",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
+          "name": "manic bipolar affective disorder",
+          "keyword": "mania"
         }
       ]
     },
@@ -31,6 +31,38 @@
         {
           "name": "Hyvä Terveys",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjdlZ3VVZGNJQUxwZEVKR0hob3JYM0JPTFV2TnZyS3hzekFpTjctc3F5SU0wTWZsS1daNVpIQVd1aEsxMzJTckc4cjBjdGlpVndoOF9KZGREdFNVUVRfcW55bTBIV2huYktGanA4WDZVRWxmRjlsOGV4OUgzNm9OQ0pJbFF6eWNrWTJEWWNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4b65e1793fd4",
+      "title": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo",
+      "published": "2026-12-03T08:05:00+00:00",
+      "summary": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s&nbsp;&nbsp;MTV Katsomo",
+      "sources": [
+        {
+          "name": "MTV Katsomo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat"
+        }
+      ]
+    },
+    {
+      "id": "ca22a0a8ed21",
+      "title": "Sade väistyy itään – ajokeli voi heiketä itärajan tuntumassa 2 min 15 s - MTV Katsomo",
+      "published": "2026-12-03T06:10:00+00:00",
+      "summary": "Sade väistyy itään – ajokeli voi heiketä itärajan tuntumassa 2 min 15 s&nbsp;&nbsp;MTV Katsomo",
+      "sources": [
+        {
+          "name": "MTV Katsomo",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc05PeFJUY2NkQzE3VEVZX2p4NHBoX1RxeDZNam9QeW9RSWZSQzdvNEFld1JpWFQ5NnFUX2JyRmY0ZTQ0cnMwOUJUYXMwUjJEYmlIVWFpWTJ0ajhjSDZpUzhBNTVGQk11NkNMdVhiSmNjVVR5a3JPRWVkN24xbDI2RVhIQnZaLWtGSGZDVTBVbHI2VkhfWmpOc0hrN3NQWktITDdhUzlJZGI1WXNHeU1jMQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -68,14 +100,14 @@
       ]
     },
     {
-      "id": "6379e690f9a3",
-      "title": "Näin rajusti uusien lääkkeiden hinnat nousivat",
-      "published": "2026-11-27T04:01:36+00:00",
-      "summary": "",
+      "id": "5089f8f09ff6",
+      "title": "Vanhempien tulee olla valppaina, jos lapsella on kuumetta ja jalkakipuja, mutta hän kieltäytyy kävelemästä.",
+      "published": "2026-11-30T15:57:26+00:00",
+      "summary": "Vanhempien tulee olla valppaina, jos lapsella on kuumetta ja jalkakipuja, mutta hän kieltäytyy kävelemästä.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjNuS0hXek1RTnlXbmw2RDlhUzZpUjlHMU5hQUVDX0RIRExJUVE4ZG5aTTRhaks2RVpkcWlfeWUtTHBLS1p6aGJyZUhwdnA0aGRUeUR5dVBpVzhZZFlyTTd2RkRpNU1WUUJkODJSYWk5aGJkWjB2OV9QTUhTMXl6WU41WDI?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeURkOHI3cUNlVFdUZWtUdVFTZ2txM195MkpzclZ1WFRDRXloR29zT0dTNVhmLWV1UHoxcF9rMk00OGRZaV9IcU5TbkFmLU9WMmdrUjNkdGpUNVdnazNkWU44MjVNeWJidzdQNWRSOHNHMkVCTTBXb0FhX0dCa0o4YjBxRldwXy1MaUFhTw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -107,6 +139,19 @@
       "matched_keywords": []
     },
     {
+      "id": "8074ba8efa95",
+      "title": "Nämä kaksi lääkettä hidastavat Alzheimeria voimakkaasti – Niitä ei määrätä kaikille",
+      "published": "2026-11-15T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaXV6OW1sSEw0Qk9yTEZnQzlCNzFtcDZ4Q1FoOTNDajMwYndnZWhsWjhHZEJPTVMwcm8tZzJjcmp4QUFHMzV3MTdJUmhocF84Z2J4dmkyS1dJd3lQSU1DamIwNGpLcXpGaE5oeFlmMng4R3cxdWhKN0FNbjdtbVZwU1JDNGo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "8ddc0faf734c",
       "title": "Ruotsi haluaa vahvistaa kriisivarautumista – Viranomaisilta ehdotus lääkkeiden varastoinnin kehittämisestä",
       "published": "2026-11-13T08:00:00+00:00",
@@ -131,6 +176,38 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "39efd1dbc37b",
+      "title": "Kolesterolilääkkeiden käyttöön liittyy huolestuttava piirre",
+      "published": "2026-11-13T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EYnhRSVpOSmJHbkRJSS1naG9xLTRvTU10SlhjaXhhLXNXMTZWT1Ria2hsZlk4dnlQbHVBdGxSR2tyaEF6TEpSZGtyTXIzNW5pVEZRMGFkSS1wM2FL?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4e6d53e44142",
+      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään",
+      "published": "2026-12-05T12:01:14+00:00",
+      "summary": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään&nbsp;&nbsp;Kotiliesi.fi",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
     },
     {
       "id": "f4cf4188e4b9",

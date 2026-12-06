@@ -131,15 +131,32 @@
       "count": 1
     }
   ],
+  "/drugs/granisetron/": [
+    {
+      "url": "/news/granisetron/",
+      "title": "Granisetron – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "mania (manic bipolar affective disorder) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/guanfacine/": [
     {
       "url": "/news/guanfacine/",
       "title": "Guanfacine – uutiset",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "mania (manic bipolar affective disorder) – uutiset",
       "count": 1
     }
   ],
@@ -171,12 +188,17 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "mania (manic bipolar affective disorder) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/lenalidomide/": [
@@ -301,12 +323,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin – uutiset",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/palonosetron/": [
@@ -402,12 +424,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "mania (manic bipolar affective disorder) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/regorafenib/": [
@@ -438,12 +465,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine – uutiset",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/selpercatinib/": [
@@ -486,12 +513,12 @@
     {
       "url": "/news/tryptophan/",
       "title": "Tryptophan – uutiset",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/varenicline/": [
@@ -516,6 +543,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    }
+  ],
+  "/drugs/zonisamide/": [
+    {
+      "url": "/news/zonisamide/",
+      "title": "Zonisamide – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "mania (manic bipolar affective disorder) – uutiset",
+      "count": 1
     }
   ]
 }

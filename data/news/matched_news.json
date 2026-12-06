@@ -1,27 +1,8 @@
 {
-  "last_updated": "2026-12-06T12:40:06.270637+00:00",
-  "total_count": 23,
+  "last_updated": "2026-12-06T20:58:02.005986+00:00",
+  "total_count": 22,
   "matched_count": 13,
   "news": [
-    {
-      "id": "8f6a3b4443b8",
-      "title": "Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H",
-      "published": "2026-12-05T11:41:23+00:00",
-      "summary": "Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
-      "sources": [
-        {
-          "name": "365Scores",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "manic bipolar affective disorder",
-          "keyword": "mania"
-        }
-      ]
-    },
     {
       "id": "1cd2a0f1102f",
       "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
@@ -36,33 +17,14 @@
       "matched_keywords": []
     },
     {
-      "id": "4b65e1793fd4",
-      "title": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo",
-      "published": "2026-12-03T08:05:00+00:00",
-      "summary": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s&nbsp;&nbsp;MTV Katsomo",
+      "id": "c80fbbad62b7",
+      "title": "Hyvä Terveys: Anna Hanskilla uusi tärkeä ihmissuhde: “Tässä iässä rakastaminen on puhdasta”",
+      "published": "2026-12-02T05:27:04+00:00",
+      "summary": "Hyvä Terveys: Anna Hanskilla uusi tärkeä ihmissuhde: “Tässä iässä rakastaminen on puhdasta”&nbsp;&nbsp;Iltalehti",
       "sources": [
         {
-          "name": "MTV Katsomo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat"
-        }
-      ]
-    },
-    {
-      "id": "ca22a0a8ed21",
-      "title": "Sade väistyy itään – ajokeli voi heiketä itärajan tuntumassa 2 min 15 s - MTV Katsomo",
-      "published": "2026-12-03T06:10:00+00:00",
-      "summary": "Sade väistyy itään – ajokeli voi heiketä itärajan tuntumassa 2 min 15 s&nbsp;&nbsp;MTV Katsomo",
-      "sources": [
-        {
-          "name": "MTV Katsomo",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc05PeFJUY2NkQzE3VEVZX2p4NHBoX1RxeDZNam9QeW9RSWZSQzdvNEFld1JpWFQ5NnFUX2JyRmY0ZTQ0cnMwOUJUYXMwUjJEYmlIVWFpWTJ0ajhjSDZpUzhBNTVGQk11NkNMdVhiSmNjVVR5a3JPRWVkN24xbDI2RVhIQnZaLWtGSGZDVTBVbHI2VkhfWmpOc0hrN3NQWktITDdhUzlJZGI1WXNHeU1jMQ?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMTFES3dDU29SeEtURFpVMkktNXFlRnhEcTRTRUxQdk5SM0RxcnprZ3BTdGZEMlBMRlJPczJmemRrY1pSa2NWVXo2cDZIaTFveDktdkdOMHViN1Vpb2FPRExxSXdrM2MxTGItbk41ei1HR2lVelVBMVN3TGtrTTNpbkR0QQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -98,19 +60,6 @@
           "keyword": "Alzheimer"
         }
       ]
-    },
-    {
-      "id": "5089f8f09ff6",
-      "title": "Vanhempien tulee olla valppaina, jos lapsella on kuumetta ja jalkakipuja, mutta hän kieltäytyy kävelemästä.",
-      "published": "2026-11-30T15:57:26+00:00",
-      "summary": "Vanhempien tulee olla valppaina, jos lapsella on kuumetta ja jalkakipuja, mutta hän kieltäytyy kävelemästä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeURkOHI3cUNlVFdUZWtUdVFTZ2txM195MkpzclZ1WFRDRXloR29zT0dTNVhmLWV1UHoxcF9rMk00OGRZaV9IcU5TbkFmLU9WMmdrUjNkdGpUNVdnazNkWU44MjVNeWJidzdQNWRSOHNHMkVCTTBXb0FhX0dCa0o4YjBxRldwXy1MaUFhTw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "3e871db225fa",
@@ -189,6 +138,44 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "8f6a3b4443b8",
+      "title": "Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H",
+      "published": "2026-12-05T11:41:23+00:00",
+      "summary": "Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
+      "sources": [
+        {
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "mania"
+        }
+      ]
+    },
+    {
+      "id": "4b65e1793fd4",
+      "title": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo",
+      "published": "2026-12-03T08:05:00+00:00",
+      "summary": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s&nbsp;&nbsp;MTV Katsomo",
+      "sources": [
+        {
+          "name": "MTV Katsomo",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat"
+        }
+      ]
     },
     {
       "id": "4e6d53e44142",

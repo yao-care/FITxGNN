@@ -3,9 +3,9 @@ layout: default
 title: "syöpä (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta syöpä (cancer). 4 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta syöpä (cancer). 5 uutista, 17 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # syöpä (cancer) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä syöpä (cancer) on?">
-Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>4 uutista</strong> ja 17 siihen liittyvää lääkettä.
+Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>5 uutista</strong> ja 17 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa er
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (4)
+## Aiheeseen liittyvät uutiset (5)
+
+### [Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5)
+
+2026-12-05
+
+Lähde: [Kotiliesi.fi](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5)
+
+---
 
 ### [Kimmo Vehviläiseltä leikattiin syöpä, myös tytär sairastui: ”Kaksi syöpää 10 minuutissa”](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfWUZ0c0VkdkRFTzJWUzkxN2laQllmeC1fQ3BiZ2xMU1lsSWk0RmdjTTljWXAtZlZGRlFjbXlfekIwSHlVRjcxRnduME5UUFJsN3E3amMwTHZXX0k?oc=5)
 

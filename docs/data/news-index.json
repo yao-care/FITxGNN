@@ -1,7 +1,107 @@
 {
-  "generated": "2026-12-05T20:56:41.682895+00:00",
-  "count": 10,
+  "generated": "2026-12-06T02:47:33.822407+00:00",
+  "count": 11,
   "news": [
+    {
+      "id": "4e6d53e44142",
+      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään",
+      "published": "2026-12-05T12:01:14+00:00",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8e5500733b07",
       "title": "Tyly linjaus Alzheimer-hoidoista",

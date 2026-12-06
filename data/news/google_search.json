@@ -1,187 +1,83 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-05T20:55:50.768363+00:00",
-  "count": 9,
+  "fetched_at": "2026-12-06T02:46:47.003690+00:00",
+  "count": 1,
   "queries": [
-    "Lewyn kappaleiden tauti",
-    "Liposarkooma",
-    "Luminaalinen A- tai B-rintakasvain",
-    "Luokittelematon munuaissolusyöpä",
-    "Lymen tauti",
-    "Lääkkeen aiheuttama osteoporoosi",
-    "MALS",
-    "MEN-oireyhtymä",
-    "MGUS",
-    "MS-tauti",
-    "Maksainfarkti",
-    "Maksaporfyria",
-    "Manian kaksisuuntainen mielialahäiriö",
-    "Matomainen ihoatrofia",
-    "May-Thurnerin oireyhtymä",
-    "Migreeni",
-    "Mitokondrion oksidatiivisen fosforylaation häiriö",
-    "Monirauhasneoplasia",
-    "Multippeli endokriininen neoplasia",
-    "Munuaisluustotauti",
-    "Munuaisperäinen hypourikemia",
-    "Munuaistiehyeiden asidoosi",
-    "Myelodysplastinen oireyhtymä",
-    "Mönckebergin skleroosi",
-    "Naisen rintasyöpä",
-    "Nefrogeeninen antidiureesioireyhtymä",
-    "Nenänielun teratoomaa",
-    "Nenäontelon sairaus",
-    "Neuroottinen häiriö",
-    "Nikamasairaus",
-    "Obstruktiivinen keuhkosairaus",
-    "Omskin verenvuotokuume",
-    "PCP-keuhkokuume",
-    "PLA2G6-liitännäinen neurodegeneraatio",
-    "POTS",
-    "PPHN",
-    "Pagetin tauti",
-    "Pancoastin kasvain",
-    "Parameningeaalinen alkioperäinen rabdomyosarkooma",
-    "Paratyfoidikuume",
-    "Phelan-McDermidin oireyhtymä",
-    "Pienisoluinen keuhkosyöpä",
-    "Pistemäinen epiteelin keratokonjunktiviitti",
-    "Pohjukaissuolen haavauma",
-    "Postmenopausaalinen osteoporoosi",
-    "Primaarinen ihon T-solulymfooma",
-    "Primaarinen perinnöllinen glaukooma",
-    "Primaarinen verihiutaleiden vapautumishäiriö",
-    "Prinzmetalin angina",
-    "Progesteronireseptoripositiivinen rintasyöpä",
-    "Proksimaalinen 16p11.2-mikrodeleetiosyndrooma",
-    "Pseudo-von Willebrandin tauti",
-    "Pälvikaljuus",
-    "Päänahan yksinkertainen hypotrikoosi",
-    "Päänsärkyhäiriö",
-    "Quincken edeema",
-    "Rapykkä",
-    "Rasmussenin enkefaliitti",
-    "Rasmussenin subakuutti enkefaliitti",
-    "Raynaud'n oireyhtymä"
+    "neovaskulaarinen glaukooma",
+    "neuroblastooma",
+    "neuroosi",
+    "neurotrofinen keratopatia",
+    "nuha",
+    "näärännäppy",
+    "obsolete hypertelorism",
+    "obsolete hyperuricemia",
+    "obsolete neurogenic bladder",
+    "okasolusyöpä",
+    "pahanlaatuinen kasvain",
+    "pakko-oireinen häiriö",
+    "papillaarinen sidekalvotulehdus",
+    "paranasal sinus neoplasm",
+    "paranoidinen persoonallisuushäiriö",
+    "parapsoriaasi",
+    "paratyfus",
+    "peptinen haava",
+    "peptinen haavatauti",
+    "perinnöllinen angioödeema",
+    "perinnöllinen hemokromatoosi",
+    "perinnöllinen kaljuuntuminen",
+    "periodinen paralyysi",
+    "pitkäaikainen masennus",
+    "pitkäaikainen poskiontelotulehdus",
+    "pneumokystiskeuhkokuume",
+    "pneumokystoosi",
+    "pohjukaissuolen haava",
+    "pohjukaissuolen tukos",
+    "polttava suu -oireyhtymä",
+    "ponnihäntäoireyhtymä",
+    "poskiontelotulehdus",
+    "posturaalinen takykardiaoireyhtymä",
+    "pre-eklampsia",
+    "preeklampsia",
+    "priapismi",
+    "primaarinen amyloidoosi",
+    "primaarinen hyperoksaluria",
+    "primaarinen ihon B-solulymfooma",
+    "progesteronireseptorinegatiivinen rintasyöpä",
+    "pseudoakondroplasia",
+    "pseudoallergia",
+    "psoriaasi",
+    "pulmonaalihypertensio",
+    "pulmonary arteriovenous malformation",
+    "pusutauti",
+    "pyelonefriitti",
+    "pyruvaattikinaasin puutos",
+    "rabdoidikasvain",
+    "rakkulainen märkärupi",
+    "rasitusanafylaksia",
+    "raskausmyrkytys",
+    "raskausosteoporoosi",
+    "relapsoiva MS-tauti",
+    "relapsoiva-remittoiva multippeliskleroosi",
+    "renal cell carcinoma",
+    "retiniitti",
+    "reumatoidiartriitti",
+    "rhabdomyosarcoma",
+    "riniitti"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "237493459b90",
-      "title": "Auri Kananen: Ulostulo harvinaisesta sairaudesta - Seiska.fi",
-      "published": "2026-11-29T10:58:05+00:00",
-      "summary": "Auri Kananen: Ulostulo harvinaisesta sairaudesta&nbsp;&nbsp;Seiska.fi",
+      "id": "4e6d53e44142",
+      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään - Kotiliesi.fi",
+      "published": "2026-12-05T12:01:14+00:00",
+      "summary": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään&nbsp;&nbsp;Kotiliesi.fi",
       "sources": [
         {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV19PTDNsTlJYbFl5dFAxNHc5VzVnbHhLLXFoQVpaNnVxa0MyVmsxYjZUM054S1ZZNzNJOG1sUTBJQWpJZ2pDUzN5cFYxUHZSYWd6aWpCcUx2RWc2YmVuUVpCRlNScXk4Um9Dd0Nka0lta1RFSTdMS2VZZHpFYVN1TzY1WGxlbVJtSTZLQUFB?oc=5"
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
         }
       ],
-      "query": "MEN-oireyhtymä"
-    },
-    {
-      "id": "732ea5634e34",
-      "title": "Laulaja Ilta ja kauniin joululaulun salaisuus 11 min 3 s - MTV Katsomo",
-      "published": "2026-12-01T08:48:00+00:00",
-      "summary": "Laulaja Ilta ja kauniin joululaulun salaisuus 11 min 3 s&nbsp;&nbsp;MTV Katsomo",
-      "sources": [
-        {
-          "name": "MTV Katsomo",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbVV3amExZ3pVOXdTSXVidV93VDNpWU1SVFNDUHpSWm4zel9ONDFZR2FFblpkNkd3d052Z0ZjdkQ2Z29jMDNVbkhPVnJ6dGdjUXFmMEdkZ2s2UmJmVXptN0tZYmRtb19qNnBZWF9JUU1pWlV5ZlpDbkQxbXd3Wlh5aDdRWmdHRkw0cUpjRF9BY0pyMHR1WE9tTHdESDZ1a3lhV0VWdUtoNU9HZXJFaVFUUWh4OGtJaUdYemNKOVBBbjNlVXF3c3ppWjVGSnM4WkdCU3NpU0JYRlZzbWFTMGpfVA?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "e9ce05f530d2",
-      "title": "MTV: Vakavasti sairas Saija Varjus avoimena voinnistaan: “Piruuttanikaan en kuole” - Ilta-Sanomat",
-      "published": "2026-11-30T19:40:00+00:00",
-      "summary": "MTV: Vakavasti sairas Saija Varjus avoimena voinnistaan: “Piruuttanikaan en kuole”&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxREQxdWpYOEl2R3NaQjhRejB6dUlBakNhZmxURk5KNlVoX0NiU1hicjRyVVc3Zk4zVjVIc3FBSmZuVjlZckJIY0k0NTdVVWRYZ0lqSVFIbUU4bzQ?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "f4cf4188e4b9",
-      "title": "Saija Varjuksen luultiin olevan humalassa keikoilla – todellisuudessa oireiden taustalla oli MS-tauti - mtvuutiset.fi",
-      "published": "2026-11-30T16:30:00+00:00",
-      "summary": "Saija Varjuksen luultiin olevan humalassa keikoilla – todellisuudessa oireiden taustalla oli MS-tauti&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzN2eGRWaFZWX3hZMnVZRlFzcm9uWFNjM2JrdmR0UE03dmNYUDdROWE5Y0NnbVVSajJhRGpqSVpJX1dJeXhpMDZXdUJIaWhMS0ZfR2dzQTdZSE00ZDM5WG93d2R5RmhxTm5KSFBlSTZ0MHQ4QTBESnZZSVhtZkFIWXZnZGRjQ2pMMVV1TW45a3NVUVk5WkNhYmJXNzhXM1J3b1FNSFJmZEV4ZTBhYUtwREZBQnlIY2UyR0Ezd1A1SDBDMDFQS2paV2tSc2ZQajNnbVBITDROb0RwMkk?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "dd1b009177d7",
-      "title": "Terveyserot | Naiset ovat sairaampia kuin miehet, ja syy voi olla lääketieteessä - HS.fi",
-      "published": "2026-11-30T07:00:00+00:00",
-      "summary": "Terveyserot | Naiset ovat sairaampia kuin miehet, ja syy voi olla lääketieteessä&nbsp;&nbsp;HS.fi",
-      "sources": [
-        {
-          "name": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JVnJsMmdZN0tUU2hueUJLb0xfSUZyT0lVQkR6M3FjX2dTcE56dDI2YUNCOUV2TmVTN3NvbGRLS01jdTBVYXdmcnlGc245NllTNlh3WTdZVVUwdw?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "eea6fa5a9f4e",
-      "title": "Tiia sai uudet rinnat – Nyt hän haluaa, että kaikki tietävät miksi - Iltalehti",
-      "published": "2026-11-30T05:28:12+00:00",
-      "summary": "Tiia sai uudet rinnat – Nyt hän haluaa, että kaikki tietävät miksi&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EaVg5RHM0X01mRmhiQVptM1Q4ZFdWdlFTMXZTTUtaa0loME84dTVqVGNxRzgyWmV6U1plM3c4N21MZmotUjB0cmZJaWhKYko3N0luME5peEZqRE5BRHFtN01GQm1rQzd5bEVtWmU0NDhWcVJfM2tB?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "ae31a7bf4f7f",
-      "title": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa - Apu360",
-      "published": "2026-12-05T12:00:00+00:00",
-      "summary": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGRwSzRIMnEyNGphUWpraEQ4bEx0M2ZtbmZmZGNsUHpIOFZkTzF6NkFMeGJHazNLOHdwZndMV2pldUY3MkFWbnhveFNVSzQ5TWRzRVlJYkRVZ2Q0SXJOeUxnc0FsNjFEbG10Q2VqakhsWHlReXVyN1Q4Z3FoUDJSbTdqT2JWb29MR19CU3Uxd00?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "325f081cde6c",
-      "title": "Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää - Järviseudun sanomat",
-      "published": "2026-11-29T06:53:02+00:00",
-      "summary": "Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää&nbsp;&nbsp;Järviseudun sanomat",
-      "sources": [
-        {
-          "name": "Järviseudun sanomat",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "d02c57f982b1",
-      "title": "Ilmansaasteet Hanoissa: Hengitystiesairauksien aiheuttamat sairaalahoitojaksot lisääntyivät. - Vietnam.vn",
-      "published": "2026-12-05T03:29:05+00:00",
-      "summary": "Ilmansaasteet Hanoissa: Hengitystiesairauksien aiheuttamat sairaalahoitojaksot lisääntyivät.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTBjbTdia0JGbE9ObmRkTUtnV0M5LXczNm9SX0U5SFQ0RVNTTFFKNUxLV2NpY0F5QlNrQWRZVHc3b01KZzdrZ0RrWi1jeThKLWNFeXlmRDhfMHdQdktneWJ2dnhjSk51cEVVZ1pUY1BEazY1S3owX3hKLW9EUG1WMm5QX2pUeDg5c2M0TWFLTWFOa0dpSWJybWU3WFFacnM?oc=5"
-        }
-      ],
-      "query": "Obstruktiivinen keuhkosairaus"
+      "query": "okasolusyöpä"
     }
   ]
 }

@@ -1,16 +1,92 @@
 ---
-layout: id_redirect
-permalink: /news/midazolam/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Midazolam – uutiset"
+parent: Terveysuutiset
 nav_exclude: true
+description: "Lääkkeeseen Midazolam liittyvät terveysuutiset. 1 ennustettua käyttöaihetta."
+permalink: /news/midazolam/
+last_modified_at: 2026-12-07
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/midazolam/">
-<meta http-equiv="refresh" content="0; url=/drugs/midazolam/">
-<script>location="/drugs/midazolam/"</script>
-<a href="/drugs/midazolam/">/drugs/midazolam/</a>
-</html>
+
+# Midazolam – uutiset
+
+[← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä Midazolam on?">
+Lääkkeestä <strong>Midazolam</strong> on tällä hetkellä <strong>1 uutista</strong> ja 1 ennustettua käyttöaihetta.
+</p>
+
+<div class="key-takeaway">
+Tämä sivu yhdistää lääkkeen Midazolam tekoälyn ennustamat käyttöaiheet tuoreimpiin terveysuutisiin. Oranssilla korostetuista käyttöaiheista on hiljattain uutisoitu.
+</div>
+
+<div class="drug-info-card">
+<strong>Lääketiedot</strong>
+<ul>
+<li><strong>Näytön taso</strong>: L2</li>
+<li><strong>Ennustetut käyttöaiheet (1)</strong>:<ul>
+<li>Unettomuus (insomnia) (insomnia (disease))</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/midazolam/' | relative_url }}">Katso koko lääkeraportti →</a></p>
+</div>
+
+## Aiheeseen liittyvät uutiset (1)
+
+### [Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
+
+2026-12-01 <span class="news-indication-tag">unihäiriö</span>
+
+<span class="news-basis">Yhteys: “unihäiriö” → ennustettu käyttöaihe ”Unettomuus (insomnia) (insomnia (disease))” (L2)</span>
+
+Lähde: [HS.fi](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Vastuuvapauslauseke</strong>: Tämän sivun uutiset kerätään automaattisesti ja ne on tarkoitettu vain tutkimuskäyttöön; ne eivät ole lääketieteellistä neuvontaa.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

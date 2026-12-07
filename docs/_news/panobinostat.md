@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Panobinostat liittyvät terveysuutiset. 1 ennustettua käyttöaihetta."
 permalink: /news/panobinostat/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Panobinostat – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Panobinostat on?">
-Lääkkeestä <strong>Panobinostat</strong> on tällä hetkellä <strong>5 uutista</strong> ja 1 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Panobinostat</strong> on tällä hetkellä <strong>7 uutista</strong> ja 1 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Tämä sivu yhdistää lääkkeen Panobinostat tekoälyn ennustamat käyttöaihe
 <p><a href="{{ '/drugs/panobinostat/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (5)
+## Aiheeseen liittyvät uutiset (7)
 
 ### [Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5)
 
@@ -42,6 +42,26 @@ Tämä sivu yhdistää lääkkeen Panobinostat tekoälyn ennustamat käyttöaihe
 <span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
 
 Lähde: [Kotiliesi.fi](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5)
+
+---
+
+### [Kimmo Vehviläinen – syöpä! – Myös omalla tyttärellä syöpä!](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFU1aTRDWU1pTkZmUFB6a3VyR0kzWnZrRHZUR1g0bVpJOG9fbUprVmdtQUdxNEFuVjg5akRMUU5OcjNhWjlEMDRVY2wxS2drTjhyQmtGYnJnVkRVS3BlUnZuTmpmM2FvdjY2NHlTcjVNUXplZ0k2T0p1YXp1QlNQbHpUTQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Hymy](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFU1aTRDWU1pTkZmUFB6a3VyR0kzWnZrRHZUR1g0bVpJOG9fbUprVmdtQUdxNEFuVjg5akRMUU5OcjNhWjlEMDRVY2wxS2drTjhyQmtGYnJnVkRVS3BlUnZuTmpmM2FvdjY2NHlTcjVNUXplZ0k2T0p1YXp1QlNQbHpUTQ?oc=5)
+
+---
+
+### [Kimmo Vehviläisellä todettiin syöpä - samoin tyttärellä](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlZUaUJJMkpaTVhYQmg1RnJiWlVyTl9OUDVyY09vMXcwNkIxak4yMXRwajRDRTdrS2Z1OXliUjkxcm5oQW1WUG5GZnlLUmdEdUF2WXpiQW05cDZwTUNGT0kzZHlGR1FuT3duTkJxWXp5dEFWcWN3QUFhWXdJYlhLTEE4V3JZMWNneHJ1RU5CdmhDZU81Mnc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Seiska.fi](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlZUaUJJMkpaTVhYQmg1RnJiWlVyTl9OUDVyY09vMXcwNkIxak4yMXRwajRDRTdrS2Z1OXliUjkxcm5oQW1WUG5GZnlLUmdEdUF2WXpiQW05cDZwTUNGT0kzZHlGR1FuT3duTkJxWXp5dEFWcWN3QUFhWXdJYlhLTEE4V3JZMWNneHJ1RU5CdmhDZU81Mnc?oc=5)
 
 ---
 

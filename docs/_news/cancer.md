@@ -3,9 +3,9 @@ layout: default
 title: "syöpä (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta syöpä (cancer). 5 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta syöpä (cancer). 7 uutista, 17 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # syöpä (cancer) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä syöpä (cancer) on?">
-Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>5 uutista</strong> ja 17 siihen liittyvää lääkettä.
+Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>7 uutista</strong> ja 17 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -45,13 +45,29 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa er
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (5)
+## Aiheeseen liittyvät uutiset (7)
 
 ### [Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5)
 
 2026-12-05
 
 Lähde: [Kotiliesi.fi](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5)
+
+---
+
+### [Kimmo Vehviläinen – syöpä! – Myös omalla tyttärellä syöpä!](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFU1aTRDWU1pTkZmUFB6a3VyR0kzWnZrRHZUR1g0bVpJOG9fbUprVmdtQUdxNEFuVjg5akRMUU5OcjNhWjlEMDRVY2wxS2drTjhyQmtGYnJnVkRVS3BlUnZuTmpmM2FvdjY2NHlTcjVNUXplZ0k2T0p1YXp1QlNQbHpUTQ?oc=5)
+
+2026-12-05
+
+Lähde: [Hymy](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFU1aTRDWU1pTkZmUFB6a3VyR0kzWnZrRHZUR1g0bVpJOG9fbUprVmdtQUdxNEFuVjg5akRMUU5OcjNhWjlEMDRVY2wxS2drTjhyQmtGYnJnVkRVS3BlUnZuTmpmM2FvdjY2NHlTcjVNUXplZ0k2T0p1YXp1QlNQbHpUTQ?oc=5)
+
+---
+
+### [Kimmo Vehviläisellä todettiin syöpä - samoin tyttärellä](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlZUaUJJMkpaTVhYQmg1RnJiWlVyTl9OUDVyY09vMXcwNkIxak4yMXRwajRDRTdrS2Z1OXliUjkxcm5oQW1WUG5GZnlLUmdEdUF2WXpiQW05cDZwTUNGT0kzZHlGR1FuT3duTkJxWXp5dEFWcWN3QUFhWXdJYlhLTEE4V3JZMWNneHJ1RU5CdmhDZU81Mnc?oc=5)
+
+2026-12-04
+
+Lähde: [Seiska.fi](https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlZUaUJJMkpaTVhYQmg1RnJiWlVyTl9OUDVyY09vMXcwNkIxak4yMXRwajRDRTdrS2Z1OXliUjkxcm5oQW1WUG5GZnlLUmdEdUF2WXpiQW05cDZwTUNGT0kzZHlGR1FuT3duTkJxWXp5dEFWcWN3QUFhWXdJYlhLTEE4V3JZMWNneHJ1RU5CdmhDZU81Mnc?oc=5)
 
 ---
 

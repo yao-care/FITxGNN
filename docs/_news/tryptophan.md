@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Tryptophan liittyvät terveysuutiset. 8 ennustettua käyttöaihetta."
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Tryptophan – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Tryptophan on?">
-Lääkkeestä <strong>Tryptophan</strong> on tällä hetkellä <strong>2 uutista</strong> ja 8 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Tryptophan</strong> on tällä hetkellä <strong>3 uutista</strong> ja 8 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Tämä sivu yhdistää lääkkeen Tryptophan tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (2)
+## Aiheeseen liittyvät uutiset (3)
 
 ### [Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
 
@@ -59,6 +59,16 @@ Lähde: [MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ
 <span class="news-basis">Yhteys: “levottomat jalat” → ennustettu käyttöaihe ”Levottomien jalkojen oireyhtymä (restless legs syndrome)” (L3)</span>
 
 Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5)
+
+---
+
+### [Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
+
+2026-12-01 <span class="news-indication-tag">unihäiriö</span>
+
+<span class="news-basis">Yhteys: “unihäiriö” → ennustettu käyttöaihe ”Unettomuus (insomnia) (insomnia (disease))” (L5)</span>
+
+Lähde: [HS.fi](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
 
 ---
 

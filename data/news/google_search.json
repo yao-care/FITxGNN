@@ -1,291 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T02:54:22.354612+00:00",
-  "count": 17,
+  "fetched_at": "2026-12-07T12:02:06.193333+00:00",
+  "count": 0,
   "queries": [
-    "syöpä",
-    "syövän esiaste",
-    "taiveihottuma",
-    "talioihottuma",
-    "tarkkaavuushäiriö",
-    "tarttuva sidekalvotulehdus",
-    "telogeeninen effluvium",
-    "tippuri",
-    "torikammo",
-    "transient ischemic attack",
-    "trikotillomania",
-    "trombofilia",
-    "tromboottinen trombosytopeeninen purppura",
-    "trombosytopeeninen purppura",
-    "trombosytopenia",
-    "trooppinen malaria",
-    "tubulaarinen asidoosi",
-    "uimarin korva",
-    "ulkokorvatulehdus",
-    "umpisuolen villoosi adenooma",
-    "unihäiriö",
-    "ureasyklin häiriö",
-    "ureasyklin häiriöt",
-    "uroteelikarsinooma",
-    "vaihdevuosien jälkeinen osteoporoosi",
-    "vaikea synnynnäinen neutropenia",
-    "valkosormisuus",
-    "vanhuuden kaihi",
-    "vartalon silsa",
-    "vasospastinen angina",
-    "vastasyntyneen hemokromatoosi",
-    "vastasyntyneen hemolyyttinen tauti",
-    "vastasyntyneen keuhkoverenpainetauti",
-    "vastasyntyneen verenvuototauti",
-    "vatsakalvon mesoteliooma",
-    "verenvuototauti",
-    "verihiutaleniukkuus",
-    "veriryhmäimmunisaatio",
-    "verisuonisairaus",
-    "verisuonitaudit",
-    "verisuonitauti",
-    "veritulppataipumus",
-    "verkkokalvotulehdus",
-    "vibrioinfektio",
-    "viherkaihi",
-    "virtsa- ja sukuelintuberkuloosi",
-    "virtsarakon skistosomiaasi",
-    "virtsatieinfektiot",
-    "virtsatietulehdus",
-    "vitamiinin puutos",
-    "vitamiininpuutos",
-    "von Gierken tauti",
-    "vulvar melanoma",
-    "vuotavat ruokatorven suonikohjut",
-    "välimerenkuume",
-    "xanthomatosis",
-    "äkillinen glaukooma",
-    "ärtyvä suoli",
-    "ärtyvän suolen oireyhtymä",
-    "äänihuulipolyyppi"
+    "rintasyövän normaalin kaltainen alatyyppi",
+    "ruokatorven haava",
+    "ruokatorven haavauma",
+    "ruokatorven kandidiaasi",
+    "ruokatorven sairaus",
+    "ruokatorven sammas",
+    "ruokatorven suonikohjut",
+    "ruokatorven suonikohjuvuoto",
+    "salmonella",
+    "salmonellatartunta",
+    "salmonelloosi",
+    "sappirefluksi",
+    "scleroderma",
+    "seborrooinen dermatiitti",
+    "seborrooinen ihottuma",
+    "seborrooinen keratoosi",
+    "selkäydinkanavan ahtauma",
+    "selkäydintulehdus",
+    "sentronukleaarinen myopatia",
+    "sepelvaltimoahtauma",
+    "sepelvaltimon spontaani dissekaatio",
+    "sepelvaltimotauti",
+    "septinen artriitti",
+    "sidekalvotulehdus",
+    "siirtymäepiteelikarsinooma",
+    "sikiön erytroblastoosi",
+    "silmäkuopan selluliitti",
+    "silmänpainetauti",
+    "silmävyöruusu",
+    "sinuiitti",
+    "sisäänpäinkarsastus",
+    "sivuontelotulehdus",
+    "skitsofrenia",
+    "skitsoidi persoonallisuushäiriö",
+    "skitsotyyppinen persoonallisuushäiriö",
+    "spitaali",
+    "spondylartriitti",
+    "spondyliitti",
+    "stafylokokki-infektio",
+    "stafylokokkikeuhkokuume",
+    "stiff person -oireyhtymä",
+    "strongyloidiaasi",
+    "subarachnoid hemorrhage",
+    "suolentukkeuma",
+    "suolitukos",
+    "suonikohjut",
+    "suonikohjutauti",
+    "suun sieni-infektio",
+    "sydämen vajaatoiminta",
+    "sydänkasvain",
+    "sydänlihaksen hapenpuute",
+    "sydänlihasiskemia",
+    "sydänläppävika",
+    "sydänsairaus",
+    "sydäntauti",
+    "syklinen neutropenia",
+    "sylkirauhaskasvain",
+    "sytomegalovirus",
+    "sytomegalovirusinfektio",
+    "syylänkaltainen pigmenttiluomi"
   ],
-  "failed": 0,
-  "news": [
-    {
-      "id": "4dcbe505dc7e",
-      "title": "Kansanedustaja paljastaa äitinsä kuolinsyyn – Saapuu Linnan juhliin koskettavassa asussa - Iltalehti",
-      "published": "2026-12-07T02:10:39+00:00",
-      "summary": "Kansanedustaja paljastaa äitinsä kuolinsyyn – Saapuu Linnan juhliin koskettavassa asussa&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT21GNnFqb1VEYVViNDBES015Y0V2SmZULWh3amNzcjVaTnNBdUtQeC1xcGpiampiZlBiSk1YZ0RZQmZ6aWVldUEtRWRZTWRDbmhmNTlfM3BuYy1USnROV0ExeHgwbnhzSW96Y01vdUpGLThJS3hNWVpnazg2UHlYWmdxYw?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "6f6600ad7a48",
-      "title": "Kati sai diagnoosin, johon moni kuolee nopeasti: ”Ajattelin, etten voi ostaa uusia vaatteita, koska se olisi hirveää tuhlausta” - Kotiliesi.fi",
-      "published": "2026-12-06T06:55:20+00:00",
-      "summary": "Kati sai diagnoosin, johon moni kuolee nopeasti: ”Ajattelin, etten voi ostaa uusia vaatteita, koska se olisi hirveää tuhlausta”&nbsp;&nbsp;Kotiliesi.fi",
-      "sources": [
-        {
-          "name": "Kotiliesi.fi",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdGRMNXRHVDhqdk1Od2k3QUlZMjZzdG1ZaTdmNV9kc1JIVFR3bWNuWHhySHpETDU1U09Kcjl6WHhBZW5nOXROaDA5RDNJNGFxUjhfclRKS0I4NF8tYmpGT2J1QklUQ3FIVzAtSndmU0RRVy1oVkJpaFBfMjZzTXc?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "7cc8e2316d2c",
-      "title": "Lähes puolet kaikista ehkäistävissä olevista syövistä liittyy näihin kahteen tapaan. - Vietnam.vn",
-      "published": "2026-12-06T02:12:39+00:00",
-      "summary": "Lähes puolet kaikista ehkäistävissä olevista syövistä liittyy näihin kahteen tapaan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2dtVGQ2cDY2X0JOYWZUVmNXUEw1Vk84aVgyRll6UjM0VTFMR25TV0xVYzdIdldPTGp4RFFWUVoyOVEyZzJpV0hMREJ4ZDdCbko2YlhKUDk5RVphcEV3NWFWcjFqSktzMDJSY2RzMWVGSjBEb0VEYUhJMHlNRHV2LUNvdHNUd2pHOS1uTTZjNGRmZzZ3VnNGZVlpbWF4UGxy?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "98ea00b545e3",
-      "title": "Kimmo Vehviläinen kertoo perheensä koettelemuksesta – \"Kaksi syöpää 10 minuutissa\" - Voice.fi",
-      "published": "2026-12-05T17:27:22+00:00",
-      "summary": "Kimmo Vehviläinen kertoo perheensä koettelemuksesta – \"Kaksi syöpää 10 minuutissa\"&nbsp;&nbsp;Voice.fi",
-      "sources": [
-        {
-          "name": "Voice.fi",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2tWNE9PZkg3bVpZMlJqa24yVkVPdGFtTXVnYmhIOFNuMHh4V01tUmhVTURDS21sWWJoYUZLSlJGQTgycjIzTl9mb0QwX3I3SUJXZ2NsTEhUdnl0Y3RNejZlQU83Q2dMMDkxMk8zVVdzVG5wSWo1dnk2TU1GLVVVeDNJMDRCZjJjM2NHd1lIck90bXNiLS1HNXlIZWhUVVJDWk9yY1NiakY1QQ?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "4e6d53e44142",
-      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään - Kotiliesi.fi",
-      "published": "2026-12-05T12:01:14+00:00",
-      "summary": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään&nbsp;&nbsp;Kotiliesi.fi",
-      "sources": [
-        {
-          "name": "Kotiliesi.fi",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "45fa1cddb0a9",
-      "title": "Kimmo Vehviläinen – syöpä! – Myös omalla tyttärellä syöpä! - Hymy",
-      "published": "2026-12-05T08:40:56+00:00",
-      "summary": "Kimmo Vehviläinen – syöpä! – Myös omalla tyttärellä syöpä!&nbsp;&nbsp;Hymy",
-      "sources": [
-        {
-          "name": "Hymy",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFU1aTRDWU1pTkZmUFB6a3VyR0kzWnZrRHZUR1g0bVpJOG9fbUprVmdtQUdxNEFuVjg5akRMUU5OcjNhWjlEMDRVY2wxS2drTjhyQmtGYnJnVkRVS3BlUnZuTmpmM2FvdjY2NHlTcjVNUXplZ0k2T0p1YXp1QlNQbHpUTQ?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "4d6a432b53b5",
-      "title": "Kimmo Vehviläinen sairastui syöpään – pian tytär ilmoitti omasta syövästään - mtvuutiset.fi",
-      "published": "2026-12-04T20:00:39+00:00",
-      "summary": "Kimmo Vehviläinen sairastui syöpään – pian tytär ilmoitti omasta syövästään&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2N5MzM0THloZ0QwUU1sbTRwWWozX2x1UVhFYWdVQmkzNHY0dWlXZmZvbjhBNnBEZ2UxM0t1ZjJadnlTY2V6dEtUWmI5Rmh0V3dXY01NUUJ6bm9mYU5uWWVMNVZYelktSnEwajFrZVByU1F6SXgxRmp3OHk0amhPOV82NE9hdVJoSjlMM0d2ajdTVFJUZ3pqbUNyNVdUNnBHNGNVN3BBajlINkxEcnBaQzFMaU11ZW5t?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "de6581fddcf2",
-      "title": "Kimmo Vehviläisellä todettiin syöpä - samoin tyttärellä - Seiska.fi",
-      "published": "2026-12-04T19:55:35+00:00",
-      "summary": "Kimmo Vehviläisellä todettiin syöpä - samoin tyttärellä&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlZUaUJJMkpaTVhYQmg1RnJiWlVyTl9OUDVyY09vMXcwNkIxak4yMXRwajRDRTdrS2Z1OXliUjkxcm5oQW1WUG5GZnlLUmdEdUF2WXpiQW05cDZwTUNGT0kzZHlGR1FuT3duTkJxWXp5dEFWcWN3QUFhWXdJYlhLTEE4V3JZMWNneHJ1RU5CdmhDZU81Mnc?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "7f8c1660a9e2",
-      "title": "Sairaudet | Radiojuontaja Kimmo Vehviläinen sairastui syöpään - HS.fi",
-      "published": "2026-12-04T19:53:00+00:00",
-      "summary": "Sairaudet | Radiojuontaja Kimmo Vehviläinen sairastui syöpään&nbsp;&nbsp;HS.fi",
-      "sources": [
-        {
-          "name": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rWjFxWWFLTTk5dTEtNjlyS2JISEo3cXRBUlhYcmx1eW1VbDFoU1h5WGNGbXBVQkFfU3NEd1ZtQ3hGa0Y3RENvNHR4Rl91RXZ0RC1NcTJDVDU1TWFyUEVLUk5VQQ?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "5fb923ead498",
-      "title": "Kimmo Vehviläinen poseeraa rollaattorin kanssa – kaksi syöpää 10 minuutissa - Como.fi",
-      "published": "2026-12-04T19:46:48+00:00",
-      "summary": "Kimmo Vehviläinen poseeraa rollaattorin kanssa – kaksi syöpää 10 minuutissa&nbsp;&nbsp;Como.fi",
-      "sources": [
-        {
-          "name": "Como.fi",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnc0ZWxGakprSDFXTGl1OXE2UVJseHJwMUk0aGRKSngxdDdjSVZJcm8wYzFKZy1MTTNpQVo2b2pSN3BxRjc5U0lFa2NPYzZEb09TNG43a181MU9ZN21IQVpxc3JPa0xnU083OGVSM2VkRGZ6MUJIejZUZXNhQkxxa1VBbm1LcktiUzNTMk1PVGVSVDJFbHZTU1hqU1lOdE9ZaFZHQw?oc=5"
-        }
-      ],
-      "query": "syöpä"
-    },
-    {
-      "id": "7abc9a8bc69d",
-      "title": "Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto - HS.fi",
-      "published": "2026-12-01T00:00:00+00:00",
-      "summary": "Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto&nbsp;&nbsp;HS.fi",
-      "sources": [
-        {
-          "name": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5"
-        }
-      ],
-      "query": "unihäiriö"
-    },
-    {
-      "id": "d00a642a931a",
-      "title": "Hakkerit iskivät Venäjän tilastoihin: Karu totuus paljastui - Iltalehti",
-      "published": "2026-12-03T19:58:23+00:00",
-      "summary": "Hakkerit iskivät Venäjän tilastoihin: Karu totuus paljastui&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NU1BUUUloWlRnYndpS2VFUEtwbVg0NHozVjVlQV80Q2s3b2VZV3NxUkxVTFlXeTVSMGdoT1FuV0ZBcE1IM2pjTzBjcjY3elpqUklZWXZfdFYxR3hURU1WVkR3bURqNGRyUEpLSFNqeGppdkgzVFZnQUNZOVo?oc=5"
-        }
-      ],
-      "query": "verisuonitaudit"
-    },
-    {
-      "id": "7080e89118fc",
-      "title": "RDW-verikoe: kattava opas RDW-CV:hen, MCV:hen ja MCHC:hen (2026) - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "RDW-verikoe: kattava opas RDW-CV:hen, MCV:hen ja MCHC:hen (2026)&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rMndPQmVMeTBzUlFZLVpqdHB5ZDNnUVVDZ1hwaHM3Y0Jya2poYzB2Ump5RnpVVU9sSk82b2N6eUNfVm5iQ2hNUUxsRXNOT1NZMDNjbnRKTWNSZDlTLUthVktLZzJiRGhKTzQ4aQ?oc=5"
-        }
-      ],
-      "query": "vitamiinin puutos"
-    },
-    {
-      "id": "7e6fada8c378",
-      "title": "Sulamatonta ruokaa ulosteessa: Normaalia vai varoitusmerkki? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Sulamatonta ruokaa ulosteessa: Normaalia vai varoitusmerkki?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUZ5RWtZNHduaFhzR2IzcVJfRDFoTXg5aHI5X21NQ0wyQjEtWVh2Z2NkZEhaSzlUYkRhcDhBNmRPd0NjVF9aXzNSU00tUXQyLXVkRTYyeVMxYU02akdJSll2eEFDWVpDNnhQYXUwTFlFTzZ0ajE3WHA4am1HUFZXMFpsLWxYdmttN1E?oc=5"
-        }
-      ],
-      "query": "vitamiinin puutos"
-    },
-    {
-      "id": "02b6c0435745",
-      "title": "Vitamiini, jota moni saa turhan niukasti – flunssa voi iskeä herkemmin - Ilta-Sanomat",
-      "published": "2026-11-30T04:15:00+00:00",
-      "summary": "Vitamiini, jota moni saa turhan niukasti – flunssa voi iskeä herkemmin&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51dlplUl9kWkFUT3ZNdElSTEpKTWRuYmxOR3pFVVVyaHM4aVNyd1pXT2hWcVpPbjlxQnJUZkIwT1psdTAtOGJNcWRBNDlUYUxGbl9lRnFqOGZzVG9B?oc=5"
-        }
-      ],
-      "query": "vitamiinin puutos"
-    },
-    {
-      "id": "6b6e16c4cd2b",
-      "title": "Apollo Hospitals Navi Mumbai ansaitsi Guinnessin maailmanennätyksen 61 221 elvytysoppimislupauksella - Apollo Hospitals",
-      "published": "2026-12-06T06:43:29+00:00",
-      "summary": "Apollo Hospitals Navi Mumbai ansaitsi Guinnessin maailmanennätyksen 61 221 elvytysoppimislupauksella&nbsp;&nbsp;Apollo Hospitals",
-      "sources": [
-        {
-          "name": "Apollo Hospitals",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN29pdlNOWFJyd2RldEg4bU00c1N5Y0Y3SEtLcjlZaVJaT0t4Mk1WT0djcURPMU9vb0ZlOXRVOVBkVW5MRmc2dTlrUDR6VEhPeXpac0xtcUUxUTBITFQ5ZFd4TWRBdE5mb3BfdVp4eDJuNUNjX1VoZm5hMVduRVZVTlJXYnVCTmxsZ1N5YXJBaUtHZXlsOEVScWd5dG1TWlJGRURYWjQxazZYaXprbUVIWGtfRzFWSjlDM2NQNTlEVFRHb2MtWS1oSHp5ZlpEMWxEY2VnTkxTMlR1dzVPSENaWGRnNA?oc=5"
-        }
-      ],
-      "query": "ärtyvän suolen oireyhtymä"
-    },
-    {
-      "id": "91288389ec52",
-      "title": "Aleksi sairastui Crohnin tautiin 9-vuotiaana – sairauden pahin puoli ei löytynytkään vatsasta - mtvuutiset.fi",
-      "published": "2026-12-02T16:14:00+00:00",
-      "summary": "Aleksi sairastui Crohnin tautiin 9-vuotiaana – sairauden pahin puoli ei löytynytkään vatsasta&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWXl2STRYR0NLVmlNdGRYbzNYT1ZhYTh4cDFwT3ZWX0NqVVV5ei1TUUd6b2wyVU8xMmwtbnNvQVFoeHAtdU43LUVZZzhiZFdYd0tILWRSZTA4aEhKZzYwV2p3Vnc1YWtCa1BvLXJ4VjJucXlRRVhQZFJRTnplUjZ6RnN6N1ZFTURBS1o0enV2OFlzUVJ1eURTMFBxTnNZWWM2RWpldWVkLWZwWlNuak5LSHd4d3c1UERfVGN4WE0zanJaT1ZGTE5TQ0Q3MUZyWXlC?oc=5"
-        }
-      ],
-      "query": "ärtyvän suolen oireyhtymä"
-    }
-  ]
+  "failed": 20,
+  "news": []
 }

@@ -1,69 +1,200 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T12:02:06.193333+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-07T14:15:53.417824+00:00",
+  "count": 10,
   "queries": [
-    "rintasyövän normaalin kaltainen alatyyppi",
-    "ruokatorven haava",
-    "ruokatorven haavauma",
-    "ruokatorven kandidiaasi",
-    "ruokatorven sairaus",
-    "ruokatorven sammas",
-    "ruokatorven suonikohjut",
-    "ruokatorven suonikohjuvuoto",
-    "salmonella",
-    "salmonellatartunta",
-    "salmonelloosi",
-    "sappirefluksi",
-    "scleroderma",
-    "seborrooinen dermatiitti",
-    "seborrooinen ihottuma",
-    "seborrooinen keratoosi",
-    "selkäydinkanavan ahtauma",
-    "selkäydintulehdus",
-    "sentronukleaarinen myopatia",
-    "sepelvaltimoahtauma",
-    "sepelvaltimon spontaani dissekaatio",
-    "sepelvaltimotauti",
-    "septinen artriitti",
-    "sidekalvotulehdus",
-    "siirtymäepiteelikarsinooma",
-    "sikiön erytroblastoosi",
-    "silmäkuopan selluliitti",
-    "silmänpainetauti",
-    "silmävyöruusu",
-    "sinuiitti",
-    "sisäänpäinkarsastus",
-    "sivuontelotulehdus",
-    "skitsofrenia",
-    "skitsoidi persoonallisuushäiriö",
-    "skitsotyyppinen persoonallisuushäiriö",
-    "spitaali",
-    "spondylartriitti",
-    "spondyliitti",
-    "stafylokokki-infektio",
-    "stafylokokkikeuhkokuume",
-    "stiff person -oireyhtymä",
-    "strongyloidiaasi",
-    "subarachnoid hemorrhage",
-    "suolentukkeuma",
-    "suolitukos",
-    "suonikohjut",
-    "suonikohjutauti",
-    "suun sieni-infektio",
-    "sydämen vajaatoiminta",
-    "sydänkasvain",
-    "sydänlihaksen hapenpuute",
-    "sydänlihasiskemia",
-    "sydänläppävika",
-    "sydänsairaus",
-    "sydäntauti",
-    "syklinen neutropenia",
-    "sylkirauhaskasvain",
-    "sytomegalovirus",
-    "sytomegalovirusinfektio",
-    "syylänkaltainen pigmenttiluomi"
+    "16p11.2-mikrodeleetio",
+    "22q13-deleetio-oireyhtymä",
+    "A-hepatiitti",
+    "A-hepatiittivirus",
+    "ADA-puutos",
+    "ADHD",
+    "AL-amyloidoosi",
+    "ALCAPA",
+    "ALS-tauti",
+    "Aarskogin oireyhtymä",
+    "Agorafobia",
+    "Aikuisten polyglukosaanikappaletauti",
+    "Aivorunkoauraiseen migreeni",
+    "Aivorunkoinfarkti",
+    "Akne",
+    "Aksiaalinen spondylometafyysinen dysplasia",
+    "Akuutti ajoittainen porfyria",
+    "Allerginen nokkosihottuma",
+    "Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus",
+    "Amenorrea",
+    "Amyotrofinen lateraaliskleroosi",
+    "Anafylaksia",
+    "Apinoiden immuunikatovirusinfektio",
+    "Autoimmuuninen munasarjatulehdus",
+    "Autosomaalinen resessiivinen familiaalinen Välimeren kuume",
+    "Autosomaalinen resessiivinen vaikea synnynnäinen neutropenia",
+    "B-hepatiitti",
+    "B-hepatiittivirus",
+    "Bechterewin tauti",
+    "Blaun oireyhtymä",
+    "Brennerin kasvain",
+    "Bulbaarinen polio",
+    "C-hepatiitti",
+    "C-hepatiittivirus",
+    "C1-estäjän puutos",
+    "CETP-puutos",
+    "CMV-infektio",
+    "COPD",
+    "Cauda equina -oireyhtymä",
+    "Chagasin kardiomyopatia",
+    "Dermatiitti",
+    "Diabeettinen kaihi",
+    "Diffuusi skleroderma",
+    "Duodenaalinen tukos",
+    "E-hepatiitti",
+    "E-hepatiittivirus",
+    "E. coli -infektio",
+    "EHEC",
+    "Ei-syndrooma ruokatorven epämuodostuma",
+    "Ekstrakutaaninen mastosytooma",
+    "Ensisijainen verihiutaleiden vapautumishäiriö",
+    "Epiglottiksen kasvain",
+    "Esisyövällinen kasvain",
+    "Eturauhasen leiomyooma",
+    "Ewingin sarkooma",
+    "FNAIT",
+    "Faciodigitogenitaalinen oireyhtymä",
+    "Fokaalinen jäykän raajan oireyhtymä",
+    "Follikulaarinen lymfooma",
+    "GAPPS"
   ],
-  "failed": 20,
-  "news": []
+  "failed": 2,
+  "news": [
+    {
+      "id": "6c355eeb9264",
+      "title": "Lähes joka neljäs 17-vuotias käyttää hermostoon vaikuttavia lääkkeitä – Yhden lääkkeen käyttö 8-kertaistui lyhyessä ajassa - Turkulainen",
+      "published": "2026-12-06T14:05:00+00:00",
+      "summary": "Lähes joka neljäs 17-vuotias käyttää hermostoon vaikuttavia lääkkeitä – Yhden lääkkeen käyttö 8-kertaistui lyhyessä ajassa&nbsp;&nbsp;Turkulainen",
+      "sources": [
+        {
+          "name": "Turkulainen",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81WlByYkFTODBFR0lDUjZianR3NlN2N0U0NUozWmFIeXdVeDBEX3hwZGlKcEFGQmlJU19hOFN1RFdEN0w3UEUzVkYyWnRGNTJHNi03RkZCbm9RbGs?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "a43fbda07388",
+      "title": "Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti",
+      "published": "2026-12-05T08:00:49+00:00",
+      "summary": "Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä&nbsp;&nbsp;Tieteen Kuvalehti",
+      "sources": [
+        {
+          "name": "Tieteen Kuvalehti",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "fb08f8ed4afc",
+      "title": "ADHD vai ei? | Telkku | Ohjelman aikataulut - Iltalehti",
+      "published": "2026-12-05T06:49:30+00:00",
+      "summary": "ADHD vai ei? | Telkku | Ohjelman aikataulut&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uQ0V5WnhnM1RhYml0cmF3N1lVaDJiejAwNTVpUmpVRWdBLVZUSDhNUFlVcUk0UnRtNDVidldCdjcwb1RKQS1MV1dkc2MzcDRFRXZjejhLOFFrQXdMWnVZZnVQSE81X2x2OUY2VFJB?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "22346dbe7dbc",
+      "title": "Eeva: Arttu Wiskari kertoo rajusta alkoholinkäytöstään ennen raitistumista - Ilta-Sanomat",
+      "published": "2026-12-04T13:30:00+00:00",
+      "summary": "Eeva: Arttu Wiskari kertoo rajusta alkoholinkäytöstään ennen raitistumista&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwdHlVdmFGVTdQUEZneTBmajRkV09TYW5pQW4tb1U4ZGRzd0tCZm9BeGJFd0diNTh3TDlFTjM0Ym1jbkFCYXJsZHU1ZkowZkhDSlVnVkNFRXFhTUE?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "36510f5c68fd",
+      "title": "TOP5 - Listasimme autourheilun dopingkäryt, joita et varmasti muista - Vauhdin maailma",
+      "published": "2026-12-03T17:20:29+00:00",
+      "summary": "TOP5 - Listasimme autourheilun dopingkäryt, joita et varmasti muista&nbsp;&nbsp;Vauhdin maailma",
+      "sources": [
+        {
+          "name": "Vauhdin maailma",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZDBqbnNiRHdjTXdvbldnem1vRTBkdGtFR1dMdTFlYThnMzBlSTFrMGNQQW16NllXc1Y4ekwyM2dVVl9aVTYwd2RfaGF4LXFULUVmcWZMa21nYXJlVXRtaHk2dFkxNTNXLWNyMERmNUVwUzlmU3M2N2lTQTdsRVZYME45RzY5NDFKYndOYUNwSGFVWDJDaHc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "78a68def56d6",
+      "title": "Fredi Lilius: ADHD-Supervoima 2 - Fredin paluu - Mun Oulu",
+      "published": "2026-12-03T11:01:39+00:00",
+      "summary": "Fredi Lilius: ADHD-Supervoima 2 - Fredin paluu&nbsp;&nbsp;Mun Oulu",
+      "sources": [
+        {
+          "name": "Mun Oulu",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWl3NlJ3Uk1pVjhWWGhVNFJWSEV0cEo1REVzakVZNDVzMTdYdjNYX1Awa0NJcVdhTDBHTk5CeW94R3NLZzJmOTdYTTk4TlFoTElzS2QzV0dRcnI0MzktcG1mTnZkNi1wYUE3WlZHNmlGaFB3R090cFdVM01hcUYyeFY5aVdRV3ZuTHQtd1VKdVJkLUJHeVl0b0hkX25vTGJNWDQtVTVlZ2k?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "0b7c5b38aba5",
+      "title": "”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus - Iltalehti",
+      "published": "2026-12-03T05:10:13+00:00",
+      "summary": "”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "042d1cc4248f",
+      "title": "ADHD-diagnoosit räjähtivät kasvuun – miksi niin kävi? - OP Media",
+      "published": "2026-12-02T06:05:29+00:00",
+      "summary": "ADHD-diagnoosit räjähtivät kasvuun – miksi niin kävi?&nbsp;&nbsp;OP Media",
+      "sources": [
+        {
+          "name": "OP Media",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "d02c57f982b1",
+      "title": "Ilmansaasteet Hanoissa: Hengitystiesairauksien aiheuttamat sairaalahoitojaksot lisääntyivät. - Vietnam.vn",
+      "published": "2026-12-05T03:29:05+00:00",
+      "summary": "Ilmansaasteet Hanoissa: Hengitystiesairauksien aiheuttamat sairaalahoitojaksot lisääntyivät.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTBjbTdia0JGbE9ObmRkTUtnV0M5LXczNm9SX0U5SFQ0RVNTTFFKNUxLV2NpY0F5QlNrQWRZVHc3b01KZzdrZ0RrWi1jeThKLWNFeXlmRDhfMHdQdktneWJ2dnhjSk51cEVVZ1pUY1BEazY1S3owX3hKLW9EUG1WMm5QX2pUeDg5c2M0TWFLTWFOa0dpSWJybWU3WFFacnM?oc=5"
+        }
+      ],
+      "query": "COPD"
+    },
+    {
+      "id": "627a48bb08cd",
+      "title": "Sappikivien perkutaaninen endoskooppinen poisto keuhkoahtaumatapotilailla | HTV Midday News, 2. joulukuuta 2026 - Vietnam.vn",
+      "published": "2026-12-02T08:37:57+00:00",
+      "summary": "Sappikivien perkutaaninen endoskooppinen poisto keuhkoahtaumatapotilailla | HTV Midday News, 2. joulukuuta 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0QxMjJVU2Z3WVVoLW1KRzNDcG9YZ0Rlb1dyOEZ1NUZFWHg5dldQaG5XX0R5SnFNZU5OZ0pRT2dqUjcyYnNaRERHbjVJaTYtcVRvT240ZEUySy1xT1lSRDgtTkU0ZktqR3ZHRU9OOWJGQlVlN282WWVZakFSM1RNZnVsenN1ejd5Y1hGQTJLUTNNZkM2VnE0TEd2S3JIaUxya3pBNkdxd2duMjFwN3c?oc=5"
+        }
+      ],
+      "query": "COPD"
+    }
+  ]
 }

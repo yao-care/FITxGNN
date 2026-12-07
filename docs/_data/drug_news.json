@@ -23,6 +23,18 @@
       "count": 1
     }
   ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Bupropion – uutiset",
+      "count": 5
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
+      "count": 5
+    }
+  ],
   "/drugs/cladribine/": [
     {
       "url": "/news/cladribine/",
@@ -400,7 +412,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Pitolisant – uutiset",
-      "count": 1
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
+      "count": 5
     },
     {
       "url": "/news/insomnia/",
@@ -518,7 +535,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine – uutiset",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -542,7 +564,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Solriamfetol – uutiset",
-      "count": 1
+      "count": 6
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
+      "count": 5
     },
     {
       "url": "/news/insomnia/",

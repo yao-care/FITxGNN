@@ -1,16 +1,141 @@
 ---
-layout: id_redirect
-permalink: /news/bupropion/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Bupropion – uutiset"
+parent: Terveysuutiset
 nav_exclude: true
+description: "Lääkkeeseen Bupropion liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
+permalink: /news/bupropion/
+last_modified_at: 2026-12-07
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/bupropion/">
-<meta http-equiv="refresh" content="0; url=/drugs/bupropion/">
-<script>location="/drugs/bupropion/"</script>
-<a href="/drugs/bupropion/">/drugs/bupropion/</a>
-</html>
+
+# Bupropion – uutiset
+
+[← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä Bupropion on?">
+Lääkkeestä <strong>Bupropion</strong> on tällä hetkellä <strong>5 uutista</strong> ja 10 ennustettua käyttöaihetta.
+</p>
+
+<div class="key-takeaway">
+Tämä sivu yhdistää lääkkeen Bupropion tekoälyn ennustamat käyttöaiheet tuoreimpiin terveysuutisiin. Oranssilla korostetuista käyttöaiheista on hiljattain uutisoitu.
+</div>
+
+<div class="drug-info-card">
+<strong>Lääketiedot</strong>
+<ul>
+<li><strong>Näytön taso</strong>: L1</li>
+<li><strong>Ennustetut käyttöaiheet (10)</strong>:<ul>
+<li>Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)</li>
+<li>attention deficit hyperactivity disorder, inattentive type</li>
+<li>Faciodigitogenitaalinen oireyhtymä (faciodigitogenital syndrome)</li>
+<li>specific developmental disorder</li>
+<li>chondromyxoid fibroma</li>
+<li>Proksimaalinen 16p11.2-mikrodeleetiosyndrooma (proximal 16p11.2 microdeletion syndrome)</li>
+<li>Hypervitaminoosi (hypervitaminosis)</li>
+<li>Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula (benign paroxysmal torticollis of infancy)</li>
+<li>trigeminal nerve neoplasm</li>
+<li>obsolete hypertelorism (disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/bupropion/' | relative_url }}">Katso koko lääkeraportti →</a></p>
+</div>
+
+## Aiheeseen liittyvät uutiset (5)
+
+### [Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
+
+---
+
+### [ADHD vai ei? | Telkku | Ohjelman aikataulut](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uQ0V5WnhnM1RhYml0cmF3N1lVaDJiejAwNTVpUmpVRWdBLVZUSDhNUFlVcUk0UnRtNDVidldCdjcwb1RKQS1MV1dkc2MzcDRFRXZjejhLOFFrQXdMWnVZZnVQSE81X2x2OUY2VFJB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uQ0V5WnhnM1RhYml0cmF3N1lVaDJiejAwNTVpUmpVRWdBLVZUSDhNUFlVcUk0UnRtNDVidldCdjcwb1RKQS1MV1dkc2MzcDRFRXZjejhLOFFrQXdMWnVZZnVQSE81X2x2OUY2VFJB?oc=5)
+
+---
+
+### [Fredi Lilius: ADHD-Supervoima 2 - Fredin paluu - Mun Oulu](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWl3NlJ3Uk1pVjhWWGhVNFJWSEV0cEo1REVzakVZNDVzMTdYdjNYX1Awa0NJcVdhTDBHTk5CeW94R3NLZzJmOTdYTTk4TlFoTElzS2QzV0dRcnI0MzktcG1mTnZkNi1wYUE3WlZHNmlGaFB3R090cFdVM01hcUYyeFY5aVdRV3ZuTHQtd1VKdVJkLUJHeVl0b0hkX25vTGJNWDQtVTVlZ2k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Mun Oulu](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWl3NlJ3Uk1pVjhWWGhVNFJWSEV0cEo1REVzakVZNDVzMTdYdjNYX1Awa0NJcVdhTDBHTk5CeW94R3NLZzJmOTdYTTk4TlFoTElzS2QzV0dRcnI0MzktcG1mTnZkNi1wYUE3WlZHNmlGaFB3R090cFdVM01hcUYyeFY5aVdRV3ZuTHQtd1VKdVJkLUJHeVl0b0hkX25vTGJNWDQtVTVlZ2k?oc=5)
+
+---
+
+### [”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5)
+
+---
+
+### [ADHD-diagnoosit räjähtivät kasvuun – miksi niin kävi? - OP Media](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [OP Media](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Vastuuvapauslauseke</strong>: Tämän sivun uutiset kerätään automaattisesti ja ne on tarkoitettu vain tutkimuskäyttöön; ne eivät ole lääketieteellistä neuvontaa.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

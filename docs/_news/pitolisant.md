@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Pitolisant on?">
-Lääkkeestä <strong>Pitolisant</strong> on tällä hetkellä <strong>1 uutista</strong> ja 3 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Pitolisant</strong> on tällä hetkellä <strong>6 uutista</strong> ja 3 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,57 @@ Tämä sivu yhdistää lääkkeen Pitolisant tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (6)
+
+### [Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
+
+---
+
+### [ADHD vai ei? | Telkku | Ohjelman aikataulut](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uQ0V5WnhnM1RhYml0cmF3N1lVaDJiejAwNTVpUmpVRWdBLVZUSDhNUFlVcUk0UnRtNDVidldCdjcwb1RKQS1MV1dkc2MzcDRFRXZjejhLOFFrQXdMWnVZZnVQSE81X2x2OUY2VFJB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uQ0V5WnhnM1RhYml0cmF3N1lVaDJiejAwNTVpUmpVRWdBLVZUSDhNUFlVcUk0UnRtNDVidldCdjcwb1RKQS1MV1dkc2MzcDRFRXZjejhLOFFrQXdMWnVZZnVQSE81X2x2OUY2VFJB?oc=5)
+
+---
+
+### [Fredi Lilius: ADHD-Supervoima 2 - Fredin paluu - Mun Oulu](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWl3NlJ3Uk1pVjhWWGhVNFJWSEV0cEo1REVzakVZNDVzMTdYdjNYX1Awa0NJcVdhTDBHTk5CeW94R3NLZzJmOTdYTTk4TlFoTElzS2QzV0dRcnI0MzktcG1mTnZkNi1wYUE3WlZHNmlGaFB3R090cFdVM01hcUYyeFY5aVdRV3ZuTHQtd1VKdVJkLUJHeVl0b0hkX25vTGJNWDQtVTVlZ2k?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Mun Oulu](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWl3NlJ3Uk1pVjhWWGhVNFJWSEV0cEo1REVzakVZNDVzMTdYdjNYX1Awa0NJcVdhTDBHTk5CeW94R3NLZzJmOTdYTTk4TlFoTElzS2QzV0dRcnI0MzktcG1mTnZkNi1wYUE3WlZHNmlGaFB3R090cFdVM01hcUYyeFY5aVdRV3ZuTHQtd1VKdVJkLUJHeVl0b0hkX25vTGJNWDQtVTVlZ2k?oc=5)
+
+---
+
+### [”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5)
+
+---
+
+### [ADHD-diagnoosit räjähtivät kasvuun – miksi niin kävi? - OP Media](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [OP Media](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5)
+
+---
 
 ### [Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
 

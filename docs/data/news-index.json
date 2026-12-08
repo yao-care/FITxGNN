@@ -1,26 +1,7 @@
 {
-  "generated": "2026-12-08T03:50:38.155423+00:00",
+  "generated": "2026-12-08T13:40:47.391009+00:00",
   "count": 21,
   "news": [
-    {
-      "id": "8e5500733b07",
-      "title": "Tyly linjaus Alzheimer-hoidoista",
-      "published": "2026-11-30T18:29:40+00:00",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnNsdzJwWmhyTEZ1a05RLWlxX2dmZGgzc1Z5aWxlVk9Ub2I0UU5zS2dwVUZxMXFadm9ycTFMVjJhdHgxZUdRY0FjcGZ1Mm5GbTNtTWxKWUVoSUtFckM5dWxsSDlzM3lMOWlYRVU5cElPRWYzcmpZbXU5b25ZbkVmN0JQTmw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer",
-          "related_drugs": []
-        }
-      ]
-    },
     {
       "id": "cc9c38a8573d",
       "title": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.",
@@ -73,6 +54,25 @@
               "url": "/drugs/tezacaftor/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "8e5500733b07",
+      "title": "Tyly linjaus Alzheimer-hoidoista",
+      "published": "2026-11-30T18:29:40+00:00",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnNsdzJwWmhyTEZ1a05RLWlxX2dmZGgzc1Z5aWxlVk9Ub2I0UU5zS2dwVUZxMXFadm9ycTFMVjJhdHgxZUdRY0FjcGZ1Mm5GbTNtTWxKWUVoSUtFckM5dWxsSDlzM3lMOWlYRVU5cElPRWYzcmpZbXU5b25ZbkVmN0JQTmw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "Alzheimer",
+          "related_drugs": []
         }
       ]
     },

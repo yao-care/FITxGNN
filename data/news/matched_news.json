@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-08T02:32:24.461922+00:00",
-  "total_count": 31,
+  "last_updated": "2026-12-08T03:50:38.051743+00:00",
+  "total_count": 34,
   "matched_count": 21,
   "news": [
+    {
+      "id": "9c4d8f5f4b57",
+      "title": "Suomalaistutkijoilta löytö MS-taudin etenemistä",
+      "published": "2026-12-07T07:05:16+00:00",
+      "summary": "Suomalaistutkijoilta löytö MS-taudin etenemistä&nbsp;&nbsp;Stara.fi",
+      "sources": [
+        {
+          "name": "Stara.fi",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVVueFNvYWdLenZVd3VKQzJwRG9DMURjOV8zcWt4VklWS29zSkhJVi1wZjR5WmFDdHVUY0Nxb0J4a1FMRTd1VW9LTkt2M29HVTN5QnNRVUQ0TXg4Wk0xNVJETllYWU9jajBTSUM0aFVjcGNtTXhXM1Qyb0lwZGVjWGN6YXFWazg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "7d8a632d7428",
       "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
@@ -30,6 +43,32 @@
       "matched_keywords": []
     },
     {
+      "id": "ae31a7bf4f7f",
+      "title": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa",
+      "published": "2026-12-05T12:00:00+00:00",
+      "summary": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGRwSzRIMnEyNGphUWpraEQ4bEx0M2ZtbmZmZGNsUHpIOFZkTzF6NkFMeGJHazNLOHdwZndMV2pldUY3MkFWbnhveFNVSzQ5TWRzRVlJYkRVZ2Q0SXJOeUxnc0FsNjFEbG10Q2VqakhsWHlReXVyN1Q4Z3FoUDJSbTdqT2JWb29MR19CU3Uxd00?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d02c57f982b1",
+      "title": "Ilmansaasteet Hanoissa: Hengitystiesairauksien aiheuttamat sairaalahoitojaksot lisääntyivät.",
+      "published": "2026-12-05T03:29:05+00:00",
+      "summary": "Ilmansaasteet Hanoissa: Hengitystiesairauksien aiheuttamat sairaalahoitojaksot lisääntyivät.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTBjbTdia0JGbE9ObmRkTUtnV0M5LXczNm9SX0U5SFQ0RVNTTFFKNUxLV2NpY0F5QlNrQWRZVHc3b01KZzdrZ0RrWi1jeThKLWNFeXlmRDhfMHdQdktneWJ2dnhjSk51cEVVZ1pUY1BEazY1S3owX3hKLW9EUG1WMm5QX2pUeDg5c2M0TWFLTWFOa0dpSWJybWU3WFFacnM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "1cd2a0f1102f",
       "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
       "published": "2026-12-04T13:58:10+00:00",
@@ -41,25 +80,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "cc9c38a8573d",
-      "title": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.",
-      "published": "2026-12-03T08:44:13+00:00",
-      "summary": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lqaWdPcW1UQ1J5TUdJNnlJVlRoc3VNSWh0YkluQUt6UzZoLTcyVVM1OFJmU3VsLWdLQ2tsVmhKQVJNR2RIQjRIdmRVNHlnbExQT21ZVFRvd0hmdlEtTVVDR0laU21ZemVOQ2FHT1paajZyZmRMNWpCYS1rWXJJMEMxa0xPeTQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Lepra"
-        }
-      ]
     },
     {
       "id": "a9f092b11fed",
@@ -170,6 +190,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "cc9c38a8573d",
+      "title": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.",
+      "published": "2026-12-03T08:44:13+00:00",
+      "summary": "Lepra ei ole täysin \"kadonnut\" ja se on helposti erehtyvästi sekoittunut ihottumaan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lqaWdPcW1UQ1J5TUdJNnlJVlRoc3VNSWh0YkluQUt6UzZoLTcyVVM1OFJmU3VsLWdLQ2tsVmhKQVJNR2RIQjRIdmRVNHlnbExQT21ZVFRvd0hmdlEtTVVDR0laU21ZemVOQ2FHT1paajZyZmRMNWpCYS1rWXJJMEMxa0xPeTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra"
+        }
+      ]
     },
     {
       "id": "a43fbda07388",

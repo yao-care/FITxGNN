@@ -1,7 +1,72 @@
 {
-  "generated": "2026-12-09T15:27:01.519748+00:00",
-  "count": 25,
+  "generated": "2026-12-09T15:33:17.435867+00:00",
+  "count": 26,
   "news": [
+    {
+      "id": "8386dcf8f667",
+      "title": "Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen",
+      "published": "2026-12-09T09:46:15+00:00",
+      "sources": [
+        {
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhtTXQ1SUFrTkpxRl9QMWlkSHo1U3BTOGpIUzRlWldMT1ZjT3hzc0Q1QXpha1dHX1JkZjVCcHdLTUV3LTJUMk4wNWdBY0c4aFprcktUU0FtYVFldkF0b0xMRW5kajRQTFRhcFBDQXlGck5PMkl4SWgwcDdXa3FyLVZBTHA1UW9qaFdmX1dOcHF6T3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis e virus infection",
+          "keyword": "hepatiitti E",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "26d04fd12915",
       "title": "Alona Kuusisto, 42, podcastissa: Syöpä",

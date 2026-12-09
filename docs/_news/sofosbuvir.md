@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Sofosbuvir on?">
-Lääkkeestä <strong>Sofosbuvir</strong> on tällä hetkellä <strong>1 uutista</strong> ja 8 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Sofosbuvir</strong> on tällä hetkellä <strong>2 uutista</strong> ja 8 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Tämä sivu yhdistää lääkkeen Sofosbuvir tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (2)
+
+### [Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhtTXQ1SUFrTkpxRl9QMWlkSHo1U3BTOGpIUzRlWldMT1ZjT3hzc0Q1QXpha1dHX1JkZjVCcHdLTUV3LTJUMk4wNWdBY0c4aFprcktUU0FtYVFldkF0b0xMRW5kajRQTFRhcFBDQXlGck5PMkl4SWgwcDdXa3FyLVZBTHA1UW9qaFdmX1dOcHF6T3M?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatiitti E</span>
+
+<span class="news-basis">Yhteys: “hepatiitti E” → ennustettu käyttöaihe ”hepatitis E virus infection” (L5)</span>
+
+Lähde: [Veripalvelu](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhtTXQ1SUFrTkpxRl9QMWlkSHo1U3BTOGpIUzRlWldMT1ZjT3hzc0Q1QXpha1dHX1JkZjVCcHdLTUV3LTJUMk4wNWdBY0c4aFprcktUU0FtYVFldkF0b0xMRW5kajRQTFRhcFBDQXlGck5PMkl4SWgwcDdXa3FyLVZBTHA1UW9qaFdmX1dOcHF6T3M?oc=5)
+
+---
 
 ### [Veripalvelu aloittaa verenluovuttajien hepatiitti E -testauksen](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR3dWVFcV96UWFYQklpajhaMV9teE1JS2ViR0l0MXhMdWhEMHA4TDJtNW1Oc0NncXVvLU5jc1NJWkJPQURrSlYwZlFFeEx4bHdBZUVIVElJcXdpYV9WMXcxVV8tcWxIN3JYUkhvUy1VSzllWG1uMHFvVzBpUU9RazFWMlA4Z09vTXZ4X3ZhR3V6T2lW?oc=5)
 

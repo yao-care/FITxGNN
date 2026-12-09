@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T15:27:01.412863+00:00",
-  "total_count": 42,
-  "matched_count": 25,
+  "last_updated": "2026-12-09T15:33:17.346933+00:00",
+  "total_count": 45,
+  "matched_count": 26,
   "news": [
     {
       "id": "46d5614a9b5f",
@@ -25,6 +25,38 @@
         {
           "name": "Seiska.fi",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEVrYTcwaHd1NzN6Mm5nWG9felNxLU85Sm03LUNVQkplZHF4OTYwdDQ5cU5TZFIwRXhuT0RibHRpcEdBNkJyYzVVeGhvanFWdE5jdDFoalBwM0w3QUpTZ2I3SER6c3B0WVJoVTZobkF1VVBXdE5LQzlQcGRNelhuWllSS3dVUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8386dcf8f667",
+      "title": "Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen",
+      "published": "2026-12-09T09:46:15+00:00",
+      "summary": "Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen&nbsp;&nbsp;Veripalvelu",
+      "sources": [
+        {
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhtTXQ1SUFrTkpxRl9QMWlkSHo1U3BTOGpIUzRlWldMT1ZjT3hzc0Q1QXpha1dHX1JkZjVCcHdLTUV3LTJUMk4wNWdBY0c4aFprcktUU0FtYVFldkF0b0xMRW5kajRQTFRhcFBDQXlGck5PMkl4SWgwcDdXa3FyLVZBTHA1UW9qaFdmX1dOcHF6T3M?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis e virus infection",
+          "keyword": "hepatiitti E"
+        }
+      ]
+    },
+    {
+      "id": "177d14245cb3",
+      "title": "Veripalvelun biopankki ja Switchpoint Bio yhteistyöhön sairauksien biologisten muutosten tunnistamiseksi verestä",
+      "published": "2026-12-09T06:33:31+00:00",
+      "summary": "Veripalvelun biopankki ja Switchpoint Bio yhteistyöhön sairauksien biologisten muutosten tunnistamiseksi verestä&nbsp;&nbsp;Veripalvelu",
+      "sources": [
+        {
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnp5R0FMQXlrc3B5alNHVWYyVnNhNWlJNnVpbG9Vc0pBS1pWV1BFNlRVYVJYRW9iZHVKTk9NQWFCWGo1SXNsV3c4VlBRWkVMUTF2YzYwUWI4aHVfQk9JUHd2SGo5NzRuRERkOTFzM3Rfa0ZOUjh4UDNmbngtaXdMcFo3SVdvM2dWUnBZa25GeFdnRkp4UVV4WDZWUlRfMDVXaVRoSFhVdjZ5QVgwZXk4WExfdEJaSWQxbk5qaDQtX0lESlZ3NVdNNDN0MmFqT0dyczV1RzBEWQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -93,6 +125,19 @@
         {
           "name": "Aamulehti",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mVnNwZ19rUmlmbUV3cnBqMzhSalF6NUZhMEl4ZlRpTW9VNXVKdktGSDA3QWpMLWVLbV9nWUNXQUFnZzFOUUhydGFrZ29zZXZpTzJPOXJYN1dkNnlNX1hYcmNHaVotUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d744c3c877b5",
+      "title": "Sähköisessä terveyskyselyssä käyttöhäiriö",
+      "published": "2026-12-08T14:49:14+00:00",
+      "summary": "Sähköisessä terveyskyselyssä käyttöhäiriö&nbsp;&nbsp;Veripalvelu",
+      "sources": [
+        {
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pekxDc2Q1d0p3NlUxWHRCa3dwb1FlRXR0amtRbE9tMFNGVVdJdmxnRElINHJPNDBVWk9zM2tyTUdCRjJmQVBka0JHdEpCT1QtT25lQVd1bFB3TkZmZHU4cUZJeWV0NUJBUGNjMTZFc2JzZ3l2Tm1ZaQ?oc=5"
         }
       ],
       "matched_keywords": []

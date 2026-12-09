@@ -1,265 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T15:58:27.246708+00:00",
-  "count": 15,
+  "fetched_at": "2026-12-09T00:56:41.110291+00:00",
+  "count": 0,
   "queries": [
-    "Raynaud'n tauti",
-    "Reaktiivinen trombosytoosi",
-    "Richterin oireyhtymä",
-    "Ruokatorven suonikohjut ilman verenvuotoa",
-    "Ruusufinnin sidekalvotulehdus",
-    "SCAD",
-    "SSSS",
-    "Sanfilippon oireyhtymä",
-    "Sanfilippon tauti",
-    "Sappirakon adenoskvamoosisyöpä",
-    "Scheien oireyhtymä",
-    "Silmäsairaus",
-    "Sklerosoiva kolangiitti",
-    "Stafylokokin aiheuttama kuoriutuva ihosyndrooma",
-    "Staphylococcus aureus -infektio",
-    "Suolistomatotauti",
-    "Sydämen fibrosarkooma",
-    "Syklinen hematopoieesi",
-    "Tarkkaavaisuus- ja ylivilkkaushäiriö",
-    "Tarkkaavuus- ja ylivilkkaushäiriö",
-    "Tay-Sachsin tauti",
-    "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia",
-    "Tourette",
-    "Touretten oireyhtymä",
-    "Turnerin oireyhtymä",
-    "Umpisuolen karvainen adenooma",
-    "Uretertuberkuloosi",
-    "Vaikea ei-proliferatiivinen diabeettinen retinopatia",
-    "Vatsakalvon pahanlaatuinen mesotelioma",
-    "Verihiutaleiden primaarinen vapautumishäiriö",
-    "Virtsatieinfektio",
-    "Vulvovaginaalinen kandidoosi",
-    "Wernicke-Korsakoffin oireyhtymä",
-    "Wernicken enkefalopatia",
-    "X-kromosomaalinen iktyoosi",
-    "aaltoileva MS-tauti",
-    "aaltomainen MS-tauti",
-    "acute lymphoblastic leukemia",
-    "adenosarkooma",
-    "aggressiivinen systeeminen mastosytoosi",
-    "ahdaskulmaglaukooma",
-    "aids",
-    "aivensisäinen verenvuoto",
-    "aivoabsessi",
-    "aivoaneurysma",
-    "aivohalvaus",
-    "aivoinfarkti",
-    "aivoinfarktin",
-    "aivopaise",
-    "aivorunkoaurainen migreeni",
-    "aivorunkoinfarktin",
-    "aivovaltimon aneurysma",
-    "aivovaltimon pullistuma",
-    "aivovaltimotukos",
-    "aivoverenkiertohäiriö",
-    "aivoverisuonisairaus",
-    "akuutin naisen lantion peritoniitin",
-    "akuutti bronkiitti",
-    "akuutti lymfaattinen leukemia",
-    "akuutti lymfoblastileukemia"
+    "Gastriinin erityksen poikkeavuus",
+    "Gastroduodeniitti",
+    "Gastropareesi",
+    "Gaucherin tauti",
+    "Glanzmannin trombasteenia",
+    "Glaukooma",
+    "Glottisen levyepiteelisyöpä",
+    "Gonokokki-uretriitti",
+    "Griscellin oireyhtymä",
+    "HER2-positiivinen rintasyöpä",
+    "HIV-infektio",
+    "Hansenin tauti",
+    "Harvinaissoluleukemia",
+    "Hemoglobinopatia",
+    "Hengitystieepämuodostuma",
+    "Hepatiitti B -virusinfektio",
+    "Hepatoportaaliskleroosi",
+    "Hodgkinin lymfooma",
+    "Hodgkinin tauti",
+    "Homotsygoottinen familiaalinen hyperkolesterolemia",
+    "Hurlerin oireyhtymä",
+    "Hurlerin tauti",
+    "Hyperfosfatemia",
+    "Hypertrikoosi",
+    "Hypervitaminoosi",
+    "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula",
+    "Hyvänlaatuinen kielen kasvain",
+    "Häntäluun hypermobiliteetti",
+    "IBR-tauti",
+    "Ientenfibromatoosi",
+    "Immuunituhoon liittyvä trombosytopenia",
+    "Infektion jälkeinen vaskuliitti",
+    "Juveeli parkinsonismi",
+    "K-vitamiininpuutoksen aiheuttama verenvuoto",
+    "Kaliumin puutostila",
+    "Kallonsisäinen valtimokovettumatauti",
+    "Kaposi's sarcoma",
+    "Keuhkoputkentulehdus",
+    "Keuhkoputkisairaus",
+    "Keuhkoverenpainetauti",
+    "Kilpirauhasen liikatoiminta",
+    "Kissan hankinnainen immuunikatooireyhtymä",
+    "Kohdunsiteen adenokarsinooma",
+    "Kohonnut plasman sinkki",
+    "Kolesteryyliesterisiirtoproteiinin puutos",
+    "Korsakoffin oireyhtymä",
+    "Krabben tauti",
+    "Krooninen atrofinen akrodermatiitti",
+    "Krooninen hepatiitti C -virusinfektio",
+    "Kuivasilmäisyys",
+    "Kystinen neoplasia",
+    "LAL-puutos",
+    "Langerhansin solujen histiosytoosi",
+    "Lapsuusiän refraktaarinen sytopenia",
+    "Laubry-Pezzin oireyhtymä",
+    "Lepra",
+    "Lesch-Nyhanin oireyhtymä",
+    "Levottomien jalkojen oireyhtymä",
+    "Lewyn kappale -dementia",
+    "Lewyn kappale -tauti"
   ],
-  "failed": 0,
-  "news": [
-    {
-      "id": "8e1863169b4f",
-      "title": "AIDSin lopettamisen tavoite: Tie on edelleen täynnä esteitä. - Vietnam.vn",
-      "published": "2026-12-06T01:03:35+00:00",
-      "summary": "AIDSin lopettamisen tavoite: Tie on edelleen täynnä esteitä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTl4UHhqNklVOVBYYVZrUnhiV1NfdGlUZGNFdHB2ZF80RGl3SEVXNlI4NmVybEVaR2Zic1BKMENhVi1kbUo5aGhyTk9reGxUTzVuaVlyZ3RIRXdueHhiZ2J5d3lvcWFfTGN1TXJKYkF6ZjNJVmdzUmdzTXZHaTF2Q0UzYXJwQQ?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "bee8bd030766",
-      "title": "HIV-positiiviset voivat elää tervettä elämää; älä hylkää sairaita. - Vietnam.vn",
-      "published": "2026-12-05T15:55:36+00:00",
-      "summary": "HIV-positiiviset voivat elää tervettä elämää; älä hylkää sairaita.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2hITl9xS1lmQ1poQkstdFI5Uk9RRlJpbVV5RzBzQmZvYXdiQllwRDg0VkR5SjdMWWJXUGo4RFJYTGhoZk5XcTBhSVE1LXAyc3F0YWN2RFVjNHJrWV8tNkk5b1JTc3BUQnYybjJfeE51LXYxNlBZNkZwVzc3N0h4OG9lZEpDekJuMGZIaQ?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "bf92b56c26c4",
-      "title": "Nearly half of new HIV infections in Finland diagnosed late: THL - Daily Finland",
-      "published": "2026-12-01T20:43:45+00:00",
-      "summary": "Nearly half of new HIV infections in Finland diagnosed late: THL&nbsp;&nbsp;Daily Finland",
-      "sources": [
-        {
-          "name": "Daily Finland",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcllRdnNVVXROTmtQRnVrY29qbFVNd3pQWXpjaTA5VDNxaTF1TmdlTU9TYlBaZldPRW1zbmhxT2NmMU1hTFVZWWY5U29sMjFYZy1oUURTSElTUGdleEZja09YWU5GOUJFU0R0NG1EM3ZSRmFjX09YbmdDV0VZWVM1M3hOU1o0Q2dNay1Eb0Z6a1hQeklKTjVNeklrUVFfUGN2bUlrQ0VxVQ?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "e2d4b13c6020",
-      "title": "“Euroopan laajin epidemia” – Pelätty tauti jyllää Venäjällä - Iltalehti",
-      "published": "2026-12-01T19:36:12+00:00",
-      "summary": "“Euroopan laajin epidemia” – Pelätty tauti jyllää Venäjällä&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LT3lqdVU0WnNSVUtpQ1FxOUJhNVZGN0tOQW91NjFOQ1gxUGk1aEd2ZnR3WHd5RWNuUXREZWIzM2YxMldaeWpGUkZLd3BhWDBYNFRIX3B3Z1NmVkF3T3dwYXZudm1xYVo1TmE4WUVaWG9TbWozdzR6TkduckE?oc=5"
-        }
-      ],
-      "query": "aids"
-    },
-    {
-      "id": "3e19561d38fe",
-      "title": "Kaisa Liskiltä poikkeuksellinen ulostulo vaikeuksistaan: \"Olin ihan varma, että kuolen\" - Seiska.fi",
-      "published": "2026-12-07T04:30:00+00:00",
-      "summary": "Kaisa Liskiltä poikkeuksellinen ulostulo vaikeuksistaan: \"Olin ihan varma, että kuolen\"&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY0pmMFVGeGI5Rkd1UmxJOEpwTnBOUDBMbjV5LUlCN2piSUc2SlA4dHFid3R0OXV6U0VIUUMwLVJsQ1dFNDUxV0xzaHRXbVhjNFpEZ3ltQW93aWtmQjlvQ3U1M2VKYmYzbkpJZW8wZHBJNzhLMlpQckRPV2pEbF9GYVlPVC1OOTdrSEhlZTVNM1cyMTdEWVZfMzluNHU2MGFZMWFIeG00UnBhQ0lQbHdMOS1rMWtob2pPNU9HcWtYbldhSG9FUGg0?oc=5"
-        }
-      ],
-      "query": "aivoinfarkti"
-    },
-    {
-      "id": "6103c9a33ce9",
-      "title": "Alexander Stubbilta ja Suzanne-puolisolta yllätyspaljastus! - Seiska.fi",
-      "published": "2026-12-06T16:35:54+00:00",
-      "summary": "Alexander Stubbilta ja Suzanne-puolisolta yllätyspaljastus!&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl85U3ZGdkdZaHVzVTBYQjdxQ2RKSHR1dzNYRjBDWlVhLWZ3UEFubUF2VThRWC1LdnJHRkxkSDBWRHBxUWJCMzBvMWRoYVZJWmNCeHRnTEczb1VJb1U1ZWo3Ujl1ejRrQUlJdUs2b0pzcWRDRzZQUkhuX1o0MGdQY2thSDhhSC1MOUtWWUd1OUZxbnZvUEdXLTZvanY?oc=5"
-        }
-      ],
-      "query": "aivoinfarkti"
-    },
-    {
-      "id": "4dbd72876d61",
-      "title": "Tämä outo oire kasvoissa voi olla aivoinfarktin hälytysmerkki - Ilta-Sanomat",
-      "published": "2026-12-06T08:30:00+00:00",
-      "summary": "Tämä outo oire kasvoissa voi olla aivoinfarktin hälytysmerkki&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTG52M1daUS14N213TzRjTU5rVXotRkpuZUFfVUphS2kxaHJiVVNmNjVnZUZnZDY0aWFFM01yQlNROTQyOWozT3N2ZUUwNEVveFZtMl9mWUlMR0JV?oc=5"
-        }
-      ],
-      "query": "aivoinfarkti"
-    },
-    {
-      "id": "a3739ea30de3",
-      "title": "Työikäisten aivoinfarktit ovat yleistyneet – Nokialaisella aivoterveyden asiantuntijalla on yksi neuvo ylitse muiden - Aamulehti",
-      "published": "2026-12-04T12:00:00+00:00",
-      "summary": "Työikäisten aivoinfarktit ovat yleistyneet – Nokialaisella aivoterveyden asiantuntijalla on yksi neuvo ylitse muiden&nbsp;&nbsp;Aamulehti",
-      "sources": [
-        {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DWTcyMGRYY2VjbWRtUEI5OE1XMEU1ejJnOHV5U3hLVzRXcTl3M1M3cEZhbjQ0c1l2bWJHbVh5NUFiaW9DQUNSMmVpejVsRHl0eGl0Y1lENTNuT29lZEZGeXhZOGpJZw?oc=5"
-        }
-      ],
-      "query": "aivoinfarkti"
-    },
-    {
-      "id": "acf3e697ff6e",
-      "title": "Kaisa Liski rakastui ensisilmäyksellä Ernest-rakkaaseen – vain yksi asia harmittaa - Apu360",
-      "published": "2026-12-08T12:00:00+00:00",
-      "summary": "Kaisa Liski rakastui ensisilmäyksellä Ernest-rakkaaseen – vain yksi asia harmittaa&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmhfVndJZ2h4cW9zQmNOOUNIZlZ1djNvRGxQeFJ0Qi1ZdURoMkQ5ZEdLMkJkZkJwNVkyelhyWFk4Yi15TDdPMm5BQllORnE5MThwRWFSbmI3QkRiLWhSd2c5RW5PUUJOZGlXWEYwM3pTYll4UFNRV0N3MFpPSXN3SzFpUEdHNVhPRTBzN2dSRWxUZnRmZ1pDUWgzWDY0UTFGYUhSNE55bW0?oc=5"
-        }
-      ],
-      "query": "aivoinfarktin"
-    },
-    {
-      "id": "e85e4dca6d6b",
-      "title": "Elokuvaohjaaja Kaija Juurikkala on kuollut - Pitäjänuutiset",
-      "published": "2026-12-07T08:20:09+00:00",
-      "summary": "Elokuvaohjaaja Kaija Juurikkala on kuollut&nbsp;&nbsp;Pitäjänuutiset",
-      "sources": [
-        {
-          "name": "Pitäjänuutiset",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hMm05Y0xTeVFkYWVmUTFRNEJmNnc5bjFNdVJ1ekZFYkIzT3NaVkNfUzFqd0l6S2x4TGRiTnlSV25zcnpEbDlILVNrOW9EWmhuMGRNYk9hNVAtWmFwLW1B?oc=5"
-        }
-      ],
-      "query": "aivoinfarktin"
-    },
-    {
-      "id": "47a5ce24d44d",
-      "title": "Harvinainen geneettinen sairaus, joka aiheuttaa useita aivohalvauksia, löydetty. - Vietnam.vn",
-      "published": "2026-12-07T05:39:12+00:00",
-      "summary": "Harvinainen geneettinen sairaus, joka aiheuttaa useita aivohalvauksia, löydetty.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0hyTURjYXEwRUI0eTJfVUJxckw3SklURFNRaVp4c3dsbDE2bzJKaldNbVcxZXViMm1rRVdoX0NtTk0zWnVjQVBZRHlNNTc3R2JVT2tNbjlBY25Hejk0c0VlR0M4MkRCMDYtOFZ3ZF9LYVBSSEJlVFU4bkJFdjVuS0paYUdIclREWmEwZw?oc=5"
-        }
-      ],
-      "query": "aivoinfarktin"
-    },
-    {
-      "id": "c135ec4d0ca3",
-      "title": "Nämä merkit voivat varoittaa sydänkohtauksesta jo 30 vuotta aiemmin: ”Monet eivät ymmärrä olevansa vaarassa” - Iltalehti",
-      "published": "2026-12-07T04:00:49+00:00",
-      "summary": "Nämä merkit voivat varoittaa sydänkohtauksesta jo 30 vuotta aiemmin: ”Monet eivät ymmärrä olevansa vaarassa”&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeFZjN2t4OWZvOVlqSlJNSWZlOFhVaS1fX1hTd0lEWl9QWm1aU2dDenM4czBmV0pkcXNrWHJWVTdnQlBOWEhsRmU3bV9mX2JFbXhxSUJzTjM4NEhQQTRvSk1OOWZKOGFUbEdxTHp5LUNiS205X21MVHJLNy05VkpyYzN0bXA?oc=5"
-        }
-      ],
-      "query": "aivoinfarktin"
-    },
-    {
-      "id": "f224968a6b77",
-      "title": "Ben Zyskowiczin viimeiset Linnan juhlat – Koskettava haastattelu - Iltalehti",
-      "published": "2026-12-06T16:46:26+00:00",
-      "summary": "Ben Zyskowiczin viimeiset Linnan juhlat – Koskettava haastattelu&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVVRE9uajl1QkRCUi1EVTF0RkJxR2RkUnZyX0lSOVJpNmJ3UERZbWVOUDUzWTNzNmxOSW1ZSmx1eFpZa3FtQmpYbzdHdUVUc3BKRV8wczFSS2FsR0tLMmpZY0JLd1Vsb2hxempmd2txMXUwVFJfdEY3Y2lONWhNQlRnSQ?oc=5"
-        }
-      ],
-      "query": "aivoinfarktin"
-    },
-    {
-      "id": "0d6ef1dcf721",
-      "title": "Linnan juhliin valmistautuva Ben Zyskowicz jyrähtää: ”Skandaali” - Iltalehti",
-      "published": "2026-12-06T05:00:16+00:00",
-      "summary": "Linnan juhliin valmistautuva Ben Zyskowicz jyrähtää: ”Skandaali”&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KWDNsNklXMEJDWVc5OHd1aXZONXZPZWhzQmFTMlczZTNQVm1zNi1YQWl0UDNCSUtoZEJZTTdCSTFpS01zNEIycGhMdC1HMFplNGJ5OWs0c044VzFkZEsybUticW1Od3dhZDd0UlRVUlBTbDd2S2VwSXdKejREcDA?oc=5"
-        }
-      ],
-      "query": "aivoinfarktin"
-    },
-    {
-      "id": "36c86cc28f56",
-      "title": "Aivovammaliitto sopeuttaa toimintaansa rahoitusleikkausten vuoksi | Aivovammaliitto ry - STT Info",
-      "published": "2026-12-02T10:30:44+00:00",
-      "summary": "Aivovammaliitto sopeuttaa toimintaansa rahoitusleikkausten vuoksi | Aivovammaliitto ry&nbsp;&nbsp;STT Info",
-      "sources": [
-        {
-          "name": "STT Info",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUJfb1ZBYklTeDlYdWRUUUlyOUNJVmhTSnZjY3lHRFVtaElLd3RIOTJMRVhKbUgzTG1jU3c5UDNqQ3MyUGZmb1BIQ0l0SkZzY2ZOUGw3TjZMVHFWd3NrV1dIUmt2T0dsTjBmNTBtaEROTlFFeWlTLVQ5UVpDUW9Ua3lpX2EzM045ZFYxbTZXUUJDeEhRN2dzNEd1c3lwM1dzMWxVdGhCWE8tWmI5Y3NSR2ZmQjZJSjYxT0I1T19ia0tqTFVYNGMwSjRSaHdid3c?oc=5"
-        }
-      ],
-      "query": "aivoverenkiertohäiriö"
-    }
-  ]
+  "failed": 2,
+  "news": []
 }

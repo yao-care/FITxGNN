@@ -51,12 +51,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Clofarabine – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/clopidogrel/": [
@@ -75,60 +75,84 @@
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
+    }
+  ],
+  "/drugs/elbasvir/": [
+    {
+      "url": "/news/elbasvir/",
+      "title": "Elbasvir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/entecavir/": [
+    {
+      "url": "/news/entecavir/",
+      "title": "Entecavir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Everolimus – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -143,6 +167,18 @@
       "count": 1
     }
   ],
+  "/drugs/glecaprevir/": [
+    {
+      "url": "/news/glecaprevir/",
+      "title": "Glecaprevir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/granisetron/": [
     {
       "url": "/news/granisetron/",
@@ -152,6 +188,18 @@
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/grazoprevir/": [
+    {
+      "url": "/news/grazoprevir/",
+      "title": "Grazoprevir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 1
     }
   ],
@@ -176,12 +224,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/inclisiran/": [
@@ -218,16 +266,28 @@
       "count": 1
     }
   ],
+  "/drugs/ledipasvir/": [
+    {
+      "url": "/news/ledipasvir/",
+      "title": "Ledipasvir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/linaclotide/": [
@@ -270,12 +330,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/memantine/": [
@@ -299,12 +359,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/midazolam/": [
@@ -347,12 +407,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab – uutiset",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -388,24 +448,36 @@
     {
       "url": "/news/panobinostat/",
       "title": "Panobinostat – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Pazopanib – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
+    }
+  ],
+  "/drugs/pibrentasvir/": [
+    {
+      "url": "/news/pibrentasvir/",
+      "title": "Pibrentasvir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/pitolisant/": [
@@ -429,12 +501,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Plerixafor – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/prasugrel/": [
@@ -499,12 +571,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Regorafenib – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/remimazolam/": [
@@ -560,6 +632,18 @@
       "count": 2
     }
   ],
+  "/drugs/sofosbuvir/": [
+    {
+      "url": "/news/sofosbuvir/",
+      "title": "Sofosbuvir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/solriamfetol/": [
     {
       "url": "/news/solriamfetol/",
@@ -581,12 +665,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Sunitinib – uutiset",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/tasimelteon/": [
@@ -640,6 +724,30 @@
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    }
+  ],
+  "/drugs/velpatasvir/": [
+    {
+      "url": "/news/velpatasvir/",
+      "title": "Velpatasvir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/voxilaprevir/": [
+    {
+      "url": "/news/voxilaprevir/",
+      "title": "Voxilaprevir – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/ziconotide/": [

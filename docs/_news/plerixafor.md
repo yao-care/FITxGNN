@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Plerixafor liittyvät terveysuutiset. 6 ennustettua käyttöaihetta."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Plerixafor – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Plerixafor on?">
-Lääkkeestä <strong>Plerixafor</strong> on tällä hetkellä <strong>7 uutista</strong> ja 6 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Plerixafor</strong> on tällä hetkellä <strong>10 uutista</strong> ja 6 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ Tämä sivu yhdistää lääkkeen Plerixafor tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (7)
+## Aiheeseen liittyvät uutiset (10)
+
+### [Alona Kuusisto, 42, podcastissa: Syöpä](https://news.google.com/rss/articles/CBMigwFBVV95cUxORjRyaHdKdFpuUU1MY2RoRFo3WWk2YVpiaUtFRmpIbnlTMDBtNjdrdjhIRFNRSnE5NXp6T1lidHlJNnhrZTJjMC1yZmxiM0xmckE4dk5ZNFFsbV85eTVMWkg5WFZFbEtNOG1PeEViRnJJcnZKZm55Sk5KTmd4NjBMZHdLaw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMigwFBVV95cUxORjRyaHdKdFpuUU1MY2RoRFo3WWk2YVpiaUtFRmpIbnlTMDBtNjdrdjhIRFNRSnE5NXp6T1lidHlJNnhrZTJjMC1yZmxiM0xmckE4dk5ZNFFsbV85eTVMWkg5WFZFbEtNOG1PeEViRnJJcnZKZm55Sk5KTmd4NjBMZHdLaw?oc=5)
+
+---
+
+### [18-vuotiaalla tytöllä oli kasvain silmän lähellä; leikkauksessa tekivät yhteistyötä kahden sairaalan lääkärit.](https://news.google.com/rss/articles/CBMingFBVV95cUxNbExaQTUyQmFSYnh5T1U5MDR4bklpVU9VTnlaNDZ2ajMwTUd2ckxieVNQMUltMzBOTlZCdk05MzNuUHU2VWlIc3VVc0RwVVpiT2ItNlJSeWRCZk5SamtEeHRvRHRKTl9jV242d0tHU0MxMFVSN1JfVmMyN2g1MVBFaXV0WHBqSzZOU3pDLWZINUUyZXVjaG1YcDh3OVRnZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kasvain</span>
+
+<span class="news-basis">Yhteys: “kasvain” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNbExaQTUyQmFSYnh5T1U5MDR4bklpVU9VTnlaNDZ2ajMwTUd2ckxieVNQMUltMzBOTlZCdk05MzNuUHU2VWlIc3VVc0RwVVpiT2ItNlJSeWRCZk5SamtEeHRvRHRKTl9jV242d0tHU0MxMFVSN1JfVmMyN2g1MVBFaXV0WHBqSzZOU3pDLWZINUUyZXVjaG1YcDh3OVRnZw?oc=5)
+
+---
+
+### [Koripallon kokoinen 10 kilon kasvain löytyi miehen mahasta – sattumalta! - Tekniikan Maailma](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFJ1QmNkN0ZMcVBlTExxU0IyV2pWdzBFVkZJUHJDbHRYT1k1OFVmRE5lQUdTSHdGdXdwY21Tc25jRDlGSkxmQTZaMnNoaU15ZENqc0xueFNxSWN6Y0NSdEs2NWdOQ1MwX3NEblh2SXNoWjh2aGZfdncwd0VMR0p5VEhXYUpsY3BFbl9LUkNRUmx2amJZODNXUFdMNXBmS2M?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kasvain</span>
+
+<span class="news-basis">Yhteys: “kasvain” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Tekniikan Maailma](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFJ1QmNkN0ZMcVBlTExxU0IyV2pWdzBFVkZJUHJDbHRYT1k1OFVmRE5lQUdTSHdGdXdwY21Tc25jRDlGSkxmQTZaMnNoaU15ZENqc0xueFNxSWN6Y0NSdEs2NWdOQ1MwX3NEblh2SXNoWjh2aGZfdncwd0VMR0p5VEhXYUpsY3BFbl9LUkNRUmx2amJZODNXUFdMNXBmS2M?oc=5)
+
+---
 
 ### [Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5)
 

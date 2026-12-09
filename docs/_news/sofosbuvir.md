@@ -1,16 +1,99 @@
 ---
-layout: id_redirect
-permalink: /news/sofosbuvir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Sofosbuvir – uutiset"
+parent: Terveysuutiset
 nav_exclude: true
+description: "Lääkkeeseen Sofosbuvir liittyvät terveysuutiset. 8 ennustettua käyttöaihetta."
+permalink: /news/sofosbuvir/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/sofosbuvir/">
-<meta http-equiv="refresh" content="0; url=/drugs/sofosbuvir/">
-<script>location="/drugs/sofosbuvir/"</script>
-<a href="/drugs/sofosbuvir/">/drugs/sofosbuvir/</a>
-</html>
+
+# Sofosbuvir – uutiset
+
+[← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä Sofosbuvir on?">
+Lääkkeestä <strong>Sofosbuvir</strong> on tällä hetkellä <strong>1 uutista</strong> ja 8 ennustettua käyttöaihetta.
+</p>
+
+<div class="key-takeaway">
+Tämä sivu yhdistää lääkkeen Sofosbuvir tekoälyn ennustamat käyttöaiheet tuoreimpiin terveysuutisiin. Oranssilla korostetuista käyttöaiheista on hiljattain uutisoitu.
+</div>
+
+<div class="drug-info-card">
+<strong>Lääketiedot</strong>
+<ul>
+<li><strong>Näytön taso</strong>: L2</li>
+<li><strong>Ennustetut käyttöaiheet (8)</strong>:<ul>
+<li>Hepatiitti B -virusinfektio (hepatitis B virus infection)</li>
+<li>hepatitis E virus infection</li>
+<li>hepatitis, viral, animal</li>
+<li>hepatitis A virus infection</li>
+<li>Omsk hemorrhagic fever</li>
+<li>chronic hepatitis B virus infection</li>
+<li>Kyasanur forest disease</li>
+<li>HIV-infektio (HIV infectious disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Katso koko lääkeraportti →</a></p>
+</div>
+
+## Aiheeseen liittyvät uutiset (1)
+
+### [Veripalvelu aloittaa verenluovuttajien hepatiitti E -testauksen](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR3dWVFcV96UWFYQklpajhaMV9teE1JS2ViR0l0MXhMdWhEMHA4TDJtNW1Oc0NncXVvLU5jc1NJWkJPQURrSlYwZlFFeEx4bHdBZUVIVElJcXdpYV9WMXcxVV8tcWxIN3JYUkhvUy1VSzllWG1uMHFvVzBpUU9RazFWMlA4Z09vTXZ4X3ZhR3V6T2lW?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatiitti E</span>
+
+<span class="news-basis">Yhteys: “hepatiitti E” → ennustettu käyttöaihe ”hepatitis E virus infection” (L5)</span>
+
+Lähde: [Veripalvelu](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR3dWVFcV96UWFYQklpajhaMV9teE1JS2ViR0l0MXhMdWhEMHA4TDJtNW1Oc0NncXVvLU5jc1NJWkJPQURrSlYwZlFFeEx4bHdBZUVIVElJcXdpYV9WMXcxVV8tcWxIN3JYUkhvUy1VSzllWG1uMHFvVzBpUU9RazFWMlA4Z09vTXZ4X3ZhR3V6T2lW?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Vastuuvapauslauseke</strong>: Tämän sivun uutiset kerätään automaattisesti ja ne on tarkoitettu vain tutkimuskäyttöön; ne eivät ole lääketieteellistä neuvontaa.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

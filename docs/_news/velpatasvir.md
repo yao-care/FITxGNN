@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/velpatasvir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Velpatasvir – uutiset"
+parent: Terveysuutiset
 nav_exclude: true
+description: "Lääkkeeseen Velpatasvir liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
+permalink: /news/velpatasvir/
+last_modified_at: 2026-12-09
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/velpatasvir/">
-<meta http-equiv="refresh" content="0; url=/drugs/velpatasvir/">
-<script>location="/drugs/velpatasvir/"</script>
-<a href="/drugs/velpatasvir/">/drugs/velpatasvir/</a>
-</html>
+
+# Velpatasvir – uutiset
+
+[← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä Velpatasvir on?">
+Lääkkeestä <strong>Velpatasvir</strong> on tällä hetkellä <strong>1 uutista</strong> ja 10 ennustettua käyttöaihetta.
+</p>
+
+<div class="key-takeaway">
+Tämä sivu yhdistää lääkkeen Velpatasvir tekoälyn ennustamat käyttöaiheet tuoreimpiin terveysuutisiin. Oranssilla korostetuista käyttöaiheista on hiljattain uutisoitu.
+</div>
+
+<div class="drug-info-card">
+<strong>Lääketiedot</strong>
+<ul>
+<li><strong>Näytön taso</strong>: L3</li>
+<li><strong>Ennustetut käyttöaiheet (10)</strong>:<ul>
+<li>Hepatiitti B -virusinfektio (hepatitis B virus infection)</li>
+<li>hepatitis E virus infection</li>
+<li>hepatitis A virus infection</li>
+<li>hepatitis, viral, animal</li>
+<li>Omsk hemorrhagic fever</li>
+<li>Kyasanur forest disease</li>
+<li>HIV-infektio (HIV infectious disease)</li>
+<li>Kissan hankinnainen immuunikatooireyhtymä (feline acquired immunodeficiency syndrome)</li>
+<li>Apinoiden immuunikatovirusinfektio (simian immunodeficiency virus infection)</li>
+<li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Katso koko lääkeraportti →</a></p>
+</div>
+
+## Aiheeseen liittyvät uutiset (1)
+
+### [Veripalvelu aloittaa verenluovuttajien hepatiitti E -testauksen](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR3dWVFcV96UWFYQklpajhaMV9teE1JS2ViR0l0MXhMdWhEMHA4TDJtNW1Oc0NncXVvLU5jc1NJWkJPQURrSlYwZlFFeEx4bHdBZUVIVElJcXdpYV9WMXcxVV8tcWxIN3JYUkhvUy1VSzllWG1uMHFvVzBpUU9RazFWMlA4Z09vTXZ4X3ZhR3V6T2lW?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hepatiitti E</span>
+
+<span class="news-basis">Yhteys: “hepatiitti E” → ennustettu käyttöaihe ”hepatitis E virus infection” (L5)</span>
+
+Lähde: [Veripalvelu](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR3dWVFcV96UWFYQklpajhaMV9teE1JS2ViR0l0MXhMdWhEMHA4TDJtNW1Oc0NncXVvLU5jc1NJWkJPQURrSlYwZlFFeEx4bHdBZUVIVElJcXdpYV9WMXcxVV8tcWxIN3JYUkhvUy1VSzllWG1uMHFvVzBpUU9RazFWMlA4Z09vTXZ4X3ZhR3V6T2lW?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Vastuuvapauslauseke</strong>: Tämän sivun uutiset kerätään automaattisesti ja ne on tarkoitettu vain tutkimuskäyttöön; ne eivät ole lääketieteellistä neuvontaa.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,8 +1,89 @@
 {
-  "last_updated": "2026-12-09T02:09:59.857670+00:00",
+  "last_updated": "2026-12-09T15:27:01.412863+00:00",
   "total_count": 42,
-  "matched_count": 21,
+  "matched_count": 25,
   "news": [
+    {
+      "id": "46d5614a9b5f",
+      "title": "Auri Kananen kertoi uutta tietoa aivokasvaimestaan – leikataan jo ennen vuodenvaihdetta - Newsner Suomi",
+      "published": "2026-12-09T12:50:22+00:00",
+      "summary": "Auri Kananen kertoi uutta tietoa aivokasvaimestaan – leikataan jo ennen vuodenvaihdetta&nbsp;&nbsp;Newsner Suomi",
+      "sources": [
+        {
+          "name": "Newsner Suomi",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaHRab1A3MkdoZkZSbkktTUpRZldXSzZGNTBxOG5YV2ZfUDNsUzlOcFhNRHRIUFdha3ZVdGhld09qNGNCaW80eDVlYWNSVXJBa1VNNGRESzVxYklpal91enc2S0VGOVFrZnZpRVlFeUdlZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "89678d9afb38",
+      "title": "Auri Kananen: Uutta tietoa aivokasvaimesta",
+      "published": "2026-12-09T11:50:56+00:00",
+      "summary": "Auri Kananen: Uutta tietoa aivokasvaimesta&nbsp;&nbsp;Seiska.fi",
+      "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEVrYTcwaHd1NzN6Mm5nWG9felNxLU85Sm03LUNVQkplZHF4OTYwdDQ5cU5TZFIwRXhuT0RibHRpcEdBNkJyYzVVeGhvanFWdE5jdDFoalBwM0w3QUpTZ2I3SER6c3B0WVJoVTZobkF1VVBXdE5LQzlQcGRNelhuWllSS3dVUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fbd7a1b0ae6a",
+      "title": "Podcast: Alona Kuusisto sairastui syöpään",
+      "published": "2026-12-09T04:00:00+00:00",
+      "summary": "Podcast: Alona Kuusisto sairastui syöpään&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYndXSUpZRExvd2x2cVpueFR6Tm1aQkNJM3p5Wi1qRjNGWWdDZk9TSF9mdFJkVC1OTElpUUtIUDlSWjlhbWRvSlJoMWVmeUlOcV9JbldFZW05QzZVTTh4eFpwU3hudWg0eGFCdzVSb1NIOEFWTU9TZWlUS2VLS2otWHNHTURDTzVqY0pHQQ?oc=5"
+        },
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mUVhDcjZ1T0F5Tk5ZcFI2NzRWWEd3ZFRvWGZ4UUFIYjRTWGQ2RTlaT1lmZExxODZ2aWhVRWVRbV82RkI2VmNrSnh6R3d2dDFyNnp4RXFLOGlXTlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "26d04fd12915",
+      "title": "Alona Kuusisto, 42, podcastissa: Syöpä",
+      "published": "2026-12-09T04:00:09+00:00",
+      "summary": "Alona Kuusisto, 42, podcastissa: Syöpä&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORjRyaHdKdFpuUU1MY2RoRFo3WWk2YVpiaUtFRmpIbnlTMDBtNjdrdjhIRFNRSnE5NXp6T1lidHlJNnhrZTJjMC1yZmxiM0xmckE4dk5ZNFFsbV85eTVMWkg5WFZFbEtNOG1PeEViRnJJcnZKZm55Sk5KTmd4NjBMZHdLaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
+    },
+    {
+      "id": "e515f9eb820e",
+      "title": "18-vuotiaalla tytöllä oli kasvain silmän lähellä; leikkauksessa tekivät yhteistyötä kahden sairaalan lääkärit.",
+      "published": "2026-12-09T02:20:18+00:00",
+      "summary": "18-vuotiaalla tytöllä oli kasvain silmän lähellä; leikkauksessa tekivät yhteistyötä kahden sairaalan lääkärit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbExaQTUyQmFSYnh5T1U5MDR4bklpVU9VTnlaNDZ2ajMwTUd2ckxieVNQMUltMzBOTlZCdk05MzNuUHU2VWlIc3VVc0RwVVpiT2ItNlJSeWRCZk5SamtEeHRvRHRKTl9jV242d0tHU0MxMFVSN1JfVmMyN2g1MVBFaXV0WHBqSzZOU3pDLWZINUUyZXVjaG1YcDh3OVRnZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain"
+        }
+      ]
+    },
     {
       "id": "6298fa12b236",
       "title": "He aloittivat masennuslääkkeet teini-iässä – Kaksi aikuista naista kertoo, millaista elämä lääkkeiden kanssa on ollut",
@@ -12,19 +93,6 @@
         {
           "name": "Aamulehti",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mVnNwZ19rUmlmbUV3cnBqMzhSalF6NUZhMEl4ZlRpTW9VNXVKdktGSDA3QWpMLWVLbV9nWUNXQUFnZzFOUUhydGFrZ29zZXZpTzJPOXJYN1dkNnlNX1hYcmNHaVotUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "acf3e697ff6e",
-      "title": "Kaisa Liski rakastui ensisilmäyksellä Ernest-rakkaaseen – vain yksi asia harmittaa",
-      "published": "2026-12-08T12:00:00+00:00",
-      "summary": "Kaisa Liski rakastui ensisilmäyksellä Ernest-rakkaaseen – vain yksi asia harmittaa&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmhfVndJZ2h4cW9zQmNOOUNIZlZ1djNvRGxQeFJ0Qi1ZdURoMkQ5ZEdLMkJkZkJwNVkyelhyWFk4Yi15TDdPMm5BQllORnE5MThwRWFSbmI3QkRiLWhSd2c5RW5PUUJOZGlXWEYwM3pTYll4UFNRV0N3MFpPSXN3SzFpUEdHNVhPRTBzN2dSRWxUZnRmZ1pDUWgzWDY0UTFGYUhSNE55bW0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -43,40 +111,52 @@
       "matched_keywords": []
     },
     {
-      "id": "e85e4dca6d6b",
-      "title": "Elokuvaohjaaja Kaija Juurikkala on kuollut",
-      "published": "2026-12-07T08:20:09+00:00",
-      "summary": "Elokuvaohjaaja Kaija Juurikkala on kuollut&nbsp;&nbsp;Pitäjänuutiset",
+      "id": "75c501ee1f64",
+      "title": "Koripallon kokoinen 10 kilon kasvain löytyi miehen mahasta – sattumalta! - Tekniikan Maailma",
+      "published": "2026-12-07T17:39:00+00:00",
+      "summary": "Koripallon kokoinen 10 kilon kasvain löytyi miehen mahasta – sattumalta!&nbsp;&nbsp;Tekniikan Maailma",
       "sources": [
         {
-          "name": "Pitäjänuutiset",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hMm05Y0xTeVFkYWVmUTFRNEJmNnc5bjFNdVJ1ekZFYkIzT3NaVkNfUzFqd0l6S2x4TGRiTnlSV25zcnpEbDlILVNrOW9EWmhuMGRNYk9hNVAtWmFwLW1B?oc=5"
+          "name": "Tekniikan Maailma",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFJ1QmNkN0ZMcVBlTExxU0IyV2pWdzBFVkZJUHJDbHRYT1k1OFVmRE5lQUdTSHdGdXdwY21Tc25jRDlGSkxmQTZaMnNoaU15ZENqc0xueFNxSWN6Y0NSdEs2NWdOQ1MwX3NEblh2SXNoWjh2aGZfdncwd0VMR0p5VEhXYUpsY3BFbl9LUkNRUmx2amJZODNXUFdMNXBmS2M?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain"
+        }
+      ]
     },
     {
-      "id": "47a5ce24d44d",
-      "title": "Harvinainen geneettinen sairaus, joka aiheuttaa useita aivohalvauksia, löydetty.",
-      "published": "2026-12-07T05:39:12+00:00",
-      "summary": "Harvinainen geneettinen sairaus, joka aiheuttaa useita aivohalvauksia, löydetty.&nbsp;&nbsp;Vietnam.vn",
+      "id": "aa384c16a8ec",
+      "title": "Veripalvelu aloittaa verenluovuttajien hepatiitti E -testauksen",
+      "published": "2026-12-07T10:27:57+00:00",
+      "summary": "Veripalvelu aloittaa verenluovuttajien hepatiitti E -testauksen&nbsp;&nbsp;Veripalvelu",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0hyTURjYXEwRUI0eTJfVUJxckw3SklURFNRaVp4c3dsbDE2bzJKaldNbVcxZXViMm1rRVdoX0NtTk0zWnVjQVBZRHlNNTc3R2JVT2tNbjlBY25Hejk0c0VlR0M4MkRCMDYtOFZ3ZF9LYVBSSEJlVFU4bkJFdjVuS0paYUdIclREWmEwZw?oc=5"
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR3dWVFcV96UWFYQklpajhaMV9teE1JS2ViR0l0MXhMdWhEMHA4TDJtNW1Oc0NncXVvLU5jc1NJWkJPQURrSlYwZlFFeEx4bHdBZUVIVElJcXdpYV9WMXcxVV8tcWxIN3JYUkhvUy1VSzllWG1uMHFvVzBpUU9RazFWMlA4Z09vTXZ4X3ZhR3V6T2lW?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis e virus infection",
+          "keyword": "hepatiitti E"
+        }
+      ]
     },
     {
-      "id": "3e19561d38fe",
-      "title": "Kaisa Liskiltä poikkeuksellinen ulostulo vaikeuksistaan: \"Olin ihan varma, että kuolen\"",
-      "published": "2026-12-07T04:30:00+00:00",
-      "summary": "Kaisa Liskiltä poikkeuksellinen ulostulo vaikeuksistaan: \"Olin ihan varma, että kuolen\"&nbsp;&nbsp;Seiska.fi",
+      "id": "289e16927e11",
+      "title": "Hiuksia lähtee suihkussa paksuina tukkoina – Lääkäri kertoo, mistä yksinkertaisesta ongelmasta se johtuu: “Voi ihan tosissaan tehdä sen”",
+      "published": "2026-12-07T07:55:37+00:00",
+      "summary": "Hiuksia lähtee suihkussa paksuina tukkoina – Lääkäri kertoo, mistä yksinkertaisesta ongelmasta se johtuu: “Voi ihan tosissaan tehdä sen”&nbsp;&nbsp;Iltalehti",
       "sources": [
         {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY0pmMFVGeGI5Rkd1UmxJOEpwTnBOUDBMbjV5LUlCN2piSUc2SlA4dHFid3R0OXV6U0VIUUMwLVJsQ1dFNDUxV0xzaHRXbVhjNFpEZ3ltQW93aWtmQjlvQ3U1M2VKYmYzbkpJZW8wZHBJNzhLMlpQckRPV2pEbF9GYVlPVC1OOTdrSEhlZTVNM1cyMTdEWVZfMzluNHU2MGFZMWFIeG00UnBhQ0lQbHdMOS1rMWtob2pPNU9HcWtYbldhSG9FUGg0?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObERrcWR2UHo4WkxNWGtVZ1BfMjJoTzVYdXJqZ2JWamlzVFVWUUhmZjNRT1psNWdhUjVPdGlNMTFGSEFCV2VxanRIWUJzaGFwVzlvYlJfWHo3YkkyNXpvMGpmR2tRWFFqbHkxdUNYMjc3VjJJMlpSNWZQb3BJNXM1V2w0MWliRXJyMEFtTDdjQ2hJZjhMNmc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -95,79 +175,53 @@
       "matched_keywords": []
     },
     {
-      "id": "f224968a6b77",
-      "title": "Ben Zyskowiczin viimeiset Linnan juhlat – Koskettava haastattelu",
-      "published": "2026-12-06T16:46:26+00:00",
-      "summary": "Ben Zyskowiczin viimeiset Linnan juhlat – Koskettava haastattelu&nbsp;&nbsp;Iltalehti",
+      "id": "02d224167b51",
+      "title": "Terveys | Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen - Satakunnan Kansa",
+      "published": "2026-12-06T14:00:00+00:00",
+      "summary": "Terveys | Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen&nbsp;&nbsp;Satakunnan Kansa",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVVRE9uajl1QkRCUi1EVTF0RkJxR2RkUnZyX0lSOVJpNmJ3UERZbWVOUDUzWTNzNmxOSW1ZSmx1eFpZa3FtQmpYbzdHdUVUc3BKRV8wczFSS2FsR0tLMmpZY0JLd1Vsb2hxempmd2txMXUwVFJfdEY3Y2lONWhNQlRnSQ?oc=5"
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DZlFnbl9IUE5MMHprd21kZHRKakNFTlRrTmpYX19CYXJnNlJOdWlYMHJhT2ZNWmNwRE9lU2hSS05CR0lTRXRiVlBFWVhnM3ZhekNpbEtqdXZNYTEzTXRVY1BNUzRnbm1vc1AzWjB3?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6103c9a33ce9",
-      "title": "Alexander Stubbilta ja Suzanne-puolisolta yllätyspaljastus!",
-      "published": "2026-12-06T16:35:54+00:00",
-      "summary": "Alexander Stubbilta ja Suzanne-puolisolta yllätyspaljastus!&nbsp;&nbsp;Seiska.fi",
+      "id": "02aea02949b2",
+      "title": "Apteekkariliitto julkaisi suosituksen lääkkeiden kotivarasta – Näin varaudut häiriöihin ja arjen yllätyksiin",
+      "published": "2026-12-06T13:15:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl85U3ZGdkdZaHVzVTBYQjdxQ2RKSHR1dzNYRjBDWlVhLWZ3UEFubUF2VThRWC1LdnJHRkxkSDBWRHBxUWJCMzBvMWRoYVZJWmNCeHRnTEczb1VJb1U1ZWo3Ujl1ejRrQUlJdUs2b0pzcWRDRzZQUkhuX1o0MGdQY2thSDhhSC1MOUtWWUd1OUZxbnZvUEdXLTZvanY?oc=5"
+          "name": "Tamperelainen",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ydXJ4eERFc3F4UndhbmJXYWltcmJmRnFGbHhLQmJlTUxVYkZONnlBbklFb2k5eXpnZXp4azVVb3p6Z3pTSFBSOUNpa3hWb3JOanlSNW02TWdtU0lwUFE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4dbd72876d61",
-      "title": "Tämä outo oire kasvoissa voi olla aivoinfarktin hälytysmerkki",
-      "published": "2026-12-06T08:30:00+00:00",
-      "summary": "Tämä outo oire kasvoissa voi olla aivoinfarktin hälytysmerkki&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTG52M1daUS14N213TzRjTU5rVXotRkpuZUFfVUphS2kxaHJiVVNmNjVnZUZnZDY0aWFFM01yQlNROTQyOWozT3N2ZUUwNEVveFZtMl9mWUlMR0JV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0d6ef1dcf721",
-      "title": "Linnan juhliin valmistautuva Ben Zyskowicz jyrähtää: ”Skandaali”",
-      "published": "2026-12-06T05:00:16+00:00",
-      "summary": "Linnan juhliin valmistautuva Ben Zyskowicz jyrähtää: ”Skandaali”&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KWDNsNklXMEJDWVc5OHd1aXZONXZPZWhzQmFTMlczZTNQVm1zNi1YQWl0UDNCSUtoZEJZTTdCSTFpS01zNEIycGhMdC1HMFplNGJ5OWs0c044VzFkZEsybUticW1Od3dhZDd0UlRVUlBTbDd2S2VwSXdKejREcDA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8e1863169b4f",
-      "title": "AIDSin lopettamisen tavoite: Tie on edelleen täynnä esteitä.",
-      "published": "2026-12-06T01:03:35+00:00",
-      "summary": "AIDSin lopettamisen tavoite: Tie on edelleen täynnä esteitä.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6261ff5eb158",
+      "title": "Lääkärit neuvovat olemaan ottamatta jatkuvaa päänsärkyä kevyesti.",
+      "published": "2026-12-05T07:05:38+00:00",
+      "summary": "Lääkärit neuvovat olemaan ottamatta jatkuvaa päänsärkyä kevyesti.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTl4UHhqNklVOVBYYVZrUnhiV1NfdGlUZGNFdHB2ZF80RGl3SEVXNlI4NmVybEVaR2Zic1BKMENhVi1kbUo5aGhyTk9reGxUTzVuaVlyZ3RIRXdueHhiZ2J5d3lvcWFfTGN1TXJKYkF6ZjNJVmdzUmdzTXZHaTF2Q0UzYXJwQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2pGWDRTdjVXd0lnN29oS1huRnlnMlA4VW9XRzBiQTRqTzhBMHJ3N2ZNWEg2SnAzanI0UnN5MWdfWVY2UmFXWnJ3VUZKSW9BWGZzNzMwbm9odFg3NGFUTm00NHktR0xTRXpkOHVJZUQ0ZGZPcWx4N3ZMTURTVV9kUFBKcFVib2gtdm5iWkJ0WE5Ndw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bee8bd030766",
-      "title": "HIV-positiiviset voivat elää tervettä elämää; älä hylkää sairaita.",
-      "published": "2026-12-05T15:55:36+00:00",
-      "summary": "HIV-positiiviset voivat elää tervettä elämää; älä hylkää sairaita.&nbsp;&nbsp;Vietnam.vn",
+      "id": "117b3a1a468c",
+      "title": "Radiojuontaja Kimmo Vehviläinen sai kuulla omasta ja tyttärensä syöpädiagnoosista samana päivänä - Etelä-Suomen Sanomat",
+      "published": "2026-12-04T19:32:06+00:00",
+      "summary": "Radiojuontaja Kimmo Vehviläinen sai kuulla omasta ja tyttärensä syöpädiagnoosista samana päivänä&nbsp;&nbsp;Etelä-Suomen Sanomat",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2hITl9xS1lmQ1poQkstdFI5Uk9RRlJpbVV5RzBzQmZvYXdiQllwRDg0VkR5SjdMWWJXUGo4RFJYTGhoZk5XcTBhSVE1LXAyc3F0YWN2RFVjNHJrWV8tNkk5b1JTc3BUQnYybjJfeE51LXYxNlBZNkZwVzc3N0h4OG9lZEpDekJuMGZIaQ?oc=5"
+          "name": "Etelä-Suomen Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IRnNDNEU0emtBZGVtWjNFenhkQVhQaFB5c0hFU21sbjBEQzA5WnhuOXNCTnEyN1dvVVZmb051dE5PQWphMER3ZzZUazVZRERtQXdtYV9SVQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -186,30 +240,23 @@
       "matched_keywords": []
     },
     {
-      "id": "36c86cc28f56",
-      "title": "Aivovammaliitto sopeuttaa toimintaansa rahoitusleikkausten vuoksi | Aivovammaliitto ry - STT Info",
-      "published": "2026-12-02T10:30:44+00:00",
-      "summary": "Aivovammaliitto sopeuttaa toimintaansa rahoitusleikkausten vuoksi | Aivovammaliitto ry&nbsp;&nbsp;STT Info",
+      "id": "0dcc875c1e46",
+      "title": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.",
+      "published": "2026-12-03T18:56:11+00:00",
+      "summary": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "STT Info",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUJfb1ZBYklTeDlYdWRUUUlyOUNJVmhTSnZjY3lHRFVtaElLd3RIOTJMRVhKbUgzTG1jU3c5UDNqQ3MyUGZmb1BIQ0l0SkZzY2ZOUGw3TjZMVHFWd3NrV1dIUmt2T0dsTjBmNTBtaEROTlFFeWlTLVQ5UVpDUW9Ua3lpX2EzM045ZFYxbTZXUUJDeEhRN2dzNEd1c3lwM1dzMWxVdGhCWE8tWmI5Y3NSR2ZmQjZJSjYxT0I1T19ia0tqTFVYNGMwSjRSaHdid3c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a9f092b11fed",
-      "title": "Asiantuntija varoittaa: Älä ota alkoholia näiden tavallisten lääkkeiden kanssa",
-      "published": "2026-12-01T15:56:09+00:00",
-      "summary": "",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVdGQkxqMFp3TXkzcEcwaHBVckEySjdwWmNEaS10Y0dNaEcxUnN4R1ZtQ05ZTDg3czZSWERTb09lY0g3bWJmazg5SFFWT0NmYkktVFJ4NkI3Z2hRV1B6Z0NwV3VYWFM4R3RMWlowSmNaUDJDNEFYYmFzZ3haWGtyNDBzcFQ?oc=5"
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "6379e690f9a3",
@@ -589,25 +636,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jemlla1ZFUHZZUWRJTG54c3IyUjRYV2VrOFdSVC1xcUxoQzBFU3JLWEdwbC1HTVBRcXh4LWlLaGJUQXBWNVNRLWZyYjcwOXl4bUhxdC03RTFqcHV3NThnOUJ3eUlyQXMzbTc3OGtpdkdxS1ZXTUFKc09aZTVmbXNWdFpkTFQ1bGFkaWJB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
-        }
-      ]
-    },
-    {
-      "id": "0dcc875c1e46",
-      "title": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.",
-      "published": "2026-12-03T18:56:11+00:00",
-      "summary": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5"
         }
       ],
       "matched_keywords": [

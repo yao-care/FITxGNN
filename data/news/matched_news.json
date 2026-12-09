@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T00:57:32.614696+00:00",
-  "total_count": 31,
+  "last_updated": "2026-12-09T02:09:59.857670+00:00",
+  "total_count": 42,
   "matched_count": 21,
   "news": [
     {
@@ -12,6 +12,19 @@
         {
           "name": "Aamulehti",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mVnNwZ19rUmlmbUV3cnBqMzhSalF6NUZhMEl4ZlRpTW9VNXVKdktGSDA3QWpMLWVLbV9nWUNXQUFnZzFOUUhydGFrZ29zZXZpTzJPOXJYN1dkNnlNX1hYcmNHaVotUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "acf3e697ff6e",
+      "title": "Kaisa Liski rakastui ensisilmäyksellä Ernest-rakkaaseen – vain yksi asia harmittaa",
+      "published": "2026-12-08T12:00:00+00:00",
+      "summary": "Kaisa Liski rakastui ensisilmäyksellä Ernest-rakkaaseen – vain yksi asia harmittaa&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmhfVndJZ2h4cW9zQmNOOUNIZlZ1djNvRGxQeFJ0Qi1ZdURoMkQ5ZEdLMkJkZkJwNVkyelhyWFk4Yi15TDdPMm5BQllORnE5MThwRWFSbmI3QkRiLWhSd2c5RW5PUUJOZGlXWEYwM3pTYll4UFNRV0N3MFpPSXN3SzFpUEdHNVhPRTBzN2dSRWxUZnRmZ1pDUWgzWDY0UTFGYUhSNE55bW0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,6 +43,45 @@
       "matched_keywords": []
     },
     {
+      "id": "e85e4dca6d6b",
+      "title": "Elokuvaohjaaja Kaija Juurikkala on kuollut",
+      "published": "2026-12-07T08:20:09+00:00",
+      "summary": "Elokuvaohjaaja Kaija Juurikkala on kuollut&nbsp;&nbsp;Pitäjänuutiset",
+      "sources": [
+        {
+          "name": "Pitäjänuutiset",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hMm05Y0xTeVFkYWVmUTFRNEJmNnc5bjFNdVJ1ekZFYkIzT3NaVkNfUzFqd0l6S2x4TGRiTnlSV25zcnpEbDlILVNrOW9EWmhuMGRNYk9hNVAtWmFwLW1B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "47a5ce24d44d",
+      "title": "Harvinainen geneettinen sairaus, joka aiheuttaa useita aivohalvauksia, löydetty.",
+      "published": "2026-12-07T05:39:12+00:00",
+      "summary": "Harvinainen geneettinen sairaus, joka aiheuttaa useita aivohalvauksia, löydetty.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0hyTURjYXEwRUI0eTJfVUJxckw3SklURFNRaVp4c3dsbDE2bzJKaldNbVcxZXViMm1rRVdoX0NtTk0zWnVjQVBZRHlNNTc3R2JVT2tNbjlBY25Hejk0c0VlR0M4MkRCMDYtOFZ3ZF9LYVBSSEJlVFU4bkJFdjVuS0paYUdIclREWmEwZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e19561d38fe",
+      "title": "Kaisa Liskiltä poikkeuksellinen ulostulo vaikeuksistaan: \"Olin ihan varma, että kuolen\"",
+      "published": "2026-12-07T04:30:00+00:00",
+      "summary": "Kaisa Liskiltä poikkeuksellinen ulostulo vaikeuksistaan: \"Olin ihan varma, että kuolen\"&nbsp;&nbsp;Seiska.fi",
+      "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY0pmMFVGeGI5Rkd1UmxJOEpwTnBOUDBMbjV5LUlCN2piSUc2SlA4dHFid3R0OXV6U0VIUUMwLVJsQ1dFNDUxV0xzaHRXbVhjNFpEZ3ltQW93aWtmQjlvQ3U1M2VKYmYzbkpJZW8wZHBJNzhLMlpQckRPV2pEbF9GYVlPVC1OOTdrSEhlZTVNM1cyMTdEWVZfMzluNHU2MGFZMWFIeG00UnBhQ0lQbHdMOS1rMWtob2pPNU9HcWtYbldhSG9FUGg0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "7d8a632d7428",
       "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
       "published": "2026-12-07T04:00:00+00:00",
@@ -43,6 +95,84 @@
       "matched_keywords": []
     },
     {
+      "id": "f224968a6b77",
+      "title": "Ben Zyskowiczin viimeiset Linnan juhlat – Koskettava haastattelu",
+      "published": "2026-12-06T16:46:26+00:00",
+      "summary": "Ben Zyskowiczin viimeiset Linnan juhlat – Koskettava haastattelu&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVVRE9uajl1QkRCUi1EVTF0RkJxR2RkUnZyX0lSOVJpNmJ3UERZbWVOUDUzWTNzNmxOSW1ZSmx1eFpZa3FtQmpYbzdHdUVUc3BKRV8wczFSS2FsR0tLMmpZY0JLd1Vsb2hxempmd2txMXUwVFJfdEY3Y2lONWhNQlRnSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6103c9a33ce9",
+      "title": "Alexander Stubbilta ja Suzanne-puolisolta yllätyspaljastus!",
+      "published": "2026-12-06T16:35:54+00:00",
+      "summary": "Alexander Stubbilta ja Suzanne-puolisolta yllätyspaljastus!&nbsp;&nbsp;Seiska.fi",
+      "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl85U3ZGdkdZaHVzVTBYQjdxQ2RKSHR1dzNYRjBDWlVhLWZ3UEFubUF2VThRWC1LdnJHRkxkSDBWRHBxUWJCMzBvMWRoYVZJWmNCeHRnTEczb1VJb1U1ZWo3Ujl1ejRrQUlJdUs2b0pzcWRDRzZQUkhuX1o0MGdQY2thSDhhSC1MOUtWWUd1OUZxbnZvUEdXLTZvanY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4dbd72876d61",
+      "title": "Tämä outo oire kasvoissa voi olla aivoinfarktin hälytysmerkki",
+      "published": "2026-12-06T08:30:00+00:00",
+      "summary": "Tämä outo oire kasvoissa voi olla aivoinfarktin hälytysmerkki&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaTG52M1daUS14N213TzRjTU5rVXotRkpuZUFfVUphS2kxaHJiVVNmNjVnZUZnZDY0aWFFM01yQlNROTQyOWozT3N2ZUUwNEVveFZtMl9mWUlMR0JV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0d6ef1dcf721",
+      "title": "Linnan juhliin valmistautuva Ben Zyskowicz jyrähtää: ”Skandaali”",
+      "published": "2026-12-06T05:00:16+00:00",
+      "summary": "Linnan juhliin valmistautuva Ben Zyskowicz jyrähtää: ”Skandaali”&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KWDNsNklXMEJDWVc5OHd1aXZONXZPZWhzQmFTMlczZTNQVm1zNi1YQWl0UDNCSUtoZEJZTTdCSTFpS01zNEIycGhMdC1HMFplNGJ5OWs0c044VzFkZEsybUticW1Od3dhZDd0UlRVUlBTbDd2S2VwSXdKejREcDA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8e1863169b4f",
+      "title": "AIDSin lopettamisen tavoite: Tie on edelleen täynnä esteitä.",
+      "published": "2026-12-06T01:03:35+00:00",
+      "summary": "AIDSin lopettamisen tavoite: Tie on edelleen täynnä esteitä.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTl4UHhqNklVOVBYYVZrUnhiV1NfdGlUZGNFdHB2ZF80RGl3SEVXNlI4NmVybEVaR2Zic1BKMENhVi1kbUo5aGhyTk9reGxUTzVuaVlyZ3RIRXdueHhiZ2J5d3lvcWFfTGN1TXJKYkF6ZjNJVmdzUmdzTXZHaTF2Q0UzYXJwQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bee8bd030766",
+      "title": "HIV-positiiviset voivat elää tervettä elämää; älä hylkää sairaita.",
+      "published": "2026-12-05T15:55:36+00:00",
+      "summary": "HIV-positiiviset voivat elää tervettä elämää; älä hylkää sairaita.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2hITl9xS1lmQ1poQkstdFI5Uk9RRlJpbVV5RzBzQmZvYXdiQllwRDg0VkR5SjdMWWJXUGo4RFJYTGhoZk5XcTBhSVE1LXAyc3F0YWN2RFVjNHJrWV8tNkk5b1JTc3BUQnYybjJfeE51LXYxNlBZNkZwVzc3N0h4OG9lZEpDekJuMGZIaQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "1cd2a0f1102f",
       "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
       "published": "2026-12-04T13:58:10+00:00",
@@ -51,6 +181,19 @@
         {
           "name": "Hyvä Terveys",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjdlZ3VVZGNJQUxwZEVKR0hob3JYM0JPTFV2TnZyS3hzekFpTjctc3F5SU0wTWZsS1daNVpIQVd1aEsxMzJTckc4cjBjdGlpVndoOF9KZGREdFNVUVRfcW55bTBIV2huYktGanA4WDZVRWxmRjlsOGV4OUgzNm9OQ0pJbFF6eWNrWTJEWWNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "36c86cc28f56",
+      "title": "Aivovammaliitto sopeuttaa toimintaansa rahoitusleikkausten vuoksi | Aivovammaliitto ry - STT Info",
+      "published": "2026-12-02T10:30:44+00:00",
+      "summary": "Aivovammaliitto sopeuttaa toimintaansa rahoitusleikkausten vuoksi | Aivovammaliitto ry&nbsp;&nbsp;STT Info",
+      "sources": [
+        {
+          "name": "STT Info",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUJfb1ZBYklTeDlYdWRUUUlyOUNJVmhTSnZjY3lHRFVtaElLd3RIOTJMRVhKbUgzTG1jU3c5UDNqQ3MyUGZmb1BIQ0l0SkZzY2ZOUGw3TjZMVHFWd3NrV1dIUmt2T0dsTjBmNTBtaEROTlFFeWlTLVQ5UVpDUW9Ua3lpX2EzM045ZFYxbTZXUUJDeEhRN2dzNEd1c3lwM1dzMWxVdGhCWE8tWmI5Y3NSR2ZmQjZJSjYxT0I1T19ia0tqTFVYNGMwSjRSaHdid3c?oc=5"
         }
       ],
       "matched_keywords": []

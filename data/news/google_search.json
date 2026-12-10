@@ -1,6 +1,6 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T23:27:59.618522+00:00",
+  "fetched_at": "2026-12-10T23:35:25.078845+00:00",
   "count": 3,
   "queries": [
     "allerginen astma",
@@ -64,7 +64,7 @@
     "fibroepiteliaalinen polyyppi",
     "fototoksinen ihottuma"
   ],
-  "failed": 0,
+  "failed": 4,
   "news": [
     {
       "id": "d599172cfb32",

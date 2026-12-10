@@ -1,278 +1,83 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-09T15:32:23.917688+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-10T05:57:26.137202+00:00",
+  "count": 1,
   "queries": [
-    "fototoksinen reaktio",
-    "galaktosemia",
-    "ganglioneuroblastoma",
-    "glykogeenikertymätauti",
-    "glykogenoosi",
-    "gonorrea",
-    "haiman vajaatoiminta",
-    "haimatulehdus",
-    "hemangioendoteliooma",
-    "hemofilia",
-    "hemofilian oireinen muoto naispuolisilla kantajilla",
-    "hemokromatoosi",
-    "hemosideroosi",
-    "henkitorven ahtauma",
-    "hepatiitti A",
-    "hepatiitti B",
-    "hepatiitti C",
-    "hepatiitti E",
-    "hepatopulmonaalinen oireyhtymä",
-    "hermosärky",
-    "hiivasieni-infektio",
-    "histrionic personality disorder",
-    "hiustenlähtö",
-    "hydatidoosi",
-    "hydranencephaly",
-    "hypertyreoosi",
-    "hypertyroksinemia",
-    "hypokaleeminen jaksoittainen halvaus",
-    "hypokalemia",
-    "häntäluukipu",
-    "ihomelanooma",
-    "ihon B-solulymfooma",
-    "ihon T-solulymfooma",
-    "ihonuppu",
-    "ihotulehdus",
-    "ikäkaihi",
-    "ileus",
-    "inkluusiokappalemyopatia",
-    "inkluusiokappalemyosiitti",
-    "invertoiva papillooma",
-    "iskeeminen sairaus",
-    "johtumishäiriö",
-    "julkisten paikkojen pelko",
-    "juoppohulluus",
-    "jännetulehdus",
-    "jäykän ihmisen oireyhtymä",
-    "kaliumin puutos",
-    "kalkkeutuva jännetulehdus",
-    "kalkkiolkapää",
-    "kalkkitendiniitti",
-    "kammioväliseinän aukko",
-    "kandidiaasi",
-    "karvasoluleukemia",
-    "kasvain",
-    "kasvukarsastus",
-    "kaulan keskilinjan kysta",
-    "keliakiarungon puristusoireyhtymä",
-    "keuhkoahtaumatauti",
-    "keuhkoblastooma",
-    "keuhkojen hamartooma"
+    "neovaskulaarinen glaukooma",
+    "neuroblastooma",
+    "neuroosi",
+    "neurotrofinen keratopatia",
+    "nuha",
+    "näärännäppy",
+    "obsolete hypertelorism",
+    "obsolete hyperuricemia",
+    "obsolete neurogenic bladder",
+    "okasolusyöpä",
+    "pahanlaatuinen kasvain",
+    "pakko-oireinen häiriö",
+    "papillaarinen sidekalvotulehdus",
+    "paranasal sinus neoplasm",
+    "paranoidinen persoonallisuushäiriö",
+    "parapsoriaasi",
+    "paratyfus",
+    "peptinen haava",
+    "peptinen haavatauti",
+    "perinnöllinen angioödeema",
+    "perinnöllinen hemokromatoosi",
+    "perinnöllinen kaljuuntuminen",
+    "periodinen paralyysi",
+    "pitkäaikainen masennus",
+    "pitkäaikainen poskiontelotulehdus",
+    "pneumokystiskeuhkokuume",
+    "pneumokystoosi",
+    "pohjukaissuolen haava",
+    "pohjukaissuolen tukos",
+    "polttava suu -oireyhtymä",
+    "ponnihäntäoireyhtymä",
+    "poskiontelotulehdus",
+    "posturaalinen takykardiaoireyhtymä",
+    "pre-eklampsia",
+    "preeklampsia",
+    "priapismi",
+    "primaarinen amyloidoosi",
+    "primaarinen hyperoksaluria",
+    "primaarinen ihon B-solulymfooma",
+    "progesteronireseptorinegatiivinen rintasyöpä",
+    "pseudoakondroplasia",
+    "pseudoallergia",
+    "psoriaasi",
+    "pulmonaalihypertensio",
+    "pulmonary arteriovenous malformation",
+    "pusutauti",
+    "pyelonefriitti",
+    "pyruvaattikinaasin puutos",
+    "rabdoidikasvain",
+    "rakkulainen märkärupi",
+    "rasitusanafylaksia",
+    "raskausmyrkytys",
+    "raskausosteoporoosi",
+    "relapsoiva MS-tauti",
+    "relapsoiva-remittoiva multippeliskleroosi",
+    "renal cell carcinoma",
+    "retiniitti",
+    "reumatoidiartriitti",
+    "rhabdomyosarcoma",
+    "riniitti"
   ],
-  "failed": 3,
+  "failed": 1,
   "news": [
     {
-      "id": "aa384c16a8ec",
-      "title": "Veripalvelu aloittaa verenluovuttajien hepatiitti E -testauksen - Veripalvelu",
-      "published": "2026-12-07T10:27:57+00:00",
-      "summary": "Veripalvelu aloittaa verenluovuttajien hepatiitti E -testauksen&nbsp;&nbsp;Veripalvelu",
+      "id": "4e6d53e44142",
+      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään - Kotiliesi.fi",
+      "published": "2026-12-05T12:01:14+00:00",
+      "summary": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään&nbsp;&nbsp;Kotiliesi.fi",
       "sources": [
         {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkR3dWVFcV96UWFYQklpajhaMV9teE1JS2ViR0l0MXhMdWhEMHA4TDJtNW1Oc0NncXVvLU5jc1NJWkJPQURrSlYwZlFFeEx4bHdBZUVIVElJcXdpYV9WMXcxVV8tcWxIN3JYUkhvUy1VSzllWG1uMHFvVzBpUU9RazFWMlA4Z09vTXZ4X3ZhR3V6T2lW?oc=5"
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
         }
       ],
-      "query": "hepatiitti A"
-    },
-    {
-      "id": "02d224167b51",
-      "title": "Terveys | Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen - Satakunnan Kansa",
-      "published": "2026-12-06T14:00:00+00:00",
-      "summary": "Terveys | Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen&nbsp;&nbsp;Satakunnan Kansa",
-      "sources": [
-        {
-          "name": "Satakunnan Kansa",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DZlFnbl9IUE5MMHprd21kZHRKakNFTlRrTmpYX19CYXJnNlJOdWlYMHJhT2ZNWmNwRE9lU2hSS05CR0lTRXRiVlBFWVhnM3ZhekNpbEtqdXZNYTEzTXRVY1BNUzRnbm1vc1AzWjB3?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "8386dcf8f667",
-      "title": "Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen - Veripalvelu",
-      "published": "2026-12-09T09:46:15+00:00",
-      "summary": "Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhtTXQ1SUFrTkpxRl9QMWlkSHo1U3BTOGpIUzRlWldMT1ZjT3hzc0Q1QXpha1dHX1JkZjVCcHdLTUV3LTJUMk4wNWdBY0c4aFprcktUU0FtYVFldkF0b0xMRW5kajRQTFRhcFBDQXlGck5PMkl4SWgwcDdXa3FyLVZBTHA1UW9qaFdmX1dOcHF6T3M?oc=5"
-        }
-      ],
-      "query": "hepatiitti E"
-    },
-    {
-      "id": "177d14245cb3",
-      "title": "Veripalvelun biopankki ja Switchpoint Bio yhteistyöhön sairauksien biologisten muutosten tunnistamiseksi verestä - Veripalvelu",
-      "published": "2026-12-09T06:33:31+00:00",
-      "summary": "Veripalvelun biopankki ja Switchpoint Bio yhteistyöhön sairauksien biologisten muutosten tunnistamiseksi verestä&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnp5R0FMQXlrc3B5alNHVWYyVnNhNWlJNnVpbG9Vc0pBS1pWV1BFNlRVYVJYRW9iZHVKTk9NQWFCWGo1SXNsV3c4VlBRWkVMUTF2YzYwUWI4aHVfQk9JUHd2SGo5NzRuRERkOTFzM3Rfa0ZOUjh4UDNmbngtaXdMcFo3SVdvM2dWUnBZa25GeFdnRkp4UVV4WDZWUlRfMDVXaVRoSFhVdjZ5QVgwZXk4WExfdEJaSWQxbk5qaDQtX0lESlZ3NVdNNDN0MmFqT0dyczV1RzBEWQ?oc=5"
-        }
-      ],
-      "query": "hepatiitti E"
-    },
-    {
-      "id": "d744c3c877b5",
-      "title": "Sähköisessä terveyskyselyssä käyttöhäiriö - Veripalvelu",
-      "published": "2026-12-08T14:49:14+00:00",
-      "summary": "Sähköisessä terveyskyselyssä käyttöhäiriö&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pekxDc2Q1d0p3NlUxWHRCa3dwb1FlRXR0amtRbE9tMFNGVVdJdmxnRElINHJPNDBVWk9zM2tyTUdCRjJmQVBka0JHdEpCT1QtT25lQVd1bFB3TkZmZHU4cUZJeWV0NUJBUGNjMTZFc2JzZ3l2Tm1ZaQ?oc=5"
-        }
-      ],
-      "query": "hepatiitti E"
-    },
-    {
-      "id": "289e16927e11",
-      "title": "Hiuksia lähtee suihkussa paksuina tukkoina – Lääkäri kertoo, mistä yksinkertaisesta ongelmasta se johtuu: “Voi ihan tosissaan tehdä sen” - Iltalehti",
-      "published": "2026-12-07T07:55:37+00:00",
-      "summary": "Hiuksia lähtee suihkussa paksuina tukkoina – Lääkäri kertoo, mistä yksinkertaisesta ongelmasta se johtuu: “Voi ihan tosissaan tehdä sen”&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObERrcWR2UHo4WkxNWGtVZ1BfMjJoTzVYdXJqZ2JWamlzVFVWUUhmZjNRT1psNWdhUjVPdGlNMTFGSEFCV2VxanRIWUJzaGFwVzlvYlJfWHo3YkkyNXpvMGpmR2tRWFFqbHkxdUNYMjc3VjJJMlpSNWZQb3BJNXM1V2w0MWliRXJyMEFtTDdjQ2hJZjhMNmc?oc=5"
-        }
-      ],
-      "query": "hiustenlähtö"
-    },
-    {
-      "id": "46d5614a9b5f",
-      "title": "Auri Kananen kertoi uutta tietoa aivokasvaimestaan – leikataan jo ennen vuodenvaihdetta - Newsner Suomi",
-      "published": "2026-12-09T12:50:22+00:00",
-      "summary": "Auri Kananen kertoi uutta tietoa aivokasvaimestaan – leikataan jo ennen vuodenvaihdetta&nbsp;&nbsp;Newsner Suomi",
-      "sources": [
-        {
-          "name": "Newsner Suomi",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaHRab1A3MkdoZkZSbkktTUpRZldXSzZGNTBxOG5YV2ZfUDNsUzlOcFhNRHRIUFdha3ZVdGhld09qNGNCaW80eDVlYWNSVXJBa1VNNGRESzVxYklpal91enc2S0VGOVFrZnZpRVlFeUdlZw?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "89678d9afb38",
-      "title": "Auri Kananen: Uutta tietoa aivokasvaimesta - Seiska.fi",
-      "published": "2026-12-09T11:50:56+00:00",
-      "summary": "Auri Kananen: Uutta tietoa aivokasvaimesta&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEVrYTcwaHd1NzN6Mm5nWG9felNxLU85Sm03LUNVQkplZHF4OTYwdDQ5cU5TZFIwRXhuT0RibHRpcEdBNkJyYzVVeGhvanFWdE5jdDFoalBwM0w3QUpTZ2I3SER6c3B0WVJoVTZobkF1VVBXdE5LQzlQcGRNelhuWllSS3dVUQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "fbd7a1b0ae6a",
-      "title": "Podcast: Alona Kuusisto sairastui syöpään - mtvuutiset.fi",
-      "published": "2026-12-09T04:01:09+00:00",
-      "summary": "Podcast: Alona Kuusisto sairastui syöpään&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYndXSUpZRExvd2x2cVpueFR6Tm1aQkNJM3p5Wi1qRjNGWWdDZk9TSF9mdFJkVC1OTElpUUtIUDlSWjlhbWRvSlJoMWVmeUlOcV9JbldFZW05QzZVTTh4eFpwU3hudWg0eGFCdzVSb1NIOEFWTU9TZWlUS2VLS2otWHNHTURDTzVqY0pHQQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "26d04fd12915",
-      "title": "Alona Kuusisto, 42, podcastissa: Syöpä - Iltalehti",
-      "published": "2026-12-09T04:00:09+00:00",
-      "summary": "Alona Kuusisto, 42, podcastissa: Syöpä&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORjRyaHdKdFpuUU1MY2RoRFo3WWk2YVpiaUtFRmpIbnlTMDBtNjdrdjhIRFNRSnE5NXp6T1lidHlJNnhrZTJjMC1yZmxiM0xmckE4dk5ZNFFsbV85eTVMWkg5WFZFbEtNOG1PeEViRnJJcnZKZm55Sk5KTmd4NjBMZHdLaw?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "6d1a5fc0384f",
-      "title": "Podcast: Alona Kuusisto sairastui syöpään - Ilta-Sanomat",
-      "published": "2026-12-09T04:00:00+00:00",
-      "summary": "Podcast: Alona Kuusisto sairastui syöpään&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mUVhDcjZ1T0F5Tk5ZcFI2NzRWWEd3ZFRvWGZ4UUFIYjRTWGQ2RTlaT1lmZExxODZ2aWhVRWVRbV82RkI2VmNrSnh6R3d2dDFyNnp4RXFLOGlXTlE?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "e515f9eb820e",
-      "title": "18-vuotiaalla tytöllä oli kasvain silmän lähellä; leikkauksessa tekivät yhteistyötä kahden sairaalan lääkärit. - Vietnam.vn",
-      "published": "2026-12-09T02:20:18+00:00",
-      "summary": "18-vuotiaalla tytöllä oli kasvain silmän lähellä; leikkauksessa tekivät yhteistyötä kahden sairaalan lääkärit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbExaQTUyQmFSYnh5T1U5MDR4bklpVU9VTnlaNDZ2ajMwTUd2ckxieVNQMUltMzBOTlZCdk05MzNuUHU2VWlIc3VVc0RwVVpiT2ItNlJSeWRCZk5SamtEeHRvRHRKTl9jV242d0tHU0MxMFVSN1JfVmMyN2g1MVBFaXV0WHBqSzZOU3pDLWZINUUyZXVjaG1YcDh3OVRnZw?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "75c501ee1f64",
-      "title": "Koripallon kokoinen 10 kilon kasvain löytyi miehen mahasta – sattumalta! - Tekniikan Maailma",
-      "published": "2026-12-07T17:39:00+00:00",
-      "summary": "Koripallon kokoinen 10 kilon kasvain löytyi miehen mahasta – sattumalta!&nbsp;&nbsp;Tekniikan Maailma",
-      "sources": [
-        {
-          "name": "Tekniikan Maailma",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFJ1QmNkN0ZMcVBlTExxU0IyV2pWdzBFVkZJUHJDbHRYT1k1OFVmRE5lQUdTSHdGdXdwY21Tc25jRDlGSkxmQTZaMnNoaU15ZENqc0xueFNxSWN6Y0NSdEs2NWdOQ1MwX3NEblh2SXNoWjh2aGZfdncwd0VMR0p5VEhXYUpsY3BFbl9LUkNRUmx2amJZODNXUFdMNXBmS2M?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "6261ff5eb158",
-      "title": "Lääkärit neuvovat olemaan ottamatta jatkuvaa päänsärkyä kevyesti. - Vietnam.vn",
-      "published": "2026-12-05T07:05:38+00:00",
-      "summary": "Lääkärit neuvovat olemaan ottamatta jatkuvaa päänsärkyä kevyesti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2pGWDRTdjVXd0lnN29oS1huRnlnMlA4VW9XRzBiQTRqTzhBMHJ3N2ZNWEg2SnAzanI0UnN5MWdfWVY2UmFXWnJ3VUZKSW9BWGZzNzMwbm9odFg3NGFUTm00NHktR0xTRXpkOHVJZUQ0ZGZPcWx4N3ZMTURTVV9kUFBKcFVib2gtdm5iWkJ0WE5Ndw?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "117b3a1a468c",
-      "title": "Radiojuontaja Kimmo Vehviläinen sai kuulla omasta ja tyttärensä syöpädiagnoosista samana päivänä - Etelä-Suomen Sanomat",
-      "published": "2026-12-04T19:32:06+00:00",
-      "summary": "Radiojuontaja Kimmo Vehviläinen sai kuulla omasta ja tyttärensä syöpädiagnoosista samana päivänä&nbsp;&nbsp;Etelä-Suomen Sanomat",
-      "sources": [
-        {
-          "name": "Etelä-Suomen Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IRnNDNEU0emtBZGVtWjNFenhkQVhQaFB5c0hFU21sbjBEQzA5WnhuOXNCTnEyN1dvVVZmb051dE5PQWphMER3ZzZUazVZRERtQXdtYV9SVQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "0dcc875c1e46",
-      "title": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä. - Vietnam.vn",
-      "published": "2026-12-03T18:56:11+00:00",
-      "summary": "Viedessään veljeään kemoterapiaan, 44-vuotias mies huomasi yllättäen, että tällä oli syöpä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5"
-        }
-      ],
-      "query": "kasvain"
+      "query": "okasolusyöpä"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T05:58:14.534270+00:00",
-  "total_count": 34,
+  "last_updated": "2026-12-10T23:28:47.123546+00:00",
+  "total_count": 37,
   "matched_count": 26,
   "news": [
     {
@@ -12,6 +12,19 @@
         {
           "name": "Iltalehti",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "da53a67e285e",
+      "title": "Järkyttävän uutisen saanut Titta Makkonen, 52, suree kaikkea, mikä kuollessa jäisi kesken",
+      "published": "2026-12-10T03:00:00+00:00",
+      "summary": "Järkyttävän uutisen saanut Titta Makkonen, 52, suree kaikkea, mikä kuollessa jäisi kesken&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ1FZc1drLUpLZUQ4X1R5Q2ZRdk8yQjhwVzJhMGNTT1JVdXBXeVExQWx5S1dNcnVwUkZPMjk2YmVBQVRCUWwtRHpFWDBydTlTWWo2eTZpVFUxSHZHNDd4ZUdjVzlBeVVWdlUydjBvRWk2R2d4cHppNUtuX2ZJa2h3TXQ1cTlMeWJMTnVuRmhPSlM3VklTakFsSXFUcGdlMG9tYnZNRWg5cnh2WVQ4TUpvaWdXZnBiaUtFUmhYc2JJWDNxRmVKakE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,6 +43,32 @@
       "matched_keywords": []
     },
     {
+      "id": "92ffe3c3f523",
+      "title": "Sylvian joululaulu sai palata lauluvihkoon – Kauneimpia joululauluja lauletaan jälleen myös Kauhavalla",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Sylvian joululaulu sai palata lauluvihkoon – Kauneimpia joululauluja lauletaan jälleen myös Kauhavalla&nbsp;&nbsp;Komiat",
+      "sources": [
+        {
+          "name": "Komiat",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDJPLS1uT1NqWHJnM05VTXZacWc5Z3FudlJDYTBJZk5vQ3hRNDV0cnl0NXoxM2FyNGdraVFkZmpwVnZQWmI1NHBOektDRndwbkRVamRoaDZWcXJDekNhVzNqaFRSbExkVEFJQjQ1dmVqOENpd0dFTzBhMjAtbHctdHpYQlp4N0VW?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d599172cfb32",
+      "title": "Korkeat basofiilit: syyt ja milloin huolestua täydellisessä verenkuvassa (CBC) - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Korkeat basofiilit: syyt ja milloin huolestua täydellisessä verenkuvassa (CBC)&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDJGOGc2SmhDVjlFXzVUWFN1eVd6RXQzUzNPdURabExyX0pnemZ2QlU5dy16QlJwWFJVaUo2VkN1LWpsZGRLYnBTdnBlTnF5OFBjaUdqZk84WEd3UFdya2VlaTF6MG1fRE05SHBnQ1EtWlFfUHBOSi0yWkg1eUwtSHQ1dHhRM29H?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "7d8a632d7428",
       "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
       "published": "2026-12-07T04:00:00+00:00",
@@ -41,25 +80,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "4e6d53e44142",
-      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään",
-      "published": "2026-12-05T12:01:14+00:00",
-      "summary": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään&nbsp;&nbsp;Kotiliesi.fi",
-      "sources": [
-        {
-          "name": "Kotiliesi.fi",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
-        }
-      ]
     },
     {
       "id": "1cd2a0f1102f",
@@ -125,6 +145,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "4e6d53e44142",
+      "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään",
+      "published": "2026-12-05T12:01:14+00:00",
+      "summary": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään&nbsp;&nbsp;Kotiliesi.fi",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ScS1SMm1JVWVBZDRnZk9WTnNfbkZBd3ZQdVRkc1g3eGZBRkM2WXVZb2hBbUVBelZlSDlMMFB2aUFPLVhSLWJiZ1RWWVA1cEd4eEdvUlZzdF9OX1lTb3hwa1gxQ2VabDByeEh5enpvTEg3V0EzTlBwSU5OclU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
     },
     {
       "id": "8386dcf8f667",

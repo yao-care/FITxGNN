@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-11T12:21:42.746181+00:00",
-  "total_count": 35,
+  "last_updated": "2026-12-12T06:11:42.423226+00:00",
+  "total_count": 42,
   "matched_count": 26,
   "news": [
+    {
+      "id": "019f02f0fd33",
+      "title": "How Do They Do It? To 28.01.2027 klo 23.40",
+      "published": "2026-12-10T22:49:57+00:00",
+      "summary": "How Do They Do It? To 28.01.2027 klo 23.40&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfTmZGa0pwZHFhcFNTQ3BYdmNJV2RWVzNKVlF3TjJpeDR5YXZfSU9hWFF6SmhTZDJvN1plY1JIeGhSTW52VkVORlVUd0lDRjIwZy0wY1lncVR0MW9adWo1eENIOG80clpGRDhYRg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8d0600fc91ab",
+      "title": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat",
+      "published": "2026-12-10T09:00:00+00:00",
+      "summary": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat&nbsp;&nbsp;Järviseutu",
+      "sources": [
+        {
+          "name": "Järviseutu",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemJmZ3BEcGlDVWRUN090N2lWUk9tek9NVHltQ0NhdVBYY3AzdFVBRmVQVmE1WENYM2VsXzlENnljWjhaY0xNSEhlM2laRlM4TWhaNTQ0ZU5OeEU5bE9JazBkNWcyY29PSHlxdkRQUlFnNjBZdHEtb2J0alI3bC02R0NpSGFFSTNvSF9mNC1wcW5HOWV3Mnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "df5e643ce892",
       "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli",
@@ -17,14 +43,66 @@
       "matched_keywords": []
     },
     {
-      "id": "6298fa12b236",
-      "title": "He aloittivat masennuslääkkeet teini-iässä – Kaksi aikuista naista kertoo, millaista elämä lääkkeiden kanssa on ollut",
-      "published": "2026-12-08T19:00:00+00:00",
-      "summary": "",
+      "id": "dc60b3ba5504",
+      "title": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus",
+      "published": "2026-12-09T15:18:00+00:00",
+      "summary": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wRGdBVmFZdHN4bldPVGFYS2xtX0hUa2V2LXpvV3NWQVcyU0VxMndXOGVLb0Q2OHctTWlFb2w1OEZsZXlUeEdQVHJlMmtpS3YzaTQ1cTNZeTh2YjVHaDlZ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "97bf6f8f5155",
+      "title": "Entinen HIFK-peluri sai karun diagnoosin",
+      "published": "2026-12-09T14:40:41+00:00",
+      "summary": "Entinen HIFK-peluri sai karun diagnoosin&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QUkzYm05bjVNMW5rWk9EbHhQb1F2eEl0UDZQTlN6VXJyN3VyUTc0dklBdVFiRFF6VFRURDREbkw5RTh1aWhzczFPcnlBUkJMY3dwTTdHMlhrRVF1ZjRCV3BxQmw1elNEZ20tSnd4c2FmQzNjSWk0dnljamIyZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c8c97ce1729f",
+      "title": "Hengissä vielä päätepysäkillä",
+      "published": "2026-12-08T13:01:00+00:00",
+      "summary": "Hengissä vielä päätepysäkillä&nbsp;&nbsp;Demokraatti.fi",
+      "sources": [
+        {
+          "name": "Demokraatti.fi",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPbDRTTFMtRmMydXp0VVJfWGNjUjdwRmhaUlJSTGZMRlFUSFFIMXFJNlA2ejZJY3FTNG1VRmpmVVZKNzBCVW9OS2JlWkIxVG5xOFA0OVgxSXlMVnlhQkYzc1R3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "60bf960501de",
+      "title": "Tekstarit | Kieli on avain suomalaisuuteen, kulttuuriin ja yhteisöllisyyteen",
+      "published": "2026-12-08T09:00:00+00:00",
+      "summary": "Tekstarit | Kieli on avain suomalaisuuteen, kulttuuriin ja yhteisöllisyyteen&nbsp;&nbsp;Aamulehti",
       "sources": [
         {
           "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mVnNwZ19rUmlmbUV3cnBqMzhSalF6NUZhMEl4ZlRpTW9VNXVKdktGSDA3QWpMLWVLbV9nWUNXQUFnZzFOUUhydGFrZ29zZXZpTzJPOXJYN1dkNnlNX1hYcmNHaVotUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La01zMzNUTnpjLXV2UmdKVjBKQnkySGhQUHptbmR4SC1TSmI5eTYyaDdLWlFXNWJWaUNRUTFjQlFoS1VtWmxrUnJOajY4eWVRbC1ZU05hWG55LThTVmVVVFpLbHA5dFNJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9c4d8f5f4b57",
+      "title": "Suomalaistutkijoilta löytö MS-taudin etenemistä",
+      "published": "2026-12-07T07:05:16+00:00",
+      "summary": "Suomalaistutkijoilta löytö MS-taudin etenemistä&nbsp;&nbsp;Stara.fi",
+      "sources": [
+        {
+          "name": "Stara.fi",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVVueFNvYWdLenZVd3VKQzJwRG9DMURjOV8zcWt4VklWS29zSkhJVi1wZjR5WmFDdHVUY0Nxb0J4a1FMRTd1VW9LTkt2M29HVTN5QnNRVUQ0TXg4Wk0xNVJETllYWU9jajBTSUM0aFVjcGNtTXhXM1Qyb0lwZGVjWGN6YXFWazg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -38,6 +116,19 @@
         {
           "name": "Ilta-Sanomat",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYXQyR2NpNHZfemQxeVBmWnlXWDNicTdvc1g4ZmNxaWM5NVJvZHhRcEF6YWdxMnlJYmNHVFRXd2Y4WnFtb0F1dGsyMS1uUEJSbXpSMW1aOXpaVzND?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ae31a7bf4f7f",
+      "title": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa",
+      "published": "2026-12-05T12:00:00+00:00",
+      "summary": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGRwSzRIMnEyNGphUWpraEQ4bEx0M2ZtbmZmZGNsUHpIOFZkTzF6NkFMeGJHazNLOHdwZndMV2pldUY3MkFWbnhveFNVSzQ5TWRzRVlJYkRVZ2Q0SXJOeUxnc0FsNjFEbG10Q2VqakhsWHlReXVyN1Q4Z3FoUDJSbTdqT2JWb29MR19CU3Uxd00?oc=5"
         }
       ],
       "matched_keywords": []

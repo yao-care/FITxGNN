@@ -1,69 +1,174 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-11T12:20:51.731639+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-12T06:10:55.449086+00:00",
+  "count": 8,
   "queries": [
-    "keuhkon hamartooma",
-    "keuhkopussin mesoteliooma",
-    "keuhkopussin syöpä",
-    "keuhkosydän",
-    "keuhkovaltimoläpän sairaus",
-    "keuhkoverenpaine",
-    "kielen hyvänlaatuinen kasvain",
-    "kielikipu",
-    "kihti",
-    "kihtiniveltulehdus",
-    "kihtitauti",
-    "kirkassoluinen munuaissyöpä",
-    "kissan aids",
-    "kiveskasvain",
-    "kivessyöpä",
-    "klebsiella-infektio",
-    "klebsiellainfektio",
-    "kohdun polyyppi",
-    "kohtupolyyppi",
-    "kohtutulehdus",
-    "kokkygodynia",
-    "kolesteryyliesterin kertymätauti",
-    "kolibakteeri-infektio",
-    "kondrooma",
-    "konjunktiviitti",
-    "kontaktidermatiitti",
-    "koroideremia",
-    "kortisoniosteoporoosi",
-    "kosketusekseema",
-    "kosketusihottuma",
-    "krooninen B-hepatiitti",
-    "krooninen C-hepatiitti",
-    "krooninen hepatiitti B",
-    "krooninen hepatiitti C",
-    "krooninen myelooinen leukemia",
-    "krooninen poskiontelotulehdus",
-    "krooninen rinosinuiitti",
-    "krooninen tic-häiriö",
-    "kroonisen myelooisen leukemian blastikriisi",
-    "kryptokokkimeningiitti",
-    "ksantogranulomatoottinen pyelonefriitti",
-    "kuivasilmäoireyhtymä",
-    "kuivat silmät",
-    "kurkunkannen kasvain",
-    "kurkunkannen tulehdus",
-    "kurkunpää- ja henkitorvitulehdus",
-    "kurkunpään ahtauttava tulehdus",
-    "kurkunpääntulehdus",
-    "kuukautisten poisjäänti",
-    "kuukautisten puuttuminen",
-    "kylmänokkosihottuma",
-    "kylmäurtikaria",
-    "kystinoosi",
-    "lagoftalmus",
-    "lannerangan ahtauma",
-    "lannerangan spinaalistenoosi",
-    "lantion laskimolaajentumat",
-    "lantion suonikohjut",
-    "laryngiitti",
-    "laryngotrakeiitti"
+    "Lewyn kappaleiden tauti",
+    "Liposarkooma",
+    "Luminaalinen A- tai B-rintakasvain",
+    "Luokittelematon munuaissolusyöpä",
+    "Lymen tauti",
+    "Lääkkeen aiheuttama osteoporoosi",
+    "MALS",
+    "MEN-oireyhtymä",
+    "MGUS",
+    "MS-tauti",
+    "Maksainfarkti",
+    "Maksaporfyria",
+    "Manian kaksisuuntainen mielialahäiriö",
+    "Matomainen ihoatrofia",
+    "May-Thurnerin oireyhtymä",
+    "Migreeni",
+    "Mitokondrion oksidatiivisen fosforylaation häiriö",
+    "Monirauhasneoplasia",
+    "Multippeli endokriininen neoplasia",
+    "Munuaisluustotauti",
+    "Munuaisperäinen hypourikemia",
+    "Munuaistiehyeiden asidoosi",
+    "Myelodysplastinen oireyhtymä",
+    "Mönckebergin skleroosi",
+    "Naisen rintasyöpä",
+    "Nefrogeeninen antidiureesioireyhtymä",
+    "Nenänielun teratoomaa",
+    "Nenäontelon sairaus",
+    "Neuroottinen häiriö",
+    "Nikamasairaus",
+    "Obstruktiivinen keuhkosairaus",
+    "Omskin verenvuotokuume",
+    "PCP-keuhkokuume",
+    "PLA2G6-liitännäinen neurodegeneraatio",
+    "POTS",
+    "PPHN",
+    "Pagetin tauti",
+    "Pancoastin kasvain",
+    "Parameningeaalinen alkioperäinen rabdomyosarkooma",
+    "Paratyfoidikuume",
+    "Phelan-McDermidin oireyhtymä",
+    "Pienisoluinen keuhkosyöpä",
+    "Pistemäinen epiteelin keratokonjunktiviitti",
+    "Pohjukaissuolen haavauma",
+    "Postmenopausaalinen osteoporoosi",
+    "Primaarinen ihon T-solulymfooma",
+    "Primaarinen perinnöllinen glaukooma",
+    "Primaarinen verihiutaleiden vapautumishäiriö",
+    "Prinzmetalin angina",
+    "Progesteronireseptoripositiivinen rintasyöpä",
+    "Proksimaalinen 16p11.2-mikrodeleetiosyndrooma",
+    "Pseudo-von Willebrandin tauti",
+    "Pälvikaljuus",
+    "Päänahan yksinkertainen hypotrikoosi",
+    "Päänsärkyhäiriö",
+    "Quincken edeema",
+    "Rapykkä",
+    "Rasmussenin enkefaliitti",
+    "Rasmussenin subakuutti enkefaliitti",
+    "Raynaud'n oireyhtymä"
   ],
-  "failed": 7,
-  "news": []
+  "failed": 8,
+  "news": [
+    {
+      "id": "dc60b3ba5504",
+      "title": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus - Ilta-Sanomat",
+      "published": "2026-12-09T15:18:00+00:00",
+      "summary": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wRGdBVmFZdHN4bldPVGFYS2xtX0hUa2V2LXpvV3NWQVcyU0VxMndXOGVLb0Q2OHctTWlFb2w1OEZsZXlUeEdQVHJlMmtpS3YzaTQ1cTNZeTh2YjVHaDlZ?oc=5"
+        }
+      ],
+      "query": "MS-tauti"
+    },
+    {
+      "id": "97bf6f8f5155",
+      "title": "Entinen HIFK-peluri sai karun diagnoosin - Iltalehti",
+      "published": "2026-12-09T14:40:41+00:00",
+      "summary": "Entinen HIFK-peluri sai karun diagnoosin&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QUkzYm05bjVNMW5rWk9EbHhQb1F2eEl0UDZQTlN6VXJyN3VyUTc0dklBdVFiRFF6VFRURDREbkw5RTh1aWhzczFPcnlBUkJMY3dwTTdHMlhrRVF1ZjRCV3BxQmw1elNEZ20tSnd4c2FmQzNjSWk0dnljamIyZw?oc=5"
+        }
+      ],
+      "query": "MS-tauti"
+    },
+    {
+      "id": "9c4d8f5f4b57",
+      "title": "Suomalaistutkijoilta löytö MS-taudin etenemistä - Stara.fi",
+      "published": "2026-12-07T07:05:16+00:00",
+      "summary": "Suomalaistutkijoilta löytö MS-taudin etenemistä&nbsp;&nbsp;Stara.fi",
+      "sources": [
+        {
+          "name": "Stara.fi",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVVueFNvYWdLenZVd3VKQzJwRG9DMURjOV8zcWt4VklWS29zSkhJVi1wZjR5WmFDdHVUY0Nxb0J4a1FMRTd1VW9LTkt2M29HVTN5QnNRVUQ0TXg4Wk0xNVJETllYWU9jajBTSUM0aFVjcGNtTXhXM1Qyb0lwZGVjWGN6YXFWazg?oc=5"
+        }
+      ],
+      "query": "MS-tauti"
+    },
+    {
+      "id": "8d0600fc91ab",
+      "title": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat - Järviseutu",
+      "published": "2026-12-10T09:00:00+00:00",
+      "summary": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat&nbsp;&nbsp;Järviseutu",
+      "sources": [
+        {
+          "name": "Järviseutu",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemJmZ3BEcGlDVWRUN090N2lWUk9tek9NVHltQ0NhdVBYY3AzdFVBRmVQVmE1WENYM2VsXzlENnljWjhaY0xNSEhlM2laRlM4TWhaNTQ0ZU5OeEU5bE9JazBkNWcyY29PSHlxdkRQUlFnNjBZdHEtb2J0alI3bC02R0NpSGFFSTNvSF9mNC1wcW5HOWV3Mnc?oc=5"
+        }
+      ],
+      "query": "Migreeni"
+    },
+    {
+      "id": "60bf960501de",
+      "title": "Tekstarit | Kieli on avain suomalaisuuteen, kulttuuriin ja yhteisöllisyyteen - Aamulehti",
+      "published": "2026-12-08T09:00:00+00:00",
+      "summary": "Tekstarit | Kieli on avain suomalaisuuteen, kulttuuriin ja yhteisöllisyyteen&nbsp;&nbsp;Aamulehti",
+      "sources": [
+        {
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La01zMzNUTnpjLXV2UmdKVjBKQnkySGhQUHptbmR4SC1TSmI5eTYyaDdLWlFXNWJWaUNRUTFjQlFoS1VtWmxrUnJOajY4eWVRbC1ZU05hWG55LThTVmVVVFpLbHA5dFNJ?oc=5"
+        }
+      ],
+      "query": "Migreeni"
+    },
+    {
+      "id": "ae31a7bf4f7f",
+      "title": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa - Apu360",
+      "published": "2026-12-05T12:00:00+00:00",
+      "summary": "Pakottaako pollaa vähän väliä? – Neurologi kertoo, miten toistuvaa päänsärkyä voi helpottaa&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGRwSzRIMnEyNGphUWpraEQ4bEx0M2ZtbmZmZGNsUHpIOFZkTzF6NkFMeGJHazNLOHdwZndMV2pldUY3MkFWbnhveFNVSzQ5TWRzRVlJYkRVZ2Q0SXJOeUxnc0FsNjFEbG10Q2VqakhsWHlReXVyN1Q4Z3FoUDJSbTdqT2JWb29MR19CU3Uxd00?oc=5"
+        }
+      ],
+      "query": "Migreeni"
+    },
+    {
+      "id": "019f02f0fd33",
+      "title": "How Do They Do It? To 28.01.2027 klo 23.40 - Ilta-Sanomat",
+      "published": "2026-12-10T22:49:57+00:00",
+      "summary": "How Do They Do It? To 28.01.2027 klo 23.40&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfTmZGa0pwZHFhcFNTQ3BYdmNJV2RWVzNKVlF3TjJpeDR5YXZfSU9hWFF6SmhTZDJvN1plY1JIeGhSTW52VkVORlVUd0lDRjIwZy0wY1lncVR0MW9adWo1eENIOG80clpGRDhYRg?oc=5"
+        }
+      ],
+      "query": "POTS"
+    },
+    {
+      "id": "c8c97ce1729f",
+      "title": "Hengissä vielä päätepysäkillä - Demokraatti.fi",
+      "published": "2026-12-08T13:01:00+00:00",
+      "summary": "Hengissä vielä päätepysäkillä&nbsp;&nbsp;Demokraatti.fi",
+      "sources": [
+        {
+          "name": "Demokraatti.fi",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPbDRTTFMtRmMydXp0VVJfWGNjUjdwRmhaUlJSTGZMRlFUSFFIMXFJNlA2ejZJY3FTNG1VRmpmVVZKNzBCVW9OS2JlWkIxVG5xOFA0OVgxSXlMVnlhQkYzc1R3?oc=5"
+        }
+      ],
+      "query": "Pienisoluinen keuhkosyöpä"
+    }
+  ]
 }

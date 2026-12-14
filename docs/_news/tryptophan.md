@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Tryptophan liittyvät terveysuutiset. 8 ennustettua käyttöaihetta."
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-14
 ---
 
 # Tryptophan – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Tryptophan on?">
-Lääkkeestä <strong>Tryptophan</strong> on tällä hetkellä <strong>3 uutista</strong> ja 8 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Tryptophan</strong> on tällä hetkellä <strong>5 uutista</strong> ja 8 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,29 @@ Tämä sivu yhdistää lääkkeen Tryptophan tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (3)
+## Aiheeseen liittyvät uutiset (5)
+
+### [Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute.
+
+🔗 https://www.mtvuutiset.fi/artikkeli/levottomat-jalat-voivat-pilata-younet-asiantuntija-kertoo-kaksi-tyypillista-tunnusmerkkia/9430354](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbThFVnM3cDZ6bTVOcVpWZ2F3dTNwMWZiRFp5NDgyR0hZMGtjLXdSUzhnU25QalZrTk5hTmF6Um03T3h6clpqT2M1WGZMWG1RemNERmFYT19MeGhUUU5uR2pKb0xFMFdLQ1BFYVFwTFBDUFFiczN2UXR5VkdGRnlXWUVTU3hTZjhYX2RuRldGZ2tjZW1UalR0UE5aQW85SXBmMTdiVUlqN2hIRUQ2Ylp0ZFZqTkFGOXQ3TjRSSzdfcU0zcFgwRnNxZjhHenpDWE5PcDFaYnpJQk1oWkFuUHViM1I2TQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">levottomat jalat</span>
+
+<span class="news-basis">Yhteys: “levottomat jalat” → ennustettu käyttöaihe ”Levottomien jalkojen oireyhtymä (restless legs syndrome)” (L3)</span>
+
+Lähde: [Facebook](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbThFVnM3cDZ6bTVOcVpWZ2F3dTNwMWZiRFp5NDgyR0hZMGtjLXdSUzhnU25QalZrTk5hTmF6Um03T3h6clpqT2M1WGZMWG1RemNERmFYT19MeGhUUU5uR2pKb0xFMFdLQ1BFYVFwTFBDUFFiczN2UXR5VkdGRnlXWUVTU3hTZjhYX2RuRldGZ2tjZW1UalR0UE5aQW85SXBmMTdiVUlqN2hIRUQ2Ylp0ZFZqTkFGOXQ3TjRSSzdfcU0zcFgwRnNxZjhHenpDWE5PcDFaYnpJQk1oWkFuUHViM1I2TQ?oc=5)
+
+---
+
+### [Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä](https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">levottomat jalat</span>
+
+<span class="news-basis">Yhteys: “levottomat jalat” → ennustettu käyttöaihe ”Levottomien jalkojen oireyhtymä (restless legs syndrome)” (L3)</span>
+
+Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5)
+
+---
 
 ### [Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Rotigotine liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-14
 ---
 
 # Rotigotine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Rotigotine on?">
-Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>7 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>9 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,29 @@ Tämä sivu yhdistää lääkkeen Rotigotine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (7)
+## Aiheeseen liittyvät uutiset (9)
+
+### [Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute.
+
+🔗 https://www.mtvuutiset.fi/artikkeli/levottomat-jalat-voivat-pilata-younet-asiantuntija-kertoo-kaksi-tyypillista-tunnusmerkkia/9430354](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbThFVnM3cDZ6bTVOcVpWZ2F3dTNwMWZiRFp5NDgyR0hZMGtjLXdSUzhnU25QalZrTk5hTmF6Um03T3h6clpqT2M1WGZMWG1RemNERmFYT19MeGhUUU5uR2pKb0xFMFdLQ1BFYVFwTFBDUFFiczN2UXR5VkdGRnlXWUVTU3hTZjhYX2RuRldGZ2tjZW1UalR0UE5aQW85SXBmMTdiVUlqN2hIRUQ2Ylp0ZFZqTkFGOXQ3TjRSSzdfcU0zcFgwRnNxZjhHenpDWE5PcDFaYnpJQk1oWkFuUHViM1I2TQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">levottomat jalat</span>
+
+<span class="news-basis">Yhteys: “levottomat jalat” → alkuperäinen käyttöaihe</span>
+
+Lähde: [Facebook](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbThFVnM3cDZ6bTVOcVpWZ2F3dTNwMWZiRFp5NDgyR0hZMGtjLXdSUzhnU25QalZrTk5hTmF6Um03T3h6clpqT2M1WGZMWG1RemNERmFYT19MeGhUUU5uR2pKb0xFMFdLQ1BFYVFwTFBDUFFiczN2UXR5VkdGRnlXWUVTU3hTZjhYX2RuRldGZ2tjZW1UalR0UE5aQW85SXBmMTdiVUlqN2hIRUQ2Ylp0ZFZqTkFGOXQ3TjRSSzdfcU0zcFgwRnNxZjhHenpDWE5PcDFaYnpJQk1oWkFuUHViM1I2TQ?oc=5)
+
+---
+
+### [Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä](https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">levottomat jalat</span>
+
+<span class="news-basis">Yhteys: “levottomat jalat” → alkuperäinen käyttöaihe</span>
+
+Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5)
+
+---
 
 ### [Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
 

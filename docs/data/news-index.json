@@ -1,7 +1,77 @@
 {
-  "generated": "2026-12-14T02:13:49.515946+00:00",
-  "count": 27,
+  "generated": "2026-12-14T18:01:27.926120+00:00",
+  "count": 29,
   "news": [
+    {
+      "id": "da2220120236",
+      "title": "Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute.\n\n🔗 https://www.mtvuutiset.fi/artikkeli/levottomat-jalat-voivat-pilata-younet-asiantuntija-kertoo-kaksi-tyypillista-tunnusmerkkia/9430354",
+      "published": "2026-12-14T02:00:06+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbThFVnM3cDZ6bTVOcVpWZ2F3dTNwMWZiRFp5NDgyR0hZMGtjLXdSUzhnU25QalZrTk5hTmF6Um03T3h6clpqT2M1WGZMWG1RemNERmFYT19MeGhUUU5uR2pKb0xFMFdLQ1BFYVFwTFBDUFFiczN2UXR5VkdGRnlXWUVTU3hTZjhYX2RuRldGZ2tjZW1UalR0UE5aQW85SXBmMTdiVUlqN2hIRUQ2Ylp0ZFZqTkFGOXQ3TjRSSzdfcU0zcFgwRnNxZjhHenpDWE5PcDFaYnpJQk1oWkFuUHViM1I2TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a025899926d0",
+      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
+      "published": "2026-12-13T16:09:00+00:00",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b3187b14544c",
       "title": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"",

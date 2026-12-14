@@ -1,213 +1,161 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T02:12:57.356811+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-14T18:00:40.660105+00:00",
+  "count": 7,
   "queries": [
-    "Lewyn kappaleiden tauti",
-    "Liposarkooma",
-    "Luminaalinen A- tai B-rintakasvain",
-    "Luokittelematon munuaissolusyöpä",
-    "Lymen tauti",
-    "Lääkkeen aiheuttama osteoporoosi",
-    "MALS",
-    "MEN-oireyhtymä",
-    "MGUS",
-    "MS-tauti",
-    "Maksainfarkti",
-    "Maksaporfyria",
-    "Manian kaksisuuntainen mielialahäiriö",
-    "Matomainen ihoatrofia",
-    "May-Thurnerin oireyhtymä",
-    "Migreeni",
-    "Mitokondrion oksidatiivisen fosforylaation häiriö",
-    "Monirauhasneoplasia",
-    "Multippeli endokriininen neoplasia",
-    "Munuaisluustotauti",
-    "Munuaisperäinen hypourikemia",
-    "Munuaistiehyeiden asidoosi",
-    "Myelodysplastinen oireyhtymä",
-    "Mönckebergin skleroosi",
-    "Naisen rintasyöpä",
-    "Nefrogeeninen antidiureesioireyhtymä",
-    "Nenänielun teratoomaa",
-    "Nenäontelon sairaus",
-    "Neuroottinen häiriö",
-    "Nikamasairaus",
-    "Obstruktiivinen keuhkosairaus",
-    "Omskin verenvuotokuume",
-    "PCP-keuhkokuume",
-    "PLA2G6-liitännäinen neurodegeneraatio",
-    "POTS",
-    "PPHN",
-    "Pagetin tauti",
-    "Pancoastin kasvain",
-    "Parameningeaalinen alkioperäinen rabdomyosarkooma",
-    "Paratyfoidikuume",
-    "Phelan-McDermidin oireyhtymä",
-    "Pienisoluinen keuhkosyöpä",
-    "Pistemäinen epiteelin keratokonjunktiviitti",
-    "Pohjukaissuolen haavauma",
-    "Postmenopausaalinen osteoporoosi",
-    "Primaarinen ihon T-solulymfooma",
-    "Primaarinen perinnöllinen glaukooma",
-    "Primaarinen verihiutaleiden vapautumishäiriö",
-    "Prinzmetalin angina",
-    "Progesteronireseptoripositiivinen rintasyöpä",
-    "Proksimaalinen 16p11.2-mikrodeleetiosyndrooma",
-    "Pseudo-von Willebrandin tauti",
-    "Pälvikaljuus",
-    "Päänahan yksinkertainen hypotrikoosi",
-    "Päänsärkyhäiriö",
-    "Quincken edeema",
-    "Rapykkä",
-    "Rasmussenin enkefaliitti",
-    "Rasmussenin subakuutti enkefaliitti",
-    "Raynaud'n oireyhtymä"
+    "lasiaisen irtauma",
+    "lasiaisirtauma",
+    "laskimosairaus",
+    "laskimotauti",
+    "laskimotromboembolia",
+    "laskimotukokset",
+    "laskimotukos",
+    "lavantauti",
+    "levottomat jalat",
+    "levyepiteelisyöpä",
+    "lihastulehdus",
+    "liikakarvaisuus",
+    "liikehäiriösairaus",
+    "lisämunuaisen hyvänlaatuinen kasvain",
+    "luminaalinen rintasyöpä",
+    "luomirakkula",
+    "luun Pagetin tauti",
+    "lymfangiektasia",
+    "lymfangioleiomyomatoosi",
+    "lymfosarkooma",
+    "läppäsairaus",
+    "läppävika",
+    "mahahaava",
+    "mahalaukun halvaus",
+    "maksamato",
+    "maksan angiosarkooma",
+    "maksan sarkooma",
+    "maksan veno-okklusiivinen tauti",
+    "mania",
+    "manttelisolulymfooma",
+    "megaloblastic anemia",
+    "melanooma",
+    "melanoomat",
+    "meningokokkisepsis",
+    "meningokokkitauti",
+    "metakromaattinen leukodystrofia",
+    "metastaasi",
+    "migreenikohtaus",
+    "monoklonaalinen gammopatia",
+    "mononukleoosi",
+    "monosyyttileukemia",
+    "multippeli systeemiatrofia",
+    "multippeliskleroosi",
+    "munanjohdinraskaus",
+    "munuaisaltaan syöpä",
+    "munuaisaltaan tulehdus",
+    "munuaissyöpä",
+    "munuaistiehyiden asidoosi",
+    "munuaistulehdus",
+    "myeliitti",
+    "myeloinen leukemia",
+    "mykoplasma",
+    "mykoplasmakeuhkokuume",
+    "myofaskiaalinen kipuoireyhtymä",
+    "myosiitti",
+    "märkärupi",
+    "naudan tarttuva rinotrakeiitti",
+    "nefrogeeninen diabetes insipidus",
+    "nefroosi",
+    "nefroottinen oireyhtymä"
   ],
-  "failed": 5,
+  "failed": 19,
   "news": [
     {
-      "id": "11ac58737122",
-      "title": "Supernanny Suomi Pe 01.01.2027 klo 12.10 - Ilta-Sanomat",
-      "published": "2026-12-13T04:00:00+00:00",
-      "summary": "Supernanny Suomi Pe 01.01.2027 klo 12.10&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "da2220120236",
+      "title": "Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute.\n\n🔗 https://www.mtvuutiset.fi/artikkeli/levottomat-jalat-voivat-pilata-younet-asiantuntija-kertoo-kaksi-tyypillista-tunnusmerkkia/9430354 - Facebook",
+      "published": "2026-12-14T02:00:06+00:00",
+      "summary": "Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute. 🔗 https://www.mtvuutiset.fi/artikkeli/levottomat-jalat-voivat-pilata-younet-asiantuntija-kertoo-kaksi-tyypillista-tunnusmerkkia/9430354&nbsp;&nbsp;Facebook",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84YU9ROEZCYnhmTGdKX0F3OUlsZUp0U3JZS1BLVW9XcXVsX3piMVZieGtoUThLSXZvUlU5V015TXYwZElYVUNZVXotYThIMHZhMk5ySjZ4ZWpGT0p0T3pacjJWeVhTTS1mY2c?oc=5"
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbThFVnM3cDZ6bTVOcVpWZ2F3dTNwMWZiRFp5NDgyR0hZMGtjLXdSUzhnU25QalZrTk5hTmF6Um03T3h6clpqT2M1WGZMWG1RemNERmFYT19MeGhUUU5uR2pKb0xFMFdLQ1BFYVFwTFBDUFFiczN2UXR5VkdGRnlXWUVTU3hTZjhYX2RuRldGZ2tjZW1UalR0UE5aQW85SXBmMTdiVUlqN2hIRUQ2Ylp0ZFZqTkFGOXQ3TjRSSzdfcU0zcFgwRnNxZjhHenpDWE5PcDFaYnpJQk1oWkFuUHViM1I2TQ?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "b3187b14544c",
-      "title": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\" - Keskisuomalainen",
-      "published": "2026-12-13T03:00:00+00:00",
-      "summary": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"&nbsp;&nbsp;Keskisuomalainen",
+      "id": "129e7092d209",
+      "title": "\"Jos ajattelee, että vihaa lanttua, niin tämä maistuu ihan varmasti.\"\n\n👉 https://www.mtvuutiset.fi/makuja/artikkeli/halpaa-ja-hyvaa-helppo-ruoka-lantusta-hammastyttaa-ei-maistu-lantulta/9424930 - Facebook",
+      "published": "2026-12-13T18:00:02+00:00",
+      "summary": "\"Jos ajattelee, että vihaa lanttua, niin tämä maistuu ihan varmasti.\" 👉 https://www.mtvuutiset.fi/makuja/artikkeli/halpaa-ja-hyvaa-helppo-ruoka-lantusta-hammastyttaa-ei-maistu-lantulta/9424930&nbsp;&nbsp;Facebook",
       "sources": [
         {
-          "name": "Keskisuomalainen",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5"
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeHRJbUxHemFieWQ4emZub0piN0ZDRlNsVGl2Vm45ZEtvSGM4QjNhMXVjNVBqTl9TUFNDZzVfcWNtMU1CbldVQlNFSl9iWllPclV0T3NtTnBpNG1icUtvcEh3VDV3Mm5La2tsQW1NUlpKVjdyZE1DYUxZaDJFUGdoMTVrWEV3cHFaWDlIZFIzeU1FYjMwNGhNWjBzWVJSRThxRFZxaTU2dXQtY09tZ1NCT0JIYXE1RWUyaUNsamN5OVhRNmQ0eEM1bVo5UkZuT0ozQkdnc1RR?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "9d9391eaa4a0",
-      "title": "MS-taudille löytyi uusi verestä mitattava merkkiaine - STT Info",
-      "published": "2026-12-11T08:11:23+00:00",
-      "summary": "MS-taudille löytyi uusi verestä mitattava merkkiaine&nbsp;&nbsp;STT Info",
+      "id": "a025899926d0",
+      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä - mtvuutiset.fi",
+      "published": "2026-12-13T16:09:00+00:00",
+      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "STT Info",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXBEclRUR2liQ2xRRXNqaWZlTUQwZGpxMzlPNUpxdFJxVWYwNHR3aFBMbG9mb3RhajV3OWUxWHJ4dmEtbF9EUzFMTkxZSXN4S1RzaXpiYWZMVTRvMmZNd0JmTm1qVERfS2NaUW91WG9zUnJJRmFZQ1RDczdOQnJmMEJuX3k4N2ZMaFZOVXpuRnZveGd6SGp6VXliZzR2eElRQVp0OUZKLUF0OUllU2pHYU1vc0ZkdFc3N1RscEx3?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "dc60b3ba5504",
-      "title": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus - Ilta-Sanomat",
-      "published": "2026-12-09T15:18:00+00:00",
-      "summary": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "2145681d7308",
+      "title": "Pakkaslukemat saattavat vielä kiristyä. \n\n👉 https://www.mtvuutiset.fi/artikkeli/talven-pakkasennatys-rikki-lapissa-hurjat-lukemat/9434586\n \nKuva: Markku Ulander / Lehtikuva - Facebook",
+      "published": "2026-12-13T14:00:05+00:00",
+      "summary": "Pakkaslukemat saattavat vielä kiristyä. 👉 https://www.mtvuutiset.fi/artikkeli/talven-pakkasennatys-rikki-lapissa-hurjat-lukemat/9434586 Kuva: Markku Ulander / Lehtikuva&nbsp;&nbsp;Facebook",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wRGdBVmFZdHN4bldPVGFYS2xtX0hUa2V2LXpvV3NWQVcyU0VxMndXOGVLb0Q2OHctTWlFb2w1OEZsZXlUeEdQVHJlMmtpS3YzaTQ1cTNZeTh2YjVHaDlZ?oc=5"
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd0ZxVmY1emFiQTREbUl0bnNrUkZYTkNVSWxMWW5QLVdIZlZ1TDkteU5yWFJNVG5pR1ZBR0xPRUg1TEliaUR0ODh0Z3pJSExQLW1jdWVTelNxUm1sclRjVlJ4MlFyWmdSd3dYZjNCRFZHai1VRXl6T1V1eGRRcFBwS2J1dGEwdEZUMG92ZHlfdC1HNXBseWhlb3oyQWt5VGdPS2xQVkQ1SmQ1elFRdmdfX2hKdVBKbWFRQ1pMMHJZRVZ6NHNkVW83N1lzRmdnVUY3RHpfdQ?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "97bf6f8f5155",
-      "title": "Entinen HIFK-peluri sai karun diagnoosin - Iltalehti",
-      "published": "2026-12-09T14:40:41+00:00",
-      "summary": "Entinen HIFK-peluri sai karun diagnoosin&nbsp;&nbsp;Iltalehti",
+      "id": "6b78b107bb49",
+      "title": "Tiedätkö, mitä tulisi huomioida, kun puhdistaa autoa lumesta ja jäästä?\n⛄ https://www.mtvuutiset.fi/artikkeli/esilammitys-ei-vapauta-koko-urakasta-huomioi-nama-seikat-jos-auto-on-luminen/9420048 - Facebook",
+      "published": "2026-12-11T13:30:01+00:00",
+      "summary": "Tiedätkö, mitä tulisi huomioida, kun puhdistaa autoa lumesta ja jäästä? ⛄ https://www.mtvuutiset.fi/artikkeli/esilammitys-ei-vapauta-koko-urakasta-huomioi-nama-seikat-jos-auto-on-luminen/9420048&nbsp;&nbsp;Facebook",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QUkzYm05bjVNMW5rWk9EbHhQb1F2eEl0UDZQTlN6VXJyN3VyUTc0dklBdVFiRFF6VFRURDREbkw5RTh1aWhzczFPcnlBUkJMY3dwTTdHMlhrRVF1ZjRCV3BxQmw1elNEZ20tSnd4c2FmQzNjSWk0dnljamIyZw?oc=5"
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVWVPNURYLTBtSUFpYXlLQmhXVmd4cEpRSE14UDQ0Q1hUN3pRMm5DY2FxZU1scGh1VDBnelFNQ3BXZUY4dUp6Q09QVi1PcWlDVVpxNDhFTHhJODF4Z2J6WTA5U0ZTa1VvVHF5VS1SanBTbFdVanVBclNkVkk3eklMNmtrLXROcVZsckVOTGhlUkxQMHl2V3hEOEM3aUhFVXlZa3hQRkFabnA5UlN3UzZxaGZkMjNnVEZZX3l3ZVhEUlhHeFRMYUZndUNMNjFrNTBLdWVPZ0hGcXhjYnZTOGVTTzhwYXdNczY0Z1NVVnNuSQ?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "9c4d8f5f4b57",
-      "title": "Suomalaistutkijoilta löytö MS-taudin etenemistä - Stara.fi",
-      "published": "2026-12-07T07:05:16+00:00",
-      "summary": "Suomalaistutkijoilta löytö MS-taudin etenemistä&nbsp;&nbsp;Stara.fi",
+      "id": "b07ac421ad43",
+      "title": "Yhden vitamiinin puutoksella havaittiin yhteys lyhyempiin yöuniin - mtvuutiset.fi",
+      "published": "2026-12-10T16:09:00+00:00",
+      "summary": "Yhden vitamiinin puutoksella havaittiin yhteys lyhyempiin yöuniin&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Stara.fi",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVVueFNvYWdLenZVd3VKQzJwRG9DMURjOV8zcWt4VklWS29zSkhJVi1wZjR5WmFDdHVUY0Nxb0J4a1FMRTd1VW9LTkt2M29HVTN5QnNRVUQ0TXg4Wk0xNVJETllYWU9jajBTSUM0aFVjcGNtTXhXM1Qyb0lwZGVjWGN6YXFWazg?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWZpNURLb1k4S053VHRxRGx4MDJlVzBhZ3RoNklCQUhDUW5RMzJYc0dIQ3phMmpkdExWREV5cGF2cXRYYU5YZWt1M2RVNkxvMkNhcVBubkp0RkVQUENnRGhwZVhhTkZUWkxweXRSRk5pa1BWaVEwRS1yWWtQLXRqVWR2M0JqWXFFT0JCZzVqY2hpNWlpbUNvRFd1Z19ZakpBS1QzZmlNLUM5b2hQaEE?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "b1de7efe1da6",
-      "title": "Krista Siegfrids kadotti ilon ja pettyi itseensä – \"Tajusin uupumuksen vasta, kun perheeni sanoi siitä minulle\" - Seura.fi",
-      "published": "2026-12-12T06:23:24+00:00",
-      "summary": "Krista Siegfrids kadotti ilon ja pettyi itseensä – \"Tajusin uupumuksen vasta, kun perheeni sanoi siitä minulle\"&nbsp;&nbsp;Seura.fi",
+      "id": "e26c834af887",
+      "title": "16 vuotta sitten Marja lakkasi nukkumasta – taustalla traaginen syy - Turkulainen",
+      "published": "2026-12-08T11:01:22+00:00",
+      "summary": "16 vuotta sitten Marja lakkasi nukkumasta – taustalla traaginen syy&nbsp;&nbsp;Turkulainen",
       "sources": [
         {
-          "name": "Seura.fi",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Nel9sYjNaZDk0YVB1cUVzSzJ6VGQzRVlBREZ3NUE1Y1U3Q3RueVFITDAxbkpDd1VtUlZsY1owTnFBdm9qVnRJb2hFTlFYQWdrZmVQZDZlbjJJbzlSZ2twMGZybUJkV2V3ZlJqdV9KWVpmbHdGZDNr?oc=5"
+          "name": "Turkulainen",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TOWRlXzFhU0g1SFo5N0JVeXR4R01ZQlJaRkJGdjlwUkNTcEJUMWdtRkVxU19UMUpjY1hib3BjSkhuQWRiZTFtMElnYnQ2TTRwQjBoUlE3OTJhQm8?oc=5"
         }
       ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "81fa2aee76c1",
-      "title": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat - Ilkka-Pohjalainen",
-      "published": "2026-12-10T04:30:00+00:00",
-      "summary": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTV2dURvM3k3bDU3OEtHbUw3aDh6VmNqM2dfa3BZSTl4TVZhaDMycDZrZXRFaEc5SEtDNGZuYTk3ZUdCOFo1c2FBNjFDV0F6OXdWaVFQTW44bVdYUXFfQW5xZHF4T0FiSk8yOU9UZGEzNUVLN25ZRHE4T0htYzBrUGQ0MlpQTmRLOTRLSFNXRFRUc2lJLVE?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "60bf960501de",
-      "title": "Tekstarit | Kieli on avain suomalaisuuteen, kulttuuriin ja yhteisöllisyyteen - Aamulehti",
-      "published": "2026-12-08T09:00:00+00:00",
-      "summary": "Tekstarit | Kieli on avain suomalaisuuteen, kulttuuriin ja yhteisöllisyyteen&nbsp;&nbsp;Aamulehti",
-      "sources": [
-        {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1La01zMzNUTnpjLXV2UmdKVjBKQnkySGhQUHptbmR4SC1TSmI5eTYyaDdLWlFXNWJWaUNRUTFjQlFoS1VtWmxrUnJOajY4eWVRbC1ZU05hWG55LThTVmVVVFpLbHA5dFNJ?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "019f02f0fd33",
-      "title": "How Do They Do It? To 28.01.2027 klo 23.40 - Ilta-Sanomat",
-      "published": "2026-12-10T22:49:57+00:00",
-      "summary": "How Do They Do It? To 28.01.2027 klo 23.40&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfTmZGa0pwZHFhcFNTQ3BYdmNJV2RWVzNKVlF3TjJpeDR5YXZfSU9hWFF6SmhTZDJvN1plY1JIeGhSTW52VkVORlVUd0lDRjIwZy0wY1lncVR0MW9adWo1eENIOG80clpGRDhYRg?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "c8c97ce1729f",
-      "title": "Hengissä vielä päätepysäkillä - Demokraatti.fi",
-      "published": "2026-12-08T13:01:00+00:00",
-      "summary": "Hengissä vielä päätepysäkillä&nbsp;&nbsp;Demokraatti.fi",
-      "sources": [
-        {
-          "name": "Demokraatti.fi",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPbDRTTFMtRmMydXp0VVJfWGNjUjdwRmhaUlJSTGZMRlFUSFFIMXFJNlA2ejZJY3FTNG1VRmpmVVZKNzBCVW9OS2JlWkIxVG5xOFA0OVgxSXlMVnlhQkYzc1R3?oc=5"
-        }
-      ],
-      "query": "Pienisoluinen keuhkosyöpä"
+      "query": "levottomat jalat"
     }
   ]
 }

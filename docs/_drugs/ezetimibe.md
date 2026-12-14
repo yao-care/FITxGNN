@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "EZETIMIBE"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 description: "Ezetimibe: ennustettu uusi käyttöaihe Kolesterolin esterinsiirtoproteiinin puutos (cholesterol-ester transfer protein deficiency) (näytön taso L5). Alkuperäinen käyttöaihe: Hypercholesterolemia"
 ---
 
@@ -48,8 +48,8 @@ Ezetimibi on kolesterolin imeytymistä suolistossa estävä lääkeaine, jota k�
 | Ennustettu uusi käyttöaihe | Kolesterolin esterinsiirtoproteiinin puutos (cholesterol-ester transfer protein deficiency) |
 | TxGNN-ennusteen pistemäärä | 0,9909 |
 | Näytön taso | L5 |
-| Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
-| Myyntilupien määrä | 1 (voimassa: 1) |
+| Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 2/2) |
+| Myyntilupien määrä | 2 (voimassa: 2) |
 | Suositeltu päätös | Hold (odota) |
 
 ## Miksi ennuste on perusteltu?
@@ -78,6 +78,7 @@ Tällä hetkellä aiheeseen liittyviä kliinisiä tutkimuksia ei ole rekisteröi
 | Myyntiluvan numero | Valmisteen nimi (EMA) | Vaikuttavat aineet (EMA, englanniksi) | Terapeuttinen alue (EMA, englanniksi) | Tila |
 |------|------|------|------|------|
 | EMEA/H/C/004959 | Nustendi | bempedoic acid; ezetimibe | Hypercholesterolemia; Dyslipidemias | Voimassa |
+| EMEA/H/C/006517 | Evlarco | ezetimibe; obicetrapib hemicalcium | Hypercholesterolemia; Dyslipidemias | Voimassa |
 
 Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tarkoitetut lääkkeet); valmisteen nimi, vaikuttavat aineet ja terapeuttinen alue alkuperäisinä englanninkielisinä. Kansalliset myyntiluvat (Fimea) ja eläinlääkkeet eivät sisälly näihin tietoihin.
 

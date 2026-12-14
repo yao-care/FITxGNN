@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-13T09:50:18.326814+00:00",
-  "count": 26,
+  "generated": "2026-12-14T02:13:49.515946+00:00",
+  "count": 27,
   "news": [
+    {
+      "id": "b3187b14544c",
+      "title": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"",
+      "published": "2026-12-13T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Keskisuomalainen",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "MS-tauti",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "4e6d53e44142",
       "title": "Leenan, 68, haava olikin syöpä – ihoalueen suojaaminen auringolta ei ollut tullut mieleenkään",

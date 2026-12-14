@@ -3,9 +3,9 @@ layout: default
 title: "MS-tauti (multiple sclerosis) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta MS-tauti (multiple sclerosis). 1 uutista, 6 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta MS-tauti (multiple sclerosis). 2 uutista, 6 liittyvää lääkettä."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-14
 ---
 
 # MS-tauti (multiple sclerosis) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä MS-tauti (multiple sclerosis) on?">
-Aiheesta <strong>MS-tauti (multiple sclerosis)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 6 siihen liittyvää lääkettä.
+Aiheesta <strong>MS-tauti (multiple sclerosis)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 6 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”MS-tauti” ja listaa e
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (2)
+
+### [MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – "Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin"](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5)
+
+2026-12-13
+
+Lähde: [Keskisuomalainen](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5)
+
+---
 
 ### [Saija Varjuksen luultiin olevan humalassa keikoilla – todellisuudessa oireiden taustalla oli MS-tauti](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzN2eGRWaFZWX3hZMnVZRlFzcm9uWFNjM2JrdmR0UE03dmNYUDdROWE5Y0NnbVVSajJhRGpqSVpJX1dJeXhpMDZXdUJIaWhMS0ZfR2dzQTdZSE00ZDM5WG93d2R5RmhxTm5KSFBlSTZ0MHQ4QTBESnZZSVhtZkFIWXZnZGRjQ2pMMVV1TW45a3NVUVk5WkNhYmJXNzhXM1J3b1FNSFJmZEV4ZTBhYUtwREZBQnlIY2UyR0Ezd1A1SDBDMDFQS2paV2tSc2ZQajNnbVBITDROb0RwMkk?oc=5)
 

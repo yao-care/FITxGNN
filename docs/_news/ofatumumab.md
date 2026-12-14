@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Ofatumumab liittyvät terveysuutiset. 4 ennustettua käyttöaihetta."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # Ofatumumab – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Ofatumumab on?">
-Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>11 uutista</strong> ja 4 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>12 uutista</strong> ja 4 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Tämä sivu yhdistää lääkkeen Ofatumumab tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (11)
+## Aiheeseen liittyvät uutiset (12)
+
+### [MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – "Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin"](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">MS-tauti</span>
+
+<span class="news-basis">Yhteys: “MS-tauti” → alkuperäinen käyttöaihe</span>
+
+Lähde: [Keskisuomalainen](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5)
+
+---
 
 ### [Alona Kuusisto, 42, podcastissa: Syöpä](https://news.google.com/rss/articles/CBMigwFBVV95cUxORjRyaHdKdFpuUU1MY2RoRFo3WWk2YVpiaUtFRmpIbnlTMDBtNjdrdjhIRFNRSnE5NXp6T1lidHlJNnhrZTJjMC1yZmxiM0xmckE4dk5ZNFFsbV85eTVMWkg5WFZFbEtNOG1PeEViRnJJcnZKZm55Sk5KTmd4NjBMZHdLaw?oc=5)
 

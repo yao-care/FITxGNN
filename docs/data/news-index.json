@@ -1,7 +1,86 @@
 {
-  "generated": "2026-12-15T14:28:45.586086+00:00",
-  "count": 31,
+  "generated": "2026-12-15T22:05:36.723008+00:00",
+  "count": 33,
   "news": [
+    {
+      "id": "dec8b229eb50",
+      "title": "Viivi Lehikoinen paljastaa POTS-diagnoosinsa ja aikoo palata huipulle",
+      "published": "2026-12-14T17:19:24+00:00",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa65692bd3d",
+      "title": "Viivi Lehikoinen: POTS",
+      "published": "2026-12-14T15:22:00+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3187b14544c",
+      "title": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"",
+      "published": "2026-12-13T03:00:00+00:00",
+      "sources": [
+        {
+          "name": "Keskisuomalainen",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "MS-tauti",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "18683030b64b",
       "title": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia? - Kantesti - AI Blood Test Analyzer",
@@ -379,25 +458,6 @@
               "url": "/drugs/tryptophan/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b3187b14544c",
-      "title": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"",
-      "published": "2026-12-13T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "Keskisuomalainen",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "MS-tauti",
-          "related_drugs": []
         }
       ]
     },

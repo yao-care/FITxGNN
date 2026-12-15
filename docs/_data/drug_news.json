@@ -678,12 +678,17 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Solriamfetol – uutiset",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
       "count": 5
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) – uutiset",
+      "count": 2
     },
     {
       "url": "/news/insomnia/",
@@ -742,6 +747,18 @@
       "url": "/news/insomnia/",
       "title": "unihäiriö (insomnia) – uutiset",
       "count": 1
+    }
+  ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Tyrosine – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) – uutiset",
+      "count": 2
     }
   ],
   "/drugs/varenicline/": [

@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Solriamfetol liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
 # Solriamfetol – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Solriamfetol on?">
-Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>6 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>8 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,34 @@ Tämä sivu yhdistää lääkkeen Solriamfetol tekoälyn ennustamat käyttöaihe
 <li>specific developmental disorder</li>
 <li>variably protease-sensitive prionopathy</li>
 <li>multiple system atrophy</li>
-<li>postural orthostatic tachycardia syndrome</li>
+<li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>disorder of peroxisomal alpha-, beta- and omega-oxidation</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (6)
+## Aiheeseen liittyvät uutiset (8)
+
+### [Viivi Lehikoinen paljastaa POTS-diagnoosinsa ja aikoo palata huipulle](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Yhteys: “POTS” → ennustettu käyttöaihe ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Lähde: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5)
+
+---
+
+### [Viivi Lehikoinen: POTS](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Yhteys: “POTS” → ennustettu käyttöaihe ”postural orthostatic tachycardia syndrome” (L5)</span>
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5)
+
+---
 
 ### [Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
 

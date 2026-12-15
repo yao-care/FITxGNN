@@ -1,17 +1,30 @@
 {
-  "last_updated": "2026-12-15T14:28:45.493908+00:00",
-  "total_count": 54,
-  "matched_count": 31,
+  "last_updated": "2026-12-15T22:05:36.639437+00:00",
+  "total_count": 63,
+  "matched_count": 33,
   "news": [
     {
-      "id": "bab17f3e4a02",
-      "title": "\"Ei enää harrastus, vaan elämäntapa\" – pudasjärveläinen Pihka voitti suomenpystykorvien SM-ottelun",
-      "published": "2026-12-15T12:00:00+00:00",
-      "summary": "\"Ei enää harrastus, vaan elämäntapa\" – pudasjärveläinen Pihka voitti suomenpystykorvien SM-ottelun&nbsp;&nbsp;Iijokiseutu",
+      "id": "c0e7f412c246",
+      "title": "”Monien sairauksien ymmärrys perustuu miehiltä kerättyyn dataan”",
+      "published": "2026-12-15T06:43:00+00:00",
+      "summary": "”Monien sairauksien ymmärrys perustuu miehiltä kerättyyn dataan”&nbsp;&nbsp;Lääkärilehti",
       "sources": [
         {
-          "name": "Iijokiseutu",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmlrY2pIeWRYTFU4Vy1QWlUwQ2syZzltMjFKTVJ2Zmd4ZVV1R3NfYWZOSkg5RE5aVXdSN0pCSjdpSnhaZ2twdzFwQUw2NjZDNlZtbUM0RVRvdkZsZlNKSU1MdUx2ZVp5b21Cb1d5SUpGbl82cmpoS2NnalpnSk9VanMtSGJOdzJPREgxbzlZWQ?oc=5"
+          "name": "Lääkärilehti",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdVlzRHM1UmxPMTdrek56N1l0U2ZERlRCWmNoTkV2YXhVN1RwVE1BYWt1RW00QnpmTl9Ub3FqdzdncEs5S19xSXZzY1p2Qi1NUHBiVTVaR3l5eFY5WFl1ZFFtalM2NnFrVVQtRHM4NUtEYUlmUERocWM3LU1jUVpDYTBzN2lPTlQxVDJ1b0pfVmNsMDRWeDNaV1NobFVvUENNMzZVMkhWSjVHZkk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1f04f53606da",
+      "title": "Ruotsi: Viranomainen ehdottaa toimia lääkkeiden saatavuuden turvaamiseksi",
+      "published": "2026-12-15T06:20:46+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Apteekkari",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHoxZVc2akpJZDNKZGdCbXJVUE5aa3o3SXkxbUMyRXlma21EZHk2aE5FcjhpdUtQYU1teV9RZ0JzcWhZV0lSWFQwOUYwXzJWcHA5cFRYSjFnd3FyeFBUeDF1OXdtdmVsbUZDVUpfb3NWS0VFWmkwcGY5QVpDTkx5aW5ObVhxclpJSXlReWJ4R3NzdEtsOUJUQTJxYjNBM2p6MFUwWXJkMlFpVmM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,6 +43,96 @@
       "matched_keywords": []
     },
     {
+      "id": "0e189d5fa7c5",
+      "title": "Kolumni: Kannattiko säästää? - Kainuun Sanomat",
+      "published": "2026-12-14T18:45:00+00:00",
+      "summary": "Kolumni: Kannattiko säästää?&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWHcxV0RsZW5zTlM3cFQyMkE5ZjEzc2syQ2huWnc2MWR1dVo0STR6OXZLRVo3S3NHVWVvWl84MnhTaFI1UTh3ZFd4RC1tb29kVC00WWJoQTEwRGxYSEpuX3JBOU5VeV9mX3p5RjVHMzd5Ml9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "468114de9845",
+      "title": "Pääkirjoitus 15.12.2026 | Rydmanin lahtikirves iskee Gloriaan",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Pääkirjoitus 15.12.2026 | Rydmanin lahtikirves iskee Gloriaan&nbsp;&nbsp;Keskisuomalainen",
+      "sources": [
+        {
+          "name": "Keskisuomalainen",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fNk9ZbzlfMy1KLTN4SHdBNHRTcXkyRDY0NlVHcXcwaFFwM1Q1U2JUVnJqZENPSVpMR3d6eUFKd2RsZ2x3R015ajE0bk1KV3Q3OWlvdEdnLTNyZGZQZ2dseg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dec8b229eb50",
+      "title": "Viivi Lehikoinen paljastaa POTS-diagnoosinsa ja aikoo palata huipulle",
+      "published": "2026-12-14T17:19:24+00:00",
+      "summary": "Viivi Lehikoinen paljastaa POTS-diagnoosinsa ja aikoo palata huipulle&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS"
+        }
+      ]
+    },
+    {
+      "id": "a907a6ff0d09",
+      "title": "Viivi Lehikoinen sai pysäyttävän diagnoosin – paljasti pitkään jatkuneiden vaikeuksien syyt",
+      "published": "2026-12-14T16:02:57+00:00",
+      "summary": "Viivi Lehikoinen sai pysäyttävän diagnoosin – paljasti pitkään jatkuneiden vaikeuksien syyt&nbsp;&nbsp;SuomiUrheilu",
+      "sources": [
+        {
+          "name": "SuomiUrheilu",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWVJOVXZlSzZRcVAxZ0J5amVRQTZIUHNVRDY1b24yd3NsRTNySkxQcGpRdkxNLVNkUVNzTEdjOGY3MmliZ3BiZjdMV3U2V2d1LVJpTHc0VjBhSHA5QlV1Z3BwaGU4RzFZTmN0MjEwNHRZS3Q0dkRpQWVLd1M5ZHhWbDNkM0tiVnpzeWlSN2lyTTNlTVREOHdhZXdwc2JfTm9NMFcweVNHbm9IbUZsakx3UHo0SG56Zno5ZDVELTJWMkM4aWkwWFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "faa65692bd3d",
+      "title": "Viivi Lehikoinen: POTS",
+      "published": "2026-12-14T15:22:00+00:00",
+      "summary": "Viivi Lehikoinen: POTS&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS"
+        }
+      ]
+    },
+    {
+      "id": "3dbe4d4dc6eb",
+      "title": "Kilpailukauden lähes kokonaan väliin jättäneellä Viivi Lehikoisella autonomisen hermoston häiriö | Urheilu - Hämeen Sanomat",
+      "published": "2026-12-14T15:08:17+00:00",
+      "summary": "Kilpailukauden lähes kokonaan väliin jättäneellä Viivi Lehikoisella autonomisen hermoston häiriö | Urheilu&nbsp;&nbsp;Hämeen Sanomat",
+      "sources": [
+        {
+          "name": "Hämeen Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uTkoxdGJzVWNuV0NqOGxiVi1taEZDdFR1WFEwd0NueTMxcml6eFktWFZGanp0Y0hkUFRiWXlQYnZSaUZIT2prVDFsUG1NOE43bGR3ZThLSHk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "0fce87ec1ae2",
       "title": "Lääke kaamosmasennukseen kasvaa Grönlannissa – nyt tutkijat käynnistävät erityishankkeen - Tieteen Kuvalehti",
       "published": "2026-12-14T14:00:11+00:00",
@@ -43,92 +146,306 @@
       "matched_keywords": []
     },
     {
-      "id": "78879a45c07d",
-      "title": "Yli 192 000 HIV-tartunnan saanutta ihmistä saa ARV-hoitoa eri puolilla maata.",
-      "published": "2026-12-14T12:31:33+00:00",
-      "summary": "Yli 192 000 HIV-tartunnan saanutta ihmistä saa ARV-hoitoa eri puolilla maata.&nbsp;&nbsp;Vietnam.vn",
+      "id": "572c294dd128",
+      "title": "Viivi Lehikoisella diagnosoitiin autonomisen hermoston häiriö – ”Nyt meillä on hoitosuunnitelma”",
+      "published": "2026-12-14T13:18:16+00:00",
+      "summary": "Viivi Lehikoisella diagnosoitiin autonomisen hermoston häiriö – ”Nyt meillä on hoitosuunnitelma”&nbsp;&nbsp;Yle",
+      "sources": [
+        {
+          "name": "Yle",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KLWppNnZlRC1weEtuSkFpaTliS0tXNXZZbkI0SmN0WjFKOWdDVEkyWmtXSS13SUhFTHlXcXZsMTVTQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7790d5711f14",
+      "title": "Mitä terveysministeriö sanoi Traphacon lääkkeiden laadusta tarkastustulosten jälkeen?",
+      "published": "2026-12-14T12:29:28+00:00",
+      "summary": "",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDB0b01NQXBIYUhiLVh2WDJKYm5MdkxaZVhsWklGUm82aGdpUXhNUTJPQUFrOGNYZ0tvSy1MMWlzdzhZc2ZTY05JTS1tQUV5enhkMUxYNXAwYjJEZ3hNYWlyLS1uWFVCLXVDcTMzajItMnZwUmlXLURuYjhNYXV1dGx1SjFmM2ZiVXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVpiRXkyX2R0NDRtdDVaWk5qZU14NFc0VEhybkI3MVlEWUVDVlM5SVR2SVhueVRXTFdzRnl1VVFCakpBWm9YRVRGcm5ycFBDNEZXNm9VcjNHRzlOQ3dlaWlYXzMxeU44ZW91a3lJb25Eem16a1R0NTEzSTBLLXZmUVRwcDI1bXVFTWV2dGkxMHhZczU2dXhPdFJYdmg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "5ef6512b1e35",
-      "title": "Veripalvelun tutkimus arvioi raskaudenaikaisen veriryhmävasta-aineseulonnan vaikuttavuutta",
-      "published": "2026-12-14T12:23:42+00:00",
-      "summary": "Veripalvelun tutkimus arvioi raskaudenaikaisen veriryhmävasta-aineseulonnan vaikuttavuutta&nbsp;&nbsp;Veripalvelu",
+      "id": "93c0b0140b74",
+      "title": "Tutut lääkkeet ruokakauppoihin: Nyt tuli yllättävä käänne",
+      "published": "2026-12-14T07:05:07+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGZabjFVRS1WVGlwN0ZZU1FPTVlteFhXMVdsOTZLdTlGVWhEQ1pnNDRpT2x0Tzhldk9HZHl0NnlzM0IyWm1aXzM3WFZvU09FTUdwZlg4TkFEaHpaa2xlUldQY2t1MGdhckotdmRqS0U2S2otMHVJRDBYNVJFVVhkS3Z4UVhKSFNJaWtYNDVhb2prS3VGN1EtaGZkNHpTcW9rUmhQejFTbk4yY3BnTXJBbDlRSEFQZ0xRRnc?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJRb240WjVUN2dNVjlySjlsbDFpNkVTODgwRXVOdFpLOGhDSGtrck52QVRGSEFNU0NVTG84QVlMUHAyOGlYOW55NjVWcFNvdXVfNjdQOVA2Y2lQSFVBdHNNM1g4WmRrLTl1dnVMdXpMeEtKZkJZbmRVV3BwWFhNcWlhcEY?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "152019e80128",
-      "title": "Mies löysi virtsarakon kasvaimen virtsattuaan verta kivuttomasti.",
-      "published": "2026-12-12T14:19:40+00:00",
-      "summary": "Mies löysi virtsarakon kasvaimen virtsattuaan verta kivuttomasti.&nbsp;&nbsp;Vietnam.vn",
+      "id": "bd771cefd981",
+      "title": "CStone sopinut FDA:n kanssa kahdesta ehdotetusta CS2009-keuhkosyöpätutkimuksesta",
+      "published": "2026-12-14T04:33:09+00:00",
+      "summary": "CStone sopinut FDA:n kanssa kahdesta ehdotetusta CS2009-keuhkosyöpätutkimuksesta&nbsp;&nbsp;Securities.io",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN1VaY0Nfc3FoLXByWlFHNHJwNkkwMjhrOXlHWm1ZRzA2WUhINWpEd3ZpTTdyM0Vud0VHeFZyUE9iTUdSX1dfXzkwX1A0YjRTR1ZpaFZXbDZpeERnd3hqMjUyUWNlc2VnZ0ZUcnZWNmZiRFlMNENxS2RpbTJwazNIZTljcm9EMDBhdW1uUGFqaE42bWpQZS1B?oc=5"
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDRNZVJVakFzWHVHQ2NwYkl3U2RKQkZpMFA4akhPQUduTERobk5GZmh1TzRSaVNWTzBtT2NmWmlkbHNBRDZCY3pxcEJtN1JlaWhvaXM0c2d6RnctMHNYa0dDaEE2WklFbFVsOVdyQlNpcUlTd002a1lZbmVMeXBzRVpRakl2RWx4eGpLb0Z1TlJ6azNvRG1fTDFn?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "479c6f7a9c02",
-      "title": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\"",
-      "published": "2026-12-12T04:59:00+00:00",
-      "summary": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\"&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "0962da69b50a",
+      "title": "Flinkkilä & Kellomäki Su 13.12.2026 klo 09.10",
+      "published": "2026-12-13T07:10:00+00:00",
+      "summary": "Flinkkilä & Kellomäki Su 13.12.2026 klo 09.10&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOREZZQ0s1ZVdlZTBEb0hVLVFkd0pKOWlmblNyckJZcl9IaENaUjRCVGVGbGJzVTNrcnZ0VnlZcjJMNWYzRmJ5SnpfR0M4WDRVZ05POWhxdXpvUlh1MWpxRjhnTGhhVTBHMVZEOTJNcEdrV1dNSHhZcmc0YnZ0SWl1by13SzZNSkwtSzNteG5mb0FwVGo2MUZWcExfYWE3eDJWT1RaMjQ3eVpHS2J6eDhpemdla25fSENmcmJFdXVWMWZFbGI3QU5jSFptWGx6NnM?oc=5"
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BV21Yc1RseEpzMk00WnZIUTFKWkhGblYwTlJuU0Ywb2hTMFpoWjViTk56UmEyWjFyWlZPR25ReHp2aGticm5zY0NzemRBWkU3YVhVQ1c4WlJpQ2dWQnRZRmo4MXJObmNnYnAzQw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3d80ceb25430",
-      "title": "Alkalinen fosfataasi syömisen jälkeen: Voiko rasva nostaa ALP:tä? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-12T02:20:36+00:00",
-      "summary": "Alkalinen fosfataasi syömisen jälkeen: Voiko rasva nostaa ALP:tä?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "100ba3b638c1",
+      "title": "Kamala luonto 13.12.2026",
+      "published": "2026-12-13T05:00:42+00:00",
+      "summary": "Kamala luonto 13.12.2026&nbsp;&nbsp;Keskisuomalainen",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYU5uYUxxQ2JXNE95OE5td3pyS0lRX3NMR0hnSjBMMjNhVEgwdXRCNU1VQ1lGSFplNkthbXNmRFJsQzJVenNILXVhMURIV1BsZGR0T2V6b1hoU3JyYmp4bTBWeXlkLU93anZlTUFINk1HdmVhSWU3UG5qTno5Vld1UGZwVjd3bEtBSnpIYkdPX05HLXA0QXc?oc=5"
+          "name": "Keskisuomalainen",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PSEFfSDRoczlUei1RZ0JIMDZhN0I5Sm1DOEhaTnlSaHdJSWEybGU5MmJuZGhibDVVOFFOd3dzUm1tXzg2ZFlBWVozUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "91b71a8be711",
-      "title": "Sanna Stellanin ja Krisse Salmisen show oli niin hauska, että katsojan nenä murtui – \"Oli kuulunut oikein krunts\"",
-      "published": "2026-12-11T18:52:00+00:00",
-      "summary": "Sanna Stellanin ja Krisse Salmisen show oli niin hauska, että katsojan nenä murtui – \"Oli kuulunut oikein krunts\"&nbsp;&nbsp;Voice.fi",
+      "id": "11ac58737122",
+      "title": "Supernanny Suomi Pe 01.01.2027 klo 12.10",
+      "published": "2026-12-13T04:00:00+00:00",
+      "summary": "Supernanny Suomi Pe 01.01.2027 klo 12.10&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
-          "name": "Voice.fi",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmlfTUdlSlp5Yi1RNmxDbFpHN3hNVXRlX2ppbGd0QS0zY043THZWVm12cDRjZkNsZlJYTHlIai1NY25vdEpzc2xVVG5iejVVS3JxT2RTZF9RbzRka0o4WkFJMWlwUnVFQXBXNWFoR3pSbE1HRTBoMmpFcnBid3JsSWRCcnYtbnBLSTVMWXJUaTlMdnFFSXBPb2t4SGpyXzBGaVgwb2NOSjNJdUZzREloX3E3NFVDWFQ3SWs0R3Z6eFBUTUZyNmZUcjJiRUM0U281QWc?oc=5"
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84YU9ROEZCYnhmTGdKX0F3OUlsZUp0U3JZS1BLVW9XcXVsX3piMVZieGtoUThLSXZvUlU5V015TXYwZElYVUNZVXotYThIMHZhMk5ySjZ4ZWpGT0p0T3pacjJWeVhTTS1mY2c?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1cfe9cc2812c",
-      "title": "Auri Kananen vitsailee hänestä tehdystä otsikosta – antaa ehdotuksen: \"Sami huomasi olevansa naimisissa Hulkin kanssa\"",
-      "published": "2026-12-11T15:36:58+00:00",
-      "summary": "Auri Kananen vitsailee hänestä tehdystä otsikosta – antaa ehdotuksen: \"Sami huomasi olevansa naimisissa Hulkin kanssa\"&nbsp;&nbsp;Voice.fi",
+      "id": "b3187b14544c",
+      "title": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"",
+      "published": "2026-12-13T03:00:00+00:00",
+      "summary": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"&nbsp;&nbsp;Keskisuomalainen",
       "sources": [
         {
-          "name": "Voice.fi",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT0M5LVFFRVR6OHNVTkVLaTlhXzI1ZWFROXVLd1FyRnI0dkFFZHFUUlhTNmI3dS1uV0ItWjhxVl9rOTVxOG1OVXBybktIdW5GSkR1X3JnYnFvc3UtQzdySkNyMFV6VmZiVHkxM2ZZS0I4Z20zUHlHUkFGRkNWbmRtQW81Um9QaTlFLU12TEg4cXhfc1M5Uzhrcnl3M2xHYUQzdmJTODA3cmJtRE5nZlhlWFFLczhRZGxJamJwZ3pvY0VuaWo0bGNHcGR1LWNWTFdGbHQxd3JhNGI?oc=5"
+          "name": "Keskisuomalainen",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "MS-tauti"
+        }
+      ]
+    },
+    {
+      "id": "3bdd4434a1c3",
+      "title": "Pääkirjoitus 13.12.2026 | Ahdas vankila ei ole pikakaista vapauteen",
+      "published": "2026-12-12T18:00:00+00:00",
+      "summary": "Pääkirjoitus 13.12.2026 | Ahdas vankila ei ole pikakaista vapauteen&nbsp;&nbsp;Keskisuomalainen",
+      "sources": [
+        {
+          "name": "Keskisuomalainen",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WVDBKRjZ4ZlFiWHVpR0EyTXFvbTNLZnYtd2lCSjFlSmxva005TE9yaEhST3VPaDBVa3NpMFZBbEFVSnhETVh0S0ROQjFjN0h2akl2Ml9Ic3ktMmVZNjJFeA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b1de7efe1da6",
+      "title": "Krista Siegfrids kadotti ilon ja pettyi itseensä – \"Tajusin uupumuksen vasta, kun perheeni sanoi siitä minulle\"",
+      "published": "2026-12-12T06:23:24+00:00",
+      "summary": "Krista Siegfrids kadotti ilon ja pettyi itseensä – \"Tajusin uupumuksen vasta, kun perheeni sanoi siitä minulle\"&nbsp;&nbsp;Seura.fi",
+      "sources": [
+        {
+          "name": "Seura.fi",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Nel9sYjNaZDk0YVB1cUVzSzJ6VGQzRVlBREZ3NUE1Y1U3Q3RueVFITDAxbkpDd1VtUlZsY1owTnFBdm9qVnRJb2hFTlFYQWdrZmVQZDZlbjJJbzlSZ2twMGZybUJkV2V3ZlJqdV9KWVpmbHdGZDNr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "aa28b9a26794",
+      "title": "Onnettomuus | Yksi loukkaantui lievästi risteyskolarissa Säkylässä - Satakunnan Kansa",
+      "published": "2026-12-11T16:43:00+00:00",
+      "summary": "Onnettomuus | Yksi loukkaantui lievästi risteyskolarissa Säkylässä&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56b2NGRjEzZzFyOTNnVDRWSXBfT3dzcE41QlNpeTkxeFI3c3lSU0tNakRqTHV5b3AtWnZwT3hseWJCNjZrSkN6ODRWdDA5S0RpWVdSOTV4ZDNDWDc5RU10LVVmOWtRZGZzSHdEZGdZeUM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b324e24b1d20",
+      "title": "Onnettomuus | Kaksi henkilöautoa kolaroi Kokemäellä – Päivystävältä palomestarilta varoitus: ”Ajorata on erittäin liukas” - Satakunnan Kansa",
+      "published": "2026-12-11T13:39:00+00:00",
+      "summary": "Onnettomuus | Kaksi henkilöautoa kolaroi Kokemäellä – Päivystävältä palomestarilta varoitus: ”Ajorata on erittäin liukas”&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mTzc3RkJDeWNlZkI5MEx0c2U0a24zSEp1NG85T29FQVoteUQ4YzI2QVcxR0JHWEZFRFNrVjhjT1lKRjZnTGxEY29UdTZTdlU3cjR5M0VjZlVBSUlxUGlEN0JuX0lBVEg1RmV3aEdWNGE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9d9391eaa4a0",
+      "title": "MS-taudille löytyi uusi verestä mitattava merkkiaine - STT Info",
+      "published": "2026-12-11T08:11:23+00:00",
+      "summary": "MS-taudille löytyi uusi verestä mitattava merkkiaine&nbsp;&nbsp;STT Info",
+      "sources": [
+        {
+          "name": "STT Info",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXBEclRUR2liQ2xRRXNqaWZlTUQwZGpxMzlPNUpxdFJxVWYwNHR3aFBMbG9mb3RhajV3OWUxWHJ4dmEtbF9EUzFMTkxZSXN4S1RzaXpiYWZMVTRvMmZNd0JmTm1qVERfS2NaUW91WG9zUnJJRmFZQ1RDczdOQnJmMEJuX3k4N2ZMaFZOVXpuRnZveGd6SGp6VXliZzR2eElRQVp0OUZKLUF0OUllU2pHYU1vc0ZkdFc3N1RscEx3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "019f02f0fd33",
+      "title": "How Do They Do It? To 28.01.2027 klo 23.40",
+      "published": "2026-12-10T22:49:57+00:00",
+      "summary": "How Do They Do It? To 28.01.2027 klo 23.40&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfTmZGa0pwZHFhcFNTQ3BYdmNJV2RWVzNKVlF3TjJpeDR5YXZfSU9hWFF6SmhTZDJvN1plY1JIeGhSTW52VkVORlVUd0lDRjIwZy0wY1lncVR0MW9adWo1eENIOG80clpGRDhYRg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5511251c828c",
+      "title": "Lukijalta | Mikael Ropo vastaa pipokritiikkiin - Satakunnan Kansa",
+      "published": "2026-12-10T16:20:00+00:00",
+      "summary": "Lukijalta | Mikael Ropo vastaa pipokritiikkiin&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uUXlMN05wb3R5b29CN0t2ZmFMOHljYnVid09MV055OHlNVllYbGJpeUtIbVlqSF9jVTNWR0ZfMnpvZXE3NGg1dFlhd21HcG1URkNsTFZaTk5hZ0lvQnBxYUtpTEt2ekQ4RFh2dGd4WWw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "81fa2aee76c1",
+      "title": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat",
+      "published": "2026-12-10T04:30:00+00:00",
+      "summary": "Alajärveläinen Arina, 23, sairastaa migreeniä, joka sekoittaa arjen ja tulevaisuuden suunnitelmat&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTV2dURvM3k3bDU3OEtHbUw3aDh6VmNqM2dfa3BZSTl4TVZhaDMycDZrZXRFaEc5SEtDNGZuYTk3ZUdCOFo1c2FBNjFDV0F6OXdWaVFQTW44bVdYUXFfQW5xZHF4T0FiSk8yOU9UZGEzNUVLN25ZRHE4T0htYzBrUGQ0MlpQTmRLOTRLSFNXRFRUc2lJLVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "df5e643ce892",
+      "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli",
+      "published": "2026-12-10T03:32:37+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dc60b3ba5504",
+      "title": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus",
+      "published": "2026-12-09T15:18:00+00:00",
+      "summary": "SM-liigasta tuttu Janos Hari, 34: vakava sairaus&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wRGdBVmFZdHN4bldPVGFYS2xtX0hUa2V2LXpvV3NWQVcyU0VxMndXOGVLb0Q2OHctTWlFb2w1OEZsZXlUeEdQVHJlMmtpS3YzaTQ1cTNZeTh2YjVHaDlZ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "97bf6f8f5155",
+      "title": "Entinen HIFK-peluri sai karun diagnoosin",
+      "published": "2026-12-09T14:40:41+00:00",
+      "summary": "Entinen HIFK-peluri sai karun diagnoosin&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QUkzYm05bjVNMW5rWk9EbHhQb1F2eEl0UDZQTlN6VXJyN3VyUTc0dklBdVFiRFF6VFRURDREbkw5RTh1aWhzczFPcnlBUkJMY3dwTTdHMlhrRVF1ZjRCV3BxQmw1elNEZ20tSnd4c2FmQzNjSWk0dnljamIyZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7d8a632d7428",
+      "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYXQyR2NpNHZfemQxeVBmWnlXWDNicTdvc1g4ZmNxaWM5NVJvZHhRcEF6YWdxMnlJYmNHVFRXd2Y4WnFtb0F1dGsyMS1uUEJSbXpSMW1aOXpaVzND?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1cd2a0f1102f",
+      "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hyvä Terveys",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjdlZ3VVZGNJQUxwZEVKR0hob3JYM0JPTFV2TnZyS3hzekFpTjctc3F5SU0wTWZsS1daNVpIQVd1aEsxMzJTckc4cjBjdGlpVndoOF9KZGREdFNVUVRfcW55bTBIV2huYktGanA4WDZVRWxmRjlsOGV4OUgzNm9OQ0pJbFF6eWNrWTJEWWNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e871db225fa",
+      "title": "Tarkista, että nämä asiat löytyvät lääkekaapistasi – suositus lääkkeiden kotivarasta julki",
+      "published": "2026-11-26T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90ekpnVjlMTVg5S1ZjN0Jyb3pwcEpmenYyUncyTTdBMHJmbFJaMVZOek5jVktyYmUxay1YdG1UcF9NZVlLNnZKUlNDbEpDU3pqOHc3RDJVd21YZ3VlNlR3Y1dueG1WSEx4V3hEVXh3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "332c8f72586d",
+      "title": "Uusi lääke herättää valtavaa toivoa – tappavan syövän kasvaimet jopa katosivat",
+      "published": "2026-11-21T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jYUxxQkxUN0xSeUxWQ0p4MklTYTJFN2dnM3lmTGE5TTc3TWotV20zWGVkUmRUejBJbTM4UUdtYkFnX25iRFl2Wnloa0RWZGg0eFpKaC1IVVg5cDVv?oc=5"
         }
       ],
       "matched_keywords": []
@@ -172,84 +489,6 @@
       ]
     },
     {
-      "id": "07ef7016b31b",
-      "title": "Terveys | Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen",
-      "published": "2026-12-10T17:00:00+00:00",
-      "summary": "Terveys | Influenssarokote suojaa muiltakin vakavilta sairauksilta ja saattaa estää sydänkohtauksen&nbsp;&nbsp;Merikarvia-lehti",
-      "sources": [
-        {
-          "name": "Merikarvia-lehti",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xLTRtNWxsWWE5S25XakhvRHhfYVlmcFd0Y0lza1pDNlpQX0kzYlpLSkNqTHd2SFd1ZDZrbzNXajVQeHNtMVhvclJRR0xiMUJoeFdsOEEwOTREcjJIcnZrLVlBYzRPMlBhZEY5MFJqVG1NZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6fcc801044f9",
-      "title": "Matala neutrofiilimäärä: ANC-arvot, syyt ja seuraavat toimenpiteet - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Matala neutrofiilimäärä: ANC-arvot, syyt ja seuraavat toimenpiteet&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0pnR0ZackhXbFl3V2FPZndGeDhSY0syYi1GTXZ5dllvUTUyWjJLaGtDNWUtZmpMMVJOaGkzcF9nbFQ0bjNsTUo1Z0RBZ1FLdE5BWlF4aVB0Mk9uT0s0dmQxN3hPZWptLWs3eXJIVjVLcExPYkNjMmpRaG81U2ZEQXRjcG5naWxrV3pZQm03QldERF8wVS1RbA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f16e774f8266",
-      "title": "Verenluovuttajia tarvitaan turvaamaan joulun ajan verihuoltoa",
-      "published": "2026-12-10T06:18:13+00:00",
-      "summary": "Verenluovuttajia tarvitaan turvaamaan joulun ajan verihuoltoa&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmVwWFhBVlFPYS03c3lqY1ZxWjlsNXBjWUxOcmwzZGppRkdodVJqZHBCYUhoakM4ekhxdEU1WUhSRS1XS1Q5X2xkclhidG9OV3FIdVBKME1FME5kdDVBeklVVFUwV2E3dkJmamlLaGZhZGp3R1BGdWM4YUdzaDZudUlWMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "df5e643ce892",
-      "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli",
-      "published": "2026-12-10T03:32:37+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "46d5614a9b5f",
-      "title": "Auri Kananen kertoi uutta tietoa aivokasvaimestaan – leikataan jo ennen vuodenvaihdetta - Newsner Suomi",
-      "published": "2026-12-09T12:50:22+00:00",
-      "summary": "Auri Kananen kertoi uutta tietoa aivokasvaimestaan – leikataan jo ennen vuodenvaihdetta&nbsp;&nbsp;Newsner Suomi",
-      "sources": [
-        {
-          "name": "Newsner Suomi",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xaHRab1A3MkdoZkZSbkktTUpRZldXSzZGNTBxOG5YV2ZfUDNsUzlOcFhNRHRIUFdha3ZVdGhld09qNGNCaW80eDVlYWNSVXJBa1VNNGRESzVxYklpal91enc2S0VGOVFrZnZpRVlFeUdlZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "89678d9afb38",
-      "title": "Auri Kananen: Uutta tietoa aivokasvaimesta",
-      "published": "2026-12-09T11:50:56+00:00",
-      "summary": "Auri Kananen: Uutta tietoa aivokasvaimesta&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEVrYTcwaHd1NzN6Mm5nWG9felNxLU85Sm03LUNVQkplZHF4OTYwdDQ5cU5TZFIwRXhuT0RibHRpcEdBNkJyYzVVeGhvanFWdE5jdDFoalBwM0w3QUpTZ2I3SER6c3B0WVJoVTZobkF1VVBXdE5LQzlQcGRNelhuWllSS3dVUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "8386dcf8f667",
       "title": "Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen",
       "published": "2026-12-09T09:46:15+00:00",
@@ -269,19 +508,6 @@
       ]
     },
     {
-      "id": "177d14245cb3",
-      "title": "Veripalvelun biopankki ja Switchpoint Bio yhteistyöhön sairauksien biologisten muutosten tunnistamiseksi verestä",
-      "published": "2026-12-09T06:33:31+00:00",
-      "summary": "Veripalvelun biopankki ja Switchpoint Bio yhteistyöhön sairauksien biologisten muutosten tunnistamiseksi verestä&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnp5R0FMQXlrc3B5alNHVWYyVnNhNWlJNnVpbG9Vc0pBS1pWV1BFNlRVYVJYRW9iZHVKTk9NQWFCWGo1SXNsV3c4VlBRWkVMUTF2YzYwUWI4aHVfQk9JUHd2SGo5NzRuRERkOTFzM3Rfa0ZOUjh4UDNmbngtaXdMcFo3SVdvM2dWUnBZa25GeFdnRkp4UVV4WDZWUlRfMDVXaVRoSFhVdjZ5QVgwZXk4WExfdEJaSWQxbk5qaDQtX0lESlZ3NVdNNDN0MmFqT0dyczV1RzBEWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "26d04fd12915",
       "title": "Alona Kuusisto, 42, podcastissa: Syöpä",
       "published": "2026-12-09T04:00:09+00:00",
@@ -299,88 +525,6 @@
           "keyword": "syöpä"
         }
       ]
-    },
-    {
-      "id": "6d1a5fc0384f",
-      "title": "Podcast: Alona Kuusisto sairastui syöpään",
-      "published": "2026-12-09T04:00:00+00:00",
-      "summary": "Podcast: Alona Kuusisto sairastui syöpään&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mUVhDcjZ1T0F5Tk5ZcFI2NzRWWEd3ZFRvWGZ4UUFIYjRTWGQ2RTlaT1lmZExxODZ2aWhVRWVRbV82RkI2VmNrSnh6R3d2dDFyNnp4RXFLOGlXTlE?oc=5"
-        },
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYndXSUpZRExvd2x2cVpueFR6Tm1aQkNJM3p5Wi1qRjNGWWdDZk9TSF9mdFJkVC1OTElpUUtIUDlSWjlhbWRvSlJoMWVmeUlOcV9JbldFZW05QzZVTTh4eFpwU3hudWg0eGFCdzVSb1NIOEFWTU9TZWlUS2VLS2otWHNHTURDTzVqY0pHQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d920a0a06531",
-      "title": "Keuhkosairauksien hoito",
-      "published": "2026-12-08T19:30:36+00:00",
-      "summary": "Keuhkosairauksien hoito&nbsp;&nbsp;HUS.fi",
-      "sources": [
-        {
-          "name": "HUS.fi",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR1MtQ1JmU2Q4Ym5PV0htUzJkNmxqVWZPMVM5cDlFYWtZMUMtMTJHUnV6UHd1dVVTRjRYamkwWk5Sc0tBcnFZeG5pSU02T2ItOFlNWUhKTHVYSkRXUGluQUduUTdlb3NZYy1ZTjhfb283SXdRYkhLNXU1WkRXRTRYMQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d744c3c877b5",
-      "title": "Sähköisessä terveyskyselyssä käyttöhäiriö",
-      "published": "2026-12-08T14:49:14+00:00",
-      "summary": "Sähköisessä terveyskyselyssä käyttöhäiriö&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pekxDc2Q1d0p3NlUxWHRCa3dwb1FlRXR0amtRbE9tMFNGVVdJdmxnRElINHJPNDBVWk9zM2tyTUdCRjJmQVBka0JHdEpCT1QtT25lQVd1bFB3TkZmZHU4cUZJeWV0NUJBUGNjMTZFc2JzZ3l2Tm1ZaQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7d8a632d7428",
-      "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYXQyR2NpNHZfemQxeVBmWnlXWDNicTdvc1g4ZmNxaWM5NVJvZHhRcEF6YWdxMnlJYmNHVFRXd2Y4WnFtb0F1dGsyMS1uUEJSbXpSMW1aOXpaVzND?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1cd2a0f1102f",
-      "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Hyvä Terveys",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjdlZ3VVZGNJQUxwZEVKR0hob3JYM0JPTFV2TnZyS3hzekFpTjctc3F5SU0wTWZsS1daNVpIQVd1aEsxMzJTckc4cjBjdGlpVndoOF9KZGREdFNVUVRfcW55bTBIV2huYktGanA4WDZVRWxmRjlsOGV4OUgzNm9OQ0pJbFF6eWNrWTJEWWNR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "332c8f72586d",
-      "title": "Uusi lääke herättää valtavaa toivoa – tappavan syövän kasvaimet jopa katosivat",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jYUxxQkxUN0xSeUxWQ0p4MklTYTJFN2dnM3lmTGE5TTc3TWotV20zWGVkUmRUejBJbTM4UUdtYkFnX25iRFl2Wnloa0RWZGg0eFpKaC1IVVg5cDVv?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "da2220120236",
@@ -417,25 +561,6 @@
           "type": "indication",
           "name": "restless legs syndrome",
           "keyword": "levottomat jalat"
-        }
-      ]
-    },
-    {
-      "id": "b3187b14544c",
-      "title": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"",
-      "published": "2026-12-13T03:00:00+00:00",
-      "summary": "MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – \"Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin\"&nbsp;&nbsp;Keskisuomalainen",
-      "sources": [
-        {
-          "name": "Keskisuomalainen",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "MS-tauti"
         }
       ]
     },

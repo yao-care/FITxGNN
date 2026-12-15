@@ -51,12 +51,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Clofarabine – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/clopidogrel/": [
@@ -75,60 +75,65 @@
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/elbasvir/": [
     {
       "url": "/news/elbasvir/",
       "title": "Elbasvir – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/entecavir/": [
@@ -147,12 +152,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Everolimus – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -177,6 +182,11 @@
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/granisetron/": [
@@ -201,6 +211,11 @@
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/guanfacine/": [
@@ -224,12 +239,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/inclisiran/": [
@@ -270,24 +285,29 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Ledipasvir – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/linaclotide/": [
@@ -330,12 +350,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/memantine/": [
@@ -359,12 +379,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/midazolam/": [
@@ -407,12 +427,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab – uutiset",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -448,36 +468,41 @@
     {
       "url": "/news/panobinostat/",
       "title": "Panobinostat – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Pazopanib – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/pibrentasvir/": [
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/pitolisant/": [
@@ -501,12 +526,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Plerixafor – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/prasugrel/": [
@@ -571,12 +596,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Regorafenib – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/remimazolam/": [
@@ -636,12 +661,17 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/solriamfetol/": [
@@ -665,12 +695,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Sunitinib – uutiset",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/tasimelteon/": [
@@ -730,12 +760,17 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/voxilaprevir/": [
@@ -748,6 +783,11 @@
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/ziconotide/": [

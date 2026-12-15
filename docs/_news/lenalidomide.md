@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Lenalidomide liittyvät terveysuutiset. 4 ennustettua käyttöaihetta."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Lenalidomide – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Lenalidomide on?">
-Lääkkeestä <strong>Lenalidomide</strong> on tällä hetkellä <strong>10 uutista</strong> ja 4 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Lenalidomide</strong> on tällä hetkellä <strong>11 uutista</strong> ja 4 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Tämä sivu yhdistää lääkkeen Lenalidomide tekoälyn ennustamat käyttöaihe
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (10)
+## Aiheeseen liittyvät uutiset (11)
+
+### [Yksi syöpä yleistyy nyt vauhdilla: Tässä syy](https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L2)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5)
+
+---
 
 ### [Alona Kuusisto, 42, podcastissa: Syöpä](https://news.google.com/rss/articles/CBMigwFBVV95cUxORjRyaHdKdFpuUU1MY2RoRFo3WWk2YVpiaUtFRmpIbnlTMDBtNjdrdjhIRFNRSnE5NXp6T1lidHlJNnhrZTJjMC1yZmxiM0xmckE4dk5ZNFFsbV85eTVMWkg5WFZFbEtNOG1PeEViRnJJcnZKZm55Sk5KTmd4NjBMZHdLaw?oc=5)
 

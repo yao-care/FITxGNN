@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T07:11:28.476777+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-16T18:24:40.650585+00:00",
+  "count": 8,
   "queries": [
     "16p11.2-mikrodeleetio",
     "22q13-deleetio-oireyhtymä",
@@ -64,7 +64,7 @@
     "Follikulaarinen lymfooma",
     "GAPPS"
   ],
-  "failed": 5,
+  "failed": 3,
   "news": [
     {
       "id": "ab49dc6003a8",
@@ -140,45 +140,6 @@
         {
           "name": "mtvuutiset.fi",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "f26a40f5af4b",
-      "title": "Nyt tuli Wille Rydmanin kohuttu lista – Nämä järjestöt jäisivät ilman tukea - Iltalehti",
-      "published": "2026-12-10T06:36:33+00:00",
-      "summary": "Nyt tuli Wille Rydmanin kohuttu lista – Nämä järjestöt jäisivät ilman tukea&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UbVNLcEVielRjQjljUWl3ZWp4TUl3V3U3aVVBNzhjc3VGcGVnSHVEUG1LNldTRjh5YjYzSXEyVUU3TkVFQWNZVWFQcGdpbWNJZzJMcHotLWMzaHUtcmxjcWFEek5FZHAwb2I3RGU2S2pNU3BsNTNvUGdadDNPRVU?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "837d3b0be927",
-      "title": "Anna: Ina Mikkola ei laita itse ruokaa – Tässä syy - Iltalehti",
-      "published": "2026-12-09T10:13:12+00:00",
-      "summary": "Anna: Ina Mikkola ei laita itse ruokaa – Tässä syy&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3JoOHJZbGhUdDUzbmpfelpJUnJzU19hZ0dMc25mRjlOc09ScmJucVNZVktlekx2RHNhb1pfWnJXV2RMT2thT0lQbnQ4U3RtNzk5aGllNVktT3JfUkVKQ2hNekxDd2c5YWYyMHAtUndtc1dZcE5NUWJfWGFzblI4ZnpyVQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "e8abc6784697",
-      "title": "Anna: Ina Mikkola, 36, ei laita koskaan ruokaa – tässä syy - Ilta-Sanomat",
-      "published": "2026-12-09T09:20:00+00:00",
-      "summary": "Anna: Ina Mikkola, 36, ei laita koskaan ruokaa – tässä syy&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LVWZqOGhjVVc4dWc0c21XcXM1LTBJMHl6YUV1QUgxamRySWdJaDY5czJWd0l3M0p3LXQyMDM4ZGtwcnhiS3RVQVB4Y2Fia3pfaUs3WndEdHFlbnM?oc=5"
         }
       ],
       "query": "ADHD"

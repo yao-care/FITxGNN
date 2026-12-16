@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Pitolisant liittyvät terveysuutiset. 3 ennustettua käyttöaihetta."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # Pitolisant – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Pitolisant on?">
-Lääkkeestä <strong>Pitolisant</strong> on tällä hetkellä <strong>6 uutista</strong> ja 3 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Pitolisant</strong> on tällä hetkellä <strong>7 uutista</strong> ja 3 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Tämä sivu yhdistää lääkkeen Pitolisant tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (6)
+## Aiheeseen liittyvät uutiset (7)
+
+### [Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
+
+---
 
 ### [Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Rotigotine liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Rotigotine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Rotigotine on?">
-Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>9 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>10 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Tämä sivu yhdistää lääkkeen Rotigotine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (9)
+## Aiheeseen liittyvät uutiset (10)
 
 ### [Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute.
 
@@ -63,6 +63,16 @@ Lähde: [Facebook](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbThFVnM3
 <span class="news-basis">Yhteys: “levottomat jalat” → alkuperäinen käyttöaihe</span>
 
 Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5)
+
+---
+
+### [Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
 
 ---
 

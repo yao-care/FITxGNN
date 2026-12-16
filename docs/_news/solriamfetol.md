@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Solriamfetol liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Solriamfetol – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Solriamfetol on?">
-Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>8 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>9 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Tämä sivu yhdistää lääkkeen Solriamfetol tekoälyn ennustamat käyttöaihe
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (8)
+## Aiheeseen liittyvät uutiset (9)
 
 ### [Viivi Lehikoinen paljastaa POTS-diagnoosinsa ja aikoo palata huipulle](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5)
 
@@ -61,6 +61,16 @@ Lähde: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU4
 <span class="news-basis">Yhteys: “POTS” → ennustettu käyttöaihe ”postural orthostatic tachycardia syndrome” (L5)</span>
 
 Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5)
+
+---
+
+### [Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
 
 ---
 

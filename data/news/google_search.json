@@ -1,122 +1,291 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T13:48:29.397513+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-17T19:22:15.586892+00:00",
+  "count": 17,
   "queries": [
-    "neovaskulaarinen glaukooma",
-    "neuroblastooma",
-    "neuroosi",
-    "neurotrofinen keratopatia",
-    "nuha",
-    "näärännäppy",
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "okasolusyöpä",
-    "pahanlaatuinen kasvain",
-    "pakko-oireinen häiriö",
-    "papillaarinen sidekalvotulehdus",
-    "paranasal sinus neoplasm",
-    "paranoidinen persoonallisuushäiriö",
-    "parapsoriaasi",
-    "paratyfus",
-    "peptinen haava",
-    "peptinen haavatauti",
-    "perinnöllinen angioödeema",
-    "perinnöllinen hemokromatoosi",
-    "perinnöllinen kaljuuntuminen",
-    "periodinen paralyysi",
-    "pitkäaikainen masennus",
-    "pitkäaikainen poskiontelotulehdus",
-    "pneumokystiskeuhkokuume",
-    "pneumokystoosi",
-    "pohjukaissuolen haava",
-    "pohjukaissuolen tukos",
-    "polttava suu -oireyhtymä",
-    "ponnihäntäoireyhtymä",
-    "poskiontelotulehdus",
-    "posturaalinen takykardiaoireyhtymä",
-    "pre-eklampsia",
-    "preeklampsia",
-    "priapismi",
-    "primaarinen amyloidoosi",
-    "primaarinen hyperoksaluria",
-    "primaarinen ihon B-solulymfooma",
-    "progesteronireseptorinegatiivinen rintasyöpä",
-    "pseudoakondroplasia",
-    "pseudoallergia",
-    "psoriaasi",
-    "pulmonaalihypertensio",
-    "pulmonary arteriovenous malformation",
-    "pusutauti",
-    "pyelonefriitti",
-    "pyruvaattikinaasin puutos",
-    "rabdoidikasvain",
-    "rakkulainen märkärupi",
-    "rasitusanafylaksia",
-    "raskausmyrkytys",
-    "raskausosteoporoosi",
-    "relapsoiva MS-tauti",
-    "relapsoiva-remittoiva multippeliskleroosi",
-    "renal cell carcinoma",
-    "retiniitti",
-    "reumatoidiartriitti",
-    "rhabdomyosarcoma",
-    "riniitti"
+    "Raynaud'n tauti",
+    "Reaktiivinen trombosytoosi",
+    "Richterin oireyhtymä",
+    "Ruokatorven suonikohjut ilman verenvuotoa",
+    "Ruusufinnin sidekalvotulehdus",
+    "SCAD",
+    "SSSS",
+    "Sanfilippon oireyhtymä",
+    "Sanfilippon tauti",
+    "Sappirakon adenoskvamoosisyöpä",
+    "Scheien oireyhtymä",
+    "Silmäsairaus",
+    "Sklerosoiva kolangiitti",
+    "Stafylokokin aiheuttama kuoriutuva ihosyndrooma",
+    "Staphylococcus aureus -infektio",
+    "Suolistomatotauti",
+    "Sydämen fibrosarkooma",
+    "Syklinen hematopoieesi",
+    "Tarkkaavaisuus- ja ylivilkkaushäiriö",
+    "Tarkkaavuus- ja ylivilkkaushäiriö",
+    "Tay-Sachsin tauti",
+    "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia",
+    "Tourette",
+    "Touretten oireyhtymä",
+    "Turnerin oireyhtymä",
+    "Umpisuolen karvainen adenooma",
+    "Uretertuberkuloosi",
+    "Vaikea ei-proliferatiivinen diabeettinen retinopatia",
+    "Vatsakalvon pahanlaatuinen mesotelioma",
+    "Verihiutaleiden primaarinen vapautumishäiriö",
+    "Virtsatieinfektio",
+    "Vulvovaginaalinen kandidoosi",
+    "Wernicke-Korsakoffin oireyhtymä",
+    "Wernicken enkefalopatia",
+    "X-kromosomaalinen iktyoosi",
+    "aaltoileva MS-tauti",
+    "aaltomainen MS-tauti",
+    "acute lymphoblastic leukemia",
+    "adenosarkooma",
+    "aggressiivinen systeeminen mastosytoosi",
+    "ahdaskulmaglaukooma",
+    "aids",
+    "aivensisäinen verenvuoto",
+    "aivoabsessi",
+    "aivoaneurysma",
+    "aivohalvaus",
+    "aivoinfarkti",
+    "aivoinfarktin",
+    "aivopaise",
+    "aivorunkoaurainen migreeni",
+    "aivorunkoinfarktin",
+    "aivovaltimon aneurysma",
+    "aivovaltimon pullistuma",
+    "aivovaltimotukos",
+    "aivoverenkiertohäiriö",
+    "aivoverisuonisairaus",
+    "akuutin naisen lantion peritoniitin",
+    "akuutti bronkiitti",
+    "akuutti lymfaattinen leukemia",
+    "akuutti lymfoblastileukemia"
   ],
-  "failed": 3,
+  "failed": 0,
   "news": [
     {
-      "id": "479c6f7a9c02",
-      "title": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\" - mtvuutiset.fi",
-      "published": "2026-12-12T04:59:00+00:00",
-      "summary": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\"&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "e701f56aef1f",
+      "title": "Leukosyyttiesteraasi virtsassa: UTI vai väärä positiivinen? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Leukosyyttiesteraasi virtsassa: UTI vai väärä positiivinen?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOREZZQ0s1ZVdlZTBEb0hVLVFkd0pKOWlmblNyckJZcl9IaENaUjRCVGVGbGJzVTNrcnZ0VnlZcjJMNWYzRmJ5SnpfR0M4WDRVZ05POWhxdXpvUlh1MWpxRjhnTGhhVTBHMVZEOTJNcEdrV1dNSHhZcmc0YnZ0SWl1by13SzZNSkwtSzNteG5mb0FwVGo2MUZWcExfYWE3eDJWT1RaMjQ3eVpHS2J6eDhpemdla25fSENmcmJFdXVWMWZFbGI3QU5jSFptWGx6NnM?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUWRkQkdNQVZUQlNiMXc4eDJFTzU4M25Ka3dYbzdLUG9SNmJfbUxja0Jtd0hUa0NRbWN2TDBoSlRFVU9hdVpYT3o4Q2FYTjdVWnBoc2JHZmVST29MbTVjcGpIS0RfSEtMVkdydlM1cnAzd2M3R18xcEF4ekNtWnFGcE00QkdRZENPOUZfNzRSdWFxV1lwU1BpUw?oc=5"
         }
       ],
-      "query": "pahanlaatuinen kasvain"
+      "query": "Virtsatieinfektio"
     },
     {
-      "id": "bedcb99d7571",
-      "title": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy - Iltalehti",
-      "published": "2026-12-11T06:55:26+00:00",
-      "summary": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy&nbsp;&nbsp;Iltalehti",
+      "id": "a08170e2824b",
+      "title": "Hieno matka surulliselle seudulle – arviossa Yan Lianken Veren ja unien kylä - Kulttuuritoimitus",
+      "published": "2026-12-15T22:19:28+00:00",
+      "summary": "Hieno matka surulliselle seudulle – arviossa Yan Lianken Veren ja unien kylä&nbsp;&nbsp;Kulttuuritoimitus",
+      "sources": [
+        {
+          "name": "Kulttuuritoimitus",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmdzSGtSQlpBVFdGTE1QaTYySlppVl9HMWRBemZQUWVSdFAxMlBDXzRUUlAzSVRpeWdWc2l4ak5KT0ZnT284dTdYOEJ4THJDUW9xN1FyTlEycklLUmhSZHgwVm14ajdza0E0YW1pQlFpLThnX0RPX1ZoeHlrTlNSaFdjM29sUXBEaGwyNWd6SFNtVzA0akNjRjNLc2tzbTlvY3I5c1dFNU1MeVE1Vk54aERuTXdjU2M3WE11d2pDMU5NWGNLY29sd003V3ZDYVV4clpr?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "78879a45c07d",
+      "title": "Yli 192 000 HIV-tartunnan saanutta ihmistä saa ARV-hoitoa eri puolilla maata. - Vietnam.vn",
+      "published": "2026-12-14T12:31:33+00:00",
+      "summary": "Yli 192 000 HIV-tartunnan saanutta ihmistä saa ARV-hoitoa eri puolilla maata.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDB0b01NQXBIYUhiLVh2WDJKYm5MdkxaZVhsWklGUm82aGdpUXhNUTJPQUFrOGNYZ0tvSy1MMWlzdzhZc2ZTY05JTS1tQUV5enhkMUxYNXAwYjJEZ3hNYWlyLS1uWFVCLXVDcTMzajItMnZwUmlXLURuYjhNYXV1dGx1SjFmM2ZiVXc?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "9b60b1b1d2c6",
+      "title": "Arvio: Suomessa on turvallista elää, mutta pelko ei ole kadonnut - Suomenkuvalehti.fi",
+      "published": "2026-12-14T04:00:00+00:00",
+      "summary": "Arvio: Suomessa on turvallista elää, mutta pelko ei ole kadonnut&nbsp;&nbsp;Suomenkuvalehti.fi",
+      "sources": [
+        {
+          "name": "Suomenkuvalehti.fi",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmQ2WVB6VTF2bUF0U1c4azVDQlZFY2FHbWVvdGdWcVdJSXNBWkw3Z1pobHlsektQUVM2QUVRZVkzQVl4ZG4wSjVvM1NYR0lGaVJrUFprQjI5UGpOemtlczRxa0J3SC1kX0NsSlh3elZycGtid3ZkUGtvY3VGUkV3RDh6TFktWHdHdTNDa2lLODJYTWN5UFhGMVRmRkNpaHFzVnc?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "1b809b97b8d0",
+      "title": "Vietnamin ja Yhdysvaltojen välinen terveydenhuoltoalan yhteistyö kehittyy edelleen tasaisesti. - Vietnam.vn",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Vietnamin ja Yhdysvaltojen välinen terveydenhuoltoalan yhteistyö kehittyy edelleen tasaisesti.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJpblFadk5DYW9la1dVcFUtZGw1ZG1xNFBjWGNTdmdoOExVNF94aUJ0dlJyOWpuQ2xkVVo1QXdqZlEwbmZGOHF6cnZOTDZyekVEVXNRWF95Mlhwem1ZQ3g2cWVlaG9sUDVYek9FZU5EQUhwcUhrakJHMVhYQ3Y2QXN5TFh6RDhMd1RmVGNBZ25PMnZsem40NmxPRUwyUQ?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "adebd8cd5cf5",
+      "title": "Mikä Thanh Hoan ikäryhmä on oikeutettu 100 %:n korvaukseen sairausvakuutuskorttimaksuista? - Vietnam.vn",
+      "published": "2026-12-17T04:03:18+00:00",
+      "summary": "Mikä Thanh Hoan ikäryhmä on oikeutettu 100 %:n korvaukseen sairausvakuutuskorttimaksuista?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTlYLTExRmhNdDZHT0c0ZXFxc1FFUzU5NjFRRW9qbjdTY05oUnktZkpRemxrMXBUWkZiTGlnRnZxaVh6UTRVSkZIUVhDMjhaTE5qU1dmcHFtZXhTNS1SQTY1ZmdrTFU5QXA3ZXF6QlAxU3JzdElZeGdEblBVcFJzRE1Nbzk1SVRpY2tzZ25lVVQzTUdONUE?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "a931192248c3",
+      "title": "Yli 1 000 ihmistä on vaarassa altistua pernarutolle Keniassa tapahtuneen virtahevonlihaonnettomuuden jälkeen. - Vietnam.vn",
+      "published": "2026-12-17T03:33:03+00:00",
+      "summary": "Yli 1 000 ihmistä on vaarassa altistua pernarutolle Keniassa tapahtuneen virtahevonlihaonnettomuuden jälkeen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkhFZ3VabjRKVnFhOThnTXFmNkZrWGJ3VVRsRC1BMHlhZlJxZF9LeEpVbnpyQm42MHF6RmQzN2R3a2tHRllFTVQ4LWF1MTRLOUZQNEJjMFgySkszeURScUd1TENYcVJLYnRRQkROQnJfc1l4VDFXYWRjMkhuUHlGZjJXSTVIbWJveHdyeGs2OV9vQnQwbWc4b0dSbW02N0FRcG5WUA?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "b859d6ca05bb",
+      "title": "Tupakoinnilla on vakava vaikutus lisääntymisterveyteen. - Vietnam.vn",
+      "published": "2026-12-17T02:48:22+00:00",
+      "summary": "Tupakoinnilla on vakava vaikutus lisääntymisterveyteen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHdPdDVoVTVJSXR1Z1JYTHF4TE1rc2lnd2RfdUNCcDFyVHFNalFIbHFlZVVpMU1ycEljRUZnRlNXSGZRaEZVckNwRkFMQ3QtcnlpSm9Zc0xjYmFvX2ZMcnBEUExmRUROWk9qYzdlekY4V3k5Z0F6cWp6NmJpZWpBaFBrUTN5UQ?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "2649cd2b8f30",
+      "title": "Vietnamilainen kenttäsairaala vahvistaa olevansa valmis tarjoamaan ensihoitopalveluja Etelä-Sudanissa. - Vietnam.vn",
+      "published": "2026-12-16T03:15:38+00:00",
+      "summary": "Vietnamilainen kenttäsairaala vahvistaa olevansa valmis tarjoamaan ensihoitopalveluja Etelä-Sudanissa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVFQMkRoYmZaRndicHFCeFRpVjZZYWFVYnhfM2pvdjJTZDBpMFhhbG81WGQ2bEZTSHh1UnZhR0NVeVYwMXgwaHBjdjVIVXVyZ3poR0RnYldMNTZDcU9NdmRGWS1NVC1jV29xbjBncFFMTGs5VV9aaHFVZHIyaU5IMXNDOHVCbGFnODgwSnhmZFhqUktpOU1Jb2NLUWJraGR5TGhJY3VWOA?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "5d98f8d08378",
+      "title": "ChatGPT havaitsi aivohalvauksen saaneen miehen sekavien tekstiviestien kautta. - Vietnam.vn",
+      "published": "2026-12-13T02:20:48+00:00",
+      "summary": "ChatGPT havaitsi aivohalvauksen saaneen miehen sekavien tekstiviestien kautta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkRLVDJLZTRPNkZ2b0E0blBOOUxkMDY1SkJGaENkRGdKM0hxbU5kQWlTNnd0UWd2eVpzZ0s1SXJHbnhkemkzdTEzWWtvMHhubURlY3ZZaHlMRGRaZUFTU0JzUExMZW5QNllrbGZjN295M1FnN2J3TmRrUEswVGpxejJaWjZoX0VTWmoxUXBoVGF1cWlhWEZVN0lmNVhVZk1uYXc?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "e13c468b9852",
+      "title": "Aki luuli huonovointisuuttaa norovirukseksi – Ambulanssi vei sairaalaan: \"Olin saanut hengenvaarallisen aivoinfarktin\" - Seura.fi",
+      "published": "2026-12-17T10:42:21+00:00",
+      "summary": "Aki luuli huonovointisuuttaa norovirukseksi – Ambulanssi vei sairaalaan: \"Olin saanut hengenvaarallisen aivoinfarktin\"&nbsp;&nbsp;Seura.fi",
+      "sources": [
+        {
+          "name": "Seura.fi",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmtjME1WdFl0d2h4RFZuQ3M2MV9oX2h0dEM5OGZhOHNpT1RvSWVqZ0huYXpOVjNKbmZ0bFFmOXFZX1dkX25RTW04Z1VxX1NfZUhBTGVPMTdYT0pScGdoblIzVEJ1Vk53U1FHTU1LU0RpOGZCX016Y21lNnpQcHRrclVR?oc=5"
+        }
+      ],
+      "query": "aivoinfarkti"
+    },
+    {
+      "id": "b2b96cd95870",
+      "title": "Uusi farmasian tiedekunnan ja HUS:n biomarkkeritutkimus rekrytoi 163 aivoverenkiertohäiriöön sairastunutta - helsinki.fi",
+      "published": "2026-12-15T08:47:09+00:00",
+      "summary": "Uusi farmasian tiedekunnan ja HUS:n biomarkkeritutkimus rekrytoi 163 aivoverenkiertohäiriöön sairastunutta&nbsp;&nbsp;helsinki.fi",
+      "sources": [
+        {
+          "name": "helsinki.fi",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ1NrdXdscm1rZXB0dU1Gd1JfSnNYTWhtdW1sdncyODQtdlRqMzVSQlYxb3JxUGZIZHZMMFVjelltNGlPS0d2dEVSVENvNDl2NWlZbnJpWTE1dlVReVpWaDI4UGlvZGtYV0lPenFHcHl0Mmp2NmxPd2o3MzJ6ZmlqcGhPRlQzQmlxTzFCU0lWZXl0WVBqQTJ6N3V6OGJ4VkRscnAyVEVDdmVFcWJUcGVIckVIUnhZbXVGeUtpTG0yOUZXR0M2cW13SEkycXVfaWFwNnh4SHB6TUhwSDVFRGZ6UnF4VGNjOGlYc19VdTNON0hZR2dOUnpGYVJDZw?oc=5"
+        }
+      ],
+      "query": "aivoinfarkti"
+    },
+    {
+      "id": "17e39c91e021",
+      "title": "Mies tappoi ja hautasi vaimonsa metsään – Jälleen erikoisia selityksiä - Iltalehti",
+      "published": "2026-12-15T07:15:37+00:00",
+      "summary": "Mies tappoi ja hautasi vaimonsa metsään – Jälleen erikoisia selityksiä&nbsp;&nbsp;Iltalehti",
       "sources": [
         {
           "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ha04zZW8yM2lmZjR2Vl93c1ZBTEw0dnJ2VVFvZmE3ZG9DcFdGTURnODctWGZBcUVHMm9rTHZna1BWRmhNSnp0YjNEa2NBWkdlcGVfaDd0NDJZQVRGcXBvN3lNamdyY202TUZWeXotWkZGS0wzNUdwSE5XQQ?oc=5"
         }
       ],
-      "query": "pahanlaatuinen kasvain"
+      "query": "aivoinfarktin"
     },
     {
-      "id": "10879bbeff04",
-      "title": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken - Ilta-Sanomat",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "e5638c7d4582",
+      "title": "Suomalaisilla yleinen vaiva voi lisätä aivoinfarktin riskiä - Ilta-Sanomat",
+      "published": "2026-12-14T09:12:00+00:00",
+      "summary": "Suomalaisilla yleinen vaiva voi lisätä aivoinfarktin riskiä&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
           "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRThWUjVoQnlHZ2s1VmpHUEhSWjUwNEVmaWZ1RHdhZFEyMWxJZEVUd2w3bWRMSUtOYXJhZXhfbHV1TFNnR25PT2lfUlJSN3VtNVJCWW9EVTRtWkM0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EVnFDWFNHYzdHSkdoLXhlLUxWV0toTjVHUDdueUcwYjBVSmZDdy0zWHJ2dkJ3eVpVZnkzamJ5OVV0MWpGVTdRUUNnS21SQURFcFRCMGpOcnhMalpi?oc=5"
         }
       ],
-      "query": "pakko-oireinen häiriö"
+      "query": "aivoinfarktin"
     },
     {
-      "id": "4528aa194c95",
-      "title": "Mirella romahti kesken keikan – Avaa nyt taustoja HS:lle - Iltalehti",
-      "published": "2026-12-12T10:19:55+00:00",
-      "summary": "Mirella romahti kesken keikan – Avaa nyt taustoja HS:lle&nbsp;&nbsp;Iltalehti",
+      "id": "67df73d9fdb7",
+      "title": "Tunnetko nämä lukemat? Ne paljastavat metabolisen oireyhtymän - Hyvä Terveys",
+      "published": "2026-12-14T06:00:23+00:00",
+      "summary": "Tunnetko nämä lukemat? Ne paljastavat metabolisen oireyhtymän&nbsp;&nbsp;Hyvä Terveys",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUNWbTJPTzZtOEJraXNRQzhhTDBzZVdzLTl4RUhQbU5KMUNGMmljc2lScjVwVEIwVmlLNlBBZGhzckZqM0hONmowSzF3YkpvMTd4MjA5Z0x5aXFLR0dlV2VCd1JMcHNHRnlmVXZlRklTeFdMU3p3R1k3LVktOUY1N1FRNA?oc=5"
+          "name": "Hyvä Terveys",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdzZ6OUJ5UDh1c2RZVjA2Z08wUllzWVo0UHpPMDM3QnBBX0ZKSjVmX2w2QndxY3VIUldFMTVMamhhcUFLSGVZUFBEenNLUGgxTEFXMEc0N0QwNkhrV1lfYnU4QWFrZGNHU1BUQno4ZXo5WVBZMUhuaHUxTlpETUVPc19icEUtRnVJWmJoNHhJbjdIeVBrNU90dGF5WkhwNWVJY1dLLTlEVVo?oc=5"
         }
       ],
-      "query": "poskiontelotulehdus"
+      "query": "aivoinfarktin"
+    },
+    {
+      "id": "3f6bfee1cd45",
+      "title": "Keskustelu muuttui sekavaksi – ChatGPT tunnisti miehen sairauskohtauksen - Stara.fi",
+      "published": "2026-12-16T08:45:43+00:00",
+      "summary": "Keskustelu muuttui sekavaksi – ChatGPT tunnisti miehen sairauskohtauksen&nbsp;&nbsp;Stara.fi",
+      "sources": [
+        {
+          "name": "Stara.fi",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT25MOEhab3kyakRKT1hvT05uN0NBaEtxVmMyVk1NZVNxTVdhX0hjelZiSHRpNXlXRjE2WW5pZGNPcFJJeHVhSnF4UU52QUs2TEtHbHQtR1VUMVZxcXNUQ3dma3Nac3RqdVYydmdQQnRUQzhLUzl3MWcxSEhqTk15cHo5d1MzSmJjOE9HN0phS2xXVkhhdEp1MWE0azhFb2tRQk1HajN3?oc=5"
+        }
+      ],
+      "query": "aivoverenkiertohäiriö"
+    },
+    {
+      "id": "33e07695c8a3",
+      "title": "Yksi oire vei lääkäriin kerta toisensa perään: Alvar sairastui syöpään 5-vuotiaana - mtvuutiset.fi",
+      "published": "2026-12-14T04:15:00+00:00",
+      "summary": "Yksi oire vei lääkäriin kerta toisensa perään: Alvar sairastui syöpään 5-vuotiaana&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzFrRFR1cWg4aHl3UmNFVzk0alJUdktUbXd2enJ1UHVHNnowbmdmNEJPSENjY2NKNnNOazNBUkIyTk9aVW1RZ0NBTExHc0xiUHppSXFHSXJFSktxdG44RG84VEF4c0tsaVhPZFVNS1NlNWhKNHZyek02Z1RnR0FQbFppR0NjSlV5amVKZjdDYkFhWGhUT3FJWFZSZW9MU1l6UXhGQVhhVmJnTWg1NGNCNzV4SWdQeklJNzIyMElpR1pJakFudzB6SXdtaVdSMWN3MjhGMA?oc=5"
+        }
+      ],
+      "query": "akuutti lymfoblastileukemia"
     }
   ]
 }

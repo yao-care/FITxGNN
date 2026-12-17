@@ -1,174 +1,96 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T18:24:40.650585+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-17T00:38:09.564820+00:00",
+  "count": 2,
   "queries": [
-    "16p11.2-mikrodeleetio",
-    "22q13-deleetio-oireyhtymä",
-    "A-hepatiitti",
-    "A-hepatiittivirus",
-    "ADA-puutos",
-    "ADHD",
-    "AL-amyloidoosi",
-    "ALCAPA",
-    "ALS-tauti",
-    "Aarskogin oireyhtymä",
-    "Agorafobia",
-    "Aikuisten polyglukosaanikappaletauti",
-    "Aivorunkoauraiseen migreeni",
-    "Aivorunkoinfarkti",
-    "Akne",
-    "Aksiaalinen spondylometafyysinen dysplasia",
-    "Akuutti ajoittainen porfyria",
-    "Allerginen nokkosihottuma",
-    "Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus",
-    "Amenorrea",
-    "Amyotrofinen lateraaliskleroosi",
-    "Anafylaksia",
-    "Apinoiden immuunikatovirusinfektio",
-    "Autoimmuuninen munasarjatulehdus",
-    "Autosomaalinen resessiivinen familiaalinen Välimeren kuume",
-    "Autosomaalinen resessiivinen vaikea synnynnäinen neutropenia",
-    "B-hepatiitti",
-    "B-hepatiittivirus",
-    "Bechterewin tauti",
-    "Blaun oireyhtymä",
-    "Brennerin kasvain",
-    "Bulbaarinen polio",
-    "C-hepatiitti",
-    "C-hepatiittivirus",
-    "C1-estäjän puutos",
-    "CETP-puutos",
-    "CMV-infektio",
-    "COPD",
-    "Cauda equina -oireyhtymä",
-    "Chagasin kardiomyopatia",
-    "Dermatiitti",
-    "Diabeettinen kaihi",
-    "Diffuusi skleroderma",
-    "Duodenaalinen tukos",
-    "E-hepatiitti",
-    "E-hepatiittivirus",
-    "E. coli -infektio",
-    "EHEC",
-    "Ei-syndrooma ruokatorven epämuodostuma",
-    "Ekstrakutaaninen mastosytooma",
-    "Ensisijainen verihiutaleiden vapautumishäiriö",
-    "Epiglottiksen kasvain",
-    "Esisyövällinen kasvain",
-    "Eturauhasen leiomyooma",
-    "Ewingin sarkooma",
-    "FNAIT",
-    "Faciodigitogenitaalinen oireyhtymä",
-    "Fokaalinen jäykän raajan oireyhtymä",
-    "Follikulaarinen lymfooma",
-    "GAPPS"
+    "keuhkon hamartooma",
+    "keuhkopussin mesoteliooma",
+    "keuhkopussin syöpä",
+    "keuhkosydän",
+    "keuhkovaltimoläpän sairaus",
+    "keuhkoverenpaine",
+    "kielen hyvänlaatuinen kasvain",
+    "kielikipu",
+    "kihti",
+    "kihtiniveltulehdus",
+    "kihtitauti",
+    "kirkassoluinen munuaissyöpä",
+    "kissan aids",
+    "kiveskasvain",
+    "kivessyöpä",
+    "klebsiella-infektio",
+    "klebsiellainfektio",
+    "kohdun polyyppi",
+    "kohtupolyyppi",
+    "kohtutulehdus",
+    "kokkygodynia",
+    "kolesteryyliesterin kertymätauti",
+    "kolibakteeri-infektio",
+    "kondrooma",
+    "konjunktiviitti",
+    "kontaktidermatiitti",
+    "koroideremia",
+    "kortisoniosteoporoosi",
+    "kosketusekseema",
+    "kosketusihottuma",
+    "krooninen B-hepatiitti",
+    "krooninen C-hepatiitti",
+    "krooninen hepatiitti B",
+    "krooninen hepatiitti C",
+    "krooninen myelooinen leukemia",
+    "krooninen poskiontelotulehdus",
+    "krooninen rinosinuiitti",
+    "krooninen tic-häiriö",
+    "kroonisen myelooisen leukemian blastikriisi",
+    "kryptokokkimeningiitti",
+    "ksantogranulomatoottinen pyelonefriitti",
+    "kuivasilmäoireyhtymä",
+    "kuivat silmät",
+    "kurkunkannen kasvain",
+    "kurkunkannen tulehdus",
+    "kurkunpää- ja henkitorvitulehdus",
+    "kurkunpään ahtauttava tulehdus",
+    "kurkunpääntulehdus",
+    "kuukautisten poisjäänti",
+    "kuukautisten puuttuminen",
+    "kylmänokkosihottuma",
+    "kylmäurtikaria",
+    "kystinoosi",
+    "lagoftalmus",
+    "lannerangan ahtauma",
+    "lannerangan spinaalistenoosi",
+    "lantion laskimolaajentumat",
+    "lantion suonikohjut",
+    "laryngiitti",
+    "laryngotrakeiitti"
   ],
-  "failed": 3,
+  "failed": 0,
   "news": [
     {
-      "id": "ab49dc6003a8",
-      "title": "Kela: Toistuvat toimeentulovaikeudet yhteydessä ahdistus- ja masennusoireiluun - mtvuutiset.fi",
-      "published": "2026-12-16T04:00:00+00:00",
-      "summary": "Kela: Toistuvat toimeentulovaikeudet yhteydessä ahdistus- ja masennusoireiluun&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "cac4fbdb2887",
+      "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin - Securities.io",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin&nbsp;&nbsp;Securities.io",
       "sources": [
         {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdkxzaU5QMzVjM1U3Nm9EV2Uya21ueExId2xkdy1LVDFEdkZPSFZobGcxakcydFpHZnVhdTN2MW5TNUcxUC04YXJHTmwyUlJWZmRaNDdkcWNpUkllTTh5YjlaaGtzQTVPMmtKM0trbC1MZmZqQzk5R1F5Y3JrVlRzR0EyZzk0eVN0ZUtDNkxEZlFZcHVWc1lZU0NZNExzZlpzNmJXZkV6bDVqTHVXeHBadThOVy1Oc2N3dXZaVg?oc=5"
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "krooninen hepatiitti B"
     },
     {
-      "id": "9e40fae0f833",
-      "title": "Diagnooseja | Telkku | Ohjelman aikataulut - Iltalehti",
-      "published": "2026-12-14T16:23:29+00:00",
-      "summary": "Diagnooseja | Telkku | Ohjelman aikataulut&nbsp;&nbsp;Iltalehti",
+      "id": "18683030b64b",
+      "title": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T15:13:58+00:00",
+      "summary": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wajlKRktWYVJuZUhqV1pxME9RbXlnR2IwZndtOHdKZGVmQUhoVTAtZnBCdE1HQ3BxQmpGYzNNVmxFaF96S2Q5MzVPTGxsUE9ZVHZac3hkRDktUDFSbzlVY0FjZDZzVEZUV0s5STB3?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEhYNjVnVEZSdW1HV0VpODAzdUZTZnhOWDczM1g5eUdzbmZVX0hkNFkwRThSanJ5UzlYd0FZSEx0czRzM05IcXJ1Q0dadVVVU3hLbUEtT0VqcjFObTlHRElpUlJMclJ4alJtNEpQSzZxQldnajJmTDgya3d4RFNMamdHdHZKdzFBanpTc3dYOEVVbU14MEhCZl9RUkhwZy1NTHc?oc=5"
         }
       ],
-      "query": "ADHD"
-    },
-    {
-      "id": "640bc9764a11",
-      "title": "Ina Mikkola ei laita koskaan ruokaa – ratkaisee välillä syömisen erikoisella tavalla: ”Minusta ihan hyvä diili” - Anna.fi",
-      "published": "2026-12-13T07:00:00+00:00",
-      "summary": "Ina Mikkola ei laita koskaan ruokaa – ratkaisee välillä syömisen erikoisella tavalla: ”Minusta ihan hyvä diili”&nbsp;&nbsp;Anna.fi",
-      "sources": [
-        {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWWF85aHVmTWdpZ1NIMk84YTc5YXlSSlRaekt5MjlFa2ZxMWJLeGxaLWJWeFZDRG5pR0RkXzZMRTIwNVZDdGdqQ0xiX2VSWEc4WkUtZUN5S3VGZjN0ZVRxSXp3eHlvYmdqdmxDcU1SYzFILWhU?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "f067cb75dd3c",
-      "title": "Suurperheen äiti Jenni Kettusalo piirsi arkisista hetkistä sarjakuvia someen, sitten viestilaatikot alkoivat tulvia - Aamulehti",
-      "published": "2026-12-11T17:12:00+00:00",
-      "summary": "Suurperheen äiti Jenni Kettusalo piirsi arkisista hetkistä sarjakuvia someen, sitten viestilaatikot alkoivat tulvia&nbsp;&nbsp;Aamulehti",
-      "sources": [
-        {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzM29lZHp5ZEk0UGhRYnF3ejJjZjJaLTZhb2NkQjRtNk03a0h3NmliNlZZQkQzR0s3ZkZUZlZQYkdiTXdBLVhFbENGMF9TajYzbVZmNUprTWhEdEVBcnBuSFVwcGdWUQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "f3b8cf1a74fb",
-      "title": "Skavlan ja Ruotsi Ti 12.01.2027 klo 22.55 - Ilta-Sanomat",
-      "published": "2026-12-11T14:32:04+00:00",
-      "summary": "Skavlan ja Ruotsi Ti 12.01.2027 klo 22.55&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jVGdTM1RFa0xqUU1id2dvS3BNdEFPMGRYdjM1VDV4WGJNUlFYZERhMzBDeUo4ZGhsZGItcGdCZGZQUThhME96clpDT2s3ZG5CZjFTcHdScHQzMTZsRVpocEl4MXpmcEk5bHc?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "8bd08be74a36",
-      "title": "Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa - mtvuutiset.fi",
-      "published": "2026-12-10T09:15:00+00:00",
-      "summary": "Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "a5857e0ef82e",
-      "title": "Murheellinen tieto Veikkausliigan legendasta - Iltalehti",
-      "published": "2026-12-11T14:38:29+00:00",
-      "summary": "Murheellinen tieto Veikkausliigan legendasta&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUxxbHRGVDlCdGJKUmhoZVR6UU1vUVVsVWYyeHg2UHJTSmFjUUlkWHo0ZFByejNsYnE3WjNIWTduc0tsQVpKc1R4R2ZqM0RMc2xsYzJPZGR1MkhBbTBxVENLSVVnNHh3WEdTNlA3QUtEVk5GMlUxOFNCdzY2dTcxR2k1bw?oc=5"
-        }
-      ],
-      "query": "ALS-tauti"
-    },
-    {
-      "id": "81ca57dfe179",
-      "title": "​FC Lahti käynnistää keräyksen Niki Heleniuksen ja hänen perheensä tueksi - Veikkausliiga",
-      "published": "2026-12-11T12:12:59+00:00",
-      "summary": "​FC Lahti käynnistää keräyksen Niki Heleniuksen ja hänen perheensä tueksi&nbsp;&nbsp;Veikkausliiga",
-      "sources": [
-        {
-          "name": "Veikkausliiga",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbm9RMWVMTjl3eExkazlnalIzUllTNzJUVEFBTi1wM1phX3EwMXVJdjQzQldrMWlzRm9LdXVfalhOTlZPWU8wWWZ1LTQ4SEZJSzhnOWZTTDUxT3RJa2JWZWRUbDNZdVZ2aXdwaG9hTm9nbWNFOFhtcTc4eXRWdlFLM1Q4WFZmZlMyUVlMa0NHQjRNZGxJVnpLdlVfQVJBTlFfc3EydUZRR1JFcTVhZE5CLVB6NHNfckMtQ1pzYzF3?oc=5"
-        }
-      ],
-      "query": "ALS-tauti"
+      "query": "krooninen hepatiitti B"
     }
   ]
 }

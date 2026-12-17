@@ -1,21 +1,8 @@
 {
-  "last_updated": "2026-12-16T18:25:28.231701+00:00",
-  "total_count": 50,
+  "last_updated": "2026-12-17T00:38:59.645767+00:00",
+  "total_count": 44,
   "matched_count": 34,
   "news": [
-    {
-      "id": "ab49dc6003a8",
-      "title": "Kela: Toistuvat toimeentulovaikeudet yhteydessä ahdistus- ja masennusoireiluun",
-      "published": "2026-12-16T04:00:00+00:00",
-      "summary": "Kela: Toistuvat toimeentulovaikeudet yhteydessä ahdistus- ja masennusoireiluun&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdkxzaU5QMzVjM1U3Nm9EV2Uya21ueExId2xkdy1LVDFEdkZPSFZobGcxakcydFpHZnVhdTN2MW5TNUcxUC04YXJHTmwyUlJWZmRaNDdkcWNpUkllTTh5YjlaaGtzQTVPMmtKM0trbC1MZmZqQzk5R1F5Y3JrVlRzR0EyZzk0eVN0ZUtDNkxEZlFZcHVWc1lZU0NZNExzZlpzNmJXZkV6bDVqTHVXeHBadThOVy1Oc2N3dXZaVg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
     {
       "id": "61dc8f88958e",
       "title": "Moni hakee nyt reseptilääkkeensä edullisemmin – Kaikilla lääkekatto ei kuitenkaan täyty yhtä helposti kuin ennen, toteaa apteekkari",
@@ -25,19 +12,6 @@
         {
           "name": "Komiat",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkwzcWlRN0RHdC1JQXBDczRCRk9ER3JWVlczUzl2bExEckNxUE9NUDJDMWpmeGdyaE96S2N3T3B5RklBZERXbm8wYzN1ZEZYTElZbEFoZDhfTkduQWxJTmJQMkJwMUpZX2hTRzd3SHQ1czU5OXFpR21sZElFN0JmTmoxOGxMVEhw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9e40fae0f833",
-      "title": "Diagnooseja | Telkku | Ohjelman aikataulut",
-      "published": "2026-12-14T16:23:29+00:00",
-      "summary": "Diagnooseja | Telkku | Ohjelman aikataulut&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wajlKRktWYVJuZUhqV1pxME9RbXlnR2IwZndtOHdKZGVmQUhoVTAtZnBCdE1HQ3BxQmpGYzNNVmxFaF96S2Q5MzVPTGxsUE9ZVHZac3hkRDktUDFSbzlVY0FjZDZzVEZUV0s5STB3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -56,86 +30,34 @@
       "matched_keywords": []
     },
     {
-      "id": "640bc9764a11",
-      "title": "Ina Mikkola ei laita koskaan ruokaa – ratkaisee välillä syömisen erikoisella tavalla: ”Minusta ihan hyvä diili”",
-      "published": "2026-12-13T07:00:00+00:00",
-      "summary": "Ina Mikkola ei laita koskaan ruokaa – ratkaisee välillä syömisen erikoisella tavalla: ”Minusta ihan hyvä diili”&nbsp;&nbsp;Anna.fi",
+      "id": "cac4fbdb2887",
+      "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin&nbsp;&nbsp;Securities.io",
       "sources": [
         {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWWF85aHVmTWdpZ1NIMk84YTc5YXlSSlRaekt5MjlFa2ZxMWJLeGxaLWJWeFZDRG5pR0RkXzZMRTIwNVZDdGdqQ0xiX2VSWEc4WkUtZUN5S3VGZjN0ZVRxSXp3eHlvYmdqdmxDcU1SYzFILWhU?oc=5"
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f067cb75dd3c",
-      "title": "Suurperheen äiti Jenni Kettusalo piirsi arkisista hetkistä sarjakuvia someen, sitten viestilaatikot alkoivat tulvia",
-      "published": "2026-12-11T17:12:00+00:00",
-      "summary": "Suurperheen äiti Jenni Kettusalo piirsi arkisista hetkistä sarjakuvia someen, sitten viestilaatikot alkoivat tulvia&nbsp;&nbsp;Aamulehti",
+      "id": "18683030b64b",
+      "title": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T15:13:58+00:00",
+      "summary": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzM29lZHp5ZEk0UGhRYnF3ejJjZjJaLTZhb2NkQjRtNk03a0h3NmliNlZZQkQzR0s3ZkZUZlZQYkdiTXdBLVhFbENGMF9TajYzbVZmNUprTWhEdEVBcnBuSFVwcGdWUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a5857e0ef82e",
-      "title": "Murheellinen tieto Veikkausliigan legendasta",
-      "published": "2026-12-11T14:38:29+00:00",
-      "summary": "Murheellinen tieto Veikkausliigan legendasta&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUxxbHRGVDlCdGJKUmhoZVR6UU1vUVVsVWYyeHg2UHJTSmFjUUlkWHo0ZFByejNsYnE3WjNIWTduc0tsQVpKc1R4R2ZqM0RMc2xsYzJPZGR1MkhBbTBxVENLSVVnNHh3WEdTNlA3QUtEVk5GMlUxOFNCdzY2dTcxR2k1bw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f3b8cf1a74fb",
-      "title": "Skavlan ja Ruotsi Ti 12.01.2027 klo 22.55",
-      "published": "2026-12-11T14:32:04+00:00",
-      "summary": "Skavlan ja Ruotsi Ti 12.01.2027 klo 22.55&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jVGdTM1RFa0xqUU1id2dvS3BNdEFPMGRYdjM1VDV4WGJNUlFYZERhMzBDeUo4ZGhsZGItcGdCZGZQUThhME96clpDT2s3ZG5CZjFTcHdScHQzMTZsRVpocEl4MXpmcEk5bHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "81ca57dfe179",
-      "title": "​FC Lahti käynnistää keräyksen Niki Heleniuksen ja hänen perheensä tueksi",
-      "published": "2026-12-11T12:12:59+00:00",
-      "summary": "​FC Lahti käynnistää keräyksen Niki Heleniuksen ja hänen perheensä tueksi&nbsp;&nbsp;Veikkausliiga",
-      "sources": [
-        {
-          "name": "Veikkausliiga",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbm9RMWVMTjl3eExkazlnalIzUllTNzJUVEFBTi1wM1phX3EwMXVJdjQzQldrMWlzRm9LdXVfalhOTlZPWU8wWWZ1LTQ4SEZJSzhnOWZTTDUxT3RJa2JWZWRUbDNZdVZ2aXdwaG9hTm9nbWNFOFhtcTc4eXRWdlFLM1Q4WFZmZlMyUVlMa0NHQjRNZGxJVnpLdlVfQVJBTlFfc3EydUZRR1JFcTVhZE5CLVB6NHNfckMtQ1pzYzF3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8bd08be74a36",
-      "title": "Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa",
-      "published": "2026-12-10T09:15:00+00:00",
-      "summary": "Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEhYNjVnVEZSdW1HV0VpODAzdUZTZnhOWDczM1g5eUdzbmZVX0hkNFkwRThSanJ5UzlYd0FZSEx0czRzM05IcXJ1Q0dadVVVU3hLbUEtT0VqcjFObTlHRElpUlJMclJ4alJtNEpQSzZxQldnajJmTDgya3d4RFNMamdHdHZKdzFBanpTc3dYOEVVbU14MEhCZl9RUkhwZy1NTHc?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatiitti B"
         }
       ]
     },
@@ -231,6 +153,25 @@
       "matched_keywords": []
     },
     {
+      "id": "8bd08be74a36",
+      "title": "Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa",
+      "published": "2026-12-10T09:15:00+00:00",
+      "summary": "Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
       "id": "dec8b229eb50",
       "title": "Viivi Lehikoinen paljastaa POTS-diagnoosinsa ja aikoo palata huipulle",
       "published": "2026-12-14T17:19:24+00:00",
@@ -284,25 +225,6 @@
           "type": "indication",
           "name": "multiple sclerosis",
           "keyword": "MS-tauti"
-        }
-      ]
-    },
-    {
-      "id": "18683030b64b",
-      "title": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T15:13:58+00:00",
-      "summary": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEhYNjVnVEZSdW1HV0VpODAzdUZTZnhOWDczM1g5eUdzbmZVX0hkNFkwRThSanJ5UzlYd0FZSEx0czRzM05IcXJ1Q0dadVVVU3hLbUEtT0VqcjFObTlHRElpUlJMclJ4alJtNEpQSzZxQldnajJmTDgya3d4RFNMamdHdHZKdzFBanpTc3dYOEVVbU14MEhCZl9RUkhwZy1NTHc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatiitti B"
         }
       ]
     },

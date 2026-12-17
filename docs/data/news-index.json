@@ -1,7 +1,147 @@
 {
-  "generated": "2026-12-17T06:40:51.901212+00:00",
-  "count": 34,
+  "generated": "2026-12-17T13:49:20.565870+00:00",
+  "count": 35,
   "news": [
+    {
+      "id": "47ad6fdf6e56",
+      "title": "Uutta tietoa ADHD-lääkkeistä",
+      "published": "2026-12-17T09:41:56+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bedcb99d7571",
+      "title": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy",
+      "published": "2026-12-11T06:55:26+00:00",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a025899926d0",
       "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
@@ -198,106 +338,6 @@
           "name": "multiple sclerosis",
           "keyword": "MS-tauti",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "bedcb99d7571",
-      "title": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy",
-      "published": "2026-12-11T06:55:26+00:00",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "plerixafor",
-              "name": "Plerixafor",
-              "url": "/drugs/plerixafor/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            }
-          ]
         }
       ]
     },

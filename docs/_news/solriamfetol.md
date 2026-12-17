@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Solriamfetol liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Solriamfetol – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Solriamfetol on?">
-Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>9 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>10 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Solriamfetol tekoälyn ennustamat käyttöaihe
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (9)
+## Aiheeseen liittyvät uutiset (10)
+
+### [Uutta tietoa ADHD-lääkkeistä](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+---
 
 ### [Viivi Lehikoinen paljastaa POTS-diagnoosinsa ja aikoo palata huipulle](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5)
 

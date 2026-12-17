@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Bupropion liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Bupropion – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Bupropion on?">
-Lääkkeestä <strong>Bupropion</strong> on tällä hetkellä <strong>6 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Bupropion</strong> on tällä hetkellä <strong>7 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Bupropion tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (6)
+## Aiheeseen liittyvät uutiset (7)
+
+### [Uutta tietoa ADHD-lääkkeistä](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+---
 
 ### [Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
 

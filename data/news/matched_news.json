@@ -1,17 +1,36 @@
 {
-  "last_updated": "2026-12-17T06:40:51.873083+00:00",
-  "total_count": 45,
-  "matched_count": 34,
+  "last_updated": "2026-12-17T13:49:20.461524+00:00",
+  "total_count": 44,
+  "matched_count": 35,
   "news": [
     {
-      "id": "61dc8f88958e",
-      "title": "Moni hakee nyt reseptilääkkeensä edullisemmin – Kaikilla lääkekatto ei kuitenkaan täyty yhtä helposti kuin ennen, toteaa apteekkari",
-      "published": "2026-12-15T03:00:00+00:00",
+      "id": "47ad6fdf6e56",
+      "title": "Uutta tietoa ADHD-lääkkeistä",
+      "published": "2026-12-17T09:41:56+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Komiat",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkwzcWlRN0RHdC1JQXBDczRCRk9ER3JWVlczUzl2bExEckNxUE9NUDJDMWpmeGdyaE96S2N3T3B5RklBZERXbm8wYzN1ZEZYTElZbEFoZDhfTkduQWxJTmJQMkJwMUpZX2hTRzd3SHQ1czU5OXFpR21sZElFN0JmTmoxOGxMVEhw?oc=5"
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "10879bbeff04",
+      "title": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken",
+      "published": "2026-12-15T16:00:00+00:00",
+      "summary": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRThWUjVoQnlHZ2s1VmpHUEhSWjUwNEVmaWZ1RHdhZFEyMWxJZEVUd2w3bWRMSUtOYXJhZXhfbHV1TFNnR25PT2lfUlJSN3VtNVJCWW9EVTRtWkM0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,62 +49,49 @@
       "matched_keywords": []
     },
     {
-      "id": "a025899926d0",
-      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
-      "published": "2026-12-13T16:09:00+00:00",
-      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "4528aa194c95",
+      "title": "Mirella romahti kesken keikan – Avaa nyt taustoja HS:lle",
+      "published": "2026-12-12T10:19:55+00:00",
+      "summary": "Mirella romahti kesken keikan – Avaa nyt taustoja HS:lle&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUNWbTJPTzZtOEJraXNRQzhhTDBzZVdzLTl4RUhQbU5KMUNGMmljc2lScjVwVEIwVmlLNlBBZGhzckZqM0hONmowSzF3YkpvMTd4MjA5Z0x5aXFLR0dlV2VCd1JMcHNHRnlmVXZlRklTeFdMU3p3R1k3LVktOUY1N1FRNA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "479c6f7a9c02",
+      "title": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\"",
+      "published": "2026-12-12T04:59:00+00:00",
+      "summary": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\"&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
           "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOREZZQ0s1ZVdlZTBEb0hVLVFkd0pKOWlmblNyckJZcl9IaENaUjRCVGVGbGJzVTNrcnZ0VnlZcjJMNWYzRmJ5SnpfR0M4WDRVZ05POWhxdXpvUlh1MWpxRjhnTGhhVTBHMVZEOTJNcEdrV1dNSHhZcmc0YnZ0SWl1by13SzZNSkwtSzNteG5mb0FwVGo2MUZWcExfYWE3eDJWT1RaMjQ3eVpHS2J6eDhpemdla25fSENmcmJFdXVWMWZFbGI3QU5jSFptWGx6NnM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bedcb99d7571",
+      "title": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy",
+      "published": "2026-12-11T06:55:26+00:00",
+      "summary": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat"
+          "name": "cancer",
+          "keyword": "syöpä"
         }
       ]
-    },
-    {
-      "id": "cac4fbdb2887",
-      "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ef493536d231",
-      "title": "Yöllinen oire voi ennustaa Parkinsonin tautia",
-      "published": "2026-12-12T04:45:00+00:00",
-      "summary": "Yöllinen oire voi ennustaa Parkinsonin tautia&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1b0tRN3kyM2puNF95QkoyanZKNUJUeGVYRHM5U2lQZWpDQkdxRnFDMFJhRmdnMnZ2aHRkV0JZd2oyUFEtTk1JdzZMV3pfcmVidlZIcmc2TVRlY185?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c3ede7cddb09",
-      "title": "Kilpirauhasen tasojen tarkistusväli: Vuoden 2026 aikataulu - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Kilpirauhasen tasojen tarkistusväli: Vuoden 2026 aikataulu&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWhlSmNGX1ItRjlyNEJhRXAtMXNRcDFwbC1PYWZTbGczSW1NS3pQZzFDUVpaQl9YYjNWTzU0UDk5dDZ5dUNwdDd3SEduMDg1cmlJM1llQkoxeERFRXp4c2xFbEs4WXV2bWoyWXlQNDdaSnFwUFhsMEtyUHdlUEdoNFVLeDZrNTBfNVNfSHR1bEd5YjZsSW1TeDln?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "df5e643ce892",
@@ -140,19 +146,6 @@
       "matched_keywords": []
     },
     {
-      "id": "7cc59ff2f969",
-      "title": "Kelan tutkimus paljasti järkyttävän asian uusista lääkkeistä",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnRhbXJ2bkkwXy1SUXdyc1NYMlBBX2NWTzNtd3ZKMWhFejVzcXF5NjJNcU03eThyRlNxTkJBaFpQbkZOdVlSc3B3UEhYc2d5RmQzbnZzVm9kTWtRWm9GQlp0dkxXRi00WXliUGMwdk9oN0ttS1lNZXlXZHNIcWYtamd2YlRMdzFyVmZrU1RtalJWUk5qV1gwcUdRMlduU3R4V2xzR2l4Yw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "332c8f72586d",
       "title": "Uusi lääke herättää valtavaa toivoa – tappavan syövän kasvaimet jopa katosivat",
       "published": "2026-11-21T08:00:00+00:00",
@@ -164,6 +157,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "a025899926d0",
+      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
+      "published": "2026-12-13T16:09:00+00:00",
+      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat"
+        }
+      ]
     },
     {
       "id": "18683030b64b",
@@ -257,25 +269,6 @@
           "type": "indication",
           "name": "multiple sclerosis",
           "keyword": "MS-tauti"
-        }
-      ]
-    },
-    {
-      "id": "bedcb99d7571",
-      "title": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy",
-      "published": "2026-12-11T06:55:26+00:00",
-      "summary": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
         }
       ]
     },

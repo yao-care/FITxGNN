@@ -1,122 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T06:40:03.228514+00:00",
+  "fetched_at": "2026-12-17T13:48:29.397513+00:00",
   "count": 4,
   "queries": [
-    "Gastriinin erityksen poikkeavuus",
-    "Gastroduodeniitti",
-    "Gastropareesi",
-    "Gaucherin tauti",
-    "Glanzmannin trombasteenia",
-    "Glaukooma",
-    "Glottisen levyepiteelisyöpä",
-    "Gonokokki-uretriitti",
-    "Griscellin oireyhtymä",
-    "HER2-positiivinen rintasyöpä",
-    "HIV-infektio",
-    "Hansenin tauti",
-    "Harvinaissoluleukemia",
-    "Hemoglobinopatia",
-    "Hengitystieepämuodostuma",
-    "Hepatiitti B -virusinfektio",
-    "Hepatoportaaliskleroosi",
-    "Hodgkinin lymfooma",
-    "Hodgkinin tauti",
-    "Homotsygoottinen familiaalinen hyperkolesterolemia",
-    "Hurlerin oireyhtymä",
-    "Hurlerin tauti",
-    "Hyperfosfatemia",
-    "Hypertrikoosi",
-    "Hypervitaminoosi",
-    "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula",
-    "Hyvänlaatuinen kielen kasvain",
-    "Häntäluun hypermobiliteetti",
-    "IBR-tauti",
-    "Ientenfibromatoosi",
-    "Immuunituhoon liittyvä trombosytopenia",
-    "Infektion jälkeinen vaskuliitti",
-    "Juveeli parkinsonismi",
-    "K-vitamiininpuutoksen aiheuttama verenvuoto",
-    "Kaliumin puutostila",
-    "Kallonsisäinen valtimokovettumatauti",
-    "Kaposi's sarcoma",
-    "Keuhkoputkentulehdus",
-    "Keuhkoputkisairaus",
-    "Keuhkoverenpainetauti",
-    "Kilpirauhasen liikatoiminta",
-    "Kissan hankinnainen immuunikatooireyhtymä",
-    "Kohdunsiteen adenokarsinooma",
-    "Kohonnut plasman sinkki",
-    "Kolesteryyliesterisiirtoproteiinin puutos",
-    "Korsakoffin oireyhtymä",
-    "Krabben tauti",
-    "Krooninen atrofinen akrodermatiitti",
-    "Krooninen hepatiitti C -virusinfektio",
-    "Kuivasilmäisyys",
-    "Kystinen neoplasia",
-    "LAL-puutos",
-    "Langerhansin solujen histiosytoosi",
-    "Lapsuusiän refraktaarinen sytopenia",
-    "Laubry-Pezzin oireyhtymä",
-    "Lepra",
-    "Lesch-Nyhanin oireyhtymä",
-    "Levottomien jalkojen oireyhtymä",
-    "Lewyn kappale -dementia",
-    "Lewyn kappale -tauti"
+    "neovaskulaarinen glaukooma",
+    "neuroblastooma",
+    "neuroosi",
+    "neurotrofinen keratopatia",
+    "nuha",
+    "näärännäppy",
+    "obsolete hypertelorism",
+    "obsolete hyperuricemia",
+    "obsolete neurogenic bladder",
+    "okasolusyöpä",
+    "pahanlaatuinen kasvain",
+    "pakko-oireinen häiriö",
+    "papillaarinen sidekalvotulehdus",
+    "paranasal sinus neoplasm",
+    "paranoidinen persoonallisuushäiriö",
+    "parapsoriaasi",
+    "paratyfus",
+    "peptinen haava",
+    "peptinen haavatauti",
+    "perinnöllinen angioödeema",
+    "perinnöllinen hemokromatoosi",
+    "perinnöllinen kaljuuntuminen",
+    "periodinen paralyysi",
+    "pitkäaikainen masennus",
+    "pitkäaikainen poskiontelotulehdus",
+    "pneumokystiskeuhkokuume",
+    "pneumokystoosi",
+    "pohjukaissuolen haava",
+    "pohjukaissuolen tukos",
+    "polttava suu -oireyhtymä",
+    "ponnihäntäoireyhtymä",
+    "poskiontelotulehdus",
+    "posturaalinen takykardiaoireyhtymä",
+    "pre-eklampsia",
+    "preeklampsia",
+    "priapismi",
+    "primaarinen amyloidoosi",
+    "primaarinen hyperoksaluria",
+    "primaarinen ihon B-solulymfooma",
+    "progesteronireseptorinegatiivinen rintasyöpä",
+    "pseudoakondroplasia",
+    "pseudoallergia",
+    "psoriaasi",
+    "pulmonaalihypertensio",
+    "pulmonary arteriovenous malformation",
+    "pusutauti",
+    "pyelonefriitti",
+    "pyruvaattikinaasin puutos",
+    "rabdoidikasvain",
+    "rakkulainen märkärupi",
+    "rasitusanafylaksia",
+    "raskausmyrkytys",
+    "raskausosteoporoosi",
+    "relapsoiva MS-tauti",
+    "relapsoiva-remittoiva multippeliskleroosi",
+    "renal cell carcinoma",
+    "retiniitti",
+    "reumatoidiartriitti",
+    "rhabdomyosarcoma",
+    "riniitti"
   ],
-  "failed": 2,
+  "failed": 3,
   "news": [
     {
-      "id": "cac4fbdb2887",
-      "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin - Securities.io",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
-        }
-      ],
-      "query": "Hepatiitti B -virusinfektio"
-    },
-    {
-      "id": "c3ede7cddb09",
-      "title": "Kilpirauhasen tasojen tarkistusväli: Vuoden 2026 aikataulu - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Kilpirauhasen tasojen tarkistusväli: Vuoden 2026 aikataulu&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWhlSmNGX1ItRjlyNEJhRXAtMXNRcDFwbC1PYWZTbGczSW1NS3pQZzFDUVpaQl9YYjNWTzU0UDk5dDZ5dUNwdDd3SEduMDg1cmlJM1llQkoxeERFRXp4c2xFbEs4WXV2bWoyWXlQNDdaSnFwUFhsMEtyUHdlUEdoNFVLeDZrNTBfNVNfSHR1bEd5YjZsSW1TeDln?oc=5"
-        }
-      ],
-      "query": "Kilpirauhasen liikatoiminta"
-    },
-    {
-      "id": "a025899926d0",
-      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä - mtvuutiset.fi",
-      "published": "2026-12-13T16:09:00+00:00",
-      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "479c6f7a9c02",
+      "title": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\" - mtvuutiset.fi",
+      "published": "2026-12-12T04:59:00+00:00",
+      "summary": "Lääkäri kysyi Venlan vanhemmilta, olivatko he varautuneet pahimpaan: \"Sitä vaihtoehtoa ei ole\"&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
           "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOREZZQ0s1ZVdlZTBEb0hVLVFkd0pKOWlmblNyckJZcl9IaENaUjRCVGVGbGJzVTNrcnZ0VnlZcjJMNWYzRmJ5SnpfR0M4WDRVZ05POWhxdXpvUlh1MWpxRjhnTGhhVTBHMVZEOTJNcEdrV1dNSHhZcmc0YnZ0SWl1by13SzZNSkwtSzNteG5mb0FwVGo2MUZWcExfYWE3eDJWT1RaMjQ3eVpHS2J6eDhpemdla25fSENmcmJFdXVWMWZFbGI3QU5jSFptWGx6NnM?oc=5"
         }
       ],
-      "query": "Levottomien jalkojen oireyhtymä"
+      "query": "pahanlaatuinen kasvain"
     },
     {
-      "id": "ef493536d231",
-      "title": "Yöllinen oire voi ennustaa Parkinsonin tautia - Ilta-Sanomat",
-      "published": "2026-12-12T04:45:00+00:00",
-      "summary": "Yöllinen oire voi ennustaa Parkinsonin tautia&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "bedcb99d7571",
+      "title": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy - Iltalehti",
+      "published": "2026-12-11T06:55:26+00:00",
+      "summary": "Yksi syöpä yleistyy nyt vauhdilla: Tässä syy&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5"
+        }
+      ],
+      "query": "pahanlaatuinen kasvain"
+    },
+    {
+      "id": "10879bbeff04",
+      "title": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken - Ilta-Sanomat",
+      "published": "2026-12-15T16:00:00+00:00",
+      "summary": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
           "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1b0tRN3kyM2puNF95QkoyanZKNUJUeGVYRHM5U2lQZWpDQkdxRnFDMFJhRmdnMnZ2aHRkV0JZd2oyUFEtTk1JdzZMV3pfcmVidlZIcmc2TVRlY185?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRThWUjVoQnlHZ2s1VmpHUEhSWjUwNEVmaWZ1RHdhZFEyMWxJZEVUd2w3bWRMSUtOYXJhZXhfbHV1TFNnR25PT2lfUlJSN3VtNVJCWW9EVTRtWkM0?oc=5"
         }
       ],
-      "query": "Lewyn kappale -tauti"
+      "query": "pakko-oireinen häiriö"
+    },
+    {
+      "id": "4528aa194c95",
+      "title": "Mirella romahti kesken keikan – Avaa nyt taustoja HS:lle - Iltalehti",
+      "published": "2026-12-12T10:19:55+00:00",
+      "summary": "Mirella romahti kesken keikan – Avaa nyt taustoja HS:lle&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWUNWbTJPTzZtOEJraXNRQzhhTDBzZVdzLTl4RUhQbU5KMUNGMmljc2lScjVwVEIwVmlLNlBBZGhzckZqM0hONmowSzF3YkpvMTd4MjA5Z0x5aXFLR0dlV2VCd1JMcHNHRnlmVXZlRklTeFdMU3p3R1k3LVktOUY1N1FRNA?oc=5"
+        }
+      ],
+      "query": "poskiontelotulehdus"
     }
   ]
 }

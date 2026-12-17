@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Rotigotine liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rotigotine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Rotigotine on?">
-Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>10 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>11 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Rotigotine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (10)
+## Aiheeseen liittyvät uutiset (11)
+
+### [Uutta tietoa ADHD-lääkkeistä](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+---
 
 ### [Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute.
 

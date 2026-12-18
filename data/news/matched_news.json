@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18T15:58:25.252767+00:00",
+  "last_updated": "2026-12-18T20:50:25.402673+00:00",
   "total_count": 50,
-  "matched_count": 38,
+  "matched_count": 39,
   "news": [
     {
       "id": "88ace6fa9d2a",
@@ -17,28 +17,28 @@
       "matched_keywords": []
     },
     {
-      "id": "a40fb61b6ae7",
-      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa",
-      "published": "2026-12-17T20:57:01+00:00",
-      "summary": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa&nbsp;&nbsp;Vietnam.vn",
+      "id": "20e779bd7fc4",
+      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.",
+      "published": "2026-12-18T04:11:11+00:00",
+      "summary": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "alopecia",
-          "keyword": "hiustenlähtö"
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatiitti B"
         }
       ]
     },
     {
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä",
-      "published": "2026-12-17T09:41:56+00:00",
+      "published": "2026-12-17T09:38:00+00:00",
       "summary": "",
       "sources": [
         {
@@ -55,14 +55,14 @@
       ]
     },
     {
-      "id": "61dc8f88958e",
-      "title": "Moni hakee nyt reseptilääkkeensä edullisemmin – Kaikilla lääkekatto ei kuitenkaan täyty yhtä helposti kuin ennen, toteaa apteekkari",
-      "published": "2026-12-15T03:00:00+00:00",
-      "summary": "",
+      "id": "61231357e34a",
+      "title": "Kaksi aivohalvausta sai nuoren lääkärin päättämään muuttaa elämäntapaansa.",
+      "published": "2026-12-17T09:34:31+00:00",
+      "summary": "Kaksi aivohalvausta sai nuoren lääkärin päättämään muuttaa elämäntapaansa.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Komiat",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkwzcWlRN0RHdC1JQXBDczRCRk9ER3JWVlczUzl2bExEckNxUE9NUDJDMWpmeGdyaE96S2N3T3B5RklBZERXbm8wYzN1ZEZYTElZbEFoZDhfTkduQWxJTmJQMkJwMUpZX2hTRzd3SHQ1czU5OXFpR21sZElFN0JmTmoxOGxMVEhw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWk1rR2ViWi1aX29xMkhjbVItcDV6NTMxNjhvdjBObUUtNVdwQmZzejdFRFRrckx3bGpJNUQ4STJEYjVCWW9Zd2UzaWg4UC1xbmRTOTYtVFM2VFlqUHlKWDBMUXNsLXJCS3RybkNlSmxRLVZ3VFNGZkhGREV6RXVLRlJCdHhkcHQwaEhJb3Zrcw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -81,25 +81,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a025899926d0",
-      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
-      "published": "2026-12-13T16:09:00+00:00",
-      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat"
-        }
-      ]
-    },
-    {
       "id": "cac4fbdb2887",
       "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin",
       "published": "2026-12-13T08:00:00+00:00",
@@ -108,19 +89,6 @@
         {
           "name": "Securities.io",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ef493536d231",
-      "title": "Yöllinen oire voi ennustaa Parkinsonin tautia",
-      "published": "2026-12-12T04:45:00+00:00",
-      "summary": "Yöllinen oire voi ennustaa Parkinsonin tautia&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1b0tRN3kyM2puNF95QkoyanZKNUJUeGVYRHM5U2lQZWpDQkdxRnFDMFJhRmdnMnZ2aHRkV0JZd2oyUFEtTk1JdzZMV3pfcmVidlZIcmc2TVRlY185?oc=5"
         }
       ],
       "matched_keywords": []
@@ -215,6 +183,44 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "a40fb61b6ae7",
+      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa",
+      "published": "2026-12-17T20:57:01+00:00",
+      "summary": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hiustenlähtö"
+        }
+      ]
+    },
+    {
+      "id": "a025899926d0",
+      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
+      "published": "2026-12-13T16:09:00+00:00",
+      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat"
+        }
+      ]
     },
     {
       "id": "18683030b64b",

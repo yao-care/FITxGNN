@@ -1,7 +1,42 @@
 {
-  "generated": "2026-12-18T02:46:06.256000+00:00",
-  "count": 37,
+  "generated": "2026-12-18T08:54:04.176723+00:00",
+  "count": 38,
   "news": [
+    {
+      "id": "a40fb61b6ae7",
+      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa",
+      "published": "2026-12-17T20:57:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hiustenlähtö",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä",
@@ -37,6 +72,51 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18683030b64b",
+      "title": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T15:13:58+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEhYNjVnVEZSdW1HV0VpODAzdUZTZnhOWDczM1g5eUdzbmZVX0hkNFkwRThSanJ5UzlYd0FZSEx0czRzM05IcXJ1Q0dadVVVU3hLbUEtT0VqcjFObTlHRElpUlJMclJ4alJtNEpQSzZxQldnajJmTDgya3d4RFNMamdHdHZKdzFBanpTc3dYOEVVbU14MEhCZl9RUkhwZy1NTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatiitti B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
             }
           ]
         }
@@ -372,51 +452,6 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "18683030b64b",
-      "title": "Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-11T15:13:58+00:00",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEhYNjVnVEZSdW1HV0VpODAzdUZTZnhOWDczM1g5eUdzbmZVX0hkNFkwRThSanJ5UzlYd0FZSEx0czRzM05IcXJ1Q0dadVVVU3hLbUEtT0VqcjFObTlHRElpUlJMclJ4alJtNEpQSzZxQldnajJmTDgya3d4RFNMamdHdHZKdzFBanpTc3dYOEVVbU14MEhCZl9RUkhwZy1NTHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatiitti B",
-          "related_drugs": [
-            {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
-            },
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
             }
           ]
         }

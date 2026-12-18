@@ -3,9 +3,9 @@ layout: default
 title: "syöpä (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta syöpä (cancer). 11 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta syöpä (cancer). 13 uutista, 17 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # syöpä (cancer) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä syöpä (cancer) on?">
-Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>11 uutista</strong> ja 17 siihen liittyvää lääkettä.
+Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>13 uutista</strong> ja 17 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,23 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa er
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (11)
+## Aiheeseen liittyvät uutiset (13)
+
+### [Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.](https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5)
+
+2026-12-17
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5)
+
+---
+
+### [Suomen tappavin syöpä jää tunnistamatta ilman seulontaa](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZX2VYQjNZWGpPYXV3ZHVzUHp2VFhxN0Yzal96bzl2Zmh1TzdtM0pRLXpXTFVtZnJadkF2Q3dMbnBFOE1YQ1U1czhzSTA4R0dsRTJmamhuYXI2d1VuRzB3Zi1BY2RCZmV1Ukp5d2J4VVZVSUU?oc=5)
+
+2026-12-11
+
+Lähde: [Aamulehti](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZX2VYQjNZWGpPYXV3ZHVzUHp2VFhxN0Yzal96bzl2Zmh1TzdtM0pRLXpXTFVtZnJadkF2Q3dMbnBFOE1YQ1U1czhzSTA4R0dsRTJmamhuYXI2d1VuRzB3Zi1BY2RCZmV1Ukp5d2J4VVZVSUU?oc=5)
+
+---
 
 ### [Yksi syöpä yleistyy nyt vauhdilla: Tässä syy](https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5)
 

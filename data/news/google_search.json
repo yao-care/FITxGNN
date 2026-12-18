@@ -1,239 +1,278 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T23:06:35.188040+00:00",
-  "count": 13,
+  "fetched_at": "2026-12-18T02:45:14.661338+00:00",
+  "count": 16,
   "queries": [
-    "lasiaisen irtauma",
-    "lasiaisirtauma",
-    "laskimosairaus",
-    "laskimotauti",
-    "laskimotromboembolia",
-    "laskimotukokset",
-    "laskimotukos",
-    "lavantauti",
-    "levottomat jalat",
-    "levyepiteelisyöpä",
-    "lihastulehdus",
-    "liikakarvaisuus",
-    "liikehäiriösairaus",
-    "lisämunuaisen hyvänlaatuinen kasvain",
-    "luminaalinen rintasyöpä",
-    "luomirakkula",
-    "luun Pagetin tauti",
-    "lymfangiektasia",
-    "lymfangioleiomyomatoosi",
-    "lymfosarkooma",
-    "läppäsairaus",
-    "läppävika",
-    "mahahaava",
-    "mahalaukun halvaus",
-    "maksamato",
-    "maksan angiosarkooma",
-    "maksan sarkooma",
-    "maksan veno-okklusiivinen tauti",
-    "mania",
-    "manttelisolulymfooma",
-    "megaloblastic anemia",
-    "melanooma",
-    "melanoomat",
-    "meningokokkisepsis",
-    "meningokokkitauti",
-    "metakromaattinen leukodystrofia",
-    "metastaasi",
-    "migreenikohtaus",
-    "monoklonaalinen gammopatia",
-    "mononukleoosi",
-    "monosyyttileukemia",
-    "multippeli systeemiatrofia",
-    "multippeliskleroosi",
-    "munanjohdinraskaus",
-    "munuaisaltaan syöpä",
-    "munuaisaltaan tulehdus",
-    "munuaissyöpä",
-    "munuaistiehyiden asidoosi",
-    "munuaistulehdus",
-    "myeliitti",
-    "myeloinen leukemia",
-    "mykoplasma",
-    "mykoplasmakeuhkokuume",
-    "myofaskiaalinen kipuoireyhtymä",
-    "myosiitti",
-    "märkärupi",
-    "naudan tarttuva rinotrakeiitti",
-    "nefrogeeninen diabetes insipidus",
-    "nefroosi",
-    "nefroottinen oireyhtymä"
+    "syöpä",
+    "syövän esiaste",
+    "taiveihottuma",
+    "talioihottuma",
+    "tarkkaavuushäiriö",
+    "tarttuva sidekalvotulehdus",
+    "telogeeninen effluvium",
+    "tippuri",
+    "torikammo",
+    "transient ischemic attack",
+    "trikotillomania",
+    "trombofilia",
+    "tromboottinen trombosytopeeninen purppura",
+    "trombosytopeeninen purppura",
+    "trombosytopenia",
+    "trooppinen malaria",
+    "tubulaarinen asidoosi",
+    "uimarin korva",
+    "ulkokorvatulehdus",
+    "umpisuolen villoosi adenooma",
+    "unihäiriö",
+    "ureasyklin häiriö",
+    "ureasyklin häiriöt",
+    "uroteelikarsinooma",
+    "vaihdevuosien jälkeinen osteoporoosi",
+    "vaikea synnynnäinen neutropenia",
+    "valkosormisuus",
+    "vanhuuden kaihi",
+    "vartalon silsa",
+    "vasospastinen angina",
+    "vastasyntyneen hemokromatoosi",
+    "vastasyntyneen hemolyyttinen tauti",
+    "vastasyntyneen keuhkoverenpainetauti",
+    "vastasyntyneen verenvuototauti",
+    "vatsakalvon mesoteliooma",
+    "verenvuototauti",
+    "verihiutaleniukkuus",
+    "veriryhmäimmunisaatio",
+    "verisuonisairaus",
+    "verisuonitaudit",
+    "verisuonitauti",
+    "veritulppataipumus",
+    "verkkokalvotulehdus",
+    "vibrioinfektio",
+    "viherkaihi",
+    "virtsa- ja sukuelintuberkuloosi",
+    "virtsarakon skistosomiaasi",
+    "virtsatieinfektiot",
+    "virtsatietulehdus",
+    "vitamiinin puutos",
+    "vitamiininpuutos",
+    "von Gierken tauti",
+    "vulvar melanoma",
+    "vuotavat ruokatorven suonikohjut",
+    "välimerenkuume",
+    "xanthomatosis",
+    "äkillinen glaukooma",
+    "ärtyvä suoli",
+    "ärtyvän suolen oireyhtymä",
+    "äänihuulipolyyppi"
   ],
-  "failed": 0,
+  "failed": 4,
   "news": [
     {
-      "id": "129e7092d209",
-      "title": "\"Jos ajattelee, että vihaa lanttua, niin tämä maistuu ihan varmasti.\"\n\n👉 https://www.mtvuutiset.fi/makuja/artikkeli/halpaa-ja-hyvaa-helppo-ruoka-lantusta-hammastyttaa-ei-maistu-lantulta/9424930 - Facebook",
-      "published": "2026-12-13T18:00:02+00:00",
-      "summary": "\"Jos ajattelee, että vihaa lanttua, niin tämä maistuu ihan varmasti.\" 👉 https://www.mtvuutiset.fi/makuja/artikkeli/halpaa-ja-hyvaa-helppo-ruoka-lantusta-hammastyttaa-ei-maistu-lantulta/9424930&nbsp;&nbsp;Facebook",
+      "id": "8f758aaf1dd2",
+      "title": "Miksi Moderna-osake nousee 22 % torstain premarket-kaupankäynnissä? - Invezz",
+      "published": "2026-12-17T13:15:12+00:00",
+      "summary": "Miksi Moderna-osake nousee 22 % torstain premarket-kaupankäynnissä?&nbsp;&nbsp;Invezz",
       "sources": [
         {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeHRJbUxHemFieWQ4emZub0piN0ZDRlNsVGl2Vm45ZEtvSGM4QjNhMXVjNVBqTl9TUFNDZzVfcWNtMU1CbldVQlNFSl9iWllPclV0T3NtTnBpNG1icUtvcEh3VDV3Mm5La2tsQW1NUlpKVjdyZE1DYUxZaDJFUGdoMTVrWEV3cHFaWDlIZFIzeU1FYjMwNGhNWjBzWVJSRThxRFZxaTU2dXQtY09tZ1NCT0JIYXE1RWUyaUNsamN5OVhRNmQ0eEM1bVo5UkZuT0ozQkdnc1RR?oc=5"
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGxockpHSW1GMnVyQkhablRFRERzUHZ5VDdrVEFTX3FtNnF6anVMTTBaUTJIdE9lRmpyNWhCa2lWLWlRNjlRb09qelo0TkxiU09GYlNrU1ZWV2RSbDcwQzBVRzkwczg2cklHT29EWmRGcDlrTENRSHBIRG1haUFtUk9jNFdSaEhPYU84aFdLVFhOQVp6WXRIMzRoQmRqemt0UE1MVk16dU9MMFRNdmR4ZTk1RUg?oc=5"
         }
       ],
-      "query": "levottomat jalat"
+      "query": "syöpä"
     },
     {
-      "id": "a025899926d0",
-      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä - mtvuutiset.fi",
-      "published": "2026-12-13T16:09:00+00:00",
-      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "6892059cd0dc",
+      "title": "Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla. - Vietnam.vn",
+      "published": "2026-12-17T09:41:49+00:00",
+      "summary": "Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5"
+        }
+      ],
+      "query": "syöpä"
+    },
+    {
+      "id": "dfeaa7fae575",
+      "title": "Kohuttu syöpäverikoe sai hyväksynnän - Iltalehti",
+      "published": "2026-12-17T07:55:43+00:00",
+      "summary": "Kohuttu syöpäverikoe sai hyväksynnän&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ueFltNDNiLUhVcjlFTlh2alhjazR5TlB6QlNpRXdyU1J2XzFFSmNaSzNScTFEa0dxVjJ5enF0a0g1Z3h3d2hyYnloREhnWEgxaEhUdFgySDR0VHByM012eGhDci1QbUlkNFU4aF82Q0tlSnIwOVJJcQ?oc=5"
+        }
+      ],
+      "query": "syöpä"
+    },
+    {
+      "id": "748d4bb6e07f",
+      "title": "Podcast: Sami Saikkonen kosi Karita Tykkää kolmansien treffien jälkeen - Seura.fi",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Podcast: Sami Saikkonen kosi Karita Tykkää kolmansien treffien jälkeen&nbsp;&nbsp;Seura.fi",
+      "sources": [
+        {
+          "name": "Seura.fi",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qSWhyS0QtVGVKbHdpN3BoOGtqX3dyR1p3VkhKdDdTZ3Q0UnlzbHpodlV3MWNZNGtEOFpMejlBOVFmSU5YY2g4cTgxQmdJSGdKSlhWcHJ6NENFb0xyNlphUUtsVXZyTXJnMlhGUmVSVTY?oc=5"
+        }
+      ],
+      "query": "syöpä"
+    },
+    {
+      "id": "993fb8f2826f",
+      "title": "Naisten syövän leviämisestä uutta tietoa – näitä oireita ei pidä sivuuttaa - Stara.fi",
+      "published": "2026-12-14T09:04:19+00:00",
+      "summary": "Naisten syövän leviämisestä uutta tietoa – näitä oireita ei pidä sivuuttaa&nbsp;&nbsp;Stara.fi",
+      "sources": [
+        {
+          "name": "Stara.fi",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOUhWNU5GZzVDdnNVdUVXUTdwczdVNTUzN1JWR0M4REdrYmhiNHBtaWg4NTItMW9BODZzWlB5dXA1LVlBTVJzR05NdG9BSkNndy1pOXBFOFBISlV0bUk1ekpnaUFQbWU1MW1CbmZ3TmQ2eFdzUnQ2bjBzTk9jaHhrX3BPeHNIcFU5TjZmeFBEX3F6Nm84bDUwMmxmODJsMF93cFZyNHR1eDI?oc=5"
+        }
+      ],
+      "query": "syöpä"
+    },
+    {
+      "id": "33e07695c8a3",
+      "title": "Yksi oire vei lääkäriin kerta toisensa perään: Alvar sairastui syöpään 5-vuotiaana - mtvuutiset.fi",
+      "published": "2026-12-14T04:15:00+00:00",
+      "summary": "Yksi oire vei lääkäriin kerta toisensa perään: Alvar sairastui syöpään 5-vuotiaana&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
           "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzFrRFR1cWg4aHl3UmNFVzk0alJUdktUbXd2enJ1UHVHNnowbmdmNEJPSENjY2NKNnNOazNBUkIyTk9aVW1RZ0NBTExHc0xiUHppSXFHSXJFSktxdG44RG84VEF4c0tsaVhPZFVNS1NlNWhKNHZyek02Z1RnR0FQbFppR0NjSlV5amVKZjdDYkFhWGhUT3FJWFZSZW9MU1l6UXhGQVhhVmJnTWg1NGNCNzV4SWdQeklJNzIyMElpR1pJakFudzB6SXdtaVdSMWN3MjhGMA?oc=5"
         }
       ],
-      "query": "levottomat jalat"
+      "query": "syöpä"
     },
     {
-      "id": "2145681d7308",
-      "title": "Pakkaslukemat saattavat vielä kiristyä. \n\n👉 https://www.mtvuutiset.fi/artikkeli/talven-pakkasennatys-rikki-lapissa-hurjat-lukemat/9434586\n \nKuva: Markku Ulander / Lehtikuva - Facebook",
-      "published": "2026-12-13T14:00:05+00:00",
-      "summary": "Pakkaslukemat saattavat vielä kiristyä. 👉 https://www.mtvuutiset.fi/artikkeli/talven-pakkasennatys-rikki-lapissa-hurjat-lukemat/9434586 Kuva: Markku Ulander / Lehtikuva&nbsp;&nbsp;Facebook",
+      "id": "719e2c23c56b",
+      "title": "Rintasyövän uusiutuminen leikkauksen jälkeen: Varoitusmerkkejä, joita ei pidä jättää huomiotta. - Vietnam.vn",
+      "published": "2026-12-14T01:23:46+00:00",
+      "summary": "Rintasyövän uusiutuminen leikkauksen jälkeen: Varoitusmerkkejä, joita ei pidä jättää huomiotta.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd0ZxVmY1emFiQTREbUl0bnNrUkZYTkNVSWxMWW5QLVdIZlZ1TDkteU5yWFJNVG5pR1ZBR0xPRUg1TEliaUR0ODh0Z3pJSExQLW1jdWVTelNxUm1sclRjVlJ4MlFyWmdSd3dYZjNCRFZHai1VRXl6T1V1eGRRcFBwS2J1dGEwdEZUMG92ZHlfdC1HNXBseWhlb3oyQWt5VGdPS2xQVkQ1SmQ1elFRdmdfX2hKdVBKbWFRQ1pMMHJZRVZ6NHNkVW83N1lzRmdnVUY3RHpfdQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNGRUcFJtbERTWWl5X042Z3FrR0ZXNF9md293ak9CVno1dDNpdVlFSmhCM2NMSEMyRE1PRXIzWEdocUI2eHMzUWY4NllybDlGaU5UY3QyS1NCSXVjcElUZFNWOU4tY2ZqZmtpcVJzcms3RzVWM0FiMHk0M0ZueWx4c1YwN2h4bW44RzNaUkpMR0xEbXBmOXRybThGT2xCQ2k1WElN?oc=5"
         }
       ],
-      "query": "levottomat jalat"
+      "query": "syöpä"
     },
     {
-      "id": "6b78b107bb49",
-      "title": "Tiedätkö, mitä tulisi huomioida, kun puhdistaa autoa lumesta ja jäästä?\n⛄ https://www.mtvuutiset.fi/artikkeli/esilammitys-ei-vapauta-koko-urakasta-huomioi-nama-seikat-jos-auto-on-luminen/9420048 - Facebook",
-      "published": "2026-12-11T13:30:01+00:00",
-      "summary": "Tiedätkö, mitä tulisi huomioida, kun puhdistaa autoa lumesta ja jäästä? ⛄ https://www.mtvuutiset.fi/artikkeli/esilammitys-ei-vapauta-koko-urakasta-huomioi-nama-seikat-jos-auto-on-luminen/9420048&nbsp;&nbsp;Facebook",
+      "id": "67dad856ee09",
+      "title": "Alppihiihto | Lindsey Vonnilta leikattiin syöpäkasvain - HS.fi",
+      "published": "2026-12-13T16:31:00+00:00",
+      "summary": "Alppihiihto | Lindsey Vonnilta leikattiin syöpäkasvain&nbsp;&nbsp;HS.fi",
       "sources": [
         {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVWVPNURYLTBtSUFpYXlLQmhXVmd4cEpRSE14UDQ0Q1hUN3pRMm5DY2FxZU1scGh1VDBnelFNQ3BXZUY4dUp6Q09QVi1PcWlDVVpxNDhFTHhJODF4Z2J6WTA5U0ZTa1VvVHF5VS1SanBTbFdVanVBclNkVkk3eklMNmtrLXROcVZsckVOTGhlUkxQMHl2V3hEOEM3aUhFVXlZa3hQRkFabnA5UlN3UzZxaGZkMjNnVEZZX3l3ZVhEUlhHeFRMYUZndUNMNjFrNTBLdWVPZ0hGcXhjYnZTOGVTTzhwYXdNczY0Z1NVVnNuSQ?oc=5"
+          "name": "HS.fi",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSSDNJS0k2V3hacVhmQlg1bG01Y2NJcnRJRjIyUHQ2ODIyTk1kaS1tSW1BZFBaM3ZJN0t5YWR6aVdvWTZlNGl6UFNPRW1WTndkTGNvd09wUXdUTzBE?oc=5"
         }
       ],
-      "query": "levottomat jalat"
+      "query": "syöpä"
     },
     {
-      "id": "6d55bf058cfd",
-      "title": "PlayStation jakaa ilmaisen Spider-Man-edun, mutta kaikki eivät pääse siihen käsiksi - Respawn.fi",
-      "published": "2026-12-17T05:03:09+00:00",
-      "summary": "PlayStation jakaa ilmaisen Spider-Man-edun, mutta kaikki eivät pääse siihen käsiksi&nbsp;&nbsp;Respawn.fi",
+      "id": "be5f3eca392a",
+      "title": "Suomen tappavin syöpä jää tunnistamatta ilman seulontaa - Aamulehti",
+      "published": "2026-12-11T19:23:00+00:00",
+      "summary": "Suomen tappavin syöpä jää tunnistamatta ilman seulontaa&nbsp;&nbsp;Aamulehti",
       "sources": [
         {
-          "name": "Respawn.fi",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2dNLTJnZmNfcEVrQW1hUXZWUWhEUG9pQWMzOWZ5SDhab1FGWGd1cEdGSXpzUEFtUEVhbmJwSFJHMXVVZExNOURrQy1LeWgwd2JuekNkSFAwLUE3NThpYnZlOTEzQ09OZzJWa2Z4M1RtNDUtRGZzcWxvenFhSmFvNzY2SG5PZ3ZhZFBxNXJGSnZoa0Y0UndXQ3h3Z1V1eW1qcXFJVg?oc=5"
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZX2VYQjNZWGpPYXV3ZHVzUHp2VFhxN0Yzal96bzl2Zmh1TzdtM0pRLXpXTFVtZnJadkF2Q3dMbnBFOE1YQ1U1czhzSTA4R0dsRTJmamhuYXI2d1VuRzB3Zi1BY2RCZmV1Ukp5d2J4VVZVSUU?oc=5"
         }
       ],
-      "query": "mania"
+      "query": "syöpä"
     },
     {
-      "id": "c8fd2c69c89d",
-      "title": "Robert Downey Jr. on tienannut megaomaisuuden yhdellä onnekkaalla päätöksellä – hänen luksuskartanostaan löytyy todellinen yllätys - Ilta-Sanomat",
-      "published": "2026-12-15T05:30:00+00:00",
-      "summary": "Robert Downey Jr. on tienannut megaomaisuuden yhdellä onnekkaalla päätöksellä – hänen luksuskartanostaan löytyy todellinen yllätys&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "07799cfae736",
+      "title": "Turmion kätilöt: Tämä on syöpään sairastuneen Miikka Närhen tilanne - Ilta-Sanomat",
+      "published": "2026-12-11T08:21:00+00:00",
+      "summary": "Turmion kätilöt: Tämä on syöpään sairastuneen Miikka Närhen tilanne&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
           "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HS0VtNVE3MFdBcHZCYzBpRE5YbFYwMUhoSi10ZmpMbEloVGpIVmViRVRrLTVCdmpjSEU5b25JUXVQUlN5VHVxN2cxUHdJa2c5UGJkTWdfX1UyY09vRVNnNG1BMWluUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCdzk4cUQ0eHJ0NE01bm9MbFVzNTJzYjJMQ3k3WE54VFg3SE1weXpScmUyM1JpcjZ5TWlOb0NlYnJwN05FM1JEVFdrVDhYNHdfNldRVVAwNGlUVXZjUlE?oc=5"
         }
       ],
-      "query": "mania"
+      "query": "syöpä"
     },
     {
-      "id": "c94dcb2ffc1b",
-      "title": "Ystävyyden syvyydestä käsin parlamentaarinen diplomatia auttaa luomaan uutta vauhtia Vietnamin ja Kazakstanin sekä Vietnamin ja Venäjän federaation välisille suhteille. - Vietnam.vn",
-      "published": "2026-12-13T15:38:18+00:00",
-      "summary": "Ystävyyden syvyydestä käsin parlamentaarinen diplomatia auttaa luomaan uutta vauhtia Vietnamin ja Kazakstanin sekä Vietnamin ja Venäjän federaation välisille suhteille.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ef493536d231",
+      "title": "Yöllinen oire voi ennustaa Parkinsonin tautia - Ilta-Sanomat",
+      "published": "2026-12-12T04:45:00+00:00",
+      "summary": "Yöllinen oire voi ennustaa Parkinsonin tautia&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1b0tRN3kyM2puNF95QkoyanZKNUJUeGVYRHM5U2lQZWpDQkdxRnFDMFJhRmdnMnZ2aHRkV0JZd2oyUFEtTk1JdzZMV3pfcmVidlZIcmc2TVRlY185?oc=5"
+        }
+      ],
+      "query": "unihäiriö"
+    },
+    {
+      "id": "8d597ae24ea2",
+      "title": "Afrikkalaisen sikaruton tartuntavyöhyke laajenee entisestään - Ilta-Sanomat",
+      "published": "2026-12-16T20:57:00+00:00",
+      "summary": "Afrikkalaisen sikaruton tartuntavyöhyke laajenee entisestään&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydEwzbzNkaWp0QVVMRW45MlV3aVV0cU1jQ1NNbXFMb1RqTURrRnM4cWh5enpROEJHMGV6RGJLLUZ1WXU1Uzc4WGV5ZE11MnVqbUJ1YjF5MjBPelpr?oc=5"
+        }
+      ],
+      "query": "verenvuototauti"
+    },
+    {
+      "id": "0e7251cfcaf7",
+      "title": "Aamuisin verenpaine on koholla ja suu kuiva, päivällä usein väsyttää – Onko tämä uniapneaa? - Apu360",
+      "published": "2026-12-17T06:00:00+00:00",
+      "summary": "Aamuisin verenpaine on koholla ja suu kuiva, päivällä usein väsyttää – Onko tämä uniapneaa?&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1dQSWQyYmF5N0gyS2NvLTFTUGNpT21XMGNmcE03cV9WWlRBRE1QUUhURUxNMXM2WmItSTBabUQyTlZZZXBpZXVFOElraVBiQU5wV2ZES3dRS3IxU2loVXlnT2dZdE5hSFhPN0VIZFNuQ0NLSlZOTDMwU2wzaFhPRzZpRkFmNG9faWtGcGVzRjVmVWNOb2dMRDc1UHZkM0xPbHBPVHhRcmNWdGhVdVRtNVNYZ2p4aGRE?oc=5"
+        }
+      ],
+      "query": "verisuonitaudit"
+    },
+    {
+      "id": "593d06af9630",
+      "title": "Riskitekijöiden hallinta – avain tautitaakan vähentämiseen. - Vietnam.vn",
+      "published": "2026-12-15T13:39:18+00:00",
+      "summary": "Riskitekijöiden hallinta – avain tautitaakan vähentämiseen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZ0tUZl9EZWV0SjdmZDJKdmF0ZDhiMS1LTEM3Q01FQU9NbEdRX3h3c2hHYUdWd196VEZEM0lLV2pRcW5DN3hjclJDNGJsd3dRakl5ZTBaYVNrQWxOVnFJR3pZcnhaOWpCRkZoQnFkUDkxQmtZclB5bGRMRXhQSUI3c3B1ZnRWVTAtYjk4QmhYRDZHeTNoRXpoTVJvY2VnNG9GYUt2LVFFYlYwMUR6TTZUVHZmUUFwOHhLcHFpVDItUE90ZHhwY1JVaXBURlQzZ0NsaHpsOWVKRjBqQjdoZVlHNWtycnJNdU9OREc5Q0t5cENYb0szMmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1prSEp6blBrandTOW1TUFZTdm4zUlZ3Z3FrZy11T2J2SDVNRVdkLU15MF9WaWZDSkZLNnJkeGFlak91RHJpNnlVdEdjNlhwb0IydEt4M1EyTUx3dEVRZ0hzejA5NkpwMGhlUU5aWFZ3QTU1Q0tHSGFaQ3NmSW04dVZsYmNIMzN2RXFwWA?oc=5"
         }
       ],
-      "query": "mania"
+      "query": "verisuonitaudit"
     },
     {
-      "id": "d089e001018c",
-      "title": "Venäjän kansalliskokouksen puhemies Tran Thanh Man aloittaa virallisen vierailunsa Venäjän federaatioon. - Vietnam.vn",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Venäjän kansalliskokouksen puhemies Tran Thanh Man aloittaa virallisen vierailunsa Venäjän federaatioon.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmpGRUVRLWZJTW5LWmIxNll5SGRWVGc1Q0NGNWNhYVpJTV9PN0lUU19FLVk4UXBMRHItM2dacmhjbVNKMjVzYnJSZ1NOdzloTEVzTEdqVzZhNUpESWRCQXpuZVJhQUVHTmVaRGpvYUZsNnBmdFZXZEl3LVNScWo2OEpvbzlTX1AwTHNYN3BPR2RweG5kVnNKZWU1M1BTU1lrdnZwazNB?oc=5"
-        }
-      ],
-      "query": "mania"
-    },
-    {
-      "id": "a1e08fa8201e",
-      "title": "Gwyneth Paltrow ja Robert Downey Jr. testasivat romanttista kemiaansa hotellihuoneessa jo 90-luvulla - Episodi",
-      "published": "2026-12-11T16:28:00+00:00",
-      "summary": "Gwyneth Paltrow ja Robert Downey Jr. testasivat romanttista kemiaansa hotellihuoneessa jo 90-luvulla&nbsp;&nbsp;Episodi",
-      "sources": [
-        {
-          "name": "Episodi",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc3VRcmhxdjZXRDdJdnVlZVlJa3ZQWl9XQ1Vzdl9jSEI5b255a0ZKSmVxY0p1ZTI3enhrTk02MzhSMzhHSHU5d2NiVGRiYUNiQU1HU2Z2cjAtTkJoZEFPT2lXdWp3M0lhR2VQcDh5RXpKQWZJXzNGWnlrNDZfN012OFg2bkUwelBWYzViZWlhdXJXdE90b2FGMWVpSnZZRmJNYW9uQWVka0N0cTVvUDNrZTBEZDhBYk04TF9xWTRnLUFpTTFwZklEVDZxMA?oc=5"
-        }
-      ],
-      "query": "mania"
-    },
-    {
-      "id": "de7713cfc413",
-      "title": "Ennakoiva rokottaminen: Luodaan \"kilpi\" tautia vastaan ​​ja minimoidaan meningokokki-infektion valitettavat seuraukset. - Vietnam.vn",
-      "published": "2026-12-17T15:01:20+00:00",
-      "summary": "Ennakoiva rokottaminen: Luodaan \"kilpi\" tautia vastaan ​​ja minimoidaan meningokokki-infektion valitettavat seuraukset.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTUp4d3h5dVYzY09BdnU5bFJlTFRiRUlwb1ZVdXJQaG1sMXhyOTBYeTVtWF9UZVRNLU91X2tyX0h4VHNINV83OVhxWHRyYlNyYmRhWDNPTkZjWGtGbnRvbGRzUUtLcW9iOTRkTElxaGlIVEt3Tk02Z0ZuZWw3Skl3NHl4Q1pYNHhPejdDTXotNk1qWTVqUjVHYVVLX3hHaVFsLU1kMmpZS2xSblBvR0xvZEc1MA?oc=5"
-        }
-      ],
-      "query": "meningokokkitauti"
-    },
-    {
-      "id": "884388c5b4dc",
-      "title": "Meningokokkitaudin ennakoiva ehkäisy auttaa estämään sen leviämistä yhteisössä. - Vietnam.vn",
+      "id": "e701f56aef1f",
+      "title": "Leukosyyttiesteraasi virtsassa: UTI vai väärä positiivinen? - Kantesti - AI Blood Test Analyzer",
       "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Meningokokkitaudin ennakoiva ehkäisy auttaa estämään sen leviämistä yhteisössä.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Leukosyyttiesteraasi virtsassa: UTI vai väärä positiivinen?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUZMRDF3NUlsZERTajRPVkpCd25jTEFLanUwTTdYYmY0dVR4Y3FvcHRDTUJEN0VFWldmcUswdE95TXd0UUtYS2h4VG9rU1J1c2hMdmtRVXdTbklaVFdyenU4cm96Ql9IZEs3aE53bzd3dnNuR0kwSGgxYzhlU0Q5REs1UGUzRm13a0tCLUZiM01YUXRCZldJczAxUW4?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUWRkQkdNQVZUQlNiMXc4eDJFTzU4M25Ka3dYbzdLUG9SNmJfbUxja0Jtd0hUa0NRbWN2TDBoSlRFVU9hdVpYT3o4Q2FYTjdVWnBoc2JHZmVST29MbTVjcGpIS0RfSEtMVkdydlM1cnAzd2M3R18xcEF4ekNtWnFGcE00QkdRZENPOUZfNzRSdWFxV1lwU1BpUw?oc=5"
         }
       ],
-      "query": "meningokokkitauti"
+      "query": "virtsatietulehdus"
     },
     {
-      "id": "240e984a0a54",
-      "title": "Nuorella tytöllä diagnosoitiin lupuksen aiheuttama munuaislaskimotromboosi, johon liittyi vatsakipua ja yleistynyttä turvotusta. - Vietnam.vn",
-      "published": "2026-12-17T11:49:55+00:00",
-      "summary": "Nuorella tytöllä diagnosoitiin lupuksen aiheuttama munuaislaskimotromboosi, johon liittyi vatsakipua ja yleistynyttä turvotusta.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4d9faa29f662",
+      "title": "Annatko lapselle D-vitamiinia? Suuri annos heikensi tutkimuksessa kasvua - Tekniikan Maailma",
+      "published": "2026-12-17T14:42:07+00:00",
+      "summary": "Annatko lapselle D-vitamiinia? Suuri annos heikensi tutkimuksessa kasvua&nbsp;&nbsp;Tekniikan Maailma",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRXBPMXREcTBSR2xsRVNMOE1WNlpZQUNicWo1Q2R6N2ZjQVVMWmx1cW11eFBjVE1pSkFZYWJ5bnc4aVQ1cEY5MXZzOXJTVmFaUW80NUo2dXM0ekZqMzZqeFlMTGRyRDc4aE94eWVQR2phRHdDc2RNLThSczJkTnM0T3VLQk1MWkRQWjdfajJVXzVxXzVJbnRERUxsU216VFdlc0E?oc=5"
+          "name": "Tekniikan Maailma",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZmVkeWlqOHVYRUtsdDR4ZTVaY0ltVmFlR201b3BCU2xaZHlraWdZQ0JET2RUM3pFanhqS0pRai1Kd1pjN2xka3Nkd0ZwVWxpSlpCZ2syV1pJT0xfbGMzMk1xUXdCQ3d3WkxqRDdYZnd6ak5LczN4ZDhfajB3TU5Gd1R4N0ptQVZfdFdEOTFJYTViaGhkWTJUdjczVWNmMlBNTk5TTkFTYVdCWFdXRWU1NENTMEh1MHpGcWpyNU1WR085NFF4QnkyMGMwREwtcDhDS0hxUGw1SUo5Qm1FQ05ZZXBTdVlYd1YxWnF1dFJZZ0E?oc=5"
         }
       ],
-      "query": "nefroottinen oireyhtymä"
-    },
-    {
-      "id": "dc9604c60037",
-      "title": "Vatsakivun ja yleisen turvotuksen vuoksi 14-vuotiaalla tytöllä diagnosoitiin vaarallinen sairaus nimeltä lupus erythematosus. - Vietnam.vn",
-      "published": "2026-12-17T06:07:42+00:00",
-      "summary": "Vatsakivun ja yleisen turvotuksen vuoksi 14-vuotiaalla tytöllä diagnosoitiin vaarallinen sairaus nimeltä lupus erythematosus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZER0VmtvbGMzZjhOZDFnSDFKZmVlMUxLMXdYd0oxcXp2cWdqRXZZMDR4RDBMZWtYS25UeDJhRGsyRlk0VlFnLTlCRmFJZk83OFg5dnFrLWU3LUdycVZNaGNmODJnc0JkUUIyVF8yNHJ5RE01ckJ6WkFRVGdpMERrOXVZalB6bjFKSFB2V2hTY0dxZTZxaFp3N2JYeUs3aWp3dXc?oc=5"
-        }
-      ],
-      "query": "nefroottinen oireyhtymä"
+      "query": "vitamiinin puutos"
     }
   ]
 }

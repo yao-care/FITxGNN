@@ -845,6 +845,18 @@
       "count": 2
     }
   ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Valsartan – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "sydänsairaus (heart disease) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/varenicline/": [
     {
       "url": "/news/varenicline/",

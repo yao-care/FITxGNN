@@ -1,26 +1,72 @@
 {
-  "last_updated": "2026-12-19T18:05:02.906334+00:00",
-  "total_count": 41,
-  "matched_count": 41,
+  "last_updated": "2026-12-19T21:43:46.069775+00:00",
+  "total_count": 59,
+  "matched_count": 42,
   "news": [
     {
-      "id": "a40fb61b6ae7",
-      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa",
-      "published": "2026-12-17T20:57:01+00:00",
-      "summary": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa&nbsp;&nbsp;Vietnam.vn",
+      "id": "7730a698c973",
+      "title": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi.",
+      "published": "2026-12-19T09:43:46+00:00",
+      "summary": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3g5WDdkMUk4Z2Vndl84NGZXR3QtRENjNXJPcUUwcVhOMlhQdWpPZ1NQVHlramVHYVlIdWs4V1NhS0RPOHhnZW85WWVZSTdGWlNSSkdtNWg2c1hHTTR0SGg2ZkY3ZV9uTmJSMzUtdTZ0Y1J3dHBqNVgtaW1oYVp3UEpjc3dYZ2QyNEthMTF3ZFBrMGtjbkZaMkRSZExnLXhOUk9rdA?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "8732914dfb1b",
+      "title": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan”",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan”&nbsp;&nbsp;Aamulehti",
+      "sources": [
         {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hiustenlähtö"
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ma3hDTmVIVE1VWVNqNU5lZDViR0U4eDVGM3JEQmlQMDN4dDZwVVFrSGktVHgwRkJPSF9hZFhQcFM1M3Q3RzM1T2tKQllXNGJHUFZSMGdhVlRVNlc3cWVnN08xWll1Zw?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "88ace6fa9d2a",
+      "title": "Joulun polttavaan pulmaan löytyy apua - Hyvä Terveys",
+      "published": "2026-12-18T08:13:08+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hyvä Terveys",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWVENFRVSnNybElGX1lCNzRlZ044ZE04UVJWbDgxTktESGdjdTNSVE5xaUhCUjJfUGMwdVVnQjlGdFJ1aW1hTjhTYklrWk9DcWVWUFlDMDFWdWtZbXFNSjhMd1FiWGtFMDk4VTJGT0w5RzNlZGpsUzNGcFdWN3NKWUVqMl9ZcS1aNlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "09b2aa902082",
+      "title": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa.",
+      "published": "2026-12-17T18:24:27+00:00",
+      "summary": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYU5DbHV3eFI1SThIOUJoZ3E3RzV5SE91ZmxDQ1BpVmQ3d3BIWmI3VHFoRjEzbGRsazNuQnNEZVAyanYxWDk4bkNSUWRjS21GYTA4WXpmaGhNN0V3bC1LaUR3NmFOMWxFLTZvbERJN2JhUWFVSmpQU0pXNjdLT1JuVlhvVjFWT3ZXRW5fVktjUzExakU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "10c0578edbe0",
+      "title": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari.",
+      "published": "2026-12-17T12:21:36+00:00",
+      "summary": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uZE5Za3hLZXRtMEQtejdlUUt2NWplbHV3bmtYOU5TNGppUG4tZ3o4a19ESW9LX01fekhRa0FCanhYal9sTW8yWlpjc2ZqTlRnS3diR1VwRXJCZTc2YmhIWDR5Q2pTWjBjQWctREd3eU52b3VwNW1Kbzl2RkhBUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "47ad6fdf6e56",
@@ -38,6 +84,200 @@
           "type": "indication",
           "name": "attention deficit-hyperactivity disorder",
           "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "4d4ee0f57ef8",
+      "title": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\"",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\"&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtQW9SLWxmYUxxWkpic1ZUbzI3dUxRbGFMRUdzdTRrMmprdUF0eHVrSUdPb3lhVU1rczVDYWxCdzhXRGM1MF9fSlRpV1ZUUVc1aHNla0RidnlseXNmMlkwY2N5Zm5jTnNLT3ZFSjlPQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6531aab6dcdf",
+      "title": "BNP Entreston käytön aikana: miksi se nousee ja mitä kannattaa tarkistaa seuraavaksi - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T16:42:43+00:00",
+      "summary": "BNP Entreston käytön aikana: miksi se nousee ja mitä kannattaa tarkistaa seuraavaksi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjB2OWZCdGd3Z2IwYVVheENRVGVnaFJyX1R2dmUtbzN5SnJTNExZZmVUS0x1bE9LSlJLdWJkZy1aVF85UHBPaXFyaVFqV1dSemVieEJQQnlhU0k3eTE0YlVzZ3dZOFVZRDNxS19relJnT01xdFBra204YkUwaHhJa2U1WkxMS1dsQ0V0ZzFSeFdkaDB0b0c5ckpDYWQteFdfSTFHTTg3bEpBX1ZG?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "88243eb3dfa8",
+      "title": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVV4ZTBWdVNRdVBCWURqTU50YnVScXBvbVhVVHpvOWdFMnoxUV9tcElfaVBwQ3RRdkJhUjVPdGl4N0lnRk1yRnVwRWtNQ1ZTamlfQUxVNEZnS2dPSGI5QjNXODNJcUd6Z2hrd21JYjhENWktR0lEZlB3YjJQTWozY0hHU3lqbVdQZUJn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b0524c95fd74",
+      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta",
+      "published": "2026-12-16T04:30:00+00:00",
+      "summary": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta&nbsp;&nbsp;Anna.fi",
+      "sources": [
+        {
+          "name": "Anna.fi",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sydänsairaus"
+        }
+      ]
+    },
+    {
+      "id": "3a8868aa8841",
+      "title": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FoZ0lrTlRweUNCMVczaDQ3dEtZQUtOY01RVXpSeVFxNVhhVEpRSkUySVNqc3h3SXhxTUVzVDVPSEQyUWlZRktOckpQajhWeFZWelpjdHJGcTBVby1yRnFOZUR1b0k2RDVjWjZHR0tGN3h0RXNCdkxKdmg2YmVBSjhzSkpWU3A5YXlQeDNtZ2FOdEZZWmlGUkpDZkVXZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "61dc8f88958e",
+      "title": "Moni hakee nyt reseptilääkkeensä edullisemmin – Kaikilla lääkekatto ei kuitenkaan täyty yhtä helposti kuin ennen, toteaa apteekkari",
+      "published": "2026-12-15T03:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Komiat",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkwzcWlRN0RHdC1JQXBDczRCRk9ER3JWVlczUzl2bExEckNxUE9NUDJDMWpmeGdyaE96S2N3T3B5RklBZERXbm8wYzN1ZEZYTElZbEFoZDhfTkduQWxJTmJQMkJwMUpZX2hTRzd3SHQ1czU5OXFpR21sZElFN0JmTmoxOGxMVEhw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "93c0b0140b74",
+      "title": "Tutut lääkkeet ruokakauppoihin: Nyt tuli yllättävä käänne",
+      "published": "2026-12-14T07:04:27+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJRb240WjVUN2dNVjlySjlsbDFpNkVTODgwRXVOdFpLOGhDSGtrck52QVRGSEFNU0NVTG84QVlMUHAyOGlYOW55NjVWcFNvdXVfNjdQOVA2Y2lQSFVBdHNNM1g4WmRrLTl1dnVMdXpMeEtKZkJZbmRVV3BwWFhNcWlhcEY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "df5e643ce892",
+      "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7d8a632d7428",
+      "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYXQyR2NpNHZfemQxeVBmWnlXWDNicTdvc1g4ZmNxaWM5NVJvZHhRcEF6YWdxMnlJYmNHVFRXd2Y4WnFtb0F1dGsyMS1uUEJSbXpSMW1aOXpaVzND?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1cd2a0f1102f",
+      "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hyvä Terveys",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjdlZ3VVZGNJQUxwZEVKR0hob3JYM0JPTFV2TnZyS3hzekFpTjctc3F5SU0wTWZsS1daNVpIQVd1aEsxMzJTckc4cjBjdGlpVndoOF9KZGREdFNVUVRfcW55bTBIV2huYktGanA4WDZVRWxmRjlsOGV4OUgzNm9OQ0pJbFF6eWNrWTJEWWNR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "082dbce573f7",
+      "title": "Lääkkeiden kantaminen vuorelle",
+      "published": "2026-11-30T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lQzNnNVU5NjQzd2Ytb3JmX3hqaHVDM2JRVUhkTkI1VXBiQURCcGdaMkdFRDFYdWdSSDJtZjhHNS04TFpoNDNhY2ctR2piUzN4T1dfNGtCQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6379e690f9a3",
+      "title": "Näin rajusti uusien lääkkeiden hinnat nousivat",
+      "published": "2026-11-27T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjNuS0hXek1RTnlXbmw2RDlhUzZpUjlHMU5hQUVDX0RIRExJUVE4ZG5aTTRhaks2RVpkcWlfeWUtTHBLS1p6aGJyZUhwdnA0aGRUeUR5dVBpVzhZZFlyTTd2RkRpNU1WUUJkODJSYWk5aGJkWjB2OV9QTUhTMXl6WU41WDI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "332c8f72586d",
+      "title": "Uusi lääke herättää valtavaa toivoa – tappavan syövän kasvaimet jopa katosivat",
+      "published": "2026-11-21T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jYUxxQkxUN0xSeUxWQ0p4MklTYTJFN2dnM3lmTGE5TTc3TWotV20zWGVkUmRUejBJbTM4UUdtYkFnX25iRFl2Wnloa0RWZGg0eFpKaC1IVVg5cDVv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a40fb61b6ae7",
+      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa",
+      "published": "2026-12-17T20:57:01+00:00",
+      "summary": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hiustenlähtö"
         }
       ]
     },

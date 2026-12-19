@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T06:59:12.578873+00:00",
+  "fetched_at": "2026-12-19T13:36:41.788344+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -24,23 +24,13 @@
       }
     },
     {
-      "id": "df5e643ce892",
-      "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5",
-      "published": "2026-12-10T08:00:00+00:00",
+      "id": "93c0b0140b74",
+      "title": "Tutut lääkkeet ruokakauppoihin: Nyt tuli yllättävä käänne - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJRb240WjVUN2dNVjlySjlsbDFpNkVTODgwRXVOdFpLOGhDSGtrck52QVRGSEFNU0NVTG84QVlMUHAyOGlYOW55NjVWcFNvdXVfNjdQOVA2Y2lQSFVBdHNNM1g4WmRrLTl1dnVMdXpMeEtKZkJZbmRVV3BwWFhNcWlhcEY?oc=5",
+      "published": "2026-12-14T07:04:27+00:00",
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
-      }
-    },
-    {
-      "id": "61dc8f88958e",
-      "title": "Moni hakee nyt reseptilääkkeensä edullisemmin – Kaikilla lääkekatto ei kuitenkaan täyty yhtä helposti kuin ennen, toteaa apteekkari - Komiat",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkwzcWlRN0RHdC1JQXBDczRCRk9ER3JWVlczUzl2bExEckNxUE9NUDJDMWpmeGdyaE96S2N3T3B5RklBZERXbm8wYzN1ZEZYTElZbEFoZDhfTkduQWxJTmJQMkJwMUpZX2hTRzd3SHQ1czU5OXFpR21sZElFN0JmTmoxOGxMVEhw?oc=5",
-      "published": "2026-12-15T03:00:00+00:00",
-      "source": {
-        "name": "Komiat",
-        "url": "https://www.komiat.fi"
       }
     },
     {
@@ -51,6 +41,16 @@
       "source": {
         "name": "Sosiaali- ja terveysministeriö",
         "url": "https://stm.fi"
+      }
+    },
+    {
+      "id": "61dc8f88958e",
+      "title": "Moni hakee nyt reseptilääkkeensä edullisemmin – Kaikilla lääkekatto ei kuitenkaan täyty yhtä helposti kuin ennen, toteaa apteekkari - Komiat",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkwzcWlRN0RHdC1JQXBDczRCRk9ER3JWVlczUzl2bExEckNxUE9NUDJDMWpmeGdyaE96S2N3T3B5RklBZERXbm8wYzN1ZEZYTElZbEFoZDhfTkduQWxJTmJQMkJwMUpZX2hTRzd3SHQ1czU5OXFpR21sZElFN0JmTmoxOGxMVEhw?oc=5",
+      "published": "2026-12-15T03:00:00+00:00",
+      "source": {
+        "name": "Komiat",
+        "url": "https://www.komiat.fi"
       }
     },
     {
@@ -67,7 +67,7 @@
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä - Ilta-Sanomat",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5",
-      "published": "2026-12-17T09:41:56+00:00",
+      "published": "2026-12-17T09:38:00+00:00",
       "source": {
         "name": "Ilta-Sanomat",
         "url": "https://www.is.fi"
@@ -84,16 +84,6 @@
       }
     },
     {
-      "id": "93c0b0140b74",
-      "title": "Tutut lääkkeet ruokakauppoihin: Nyt tuli yllättävä käänne - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJRb240WjVUN2dNVjlySjlsbDFpNkVTODgwRXVOdFpLOGhDSGtrck52QVRGSEFNU0NVTG84QVlMUHAyOGlYOW55NjVWcFNvdXVfNjdQOVA2Y2lQSFVBdHNNM1g4WmRrLTl1dnVMdXpMeEtKZkJZbmRVV3BwWFhNcWlhcEY?oc=5",
-      "published": "2026-12-14T07:04:27+00:00",
-      "source": {
-        "name": "Iltalehti",
-        "url": "https://www.iltalehti.fi"
-      }
-    },
-    {
       "id": "1cd2a0f1102f",
       "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjdlZ3VVZGNJQUxwZEVKR0hob3JYM0JPTFV2TnZyS3hzekFpTjctc3F5SU0wTWZsS1daNVpIQVd1aEsxMzJTckc4cjBjdGlpVndoOF9KZGREdFNVUVRfcW55bTBIV2huYktGanA4WDZVRWxmRjlsOGV4OUgzNm9OQ0pJbFF6eWNrWTJEWWNR?oc=5",
@@ -104,13 +94,13 @@
       }
     },
     {
-      "id": "61af997fb1cb",
-      "title": "Suomalaiset keksivät aivan uuden ratkaisun: merikontti, joka muuttuu minikokoiseksi lääketehtaaksi - Yle",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9uQ29QVkJqYzdpNkdVNlkzX2k3RGhJTzdadnBfcTBMYWFrT3Z6WU5MdzlCUGUtUFRnUERydkNJR2dRZw?oc=5",
-      "published": "2026-10-23T07:00:00+00:00",
+      "id": "df5e643ce892",
+      "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
       "source": {
-        "name": "Yle",
-        "url": "https://yle.fi"
+        "name": "Iltalehti",
+        "url": "https://www.iltalehti.fi"
       }
     },
     {
@@ -124,6 +114,16 @@
       }
     },
     {
+      "id": "61af997fb1cb",
+      "title": "Suomalaiset keksivät aivan uuden ratkaisun: merikontti, joka muuttuu minikokoiseksi lääketehtaaksi - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9uQ29QVkJqYzdpNkdVNlkzX2k3RGhJTzdadnBfcTBMYWFrT3Z6WU5MdzlCUGUtUFRnUERydkNJR2dRZw?oc=5",
+      "published": "2026-10-23T07:00:00+00:00",
+      "source": {
+        "name": "Yle",
+        "url": "https://yle.fi"
+      }
+    },
+    {
       "id": "332c8f72586d",
       "title": "Uusi lääke herättää valtavaa toivoa – tappavan syövän kasvaimet jopa katosivat - Ilta-Sanomat",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jYUxxQkxUN0xSeUxWQ0p4MklTYTJFN2dnM3lmTGE5TTc3TWotV20zWGVkUmRUejBJbTM4UUdtYkFnX25iRFl2Wnloa0RWZGg0eFpKaC1IVVg5cDVv?oc=5",
@@ -134,10 +134,10 @@
       }
     },
     {
-      "id": "bea8e5972f2b",
-      "title": "Pelättyyn syöpään löydettiin uusi lääke - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXpuZnFUbHNvYklTQkZtT01CUGRCbzIteEZ4a3dMeUtVNzNnY2lVQ2U0eVRiS1Y3dlJWSngyVFpFeFpIRnRJQlFzelltNzJQMGZ0ODY0Xy1ZazViYTJzdVZLZXhHMHB0RDB4dGZXYUJEQndxQmx5bUZheUlCTXNYc2VZb1g?oc=5",
-      "published": "2026-10-21T07:00:00+00:00",
+      "id": "6379e690f9a3",
+      "title": "Näin rajusti uusien lääkkeiden hinnat nousivat - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjNuS0hXek1RTnlXbmw2RDlhUzZpUjlHMU5hQUVDX0RIRExJUVE4ZG5aTTRhaks2RVpkcWlfeWUtTHBLS1p6aGJyZUhwdnA0aGRUeUR5dVBpVzhZZFlyTTd2RkRpNU1WUUJkODJSYWk5aGJkWjB2OV9QTUhTMXl6WU41WDI?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
@@ -154,23 +154,23 @@
       }
     },
     {
-      "id": "cabe751ee597",
-      "title": "Tämä yleinen lääke voi hälyttää huumetestissä - Ilta-Sanomat",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HQlA2eWpzQURBTGlIUmxncEJJaUdaUWVJakc3SlVXMlRqLUpsZjZ3eEozb1lpWlB4eHNtZW5tMmZuWFlNOHRZd184OVRSdnB2VmkxN09RaE9DNWVE?oc=5",
-      "published": "2026-08-23T07:00:00+00:00",
-      "source": {
-        "name": "Ilta-Sanomat",
-        "url": "https://www.is.fi"
-      }
-    },
-    {
-      "id": "6379e690f9a3",
-      "title": "Näin rajusti uusien lääkkeiden hinnat nousivat - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjNuS0hXek1RTnlXbmw2RDlhUzZpUjlHMU5hQUVDX0RIRExJUVE4ZG5aTTRhaks2RVpkcWlfeWUtTHBLS1p6aGJyZUhwdnA0aGRUeUR5dVBpVzhZZFlyTTd2RkRpNU1WUUJkODJSYWk5aGJkWjB2OV9QTUhTMXl6WU41WDI?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
+      "id": "bea8e5972f2b",
+      "title": "Pelättyyn syöpään löydettiin uusi lääke - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXpuZnFUbHNvYklTQkZtT01CUGRCbzIteEZ4a3dMeUtVNzNnY2lVQ2U0eVRiS1Y3dlJWSngyVFpFeFpIRnRJQlFzelltNzJQMGZ0ODY0Xy1ZazViYTJzdVZLZXhHMHB0RDB4dGZXYUJEQndxQmx5bUZheUlCTXNYc2VZb1g?oc=5",
+      "published": "2026-10-21T07:00:00+00:00",
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
+      }
+    },
+    {
+      "id": "20c31c563c98",
+      "title": "Kela päätti lopettaa kalliiden lääkkeiden korvaamisen – HUSin ylilääkäri: Voi eriarvoistaa potilaita - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SZWdYajFZb3ViLVl1LVdpVUhBejZkNVF6SWYyUHc4bVMtdlVtZWJMTmM0STVZMXkwU0luaktQWnhGQQ?oc=5",
+      "published": "2026-07-13T07:00:00+00:00",
+      "source": {
+        "name": "Yle",
+        "url": "https://yle.fi"
       }
     },
     {
@@ -194,6 +194,16 @@
       }
     },
     {
+      "id": "239d37a26b1c",
+      "title": "Näin käy, jos syö vahingossa masennuslääkettä - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDlpa24wV1RYMWZzREZ6ZHlsR0JYMVpRZlZxSUJvWldxRk5aLXlTUE9MTHNSX1hFbmJOemZpeVpEZ3Z2WkR1b3BMMU9IVDJzUGI1TjNNbGQyaExMeUFuMTJGNFV1ajdlbkw5YS1EVzRPakEtVlhMaEJHaXhSNGZJdzkwWEQ?oc=5",
+      "published": "2026-08-08T07:00:00+00:00",
+      "source": {
+        "name": "Iltalehti",
+        "url": "https://www.iltalehti.fi"
+      }
+    },
+    {
       "id": "463b4a933e17",
       "title": "Suosittu lääke poistuu markkinoilta – Koskee tuhansia suomalaisia - Iltalehti",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeF9fdVIyRUFQejh0NVhBQVZiTVdZOHNWTmdVODRtV2VoNmhKaWZJSjYwd3NrR2pjSDVLNWl6bkFFeEpMZThDR1I4WGlTbV80SE82OFBYZnBURDlJVXZZMFhyaE9ScDl5bm13ZzlNbFNUem1NOEZuSmtxamFKY2tLOTNSS3Y?oc=5",
@@ -201,6 +211,16 @@
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
+      }
+    },
+    {
+      "id": "cabe751ee597",
+      "title": "Tämä yleinen lääke voi hälyttää huumetestissä - Ilta-Sanomat",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HQlA2eWpzQURBTGlIUmxncEJJaUdaUWVJakc3SlVXMlRqLUpsZjZ3eEozb1lpWlB4eHNtZW5tMmZuWFlNOHRZd184OVRSdnB2VmkxN09RaE9DNWVE?oc=5",
+      "published": "2026-08-23T07:00:00+00:00",
+      "source": {
+        "name": "Ilta-Sanomat",
+        "url": "https://www.is.fi"
       }
     },
     {
@@ -294,16 +314,6 @@
       }
     },
     {
-      "id": "470be79eb81f",
-      "title": "132 000 suomalaista syö näitä lääkkeitä – Ylilääkäriltä pysäyttävä arvio - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVNVdkx4NGc4WkN5RGVWVW5Pd3Zlc3h3V04zUVRNTkFaWTBiY3VGY0VleHpkT3M1NzN3OG15T0d5QllkOXFmd0FWR2QtWlh6Z2xaMGUzYkhIRnJmVEstSVpCWHM0QlN3NUdzSi1SbjhHclJMREozMnY4MWhfWWl4eExBTHM?oc=5",
-      "published": "2026-10-02T07:00:00+00:00",
-      "source": {
-        "name": "Iltalehti",
-        "url": "https://www.iltalehti.fi"
-      }
-    },
-    {
       "id": "ea80690f385c",
       "title": "Tietyt yleiset lääkkeet ovat jatkuvasti loppu apteekista – lukijat kertovat ongelmista: ”Tulee kolme kertaa kalliimmaksi” - Anna.fi",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsLTdMUDBEY1JidGQtTVdjRVpZWUhDZzhsYXdHSTY3WWNVVFRHVy1qLVJjTzN5b2FpenNEX2VNTWd6VDlWaVZDUnpDbkFZcUlWSUVvZEd4NHRIVjEyR1NCQUlZbkJkRlh5NVVTNG4zR0o?oc=5",
@@ -344,6 +354,16 @@
       }
     },
     {
+      "id": "2c65be79f8aa",
+      "title": "Näitä lääkkeitä suomalaiset ostavat eniten - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVJLSVczQ2tIR1A4OGhZZzFPSnBfWF9LVl90dDB6YkZWdTlULTBibHhtSHFiZFh4VHNYWkV6M1JXNWVTS1JCR2Q5bGVDMEdkVTFUeFRHbG94dHhxdmwwZHNUcFRxYW1DYnQyaGo1V3ZacVN3RE9QVmxrZmswTDJxdjBNZkk?oc=5",
+      "published": "2026-06-17T07:00:00+00:00",
+      "source": {
+        "name": "Iltalehti",
+        "url": "https://www.iltalehti.fi"
+      }
+    },
+    {
       "id": "ec322f1cfa09",
       "title": "Esidiabeteksen riskejä on mahdollista pienentää – lääke ei pysty samaan - Ilta-Sanomat",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zR3VPVklfR21KdUZVQy1Qdi1hNjdHUVVJN0lVNHJCLVZhTTRWZDBEdERSa2Y2TDhZbC10TUFDUTdYQVFncjNlMmR6NnZCOWc2dW9kMm91QUU0SGJF?oc=5",
@@ -374,10 +394,10 @@
       }
     },
     {
-      "id": "2c65be79f8aa",
-      "title": "Näitä lääkkeitä suomalaiset ostavat eniten - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZVJLSVczQ2tIR1A4OGhZZzFPSnBfWF9LVl90dDB6YkZWdTlULTBibHhtSHFiZFh4VHNYWkV6M1JXNWVTS1JCR2Q5bGVDMEdkVTFUeFRHbG94dHhxdmwwZHNUcFRxYW1DYnQyaGo1V3ZacVN3RE9QVmxrZmswTDJxdjBNZkk?oc=5",
-      "published": "2026-06-17T07:00:00+00:00",
+      "id": "9b55282b49e9",
+      "title": "Älä tee tätä virhettä, kun otat lääkkeen - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX21JS1JOVEt3QTc2VVJ1d3pXUjFza0ZPbjcxTjVoaXd5dm1fd3RtbGU0ZzRWcEtCOVUzV0Z6enE3SVNNOHEzaFVrNlJUX0Fya2Q2YXN4LUNNRFFlLUltSUk2cDAwNDQ5VEw0X2M0ekJxQzNJbWZuVFpNTnJXSV9nUmZrTDk?oc=5",
+      "published": "2026-06-15T07:00:00+00:00",
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
@@ -584,16 +604,6 @@
       }
     },
     {
-      "id": "ea80700fe8ed",
-      "title": "Nämä yleisesti käytössä olevat lääkkeet saattavat suurentaa muistisairauden riskiä - Ilta-Sanomat",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ydVNRU0VfVXdkcWI1d0tWOXZVTzhaeFVubktWOFN3ZDB6UE1RaHBja3BUTHNUTXZ3V1V2NVQwWlQ5dVhVZkI4c0tXWVhuSG1RdndpRkhkdEtHMUNm?oc=5",
-      "published": "2026-03-26T07:00:00+00:00",
-      "source": {
-        "name": "Ilta-Sanomat",
-        "url": "https://www.is.fi"
-      }
-    },
-    {
       "id": "fff7a5658e45",
       "title": "Jo kolmas Alzheimerin tautia hidastava lääke löytyi, mutta Suomeen lääkettä joudutaan odottamaan vielä vuosikausia - Yle",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBKT0FiMnI4Z1NVQkwwR29oWFUzTmx5ZjVER3FtWUlkM0EtMVcyeE9GX3ZkbWJlNzM0bmJLdTZadTNodw?oc=5",
@@ -601,16 +611,6 @@
       "source": {
         "name": "Yle",
         "url": "https://yle.fi"
-      }
-    },
-    {
-      "id": "908b4cf14ccc",
-      "title": "Naiskeho, mieslääkkeet - Helsinki.fi",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sal83eUcxREU3b281RFhiXzY2TWNoZHYyX1JqTjVDbnFRR3J2Y3lOX0FvSFVJT3BZZW5kOHBhR2w4VW1hanFMSmV2LVNVTWRHNTlzRWlrSVhtSktfZEVaQjl3MXJNdGtzZ3h1OVFNWnl6RGVjZE9od3d6dzE?oc=5",
-      "published": "2025-04-28T07:00:00+00:00",
-      "source": {
-        "name": "Helsinki.fi",
-        "url": "https://www.helsinki.fi"
       }
     },
     {
@@ -714,16 +714,6 @@
       }
     },
     {
-      "id": "c96ad78c2240",
-      "title": "Uudenlaiset psykedeeleihin perustuvat lääkkeet mullistanevat masennuksen hoidon – aivojen muovautuvuus avainroolissa - Helsinki.fi",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZG42M0lCLVNOOEZFUjYwY05RbEtyWGhmZ1ZLQ0t3bVkzTHhjUDNfZ09oZHJYT194eU9PNTYtc3BxTUVXamlmT1lQVVB4MWtWVkNqUmdGWXhYSzJQSGVvM3V3czRWdXl2QUtMMnc1V00zajlSQzFhMVZJdERGaXdnWDFvazdSeG5DcFAwM2RkbU9Sckg2QzlhQ3R1VHlYX2dLYnVuYV9CMkMyc3NkeDVRSVdpRmRpVHlvRWVDR2ZiZ2RubXZfYlhHNEdWNUFBbWZCM3BLV2l6ang3WnNQNVhyOU54b0Yxa2NZcDNkRVI3VWg5ekhlRGpQeWNwRDBscF95ZV9EN2tOaC02ZE9ENWhtWkJhQ19xN21RR0E?oc=5",
-      "published": "2024-10-14T07:00:00+00:00",
-      "source": {
-        "name": "Helsinki.fi",
-        "url": "https://www.helsinki.fi"
-      }
-    },
-    {
       "id": "ba2b88693bc5",
       "title": "Väitöstutkimus: Vältettäväksi luokiteltujen lääkkeiden käyttö on iäkkäillä yleistä - Yle",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tamQwd2VKdF9lY0JWU2V0M3dPN0ZLczk4Sm52cXJvbExUMjZxQ2VsVmVkNW90V2FwZ3RhQUgzWndMUQ?oc=5",
@@ -761,6 +751,16 @@
       "source": {
         "name": "Hyvä Terveys",
         "url": "https://www.hyvaterveys.fi"
+      }
+    },
+    {
+      "id": "78317d470859",
+      "title": "Lupaavia tutkimustuloksia suun kautta otettavasta koronalääkkeestä – lääkeyhtiön edustaja: Suomessa potilaskäytössä ehkä lähikuukausina - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1xRmMzQ2xMQldBc2N1aEt0c1RjcVNJcGE2WjlMdnNDbzhyMDFpMVViOXo1TlYzQW10dXJScE1IdE8?oc=5",
+      "published": "2021-10-01T07:00:00+00:00",
+      "source": {
+        "name": "Yle",
+        "url": "https://yle.fi"
       }
     },
     {
@@ -854,16 +854,6 @@
       }
     },
     {
-      "id": "4b498bfad176",
-      "title": "Tuttua lääkettä saa naapurista hämmentävän halvalla – vertailimme lääkkeiden hinnat Suomessa, Ruotsissa ja Virossa - Ilta-Sanomat",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2Yy1ZWGkxUXpieDliOFFxTTllckVoZEZjenhxZW9VcXF1a1ZjSEFnVTJDREoyZUpHOUZXbGNLTTFkUVc4Wk15VUt2b2tZZ1Q5aE5DSEJqbWNpS1o5?oc=5",
-      "published": "2025-08-07T07:00:00+00:00",
-      "source": {
-        "name": "Ilta-Sanomat",
-        "url": "https://www.is.fi"
-      }
-    },
-    {
       "id": "6d1dd8d58ee5",
       "title": "Lääke lihottaa - Terve.fi",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16QnhYRWZvaWtjSlFYSTk1UElQZjV4c1NueVlPV3MtXzlqWlhsTWsyZkFkT1NOZ21ieDJ2ZXRQcDNGTVBPdUtQQXM5dGhNcGZ5UTFFRVBUNG5hbGVWRkcyag?oc=5",
@@ -878,6 +868,16 @@
       "title": "Karmeita mokia lääkkeiden käytössä: Suuri osa sairastuneista ei edes hae niitä apteekista – ja yhtä moni nielee ne väärin - Yle",
       "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9HYmtfWUlncHNWdDJvcWhPZVNYNEpGM0NfaWdoZnFkdjlORHpHRmlSV2M3cnhoYTA1NDZlUklHaw?oc=5",
       "published": "2016-09-15T07:00:00+00:00",
+      "source": {
+        "name": "Yle",
+        "url": "https://yle.fi"
+      }
+    },
+    {
+      "id": "b7f548f7032e",
+      "title": "Professori kumoaa verenpainelääkkeisiin liittyvät harhaluulot – tarkistimme seitsemän väittämää, joista vain harva on totta - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WMFIzWXJCX2tVdnlIOG1nc2NOdXozbDdFSHVfdmhjS1FVaTUwYm94Ujk0QjZ6WTVQOTVpU2xMUHd3UQ?oc=5",
+      "published": "2023-11-28T08:00:00+00:00",
       "source": {
         "name": "Yle",
         "url": "https://yle.fi"
@@ -944,10 +944,10 @@
       }
     },
     {
-      "id": "affdab05c5a2",
-      "title": "Lääkäriliitto: 3D-lääke on vielä kaukana – 3D-leuka jo täällä - Yle",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9PdUJfRHZyc3dWekM4RHY0dk0xMlBRRFFadVcyWldmNDdaMDE0YWtIWWxzOEZRUEFOX2RPTGV5OA?oc=5",
-      "published": "2015-08-18T07:00:00+00:00",
+      "id": "5ed35d7f3530",
+      "title": "Uudesta influenssalääkkeestä lupaavia tuloksia - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE4tUzljS0FhZm1uNVQ5LVhvUFA5eTBwZXdLVWFLTjRNamRBSEpDUmdhSUxxN2E0SnRVOVJHOVZMMVo?oc=5",
+      "published": "2018-09-09T07:00:00+00:00",
       "source": {
         "name": "Yle",
         "url": "https://yle.fi"

@@ -1,175 +1,71 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T06:59:14.825321+00:00",
-  "count": 22,
+  "fetched_at": "2026-12-19T13:36:44.082816+00:00",
+  "count": 2,
   "queries": [
-    "fototoksinen reaktio",
-    "galaktosemia",
-    "ganglioneuroblastoma",
-    "glykogeenikertymätauti",
-    "glykogenoosi",
-    "gonorrea",
-    "haiman vajaatoiminta",
-    "haimatulehdus",
-    "hemangioendoteliooma",
-    "hemofilia",
-    "hemofilian oireinen muoto naispuolisilla kantajilla",
-    "hemokromatoosi",
-    "hemosideroosi",
-    "henkitorven ahtauma",
-    "hepatiitti A",
-    "hepatiitti B",
-    "hepatiitti C",
-    "hepatiitti E",
-    "hepatopulmonaalinen oireyhtymä",
-    "hermosärky",
-    "hiivasieni-infektio",
-    "histrionic personality disorder",
-    "hiustenlähtö",
-    "hydatidoosi",
-    "hydranencephaly",
-    "hypertyreoosi",
-    "hypertyroksinemia",
-    "hypokaleeminen jaksoittainen halvaus",
-    "hypokalemia",
-    "häntäluukipu",
-    "ihomelanooma",
-    "ihon B-solulymfooma",
-    "ihon T-solulymfooma",
-    "ihonuppu",
-    "ihotulehdus",
-    "ikäkaihi",
-    "ileus",
-    "inkluusiokappalemyopatia",
-    "inkluusiokappalemyosiitti",
-    "invertoiva papillooma",
-    "iskeeminen sairaus",
-    "johtumishäiriö",
-    "julkisten paikkojen pelko",
-    "juoppohulluus",
-    "jännetulehdus",
-    "jäykän ihmisen oireyhtymä",
-    "kaliumin puutos",
-    "kalkkeutuva jännetulehdus",
-    "kalkkiolkapää",
-    "kalkkitendiniitti",
-    "kammioväliseinän aukko",
-    "kandidiaasi",
-    "karvasoluleukemia",
-    "kasvain",
-    "kasvukarsastus",
-    "kaulan keskilinjan kysta",
-    "keliakiarungon puristusoireyhtymä",
-    "keuhkoahtaumatauti",
-    "keuhkoblastooma",
-    "keuhkojen hamartooma"
+    "Gastriinin erityksen poikkeavuus",
+    "Gastroduodeniitti",
+    "Gastropareesi",
+    "Gaucherin tauti",
+    "Glanzmannin trombasteenia",
+    "Glaukooma",
+    "Glottisen levyepiteelisyöpä",
+    "Gonokokki-uretriitti",
+    "Griscellin oireyhtymä",
+    "HER2-positiivinen rintasyöpä",
+    "HIV-infektio",
+    "Hansenin tauti",
+    "Harvinaissoluleukemia",
+    "Hemoglobinopatia",
+    "Hengitystieepämuodostuma",
+    "Hepatiitti B -virusinfektio",
+    "Hepatoportaaliskleroosi",
+    "Hodgkinin lymfooma",
+    "Hodgkinin tauti",
+    "Homotsygoottinen familiaalinen hyperkolesterolemia",
+    "Hurlerin oireyhtymä",
+    "Hurlerin tauti",
+    "Hyperfosfatemia",
+    "Hypertrikoosi",
+    "Hypervitaminoosi",
+    "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula",
+    "Hyvänlaatuinen kielen kasvain",
+    "Häntäluun hypermobiliteetti",
+    "IBR-tauti",
+    "Ientenfibromatoosi",
+    "Immuunituhoon liittyvä trombosytopenia",
+    "Infektion jälkeinen vaskuliitti",
+    "Juveeli parkinsonismi",
+    "K-vitamiininpuutoksen aiheuttama verenvuoto",
+    "Kaliumin puutostila",
+    "Kallonsisäinen valtimokovettumatauti",
+    "Kaposi's sarcoma",
+    "Keuhkoputkentulehdus",
+    "Keuhkoputkisairaus",
+    "Keuhkoverenpainetauti",
+    "Kilpirauhasen liikatoiminta",
+    "Kissan hankinnainen immuunikatooireyhtymä",
+    "Kohdunsiteen adenokarsinooma",
+    "Kohonnut plasman sinkki",
+    "Kolesteryyliesterisiirtoproteiinin puutos",
+    "Korsakoffin oireyhtymä",
+    "Krabben tauti",
+    "Krooninen atrofinen akrodermatiitti",
+    "Krooninen hepatiitti C -virusinfektio",
+    "Kuivasilmäisyys",
+    "Kystinen neoplasia",
+    "LAL-puutos",
+    "Langerhansin solujen histiosytoosi",
+    "Lapsuusiän refraktaarinen sytopenia",
+    "Laubry-Pezzin oireyhtymä",
+    "Lepra",
+    "Lesch-Nyhanin oireyhtymä",
+    "Levottomien jalkojen oireyhtymä",
+    "Lewyn kappale -dementia",
+    "Lewyn kappale -tauti"
   ],
   "failed": 1,
   "news": [
-    {
-      "id": "4686ecd0efec",
-      "title": "Lääkärit huomauttavat maksasyövän johtavasta syystä varoitusmerkeistä. - Vietnam.vn",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Lääkärit huomauttavat maksasyövän johtavasta syystä varoitusmerkeistä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRzlfNjV2S0VfdFJjeTR3X0FNUV81UDdIaEJBaGpWSUJtam93ajhrMG5ZY3ZTNk9xU2NneU4wMHY2bVJkN0p6cjFSLVBpWnRGY0RuQnE3cS1XRVhfVF9nV2c3cWVDa1JIQVlQZTgtb0VRQVV2VGdOZi10LXZsODUxV3gwYXMzRmp1N2ZOY1JzVE5KR1NVQ2FV?oc=5"
-        }
-      ],
-      "query": "hepatiitti A"
-    },
-    {
-      "id": "20e779bd7fc4",
-      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus. - Vietnam.vn",
-      "published": "2026-12-18T04:11:11+00:00",
-      "summary": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "9871b3ce7b7e",
-      "title": "Ehdotus 28 terveydenhuoltoalan virkamiehelle, jotka tulevat voimaan 1. tammikuuta 2027. - Vietnam.vn",
-      "published": "2026-12-18T02:54:23+00:00",
-      "summary": "Ehdotus 28 terveydenhuoltoalan virkamiehelle, jotka tulevat voimaan 1. tammikuuta 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnhGdWt4Y0ppOGN6cGJMcHdnbjlSUkFmQWRNTnFYaG9LZFJpOU5FREluajRyeGV2VkJyaFZIallnbmctYjc5anNhQWpReC14V19uS0NWSXlZaGpxSXJYMkExUng1a1p4NldJZTh5a2ZLZ0p1SFM0ZnNfQXA0b1J5X01fSTE0OFNBRVpBcV9DTTl2MGxp?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "180b9fb55e56",
-      "title": "15-vuotiaalla pojalla on ihonalainen toukkavaellusoireyhtymä. - Vietnam.vn",
-      "published": "2026-12-18T02:54:22+00:00",
-      "summary": "15-vuotiaalla pojalla on ihonalainen toukkavaellusoireyhtymä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWxZZ3oyN29yS3JVYjBsRFA2OE9YdElsanR5aml6d3otY0ozR1pVM1M4WExTWnlJUVg3UWtKX1BPQ0NaSkJDRHhhUnhzcklUdHBPQVVRNTlnRGRvNUQ0WDQzLTRPS0c3TEw5UDNmd0lFVXd2d2MydEhYWlZtcFNrbzlwVDF5WEZKMUE?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "6924ceb09600",
-      "title": "Munuaisten vajaatoiminnan varhaiset varoitusmerkit, joihin harvat kiinnittävät huomiota. - Vietnam.vn",
-      "published": "2026-12-18T01:47:19+00:00",
-      "summary": "Munuaisten vajaatoiminnan varhaiset varoitusmerkit, joihin harvat kiinnittävät huomiota.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jWkhYWUdLQUZJUTR2Y2dLWkZ0LTJKQWNjVXlrTFh6aTU0Y0l5WUdFdWk5Qi1aSzg2OEI2TlF1bHN3MTA4WDFOSUthazRyNnBpU1BXc2hUaEtBRGc3dnA2dlhFOGt1d0xnUUc3Wnp4T0tCd1BiSWoyNWtB?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "83df47ea481f",
-      "title": "Verikokeet neulanpistotapaturman jälkeen: uusintatestin ajankohta - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T00:37:28+00:00",
-      "summary": "Verikokeet neulanpistotapaturman jälkeen: uusintatestin ajankohta&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXVRMVZoUUx4bHBMeEJoc1RUVHlhQ2lQQkZEb2tNYUVmbkgtUnhCekx3c3FuMzNaYVRRV0pwbXhuMDZ4Z2NaSlJpOEljVEdLLXg2UXZZY3NtTV9fZUFVcWdDVkF2cHRoV2NxVEg3bXFOWHhuQUp2RTFYeUE0NjFOcUhBbXVUOHI4TnpPTjRxenBubFNtUzhUbnV4VnQ0RnhGclJR?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "d46589bcfce5",
-      "title": "Lapsettomuus ei ole toivotonta - Kokemuksia vaikeiden tapausten hoidosta. - Vietnam.vn",
-      "published": "2026-12-15T03:32:29+00:00",
-      "summary": "Lapsettomuus ei ole toivotonta - Kokemuksia vaikeiden tapausten hoidosta.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGJXTWRqR09CcVUzYVVPMzlXM0dnRjNoV1h3OE41ZWJhVzU2RWJ6UmlScFdMVko3MkNDeUFhV1JQVHo5azRvaDRQTGhaN1lGYWlGRm5PV3AwaGRJTzBKM2ZFa19nLURkaXdqU2VnazJsWlppYWVNQ0F4X05UbGRCcQ?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "b395f99fbf05",
-      "title": "VNeID laajentaa terveyspalveluita tavoitteenaan kattava terveydenhuolto kaikille kansalaisille. - Vietnam.vn",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "VNeID laajentaa terveyspalveluita tavoitteenaan kattava terveydenhuolto kaikille kansalaisille.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQREU0YnNIM0NwUU1NRDRaZmxNSEpZWmhOMXg0RG1Ja2tZVnU4ZTZreTgydFZKTWJzUmFyRzlSVlJISjJ5V2RnU3ZObkZxSlExcWF3Z1FQM3VqV2xNb0cxYzV4YzFYcV94YWRYYXdWWGx4eF9YYXpBZm9BRlNkdmNWWmQ1OF93VUFsTE5GdXJ0aXhMSGs?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
     {
       "id": "cac4fbdb2887",
       "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin - Securities.io",
@@ -181,59 +77,7 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
         }
       ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "674d212f5c32",
-      "title": "Kansainväliset asiantuntijat saapuvat Da Nangiin keskustelemaan ratkaisuista täsmälääketieteen edistämiseksi. - Vietnam.vn",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Kansainväliset asiantuntijat saapuvat Da Nangiin keskustelemaan ratkaisuista täsmälääketieteen edistämiseksi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFJXSVhRSm9oNXZQOXM2MkpnaHpzZXRUWWotQTNzUDJVMm1XNXZsUXg1a3FUNFpMSGxjbUZLSm5yMWhPekI3QTJ4LTlQRGtQM012MnNyMGFMVEJhVk5INjRRNUxabVp1YUNURnlYcnZKYlViMlhqMjdwTFpKTkdQWWswR3dkVzVKYnh3ZHdKQmhtWDZ4clI1YlZnQQ?oc=5"
-        }
-      ],
-      "query": "hepatiitti B"
-    },
-    {
-      "id": "7457c6620a7c",
-      "title": "Mitä ALT tarkoittaa? Maksaentsyymitulosten selitys - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Mitä ALT tarkoittaa? Maksaentsyymitulosten selitys&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3RncHk2NW5DdGRKdXR3YTltbkhRUGpOUDNlV1NVWXdOdzctUHF3YmNVRGpqUTlWM3kxVWxpYS1rdFNqRVdSUV9iRU9aVGNmNjMxbldjT1FfQk9McGhZWUs0a2JsZWRqYkNMejB3ZzZ4NmluRmo5dGhTTXd5ZkYwRzBqeUpodGpkNWpsWQ?oc=5"
-        }
-      ],
-      "query": "hepatiitti C"
-    },
-    {
-      "id": "78879a45c07d",
-      "title": "Yli 192 000 HIV-tartunnan saanutta ihmistä saa ARV-hoitoa eri puolilla maata. - Vietnam.vn",
-      "published": "2026-12-14T12:31:33+00:00",
-      "summary": "Yli 192 000 HIV-tartunnan saanutta ihmistä saa ARV-hoitoa eri puolilla maata.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDB0b01NQXBIYUhiLVh2WDJKYm5MdkxaZVhsWklGUm82aGdpUXhNUTJPQUFrOGNYZ0tvSy1MMWlzdzhZc2ZTY05JTS1tQUV5enhkMUxYNXAwYjJEZ3hNYWlyLS1uWFVCLXVDcTMzajItMnZwUmlXLURuYjhNYXV1dGx1SjFmM2ZiVXc?oc=5"
-        }
-      ],
-      "query": "hepatiitti C"
-    },
-    {
-      "id": "5ef6512b1e35",
-      "title": "Veripalvelun tutkimus arvioi raskaudenaikaisen veriryhmävasta-aineseulonnan vaikuttavuutta - Veripalvelu",
-      "published": "2026-12-14T12:23:42+00:00",
-      "summary": "Veripalvelun tutkimus arvioi raskaudenaikaisen veriryhmävasta-aineseulonnan vaikuttavuutta&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGZabjFVRS1WVGlwN0ZZU1FPTVlteFhXMVdsOTZLdTlGVWhEQ1pnNDRpT2x0Tzhldk9HZHl0NnlzM0IyWm1aXzM3WFZvU09FTUdwZlg4TkFEaHpaa2xlUldQY2t1MGdhckotdmRqS0U2S2otMHVJRDBYNVJFVVhkS3Z4UVhKSFNJaWtYNDVhb2prS3VGN1EtaGZkNHpTcW9rUmhQejFTbk4yY3BnTXJBbDlRSEFQZ0xRRnc?oc=5"
-        }
-      ],
-      "query": "hepatiitti E"
+      "query": "Hepatiitti B -virusinfektio"
     },
     {
       "id": "a40fb61b6ae7",
@@ -246,111 +90,7 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
         }
       ],
-      "query": "hiustenlähtö"
-    },
-    {
-      "id": "c9ca8429235d",
-      "title": "Vietnamilaiset syöpäpotilaat saavat uusia syöpälääkkeitä hitaasti. - Vietnam.vn",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Vietnamilaiset syöpäpotilaat saavat uusia syöpälääkkeitä hitaasti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHB1M2hKdVlWV210aTlhVEtULXRaSWhKYmtOeEJQVlRwbERadHdQaHgyOFlXU3d2Q04wRnVFNkNOVjc0dEx2NGVURnNTdG5vU0JQMllOZWZiMUtGSlZqc25qa2dtN0JuLWZmWG83Rm1ubFNVcllLMVRoMUtJTUF4VDNMbldxSXpqcy1EUXNZdklobjA?oc=5"
-        }
-      ],
-      "query": "hiustenlähtö"
-    },
-    {
-      "id": "1b809b97b8d0",
-      "title": "Vietnamin ja Yhdysvaltojen välinen terveydenhuoltoalan yhteistyö kehittyy edelleen tasaisesti. - Vietnam.vn",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Vietnamin ja Yhdysvaltojen välinen terveydenhuoltoalan yhteistyö kehittyy edelleen tasaisesti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJpblFadk5DYW9la1dVcFUtZGw1ZG1xNFBjWGNTdmdoOExVNF94aUJ0dlJyOWpuQ2xkVVo1QXdqZlEwbmZGOHF6cnZOTDZyekVEVXNRWF95Mlhwem1ZQ3g2cWVlaG9sUDVYek9FZU5EQUhwcUhrakJHMVhYQ3Y2QXN5TFh6RDhMd1RmVGNBZ25PMnZsem40NmxPRUwyUQ?oc=5"
-        }
-      ],
-      "query": "hiustenlähtö"
-    },
-    {
-      "id": "bab17f3e4a02",
-      "title": "\"Ei enää harrastus, vaan elämäntapa\" – pudasjärveläinen Pihka voitti suomenpystykorvien SM-ottelun - Iijokiseutu",
-      "published": "2026-12-15T12:00:00+00:00",
-      "summary": "\"Ei enää harrastus, vaan elämäntapa\" – pudasjärveläinen Pihka voitti suomenpystykorvien SM-ottelun&nbsp;&nbsp;Iijokiseutu",
-      "sources": [
-        {
-          "name": "Iijokiseutu",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmlrY2pIeWRYTFU4Vy1QWlUwQ2syZzltMjFKTVJ2Zmd4ZVV1R3NfYWZOSkg5RE5aVXdSN0pCSjdpSnhaZ2twdzFwQUw2NjZDNlZtbUM0RVRvdkZsZlNKSU1MdUx2ZVp5b21Cb1d5SUpGbl82cmpoS2NnalpnSk9VanMtSGJOdzJPREgxbzlZWQ?oc=5"
-        }
-      ],
-      "query": "ihotulehdus"
-    },
-    {
-      "id": "91a10849c6cf",
-      "title": "Madonnan ex-rakas kuoli 55-vuotiaana – Oli rajussa leikkauksessa ennen kuolemaansa - Iltalehti",
-      "published": "2026-12-18T20:55:42+00:00",
-      "summary": "Madonnan ex-rakas kuoli 55-vuotiaana – Oli rajussa leikkauksessa ennen kuolemaansa&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDlIcE9ZTzI5UmhYOTVRaFRwRjN6MTFFM2JSdDdhSDZsWmRKTnYwWUxDcmd4WDh4N2hkYmhhSnFyVnJXeFhGaDNicVJlekxQcUR2d05VZzh3X2I3aEd4VVAtcUlrSDFLX3dSZjZ2QjUyd0Q5UUFtZG45V1I3ZDhYdjNMTQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "d4eb30caa474",
-      "title": "Pullonkaulojen poistaminen ja uusiutuvan energian hankkeiden etenemisen nopeuttaminen. - Vietnam.vn",
-      "published": "2026-12-18T06:40:43+00:00",
-      "summary": "Pullonkaulojen poistaminen ja uusiutuvan energian hankkeiden etenemisen nopeuttaminen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZk94RFJ0dlE3aWE1M2xEYVFtUXNpb2M2X0ZMb2xWN3BkUFlJNEVBMFZ6blVTTGhUdExWNjZ4NUdVNWd2UnY2QWQzUkEyUlYwczhJdXpJdThhRThNNjdBRTk4RFJ1Yy15aHlmUjR2Z0RTSUtDbmR5MUs1SF9Zel9uLXZ4OEVJUC1MUzM5b2tUU0RwLTdid3c?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "96748e983ffa",
-      "title": "Vanhempien voimaannuttaminen, jotka \"vain haluavat pitää lapsensa luonaan\" - Vietnam.vn",
-      "published": "2026-12-16T21:45:24+00:00",
-      "summary": "Vanhempien voimaannuttaminen, jotka \"vain haluavat pitää lapsensa luonaan\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzExTXY5TTJHRmo1WmhoeG41eFBfVW1LWDgzWjFGQ284c0RLcEFXQzc2MFRfRE9YS2w0ei1Hc0RjbGVMWTZPUmZVYjRDZllkc1FFRElEWmNZdzRTNjR1QWNSc0JWUTZaaGFJbjZyNkUzNjB3QU5namQxUEVhbHZJSHJGTzhqU1R2UnR5T0dGTQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "20e7f2aef59d",
-      "title": "20-vuotias mies löytää harvinaisen pahanlaatuisen kasvaimen kärsittyään useita päiviä rintakipuja. - Vietnam.vn",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "20-vuotias mies löytää harvinaisen pahanlaatuisen kasvaimen kärsittyään useita päiviä rintakipuja.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT0pPdDkzbi1ONzdHSHZsemZpODhWMm1hLV9oU1VySGs3LVgwZlNOd0FRYVZrZU1CS1RVdkZNaTBkRWVNdzEtYkNRek4yN1V1SFhpM1NKMGV6dW9VXzV4NjAycnFfMnlkemhfa19XUnR5UzFkdjZOT1AyWEZhOFJCa1o5SklaX3NpeFhZbHBFLWR6dVNEcUVqMFAybWtpUQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "eff6b5cf857a",
-      "title": "Laparoskooppisessa leikkauksessa poistettiin onnistuneesti 6 kiloa painava munasarjakasvain. - Vietnam.vn",
-      "published": "2026-12-15T11:46:43+00:00",
-      "summary": "Laparoskooppisessa leikkauksessa poistettiin onnistuneesti 6 kiloa painava munasarjakasvain.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkZOUnFZdEFqUnB3cnlhT2VNLWZEY2ExS25fMF9KZ0JhaFY2V29DUGI0Z2kycUk5aS1WNVl5M2Vma1NlcGF5T0tuLXRqZ1d5MkRfeVFaU3J5QlV0RlEtemptMXdLU0V2cXdyUzRveEdPSW9zNzFrYk5JaFBEN0haZ2drZU52VjRySWVVWEhnVzI?oc=5"
-        }
-      ],
-      "query": "kasvain"
+      "query": "Kilpirauhasen liikatoiminta"
     }
   ]
 }

@@ -3,9 +3,9 @@ layout: default
 title: "syöpä (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta syöpä (cancer). 13 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta syöpä (cancer). 14 uutista, 17 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # syöpä (cancer) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä syöpä (cancer) on?">
-Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>13 uutista</strong> ja 17 siihen liittyvää lääkettä.
+Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>14 uutista</strong> ja 17 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa er
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (13)
+## Aiheeseen liittyvät uutiset (14)
+
+### [Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5)
+
+2026-12-18
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5)
+
+---
 
 ### [Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.](https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5)
 

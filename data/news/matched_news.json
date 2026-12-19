@@ -1,8 +1,174 @@
 {
-  "last_updated": "2026-12-18T20:50:25.402673+00:00",
-  "total_count": 50,
-  "matched_count": 39,
+  "last_updated": "2026-12-19T00:55:13.072921+00:00",
+  "total_count": 70,
+  "matched_count": 41,
   "news": [
+    {
+      "id": "66c4bb239ae9",
+      "title": "Jääkiekon Venäjä-valitus hylättiin",
+      "published": "2026-12-18T21:16:00+00:00",
+      "summary": "Jääkiekon Venäjä-valitus hylättiin&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84ZndIY1p2bmRuUHlxRmZlTGtNc2Q4TUxCb09PZGktSGZjYmNsOVVpZE9KMExMMmxxTEYtMDhMZldyaWF6OWxsNjlhcjhZU3p1aHVvVWh2RGZZYmtXMEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f4c6fad582e5",
+      "title": "Eurojackpotissa iso voitto Suomeen",
+      "published": "2026-12-18T19:55:00+00:00",
+      "summary": "Eurojackpotissa iso voitto Suomeen&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3WjFaSGUzUWJFWlRwX05hNktEMzI0a013UW5MYUZjYktJOU90RGR0SWROUlhxenhJTjE3WHNkNllVV3R1bUl5dnZoNUcxS2NlRlF4Y1J6dDdYdi1t?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6586d7e1bc71",
+      "title": "Henkilö | Porilaisyrittäjä ei malttaisi lähteä töistä kotiin – silti lomiin ei ole varaa - Satakunnan Kansa",
+      "published": "2026-12-18T18:00:00+00:00",
+      "summary": "Henkilö | Porilaisyrittäjä ei malttaisi lähteä töistä kotiin – silti lomiin ei ole varaa&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfcExMQWdJY213RG9zSUw1OWdjM3F1dnd4Yk92NXEtRHZyTjF3cnBzVUY0eGJ1R1h3WGRYVVFiM3k0bE1zaVFaMHNHTlhvaGxtelU1ZmZ0em9WOV84SFhOeTk2WnlPMERmbFQ2UjBVUVU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b9a9d34eb2cd",
+      "title": "Rekka ajoi ojaan Hämeenlinnanväylällä – nosto-operaatio vie tunteja",
+      "published": "2026-12-18T17:54:00+00:00",
+      "summary": "Rekka ajoi ojaan Hämeenlinnanväylällä – nosto-operaatio vie tunteja&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XcUZzMVRlNEFOX2dIZVBGY2lKbHBmVmJvSjl4eHVSbURyX3F0QnktYXFHOVdhdTZnY0xtQll2ZXhmTVJmMGJ0MkhQak9lOGdKcjJHRzA3LUgxR0pG?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8ac434cfee19",
+      "title": "Supo | Vastavakoilun entinen päällikkö tunnusti rikoksensa - Satakunnan Kansa",
+      "published": "2026-12-18T16:46:00+00:00",
+      "summary": "Supo | Vastavakoilun entinen päällikkö tunnusti rikoksensa&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU9rQnRxcUl0MWYyTkx5Q3F5RG02M1NFN3ByZmNmVEI5UnFnajZYdU5sbVk1c1F3TUg2a3RqSUZwMmNMMUVWUlVnakJJNHBwcGxjbWdQNXRzZ0draF9zMU93Ujdyb3llNzRpc2t2Tk9OSTg1OW9aeng2ZE9qRjZmUmlTMFhMdldr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "95ea2da154a2",
+      "title": "Serbian räjähdys | Ajatus Venäjän sabotaasista on serbialaisille inhottava: ”Syyllistä ei tarvitse selvittää” - Satakunnan Kansa",
+      "published": "2026-12-18T16:45:00+00:00",
+      "summary": "Serbian räjähdys | Ajatus Venäjän sabotaasista on serbialaisille inhottava: ”Syyllistä ei tarvitse selvittää”&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11MFBaU3NmTnBJRWhNX1hVZlVZeXR4SGFteDNmTFRMYUNRWHJGZjdyTFhETEQ3eWFiXzNGcFF0RFh3dlNja2ZGcThQX2h1UVFWV3lkTmtYRWlxbVp1NGdvQzREcG0xU0tKX1V0TThB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2aebf993f4f4",
+      "title": "Näkökulma | Ice Cage muutti linjaansa - Satakunnan Kansa",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Näkökulma | Ice Cage muutti linjaansa&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yMGc5YXIwaFFxT3RyMi1ZeFlXSUduek9yR2JPaVgtbndCZl9PaDNpNXoyRDNhQ2xwalhuU0JHUjBBSUEzbHhXMGdqWUdvMkd3NlVVajR2UHAwRzhMaXZNV0xhY1JsLUxKWEI0RE9R?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fd578eda2a28",
+      "title": "Stubb paljasti, mitä Trumpin lahjamailalle tapahtui",
+      "published": "2026-12-18T15:33:00+00:00",
+      "summary": "Stubb paljasti, mitä Trumpin lahjamailalle tapahtui&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmWVJvbktsMTZxTE8tS1JHRjgycUZ1Z0U4aHRESFZVd1J6WmN4TS00UjAtckJBVXZHdmtuTTlMWGRFUTFDMU5JdVllbDlRaFdLMHMwT2sySE9DcWh5cW9Zag?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a280b30ac785",
+      "title": "Eduskuntaan tuotiin 500 viskipulloa",
+      "published": "2026-12-18T15:13:00+00:00",
+      "summary": "Eduskuntaan tuotiin 500 viskipulloa&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Tckh6ZG9KUFdKN2pqY2JCWjZCWGtEbFF1RllXRTZITy04MGY5bi13SlhBMFVldy1NV2Q1TlkxQmNVbjl2WV84VVY0NWpyOUNwdWFYZFkyUTdGbmRreDFyTw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d44289d2d9f9",
+      "title": "Olosuhteet | Rauman jäähalliremontin hintakatosta pidetään kiinni – näin paljon on vielä liikkumavaraa - Satakunnan Kansa",
+      "published": "2026-12-18T13:03:00+00:00",
+      "summary": "Olosuhteet | Rauman jäähalliremontin hintakatosta pidetään kiinni – näin paljon on vielä liikkumavaraa&nbsp;&nbsp;Satakunnan Kansa",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWkszOWpOZHF4a2pnVzhQdFQ2UDE0YlRXY3czaFBhTllhREdFMzFFVERpaEtGeVBqTjZyZU1kekdyRHlTSlNYeGxUbDJTUjQwbnZUZ2s1UGtFNXhOSlNPNnZzZ0FyWEpFSFJpV1h5MzE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "80bd162d0ea0",
+      "title": "Heidi Suomi julkaisi kuvia kasvoistaan – ”Syövän esiaste”",
+      "published": "2026-12-18T11:37:59+00:00",
+      "summary": "Heidi Suomi julkaisi kuvia kasvoistaan – ”Syövän esiaste”&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcHRNVWw0emlhSno2V002amhrSjhXd2lRSVFrbDBfdmNXMjdULWRvTGhUX2xZYmhKblBCcWMzUFlzNnF0RldNU0RYU2lCelNOSEs4TFQ3UDhBVms?oc=5"
+        },
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLVlfd0NZYjZpQmZPZlV2TkhsbGRKS2YwQmdPNGZaQmJRZXkxWDJQRXZsMmJ4X0dmYkc0SmJVQWNIbk5meHh2MTduODMzV3EtTm9TVGZlSHZjbktPTzV1U29iZm42clJHOWJkejlDcDFQUFVacEdMZVpna2dxLUN1VVdRZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pre-malignant neoplasm",
+          "keyword": "syövän esiaste"
+        }
+      ]
+    },
+    {
+      "id": "bbf566840722",
+      "title": "HPV:n oikea ymmärtäminen on avain terveytesi ennakoivaan suojelemiseen.",
+      "published": "2026-12-18T09:54:25+00:00",
+      "summary": "HPV:n oikea ymmärtäminen on avain terveytesi ennakoivaan suojelemiseen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LVjFVZHVIUTBKd2NDaW5CVE5sVDN3Mkd1RGpxbjVXeHpaWjhBa25GXzB2VTNEdDl1ZEMxLVMzZS1zWE1RdnI2OXMzWWI5a3I3YzYtdGY5TC1CMEhkLWZMRmpmNGNYNDdLSTlEa001NG1ReFMwX1RfSVp3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "88ace6fa9d2a",
       "title": "Joulun polttavaan pulmaan löytyy apua - Hyvä Terveys",
@@ -17,28 +183,67 @@
       "matched_keywords": []
     },
     {
-      "id": "20e779bd7fc4",
-      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.",
-      "published": "2026-12-18T04:11:11+00:00",
-      "summary": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c4666ab947ec",
+      "title": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä",
+      "published": "2026-12-18T04:06:35+00:00",
+      "summary": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä&nbsp;&nbsp;Iltalehti",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatiitti B"
+          "name": "cancer",
+          "keyword": "syöpä"
         }
       ]
     },
     {
+      "id": "2d5c732d72ab",
+      "title": "Saunalla yllättävä vaikutus kolesteroliin",
+      "published": "2026-12-17T19:42:22+00:00",
+      "summary": "Saunalla yllättävä vaikutus kolesteroliin&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSUpnUjlMd2lOY09yeTNxQm56RXJ4dmsxQkN0Qi0yU2xjT2JDMHVCWFlSRDRBTk1aX2xNcXZudC1jUFRZNG9UT1Ftbm8yZ0xWZ2dTekg2T0RsdnZPa2RlUzA0Z1pnVWZ6Qm9LNVRyX0otRklpOWdvbjZqTGZ1bGx4TExMYzA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d9faa29f662",
+      "title": "Annatko lapselle D-vitamiinia? Suuri annos heikensi tutkimuksessa kasvua - Tekniikan Maailma",
+      "published": "2026-12-17T14:42:07+00:00",
+      "summary": "Annatko lapselle D-vitamiinia? Suuri annos heikensi tutkimuksessa kasvua&nbsp;&nbsp;Tekniikan Maailma",
+      "sources": [
+        {
+          "name": "Tekniikan Maailma",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZmVkeWlqOHVYRUtsdDR4ZTVaY0ltVmFlR201b3BCU2xaZHlraWdZQ0JET2RUM3pFanhqS0pRai1Kd1pjN2xka3Nkd0ZwVWxpSlpCZ2syV1pJT0xfbGMzMk1xUXdCQ3d3WkxqRDdYZnd6ak5LczN4ZDhfajB3TU5Gd1R4N0ptQVZfdFdEOTFJYTViaGhkWTJUdjczVWNmMlBNTk5TTkFTYVdCWFdXRWU1NENTMEh1MHpGcWpyNU1WR085NFF4QnkyMGMwREwtcDhDS0hxUGw1SUo5Qm1FQ05ZZXBTdVlYd1YxWnF1dFJZZ0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8f758aaf1dd2",
+      "title": "Miksi Moderna-osake nousee 22 % torstain premarket-kaupankäynnissä?",
+      "published": "2026-12-17T13:15:12+00:00",
+      "summary": "Miksi Moderna-osake nousee 22 % torstain premarket-kaupankäynnissä?&nbsp;&nbsp;Invezz",
+      "sources": [
+        {
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGxockpHSW1GMnVyQkhablRFRERzUHZ5VDdrVEFTX3FtNnF6anVMTTBaUTJIdE9lRmpyNWhCa2lWLWlRNjlRb09qelo0TkxiU09GYlNrU1ZWV2RSbDcwQzBVRzkwczg2cklHT29EWmRGcDlrTENRSHBIRG1haUFtUk9jNFdSaEhPYU84aFdLVFhOQVp6WXRIMzRoQmRqemt0UE1MVk16dU9MMFRNdmR4ZTk1RUg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä",
-      "published": "2026-12-17T09:38:00+00:00",
+      "published": "2026-12-17T09:41:56+00:00",
       "summary": "",
       "sources": [
         {
@@ -55,14 +260,72 @@
       ]
     },
     {
-      "id": "61231357e34a",
-      "title": "Kaksi aivohalvausta sai nuoren lääkärin päättämään muuttaa elämäntapaansa.",
-      "published": "2026-12-17T09:34:31+00:00",
-      "summary": "Kaksi aivohalvausta sai nuoren lääkärin päättämään muuttaa elämäntapaansa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6892059cd0dc",
+      "title": "Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.",
+      "published": "2026-12-17T09:41:49+00:00",
+      "summary": "Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWk1rR2ViWi1aX29xMkhjbVItcDV6NTMxNjhvdjBObUUtNVdwQmZzejdFRFRrckx3bGpJNUQ4STJEYjVCWW9Zd2UzaWg4UC1xbmRTOTYtVFM2VFlqUHlKWDBMUXNsLXJCS3RybkNlSmxRLVZ3VFNGZkhGREV6RXVLRlJCdHhkcHQwaEhJb3Zrcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
+    },
+    {
+      "id": "dfeaa7fae575",
+      "title": "Kohuttu syöpäverikoe sai hyväksynnän",
+      "published": "2026-12-17T07:55:43+00:00",
+      "summary": "Kohuttu syöpäverikoe sai hyväksynnän&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ueFltNDNiLUhVcjlFTlh2alhjazR5TlB6QlNpRXdyU1J2XzFFSmNaSzNScTFEa0dxVjJ5enF0a0g1Z3h3d2hyYnloREhnWEgxaEhUdFgySDR0VHByM012eGhDci1QbUlkNFU4aF82Q0tlSnIwOVJJcQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e7251cfcaf7",
+      "title": "Aamuisin verenpaine on koholla ja suu kuiva, päivällä usein väsyttää – Onko tämä uniapneaa?",
+      "published": "2026-12-17T06:00:00+00:00",
+      "summary": "Aamuisin verenpaine on koholla ja suu kuiva, päivällä usein väsyttää – Onko tämä uniapneaa?&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1dQSWQyYmF5N0gyS2NvLTFTUGNpT21XMGNmcE03cV9WWlRBRE1QUUhURUxNMXM2WmItSTBabUQyTlZZZXBpZXVFOElraVBiQU5wV2ZES3dRS3IxU2loVXlnT2dZdE5hSFhPN0VIZFNuQ0NLSlZOTDMwU2wzaFhPRzZpRkFmNG9faWtGcGVzRjVmVWNOb2dMRDc1UHZkM0xPbHBPVHhRcmNWdGhVdVRtNVNYZ2p4aGRE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8d597ae24ea2",
+      "title": "Afrikkalaisen sikaruton tartuntavyöhyke laajenee entisestään",
+      "published": "2026-12-16T20:57:00+00:00",
+      "summary": "Afrikkalaisen sikaruton tartuntavyöhyke laajenee entisestään&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydEwzbzNkaWp0QVVMRW45MlV3aVV0cU1jQ1NNbXFMb1RqTURrRnM4cWh5enpROEJHMGV6RGJLLUZ1WXU1Uzc4WGV5ZE11MnVqbUJ1YjF5MjBPelpr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "993fb8f2826f",
+      "title": "Naisten syövän leviämisestä uutta tietoa – näitä oireita ei pidä sivuuttaa",
+      "published": "2026-12-14T09:04:19+00:00",
+      "summary": "Naisten syövän leviämisestä uutta tietoa – näitä oireita ei pidä sivuuttaa&nbsp;&nbsp;Stara.fi",
+      "sources": [
+        {
+          "name": "Stara.fi",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOUhWNU5GZzVDdnNVdUVXUTdwczdVNTUzN1JWR0M4REdrYmhiNHBtaWg4NTItMW9BODZzWlB5dXA1LVlBTVJzR05NdG9BSkNndy1pOXBFOFBISlV0bUk1ekpnaUFQbWU1MW1CbmZ3TmQ2eFdzUnQ2bjBzTk9jaHhrX3BPeHNIcFU5TjZmeFBEX3F6Nm84bDUwMmxmODJsMF93cFZyNHR1eDI?oc=5"
         }
       ],
       "matched_keywords": []
@@ -81,14 +344,40 @@
       "matched_keywords": []
     },
     {
-      "id": "cac4fbdb2887",
-      "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin&nbsp;&nbsp;Securities.io",
+      "id": "33e07695c8a3",
+      "title": "Yksi oire vei lääkäriin kerta toisensa perään: Alvar sairastui syöpään 5-vuotiaana",
+      "published": "2026-12-14T04:15:00+00:00",
+      "summary": "Yksi oire vei lääkäriin kerta toisensa perään: Alvar sairastui syöpään 5-vuotiaana&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzFrRFR1cWg4aHl3UmNFVzk0alJUdktUbXd2enJ1UHVHNnowbmdmNEJPSENjY2NKNnNOazNBUkIyTk9aVW1RZ0NBTExHc0xiUHppSXFHSXJFSktxdG44RG84VEF4c0tsaVhPZFVNS1NlNWhKNHZyek02Z1RnR0FQbFppR0NjSlV5amVKZjdDYkFhWGhUT3FJWFZSZW9MU1l6UXhGQVhhVmJnTWg1NGNCNzV4SWdQeklJNzIyMElpR1pJakFudzB6SXdtaVdSMWN3MjhGMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e701f56aef1f",
+      "title": "Leukosyyttiesteraasi virtsassa: UTI vai väärä positiivinen? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Leukosyyttiesteraasi virtsassa: UTI vai väärä positiivinen?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUWRkQkdNQVZUQlNiMXc4eDJFTzU4M25Ka3dYbzdLUG9SNmJfbUxja0Jtd0hUa0NRbWN2TDBoSlRFVU9hdVpYT3o4Q2FYTjdVWnBoc2JHZmVST29MbTVjcGpIS0RfSEtMVkdydlM1cnAzd2M3R18xcEF4ekNtWnFGcE00QkdRZENPOUZfNzRSdWFxV1lwU1BpUw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ef493536d231",
+      "title": "Yöllinen oire voi ennustaa Parkinsonin tautia",
+      "published": "2026-12-12T04:45:00+00:00",
+      "summary": "Yöllinen oire voi ennustaa Parkinsonin tautia&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1b0tRN3kyM2puNF95QkoyanZKNUJUeGVYRHM5U2lQZWpDQkdxRnFDMFJhRmdnMnZ2aHRkV0JZd2oyUFEtTk1JdzZMV3pfcmVidlZIcmc2TVRlY185?oc=5"
         }
       ],
       "matched_keywords": []
@@ -159,19 +448,6 @@
       "matched_keywords": []
     },
     {
-      "id": "7cc59ff2f969",
-      "title": "Kelan tutkimus paljasti järkyttävän asian uusista lääkkeistä",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnRhbXJ2bkkwXy1SUXdyc1NYMlBBX2NWTzNtd3ZKMWhFejVzcXF5NjJNcU03eThyRlNxTkJBaFpQbkZOdVlSc3B3UEhYc2d5RmQzbnZzVm9kTWtRWm9GQlp0dkxXRi00WXliUGMwdk9oN0ttS1lNZXlXZHNIcWYtamd2YlRMdzFyVmZrU1RtalJWUk5qV1gwcUdRMlduU3R4V2xzR2l4Yw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "332c8f72586d",
       "title": "Uusi lääke herättää valtavaa toivoa – tappavan syövän kasvaimet jopa katosivat",
       "published": "2026-11-21T08:00:00+00:00",
@@ -183,6 +459,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "20e779bd7fc4",
+      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.",
+      "published": "2026-12-18T04:11:11+00:00",
+      "summary": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatiitti B"
+        }
+      ]
     },
     {
       "id": "a40fb61b6ae7",
@@ -238,25 +533,6 @@
           "type": "indication",
           "name": "hepatitis b virus infection",
           "keyword": "hepatiitti B"
-        }
-      ]
-    },
-    {
-      "id": "6892059cd0dc",
-      "title": "Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.",
-      "published": "2026-12-17T09:41:49+00:00",
-      "summary": "Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
         }
       ]
     },

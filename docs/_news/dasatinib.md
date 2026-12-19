@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Dasatinib liittyvät terveysuutiset. 9 ennustettua käyttöaihetta."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Dasatinib – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Dasatinib on?">
-Lääkkeestä <strong>Dasatinib</strong> on tällä hetkellä <strong>13 uutista</strong> ja 9 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Dasatinib</strong> on tällä hetkellä <strong>14 uutista</strong> ja 9 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Tämä sivu yhdistää lääkkeen Dasatinib tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (13)
+## Aiheeseen liittyvät uutiset (14)
+
+### [Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”Ewingin sarkooma (Ewing sarcoma)” (L2)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5)
+
+---
 
 ### [Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.](https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5)
 

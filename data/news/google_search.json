@@ -1,187 +1,109 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T21:42:48.368706+00:00",
-  "count": 9,
+  "fetched_at": "2026-12-20T00:05:15.260816+00:00",
+  "count": 3,
   "queries": [
-    "rintasyövän normaalin kaltainen alatyyppi",
-    "ruokatorven haava",
-    "ruokatorven haavauma",
-    "ruokatorven kandidiaasi",
-    "ruokatorven sairaus",
-    "ruokatorven sammas",
-    "ruokatorven suonikohjut",
-    "ruokatorven suonikohjuvuoto",
-    "salmonella",
-    "salmonellatartunta",
-    "salmonelloosi",
-    "sappirefluksi",
-    "scleroderma",
-    "seborrooinen dermatiitti",
-    "seborrooinen ihottuma",
-    "seborrooinen keratoosi",
-    "selkäydinkanavan ahtauma",
-    "selkäydintulehdus",
-    "sentronukleaarinen myopatia",
-    "sepelvaltimoahtauma",
-    "sepelvaltimon spontaani dissekaatio",
-    "sepelvaltimotauti",
-    "septinen artriitti",
-    "sidekalvotulehdus",
-    "siirtymäepiteelikarsinooma",
-    "sikiön erytroblastoosi",
-    "silmäkuopan selluliitti",
-    "silmänpainetauti",
-    "silmävyöruusu",
-    "sinuiitti",
-    "sisäänpäinkarsastus",
-    "sivuontelotulehdus",
-    "skitsofrenia",
-    "skitsoidi persoonallisuushäiriö",
-    "skitsotyyppinen persoonallisuushäiriö",
-    "spitaali",
-    "spondylartriitti",
-    "spondyliitti",
-    "stafylokokki-infektio",
-    "stafylokokkikeuhkokuume",
-    "stiff person -oireyhtymä",
-    "strongyloidiaasi",
-    "subarachnoid hemorrhage",
-    "suolentukkeuma",
-    "suolitukos",
-    "suonikohjut",
-    "suonikohjutauti",
-    "suun sieni-infektio",
-    "sydämen vajaatoiminta",
-    "sydänkasvain",
-    "sydänlihaksen hapenpuute",
-    "sydänlihasiskemia",
-    "sydänläppävika",
-    "sydänsairaus",
-    "sydäntauti",
-    "syklinen neutropenia",
-    "sylkirauhaskasvain",
-    "sytomegalovirus",
-    "sytomegalovirusinfektio",
-    "syylänkaltainen pigmenttiluomi"
+    "Gastriinin erityksen poikkeavuus",
+    "Gastroduodeniitti",
+    "Gastropareesi",
+    "Gaucherin tauti",
+    "Glanzmannin trombasteenia",
+    "Glaukooma",
+    "Glottisen levyepiteelisyöpä",
+    "Gonokokki-uretriitti",
+    "Griscellin oireyhtymä",
+    "HER2-positiivinen rintasyöpä",
+    "HIV-infektio",
+    "Hansenin tauti",
+    "Harvinaissoluleukemia",
+    "Hemoglobinopatia",
+    "Hengitystieepämuodostuma",
+    "Hepatiitti B -virusinfektio",
+    "Hepatoportaaliskleroosi",
+    "Hodgkinin lymfooma",
+    "Hodgkinin tauti",
+    "Homotsygoottinen familiaalinen hyperkolesterolemia",
+    "Hurlerin oireyhtymä",
+    "Hurlerin tauti",
+    "Hyperfosfatemia",
+    "Hypertrikoosi",
+    "Hypervitaminoosi",
+    "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula",
+    "Hyvänlaatuinen kielen kasvain",
+    "Häntäluun hypermobiliteetti",
+    "IBR-tauti",
+    "Ientenfibromatoosi",
+    "Immuunituhoon liittyvä trombosytopenia",
+    "Infektion jälkeinen vaskuliitti",
+    "Juveeli parkinsonismi",
+    "K-vitamiininpuutoksen aiheuttama verenvuoto",
+    "Kaliumin puutostila",
+    "Kallonsisäinen valtimokovettumatauti",
+    "Kaposi's sarcoma",
+    "Keuhkoputkentulehdus",
+    "Keuhkoputkisairaus",
+    "Keuhkoverenpainetauti",
+    "Kilpirauhasen liikatoiminta",
+    "Kissan hankinnainen immuunikatooireyhtymä",
+    "Kohdunsiteen adenokarsinooma",
+    "Kohonnut plasman sinkki",
+    "Kolesteryyliesterisiirtoproteiinin puutos",
+    "Korsakoffin oireyhtymä",
+    "Krabben tauti",
+    "Krooninen atrofinen akrodermatiitti",
+    "Krooninen hepatiitti C -virusinfektio",
+    "Kuivasilmäisyys",
+    "Kystinen neoplasia",
+    "LAL-puutos",
+    "Langerhansin solujen histiosytoosi",
+    "Lapsuusiän refraktaarinen sytopenia",
+    "Laubry-Pezzin oireyhtymä",
+    "Lepra",
+    "Lesch-Nyhanin oireyhtymä",
+    "Levottomien jalkojen oireyhtymä",
+    "Lewyn kappale -dementia",
+    "Lewyn kappale -tauti"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "7730a698c973",
-      "title": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi. - Vietnam.vn",
-      "published": "2026-12-19T09:43:46+00:00",
-      "summary": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "cac4fbdb2887",
+      "title": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin - Securities.io",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Quest Diagnostics avaa varhaisen pääsyn Rochen HBsAg-testiin&nbsp;&nbsp;Securities.io",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnlEVWZ1LXV3OFJJTFk3OHVEeENlbDZZVGczRHpuNUNFcE80M3l4TFRUem1uazhjX3FkODNEc0xLUUVaQzVIQmFrMjZUSXhILW00SlplRzdXNFJQU3h6Z0hPZUd3b3E0Z3h3RHhxVkNqT2h4MjgwTzhNakJHQ3Y1MkxFWjlvU2RNM0x5WFVvN24?oc=5"
+        }
+      ],
+      "query": "Hepatiitti B -virusinfektio"
+    },
+    {
+      "id": "a40fb61b6ae7",
+      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa - Vietnam.vn",
+      "published": "2026-12-17T20:57:01+00:00",
+      "summary": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3g5WDdkMUk4Z2Vndl84NGZXR3QtRENjNXJPcUUwcVhOMlhQdWpPZ1NQVHlramVHYVlIdWs4V1NhS0RPOHhnZW85WWVZSTdGWlNSSkdtNWg2c1hHTTR0SGg2ZkY3ZV9uTmJSMzUtdTZ0Y1J3dHBqNVgtaW1oYVp3UEpjc3dYZ2QyNEthMTF3ZFBrMGtjbkZaMkRSZExnLXhOUk9rdA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
         }
       ],
-      "query": "salmonella"
+      "query": "Kilpirauhasen liikatoiminta"
     },
     {
-      "id": "8732914dfb1b",
-      "title": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan” - Aamulehti",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan”&nbsp;&nbsp;Aamulehti",
+      "id": "a025899926d0",
+      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä - mtvuutiset.fi",
+      "published": "2026-12-13T16:09:00+00:00",
+      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ma3hDTmVIVE1VWVNqNU5lZDViR0U4eDVGM3JEQmlQMDN4dDZwVVFrSGktVHgwRkJPSF9hZFhQcFM1M3Q3RzM1T2tKQllXNGJHUFZSMGdhVlRVNlc3cWVnN08xWll1Zw?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
         }
       ],
-      "query": "sepelvaltimotauti"
-    },
-    {
-      "id": "10c0578edbe0",
-      "title": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari. - Vietnam.vn",
-      "published": "2026-12-17T12:21:36+00:00",
-      "summary": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uZE5Za3hLZXRtMEQtejdlUUt2NWplbHV3bmtYOU5TNGppUG4tZ3o4a19ESW9LX01fekhRa0FCanhYal9sTW8yWlpjc2ZqTlRnS3diR1VwRXJCZTc2YmhIWDR5Q2pTWjBjQWctREd3eU52b3VwNW1Kbzl2RkhBUQ?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "4d4ee0f57ef8",
-      "title": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\" - Vietnam.vn",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtQW9SLWxmYUxxWkpic1ZUbzI3dUxRbGFMRUdzdTRrMmprdUF0eHVrSUdPb3lhVU1rczVDYWxCdzhXRGM1MF9fSlRpV1ZUUVc1aHNla0RidnlseXNmMlkwY2N5Zm5jTnNLT3ZFSjlPQQ?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "6531aab6dcdf",
-      "title": "BNP Entreston käytön aikana: miksi se nousee ja mitä kannattaa tarkistaa seuraavaksi - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T16:42:43+00:00",
-      "summary": "BNP Entreston käytön aikana: miksi se nousee ja mitä kannattaa tarkistaa seuraavaksi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjB2OWZCdGd3Z2IwYVVheENRVGVnaFJyX1R2dmUtbzN5SnJTNExZZmVUS0x1bE9LSlJLdWJkZy1aVF85UHBPaXFyaVFqV1dSemVieEJQQnlhU0k3eTE0YlVzZ3dZOFVZRDNxS19relJnT01xdFBra204YkUwaHhJa2U1WkxMS1dsQ0V0ZzFSeFdkaDB0b0c5ckpDYWQteFdfSTFHTTg3bEpBX1ZG?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "88243eb3dfa8",
-      "title": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVV4ZTBWdVNRdVBCWURqTU50YnVScXBvbVhVVHpvOWdFMnoxUV9tcElfaVBwQ3RRdkJhUjVPdGl4N0lnRk1yRnVwRWtNQ1ZTamlfQUxVNEZnS2dPSGI5QjNXODNJcUd6Z2hrd21JYjhENWktR0lEZlB3YjJQTWozY0hHU3lqbVdQZUJn?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "3a8868aa8841",
-      "title": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FoZ0lrTlRweUNCMVczaDQ3dEtZQUtOY01RVXpSeVFxNVhhVEpRSkUySVNqc3h3SXhxTUVzVDVPSEQyUWlZRktOckpQajhWeFZWelpjdHJGcTBVby1yRnFOZUR1b0k2RDVjWjZHR0tGN3h0RXNCdkxKdmg2YmVBSjhzSkpWU3A5YXlQeDNtZ2FOdEZZWmlGUkpDZkVXZw?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "09b2aa902082",
-      "title": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa. - Vietnam.vn",
-      "published": "2026-12-17T18:24:27+00:00",
-      "summary": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYU5DbHV3eFI1SThIOUJoZ3E3RzV5SE91ZmxDQ1BpVmQ3d3BIWmI3VHFoRjEzbGRsazNuQnNEZVAyanYxWDk4bkNSUWRjS21GYTA4WXpmaGhNN0V3bC1LaUR3NmFOMWxFLTZvbERJN2JhUWFVSmpQU0pXNjdLT1JuVlhvVjFWT3ZXRW5fVktjUzExakU?oc=5"
-        }
-      ],
-      "query": "sydänsairaus"
-    },
-    {
-      "id": "b0524c95fd74",
-      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta - Anna.fi",
-      "published": "2026-12-16T04:30:00+00:00",
-      "summary": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta&nbsp;&nbsp;Anna.fi",
-      "sources": [
-        {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
-        }
-      ],
-      "query": "sydänsairaus"
+      "query": "Levottomien jalkojen oireyhtymä"
     }
   ]
 }

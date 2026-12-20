@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T11:13:07.842455+00:00",
-  "total_count": 51,
+  "last_updated": "2026-12-20T16:21:18.231424+00:00",
+  "total_count": 52,
   "matched_count": 42,
   "news": [
     {
@@ -15,6 +15,44 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "20e779bd7fc4",
+      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.",
+      "published": "2026-12-18T04:11:11+00:00",
+      "summary": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatiitti B"
+        }
+      ]
+    },
+    {
+      "id": "c4666ab947ec",
+      "title": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä",
+      "published": "2026-12-18T04:06:35+00:00",
+      "summary": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
     },
     {
       "id": "47ad6fdf6e56",
@@ -34,6 +72,19 @@
           "keyword": "ADHD"
         }
       ]
+    },
+    {
+      "id": "61231357e34a",
+      "title": "Kaksi aivohalvausta sai nuoren lääkärin päättämään muuttaa elämäntapaansa.",
+      "published": "2026-12-17T09:34:31+00:00",
+      "summary": "Kaksi aivohalvausta sai nuoren lääkärin päättämään muuttaa elämäntapaansa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWk1rR2ViWi1aX29xMkhjbVItcDV6NTMxNjhvdjBObUUtNVdwQmZzejdFRFRrckx3bGpJNUQ4STJEYjVCWW9Zd2UzaWg4UC1xbmRTOTYtVFM2VFlqUHlKWDBMUXNsLXJCS3RybkNlSmxRLVZ3VFNGZkhGREV6RXVLRlJCdHhkcHQwaEhJb3Zrcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "61dc8f88958e",
@@ -60,25 +111,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "a025899926d0",
-      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
-      "published": "2026-12-13T16:09:00+00:00",
-      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat"
-        }
-      ]
     },
     {
       "id": "df5e643ce892",
@@ -159,21 +191,21 @@
       "matched_keywords": []
     },
     {
-      "id": "20e779bd7fc4",
-      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.",
-      "published": "2026-12-18T04:11:11+00:00",
-      "summary": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a025899926d0",
+      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
+      "published": "2026-12-13T16:09:00+00:00",
+      "summary": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatiitti B"
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat"
         }
       ]
     },
@@ -235,25 +267,6 @@
           "type": "indication",
           "name": "pre-malignant neoplasm",
           "keyword": "syövän esiaste"
-        }
-      ]
-    },
-    {
-      "id": "c4666ab947ec",
-      "title": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä",
-      "published": "2026-12-18T04:06:35+00:00",
-      "summary": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
         }
       ]
     },

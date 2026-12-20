@@ -1,231 +1,30 @@
 {
-  "last_updated": "2026-12-20T20:20:12.735952+00:00",
-  "total_count": 67,
+  "last_updated": "2026-12-20T23:53:06.177967+00:00",
+  "total_count": 70,
   "matched_count": 45,
   "news": [
     {
-      "id": "f5398baf7c3d",
-      "title": "Miksi juusto on niin ihanaa?",
-      "published": "2026-12-20T18:07:57+00:00",
-      "summary": "Miksi juusto on niin ihanaa?&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZUjVlRUxTZmtKZEhIbUVGa0RUTUZCX0pjSXJMWHUtVUhKbWFZWWc0SFJJZU9XalVHZ3RINHBPNFNDXzhSbE1XTks5UnpERmh0c0swX2pzQkFGaDVWeU1JTzNUaGpkZmdnUVZKMlNDenhlVjBlaFY5VU5mWjlWQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9d4bc90a2c31",
-      "title": "Pieni muutos Lindsey Vonnin kasvoissa paljasti syövän",
-      "published": "2026-12-20T14:44:00+00:00",
-      "summary": "Pieni muutos Lindsey Vonnin kasvoissa paljasti syövän&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yaVg5WlUydjdvTDJkaEpXY2J4RzBfTUxEQ3Jtc252OXk5cXhqb1lMMGJNVWd3M0xEZk1IWExscHhxZHBIUWtXZlFaTW5EeTlfYzNJc29oNlMtVkZqSE9PNUVR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "742dcdebd63a",
-      "title": "Syöpäseulontojen kutsuja lähetetään aiempaa myöhemmin Itä-Uudellamaalla",
-      "published": "2026-12-20T05:50:00+00:00",
-      "summary": "Syöpäseulontojen kutsuja lähetetään aiempaa myöhemmin Itä-Uudellamaalla&nbsp;&nbsp;Itäväylä",
-      "sources": [
-        {
-          "name": "Itäväylä",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekZWOTBxb2dwVnhaSXN5Sm5sZkFmRkVxZ2huQUU1VGw4YmFpQXZtOVFhZHd6MUtsRkRxU0RlTnBldjh6S2dlTldWUTJ3TFhhOVluWW5qb3lnUktZdG9qMHl6aU5VWnc0VG12ekIwUjdKTGw3NG5VNVkyTGNrck82bXVxWnY0Z0lmZWZreWlqcThQTFdSM0Vib1V6d0YxS3Z4ZzZueld2TjlKNWdUaExkU2dTXzFxRDJ6ZE5LblhFSkg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "baaf4c7cf500",
-      "title": "Mitä monarkia maksaa Norjalle – ja paljonko kuningas Haakon oikeasti tienaa? - Newsner Suomi",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "Mitä monarkia maksaa Norjalle – ja paljonko kuningas Haakon oikeasti tienaa?&nbsp;&nbsp;Newsner Suomi",
-      "sources": [
-        {
-          "name": "Newsner Suomi",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fdnR6STk0dl90WDQtMHpYeDM5VEpPUWZvWDlKbi1KclBPYnRJOF9qekMxTjdLajJYRjZLcnZQeUlkbGotVXdwWmREbEZvSmxDS2Z3RGVtZHJwTVFMblNNNkpLQ2U3aDV6MWxvaEJnWUJBNmc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f466012a6e5b",
-      "title": "Asiantuntijoiden mukaan varhaisvaiheen maha-suolikanavan syöpä voidaan parantaa kokonaan.",
-      "published": "2026-12-20T03:19:06+00:00",
-      "summary": "Asiantuntijoiden mukaan varhaisvaiheen maha-suolikanavan syöpä voidaan parantaa kokonaan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "af03f51c7dc1",
+      "title": "Varhainen havaitseminen ja tehokas hoito vähentävät tarttumattomien tautien aiheuttamaa taakkaa.",
+      "published": "2026-12-19T15:35:10+00:00",
+      "summary": "Varhainen havaitseminen ja tehokas hoito vähentävät tarttumattomien tautien aiheuttamaa taakkaa.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFRdTNkNVQ1SEgzWjhXRFZsOVBUcTVjR3RmWFh5eFNITG91VnF0TFZ1VERWSXUxVDhqdFV6NllCeFE4MVBnZUtDYW5lUTU3b3FUSzhsS1B1ZnB1Y1o2MWxfUmF1bnNlZzB4ajVMTjVMMm5qNmpnMlYtUU95WG5XYXNFMk5QOVlnR1F5aFR5aHZCY3FHd0h2OHExbjJQZW1OM1E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
-        }
-      ]
-    },
-    {
-      "id": "51c7d2851001",
-      "title": "Missä Norjan kuninkaalliset asuvat? Kuningas Haakon ei ole muuttanut linnaan - Newsner Suomi",
-      "published": "2026-12-19T17:15:00+00:00",
-      "summary": "Missä Norjan kuninkaalliset asuvat? Kuningas Haakon ei ole muuttanut linnaan&nbsp;&nbsp;Newsner Suomi",
-      "sources": [
-        {
-          "name": "Newsner Suomi",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnNDZrYjBlVDRPSDFvLXhVcDNlVGNyY0phUU5fZUVjMENRcXQ5cTVOZG13d1M4UHFvbHotUzhUOXFqcWpLa3p0MDUwaHNLYlZzU1VIWTQ5bm01TElFdU0tZW0wU1pZeWhVSDVRZ1BGX0U5cVU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHdCUzVtWnUwX05QbzN0aWdSYVhGODRkWmxSSUltRTA3bGR0N2QwdUdZeXBabFhjMlpLbHo5cV8wRURUaFlUY1dVcG1WWG42OGVsOTJvRXlVTUxyOHV1VWQ1RlVvUTgyZFRRZ2w5NVVUSVB5SFZzNjdQd1Z5Tlg0QXJRX3Q0M3hPSGc0Z0J4UDE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "06e848e11e78",
-      "title": "Jalka lähes piti amputoida, sitten iski syöpä – alppirinteiden kaunotar Lindsey Vonn ei silti luovuta",
-      "published": "2026-12-19T15:52:00+00:00",
-      "summary": "Jalka lähes piti amputoida, sitten iski syöpä – alppirinteiden kaunotar Lindsey Vonn ei silti luovuta&nbsp;&nbsp;Atleetti.fi",
+      "id": "cf5a60d70595",
+      "title": "Terveyserot | Naiset ovat sairaampia kuin miehet, ja syy voi olla lääketieteessä - Jämsän Seutu",
+      "published": "2026-12-19T10:00:00+00:00",
+      "summary": "Terveyserot | Naiset ovat sairaampia kuin miehet, ja syy voi olla lääketieteessä&nbsp;&nbsp;Jämsän Seutu",
       "sources": [
         {
-          "name": "Atleetti.fi",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjBLWXdmbDNKT0tqcVpPUUluZ2RObVlKTFJ1WFpkekNqZ182QVBQSWE5X2dGMTV5cmNmeVdEUUg5NW9jcnQ2bkd6VHQ1eV9JMlF4TVhjb1laMDh3bG90X044bXM0RlRrcmVuaVNNU2hDM3dDUE9mZmRHc1NkSzhESEVuX2NHRnhXcTNmZl94Wll6NUlFT2V5V0xwdlpfc2g3UTdzNURTN0U0LWZhYzhBUTkyX0thWlNSZ1Yw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
-        }
-      ]
-    },
-    {
-      "id": "a1f789abf2f6",
-      "title": "Heidi Suomi katuu auringonottoa – kasvoilta paljastui syövän esiaste - Newsner Suomi",
-      "published": "2026-12-19T15:30:00+00:00",
-      "summary": "Heidi Suomi katuu auringonottoa – kasvoilta paljastui syövän esiaste&nbsp;&nbsp;Newsner Suomi",
-      "sources": [
-        {
-          "name": "Newsner Suomi",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jbjh5eDhvc2piZW9zNlFwbEJWS3duUVlkUVNvYkZIYnFrVUloeGlSQjVfVFZLN0ZmY3ZNcWxjeVNyWVNyc2J1YUlTT3lZaWlLYk9iVDZiZUlsS2FYT3BhVTFQNW1vd2UzT05GRHZsYnE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "pre-malignant neoplasm",
-          "keyword": "syövän esiaste"
-        }
-      ]
-    },
-    {
-      "id": "5901f5103d52",
-      "title": "Yhdysvallat hyväksyi verikokeen, joka tunnistaa merkkejä sadasta syöpätyypistä.",
-      "published": "2026-12-19T07:10:53+00:00",
-      "summary": "Yhdysvallat hyväksyi verikokeen, joka tunnistaa merkkejä sadasta syöpätyypistä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHNudG9kN0tUZ1RhTS1Va0FGOHlxNnFGYlExWFNMb0xrX0dqSmtsWlNHQzBIdEZPbU9qS3hHNmJrUDZ1bXdWc1RVQURHRlhmRG5kQ3JxVFMzQXBETkFuVHAwTGZwXzBqbFZ3T2djWXVtVWtxb1Y0TGxaaUZZbW9OazU1NmlKV2FtUWdHcWMtZHBXTVk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8ac434cfee19",
-      "title": "Supo | Vastavakoilun entinen päällikkö tunnusti rikoksensa - Satakunnan Kansa",
-      "published": "2026-12-18T16:46:00+00:00",
-      "summary": "Supo | Vastavakoilun entinen päällikkö tunnusti rikoksensa&nbsp;&nbsp;Satakunnan Kansa",
-      "sources": [
-        {
-          "name": "Satakunnan Kansa",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLU9rQnRxcUl0MWYyTkx5Q3F5RG02M1NFN3ByZmNmVEI5UnFnajZYdU5sbVk1c1F3TUg2a3RqSUZwMmNMMUVWUlVnakJJNHBwcGxjbWdQNXRzZ0draF9zMU93Ujdyb3llNzRpc2t2Tk9OSTg1OW9aeng2ZE9qRjZmUmlTMFhMdldr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c5d63bc819eb",
-      "title": "Heidi Suomi julkaisi dramaattiset kuvat kasvoistaan: \"Syövän esiaste\"",
-      "published": "2026-12-18T11:38:43+00:00",
-      "summary": "Heidi Suomi julkaisi dramaattiset kuvat kasvoistaan: \"Syövän esiaste\"&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0tMUE8wUU50cE04b2ZjSXgzWmxpNzJvX2xxbk5rZ21kei16U1NNdjVOQ1EyUlhpMjdWVDV4OWp0X1JQWUkteU9FOUdyTG1jQ0Jlc2ZjN2VENkR5VXRCNVllQjgzZlA4TngzZ2pnT3FwMEMxV2ZYaUpTLVJxWGZtaFRXdDFBZVZCdlpJbkhNSVJkUHRLdUZLQVpWX3hYbjdVWWMydlMzNA?oc=5"
-        },
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcHRNVWw0emlhSno2V002amhrSjhXd2lRSVFrbDBfdmNXMjdULWRvTGhUX2xZYmhKblBCcWMzUFlzNnF0RldNU0RYU2lCelNOSEs4TFQ3UDhBVms?oc=5"
-        },
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLVlfd0NZYjZpQmZPZlV2TkhsbGRKS2YwQmdPNGZaQmJRZXkxWDJQRXZsMmJ4X0dmYkc0SmJVQWNIbk5meHh2MTduODMzV3EtTm9TVGZlSHZjbktPTzV1U29iZm42clJHOWJkejlDcDFQUFVacEdMZVpna2dxLUN1VVdRZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "pre-malignant neoplasm",
-          "keyword": "syövän esiaste"
-        }
-      ]
-    },
-    {
-      "id": "7a9e3b15a67d",
-      "title": "AFP: Osa Kuuban hallinnosta pyytänyt apua maasta pakoon",
-      "published": "2026-12-18T12:30:00+00:00",
-      "summary": "AFP: Osa Kuuban hallinnosta pyytänyt apua maasta pakoon&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPNmhrWFhJakMzVnFoS3ZlQjdEU0J4eU85dTFFaXhjY01La3pUUFlxWUp1OXBzZ3p0RWZiZXNRb09sQ1h5dk9ncnhLU01ya0t5VVVjSDlURVNxYWhPUEE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8d1d1c78df9b",
-      "title": "Heidi Suomi, 51, sai pelottavan diagnoosin – julkaisi karun kuvan kasvoistaan: \"Peilistähän se syyllinen löytyy\"",
-      "published": "2026-12-18T12:13:34+00:00",
-      "summary": "Heidi Suomi, 51, sai pelottavan diagnoosin – julkaisi karun kuvan kasvoistaan: \"Peilistähän se syyllinen löytyy\"&nbsp;&nbsp;Gekkonen",
-      "sources": [
-        {
-          "name": "Gekkonen",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ0RPcVl5UUU0RzNuWDl0Ti1yUkxkMGdTT3RXR1RhVUZwUXJrenJzMWlkTWVrWm9GN1k3VGxoMjlxSUptR3pfbE5pUW9GTkpINVVyWWxGSkhhYVB4ck9FS1poLXJzcFVFeFVweWg2cXppel9iYnB5Q1lHZk9QWFZJbUp6SjZsNjhEdDlHd0tVVXQzU3hlT01Ob1ctVXZNemNHOEZaZF9Lc2p2VzNJbEtJUXNRSWlFTEU1SjkzbFpjMG8yUWo2ZkE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3bd5c92c0faf",
-      "title": "Olli Jokisen seuralle takaisku – Harri Säteri kuukaudeksi sivuun",
-      "published": "2026-12-18T11:53:00+00:00",
-      "summary": "Olli Jokisen seuralle takaisku – Harri Säteri kuukaudeksi sivuun&nbsp;&nbsp;Aamulehti",
-      "sources": [
-        {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSnJVUnpXTnJTNlQ3dTk1dGE3WTEwd1FXWXFNcURLeXhYV0xxX3F1S09NT3g3aWdkU25yYm03dTJDRkV5U2drRFpUOWUwOXpsZ3h4TUpja0dyS2ptU01UcnFCdndXNVFteUt1V1haNFk1Zjk1RUtDWEV0SDlvbDZNQw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bbf566840722",
-      "title": "HPV:n oikea ymmärtäminen on avain terveytesi ennakoivaan suojelemiseen.",
-      "published": "2026-12-18T09:54:25+00:00",
-      "summary": "HPV:n oikea ymmärtäminen on avain terveytesi ennakoivaan suojelemiseen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LVjFVZHVIUTBKd2NDaW5CVE5sVDN3Mkd1RGpxbjVXeHpaWjhBa25GXzB2VTNEdDl1ZEMxLVMzZS1zWE1RdnI2OXMzWWI5a3I3YzYtdGY5TC1CMEhkLWZMRmpmNGNYNDdLSTlEa001NG1ReFMwX1RfSVp3?oc=5"
+          "name": "Jämsän Seutu",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95N1VrQmhweE8xQXh4RkllckZodjdPZmdMMXBTZ1F3Y2NpZWJqa2V3ZW5FbHQwcWdFU25rMjZSRzFOdXljaTU0VS1aRTdndFgwVWhWSTI0M1JuMEk5ZHZvSW9wWnBubVNhSDhSSw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -244,23 +43,43 @@
       "matched_keywords": []
     },
     {
-      "id": "c4666ab947ec",
-      "title": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä",
-      "published": "2026-12-18T04:06:35+00:00",
-      "summary": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä&nbsp;&nbsp;Iltalehti",
+      "id": "797b69a804af",
+      "title": "Novo Nordiskin Glemway sai FDA:n hyväksynnän pitkäaikaiseen painonpudotukseen",
+      "published": "2026-12-17T22:47:05+00:00",
+      "summary": "Novo Nordiskin Glemway sai FDA:n hyväksynnän pitkäaikaiseen painonpudotukseen&nbsp;&nbsp;Securities.io",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGgyRkw5VHdjYThLY1JwY0luWWFuOW1PZE9rWGppQVVJcHVEMmRSN1NZM05QTm9zVzRIOWg5LTM3X1RKdU9LRk5ZV3JBY0lrWVdKRk1CMGd4ODM3dHR6UHJuOFpPU3VFa0pXVlJwQzl4RjBZamtkUjVhSy02Z28tTVJqUXlsSzFmZDBHQlAtZ0ZtbW9KMm5mNzlvNkw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fd8fb9812a85",
+      "title": "Kansanedustaja pahoittelee käytöstään ravintolassa: “Minäkin voin epäonnistua”",
+      "published": "2026-12-17T14:37:36+00:00",
+      "summary": "Kansanedustaja pahoittelee käytöstään ravintolassa: “Minäkin voin epäonnistua”&nbsp;&nbsp;Iltalehti",
       "sources": [
         {
           "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBleGxSbEJoZWZxM2oxeFhJMUU2TUhGTi0tY21vUnlteHRtckZvVmN3SDdlY1VkRnhCaGM0dDU2UU1OZjVrUldNZmhCVFl6Vm1WUnZkMHNGUDBTQmRjT2ZDS2xUSFJ5TVhnVDV6VDM1elhYYk5QSy1TajltRQ?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "ccff333553be",
+      "title": "Ville Merinen kertoo: Viimeisillään raskaana olevaa ja MS-tautia sairastavaa vaimoa uhkaillaan Seiskan nostattaman ravintolakohun jälkeen",
+      "published": "2026-12-17T10:55:00+00:00",
+      "summary": "Ville Merinen kertoo: Viimeisillään raskaana olevaa ja MS-tautia sairastavaa vaimoa uhkaillaan Seiskan nostattaman ravintolakohun jälkeen&nbsp;&nbsp;Gekkonen",
+      "sources": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
+          "name": "Gekkonen",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2JQYXd3ajlKQ3F0WnJQNW82MEFtMEZRQTZEd1dybk5yX1N3TFhMY05Vd1N1amdGbEwtVnRZb0dPRC1Db0p1MGtDS3VkeTRqVGptck5neFJzSkdDVzJSbkN5UnlPQVh6SThDT2hUZmthSjVZVi1ZSjdOaU51dXFQbXNXQURXMlE3RXd5Tm5QT1RQU3ZnS0FIWDE5TmFoUTI5N3NjTVhkZzl0ZkljUkJvSDUwTTBNcXdZLXZVdGxpWWdLOE1MM2ZKRXQ5Zk9WNGdYbnZ4SDhqRGlVTWoyMXJTVXRoeGo4Zw?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
     },
     {
       "id": "47ad6fdf6e56",
@@ -282,27 +101,79 @@
       ]
     },
     {
-      "id": "0e7251cfcaf7",
-      "title": "Aamuisin verenpaine on koholla ja suu kuiva, päivällä usein väsyttää – Onko tämä uniapneaa?",
-      "published": "2026-12-17T06:00:00+00:00",
-      "summary": "Aamuisin verenpaine on koholla ja suu kuiva, päivällä usein väsyttää – Onko tämä uniapneaa?&nbsp;&nbsp;Apu360",
+      "id": "b9b8b1b51376",
+      "title": "Christina Applegate kärsii piinaavista oireista – surullinen tilanne paljastui",
+      "published": "2026-12-16T20:25:00+00:00",
+      "summary": "Christina Applegate kärsii piinaavista oireista – surullinen tilanne paljastui&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1dQSWQyYmF5N0gyS2NvLTFTUGNpT21XMGNmcE03cV9WWlRBRE1QUUhURUxNMXM2WmItSTBabUQyTlZZZXBpZXVFOElraVBiQU5wV2ZES3dRS3IxU2loVXlnT2dZdE5hSFhPN0VIZFNuQ0NLSlZOTDMwU2wzaFhPRzZpRkFmNG9faWtGcGVzRjVmVWNOb2dMRDc1UHZkM0xPbHBPVHhRcmNWdGhVdVRtNVNYZ2p4aGRE?oc=5"
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IRnJwd1VzMEFpSEJkMUI4NXJmZk0zS1YxN0llaGlfeWpqZ051LWJpRmhkMW1SQW9QQmd5Q09mb3FlNG5VREhxemM2WE96amR0ZGh6aHdPM1BNZVk?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8d597ae24ea2",
-      "title": "Afrikkalaisen sikaruton tartuntavyöhyke laajenee entisestään",
-      "published": "2026-12-16T20:57:00+00:00",
-      "summary": "Afrikkalaisen sikaruton tartuntavyöhyke laajenee entisestään&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "9ae45e547b65",
+      "title": "Yleisurheilija Viivi Lehikoiselle tehtiin 40 minuutin testi – sykelukemat pysäyttävät: ”Ilman, että tein mitään”",
+      "published": "2026-12-16T15:14:53+00:00",
+      "summary": "Yleisurheilija Viivi Lehikoiselle tehtiin 40 minuutin testi – sykelukemat pysäyttävät: ”Ilman, että tein mitään”&nbsp;&nbsp;Apu360",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydEwzbzNkaWp0QVVMRW45MlV3aVV0cU1jQ1NNbXFMb1RqTURrRnM4cWh5enpROEJHMGV6RGJLLUZ1WXU1Uzc4WGV5ZE11MnVqbUJ1YjF5MjBPelpr?oc=5"
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVdyV29McGtMb2tjQ0c2YVprZ2ZnWWNMX2lLTW5UNTdXWUZHaVV3OTdzMjBwRjRDdzNSOFRQVndxbmt3NDB2c29lb2Nwa2duOGpIcHZxUVBKbkhzQlp4ZDFFakFRSU02b3kxOWl2UXhsNzZNaVB4ZUJZa1JfNmlMV29yZWFDWHFtQzRFZ3ZEOFNhUjA5U0d6WmNoTFA4TGpGSDhMaUZfQjdGSm1BemkzM3poYXZxeG9HSHRIeWVJYVNWMlp6eW9ta0kzYzkyQV9NSHZBVUFNd3BFQWt2?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9febb7f03b6e",
+      "title": "Yleisurheilu | Viivi Lehikoisen sairauteen ei ole parantavaa pilleriä, sanoo ylilääkäri",
+      "published": "2026-12-16T09:25:00+00:00",
+      "summary": "Yleisurheilu | Viivi Lehikoisen sairauteen ei ole parantavaa pilleriä, sanoo ylilääkäri&nbsp;&nbsp;HS.fi",
+      "sources": [
+        {
+          "name": "HS.fi",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UeXZhZk40SEdZbTl2eUFxZzJhekxGZ2VGZ1dqb1pfVXk5cFJXYXp6aVNMd01PQk5hZ0hHZDgxV2t6WDVIaWFxclpqSFpVNGI0UGhGUnFXTmlWV243?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3b605f468d92",
+      "title": "Narskuttelu unessa ja valveilla liittyy eri terveystekijöihin: käsi-ihottuma oli uusi löydös",
+      "published": "2026-12-16T08:45:00+00:00",
+      "summary": "Narskuttelu unessa ja valveilla liittyy eri terveystekijöihin: käsi-ihottuma oli uusi löydös&nbsp;&nbsp;Findance.com",
+      "sources": [
+        {
+          "name": "Findance.com",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZktwVWJIZjB6Tm55RFhVUlUzcktIcFlmeVN2Vk16aDBBeURjVUFaekl5X0JGZ2R4QnV2SGFWSnNCZkJTSE81U0E3TWRhcFV1Z1BnNUY5bV9CTmN3LUZFMGdGSmY4d2l1Z1Q5MlpEVVo5a1Njc1pSa1M5OG9KN0hDYjBWNGVVSDcwTzJQRkFJM0cydGVqYUZCampVbV9yZ3RQalQtQS1ocy12MWp0bXUwV1h2LW5RVWtHUWRtay1hYi1GUEZXWHVEeGhwOWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4f6b9080e7d2",
+      "title": "Hampaiden narskutteluun liittyvät terveystekijät vaihtelevat unessa ja valveilla | Oulun yliopisto - STT Info",
+      "published": "2026-12-16T04:44:00+00:00",
+      "summary": "Hampaiden narskutteluun liittyvät terveystekijät vaihtelevat unessa ja valveilla | Oulun yliopisto&nbsp;&nbsp;STT Info",
+      "sources": [
+        {
+          "name": "STT Info",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbmxybEF6QzY0WGdnNGdrZTVvRFM0QTBScjhwS2loeE9rQUs0LWZ4SE9pbGYtd200eXJHMmZMM2xNQkFaaFdzcV9GcHdVY0d1QmRQYmFOSHFocnMxT0VqYV9FV3ZRSEVQbDg5Y2xpQ25iWUtVMnY2VTlxTl9zSUkwR1ZUb3AwOGliTDBlUHp0X1Fhbi1QdTJENUZ5T0FaaWVXS2J3a3NyMnU0eDM4TnV5ek1FQ2J0M2dLWGF2Ylg0S0MyUzVxRHp3YWJYNXdYWUVZWlZXSTRuZEwzcVoyYmtEVnB2RQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c0e7f412c246",
+      "title": "”Monien sairauksien ymmärrys perustuu miehiltä kerättyyn dataan”",
+      "published": "2026-12-15T06:43:00+00:00",
+      "summary": "”Monien sairauksien ymmärrys perustuu miehiltä kerättyyn dataan”&nbsp;&nbsp;Lääkärilehti",
+      "sources": [
+        {
+          "name": "Lääkärilehti",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdVlzRHM1UmxPMTdrek56N1l0U2ZERlRCWmNoTkV2YXhVN1RwVE1BYWt1RW00QnpmTl9Ub3FqdzdncEs5S19xSXZzY1p2Qi1NUHBiVTVaR3l5eFY5WFl1ZFFtalM2NnFrVVQtRHM4NUtEYUlmUERocWM3LU1jUVpDYTBzN2lPTlQxVDJ1b0pfVmNsMDRWeDNaV1NobFVvUENNMzZVMkhWSjVHZkk?oc=5"
         }
       ],
       "matched_keywords": []
@@ -321,6 +192,77 @@
       "matched_keywords": []
     },
     {
+      "id": "0e189d5fa7c5",
+      "title": "Kolumni: Kannattiko säästää? - Kainuun Sanomat",
+      "published": "2026-12-14T18:45:00+00:00",
+      "summary": "Kolumni: Kannattiko säästää?&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWHcxV0RsZW5zTlM3cFQyMkE5ZjEzc2syQ2huWnc2MWR1dVo0STR6OXZLRVo3S3NHVWVvWl84MnhTaFI1UTh3ZFd4RC1tb29kVC00WWJoQTEwRGxYSEpuX3JBOU5VeV9mX3p5RjVHMzd5Ml9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "468114de9845",
+      "title": "Pääkirjoitus 15.12.2026 | Rydmanin lahtikirves iskee Gloriaan",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Pääkirjoitus 15.12.2026 | Rydmanin lahtikirves iskee Gloriaan&nbsp;&nbsp;Keskisuomalainen",
+      "sources": [
+        {
+          "name": "Keskisuomalainen",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fNk9ZbzlfMy1KLTN4SHdBNHRTcXkyRDY0NlVHcXcwaFFwM1Q1U2JUVnJqZENPSVpMR3d6eUFKd2RsZ2x3R015ajE0bk1KV3Q3OWlvdEdnLTNyZGZQZ2dseg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ff11c4610557",
+      "title": "Viivi Lehikoinen sai diagnoosin – Tällaisesta sairaudesta on kyse",
+      "published": "2026-12-14T16:43:32+00:00",
+      "summary": "Viivi Lehikoinen sai diagnoosin – Tällaisesta sairaudesta on kyse&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOODZjaDcwb2NLODYwOFcxX1RTOEhaZTNsbW1pYmlCVVlHWGc3TnpoSVdMaEFEX2Q4SHV1YWxGbHcxcUhLcUV4N0RaRGZEbFF0eWJwaVBaMGRRVEdacVdHVjM0Xzg4WW8xZU15eEtZR2x4OVlpYWhFWHV3YzJDOUpVWGdn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "faa65692bd3d",
+      "title": "Viivi Lehikoinen: POTS",
+      "published": "2026-12-14T15:22:00+00:00",
+      "summary": "Viivi Lehikoinen: POTS&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS"
+        }
+      ]
+    },
+    {
+      "id": "572c294dd128",
+      "title": "Viivi Lehikoisella diagnosoitiin autonomisen hermoston häiriö – ”Nyt meillä on hoitosuunnitelma”",
+      "published": "2026-12-14T13:18:16+00:00",
+      "summary": "Viivi Lehikoisella diagnosoitiin autonomisen hermoston häiriö – ”Nyt meillä on hoitosuunnitelma”&nbsp;&nbsp;Yle",
+      "sources": [
+        {
+          "name": "Yle",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KLWppNnZlRC1weEtuSkFpaTliS0tXNXZZbkI0SmN0WjFKOWdDVEkyWmtXSS13SUhFTHlXcXZsMTVTQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "93c0b0140b74",
       "title": "Tutut lääkkeet ruokakauppoihin: Nyt tuli yllättävä käänne",
       "published": "2026-12-14T07:04:27+00:00",
@@ -329,6 +271,19 @@
         {
           "name": "Iltalehti",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJRb240WjVUN2dNVjlySjlsbDFpNkVTODgwRXVOdFpLOGhDSGtrck52QVRGSEFNU0NVTG84QVlMUHAyOGlYOW55NjVWcFNvdXVfNjdQOVA2Y2lQSFVBdHNNM1g4WmRrLTl1dnVMdXpMeEtKZkJZbmRVV3BwWFhNcWlhcEY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bd771cefd981",
+      "title": "CStone sopinut FDA:n kanssa kahdesta ehdotetusta CS2009-keuhkosyöpätutkimuksesta",
+      "published": "2026-12-14T04:33:09+00:00",
+      "summary": "CStone sopinut FDA:n kanssa kahdesta ehdotetusta CS2009-keuhkosyöpätutkimuksesta&nbsp;&nbsp;Securities.io",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDRNZVJVakFzWHVHQ2NwYkl3U2RKQkZpMFA4akhPQUduTERobk5GZmh1TzRSaVNWTzBtT2NmWmlkbHNBRDZCY3pxcEJtN1JlaWhvaXM0c2d6RnctMHNYa0dDaEE2WklFbFVsOVdyQlNpcUlTd002a1lZbmVMeXBzRVpRakl2RWx4eGpLb0Z1TlJ6azNvRG1fTDFn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -410,6 +365,109 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "f466012a6e5b",
+      "title": "Asiantuntijoiden mukaan varhaisvaiheen maha-suolikanavan syöpä voidaan parantaa kokonaan.",
+      "published": "2026-12-20T03:19:06+00:00",
+      "summary": "Asiantuntijoiden mukaan varhaisvaiheen maha-suolikanavan syöpä voidaan parantaa kokonaan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFRdTNkNVQ1SEgzWjhXRFZsOVBUcTVjR3RmWFh5eFNITG91VnF0TFZ1VERWSXUxVDhqdFV6NllCeFE4MVBnZUtDYW5lUTU3b3FUSzhsS1B1ZnB1Y1o2MWxfUmF1bnNlZzB4ajVMTjVMMm5qNmpnMlYtUU95WG5XYXNFMk5QOVlnR1F5aFR5aHZCY3FHd0h2OHExbjJQZW1OM1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
+    },
+    {
+      "id": "06e848e11e78",
+      "title": "Jalka lähes piti amputoida, sitten iski syöpä – alppirinteiden kaunotar Lindsey Vonn ei silti luovuta",
+      "published": "2026-12-19T15:52:00+00:00",
+      "summary": "Jalka lähes piti amputoida, sitten iski syöpä – alppirinteiden kaunotar Lindsey Vonn ei silti luovuta&nbsp;&nbsp;Atleetti.fi",
+      "sources": [
+        {
+          "name": "Atleetti.fi",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjBLWXdmbDNKT0tqcVpPUUluZ2RObVlKTFJ1WFpkekNqZ182QVBQSWE5X2dGMTV5cmNmeVdEUUg5NW9jcnQ2bkd6VHQ1eV9JMlF4TVhjb1laMDh3bG90X044bXM0RlRrcmVuaVNNU2hDM3dDUE9mZmRHc1NkSzhESEVuX2NHRnhXcTNmZl94Wll6NUlFT2V5V0xwdlpfc2g3UTdzNURTN0U0LWZhYzhBUTkyX0thWlNSZ1Yw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
+    },
+    {
+      "id": "a1f789abf2f6",
+      "title": "Heidi Suomi katuu auringonottoa – kasvoilta paljastui syövän esiaste - Newsner Suomi",
+      "published": "2026-12-19T15:30:00+00:00",
+      "summary": "Heidi Suomi katuu auringonottoa – kasvoilta paljastui syövän esiaste&nbsp;&nbsp;Newsner Suomi",
+      "sources": [
+        {
+          "name": "Newsner Suomi",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jbjh5eDhvc2piZW9zNlFwbEJWS3duUVlkUVNvYkZIYnFrVUloeGlSQjVfVFZLN0ZmY3ZNcWxjeVNyWVNyc2J1YUlTT3lZaWlLYk9iVDZiZUlsS2FYT3BhVTFQNW1vd2UzT05GRHZsYnE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pre-malignant neoplasm",
+          "keyword": "syövän esiaste"
+        }
+      ]
+    },
+    {
+      "id": "c5d63bc819eb",
+      "title": "Heidi Suomi julkaisi dramaattiset kuvat kasvoistaan: \"Syövän esiaste\"",
+      "published": "2026-12-18T11:38:43+00:00",
+      "summary": "Heidi Suomi julkaisi dramaattiset kuvat kasvoistaan: \"Syövän esiaste\"&nbsp;&nbsp;Seiska.fi",
+      "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0tMUE8wUU50cE04b2ZjSXgzWmxpNzJvX2xxbk5rZ21kei16U1NNdjVOQ1EyUlhpMjdWVDV4OWp0X1JQWUkteU9FOUdyTG1jQ0Jlc2ZjN2VENkR5VXRCNVllQjgzZlA4TngzZ2pnT3FwMEMxV2ZYaUpTLVJxWGZtaFRXdDFBZVZCdlpJbkhNSVJkUHRLdUZLQVpWX3hYbjdVWWMydlMzNA?oc=5"
+        },
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcHRNVWw0emlhSno2V002amhrSjhXd2lRSVFrbDBfdmNXMjdULWRvTGhUX2xZYmhKblBCcWMzUFlzNnF0RldNU0RYU2lCelNOSEs4TFQ3UDhBVms?oc=5"
+        },
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLVlfd0NZYjZpQmZPZlV2TkhsbGRKS2YwQmdPNGZaQmJRZXkxWDJQRXZsMmJ4X0dmYkc0SmJVQWNIbk5meHh2MTduODMzV3EtTm9TVGZlSHZjbktPTzV1U29iZm42clJHOWJkejlDcDFQUFVacEdMZVpna2dxLUN1VVdRZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pre-malignant neoplasm",
+          "keyword": "syövän esiaste"
+        }
+      ]
+    },
+    {
+      "id": "c4666ab947ec",
+      "title": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä",
+      "published": "2026-12-18T04:06:35+00:00",
+      "summary": "Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
     },
     {
       "id": "20e779bd7fc4",
@@ -591,25 +649,6 @@
         {
           "name": "懂球帝",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS"
-        }
-      ]
-    },
-    {
-      "id": "faa65692bd3d",
-      "title": "Viivi Lehikoinen: POTS",
-      "published": "2026-12-14T15:22:00+00:00",
-      "summary": "Viivi Lehikoinen: POTS&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
         }
       ],
       "matched_keywords": [

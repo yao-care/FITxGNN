@@ -1,7 +1,77 @@
 {
-  "generated": "2026-12-20T20:20:12.765712+00:00",
+  "generated": "2026-12-20T23:53:06.328849+00:00",
   "count": 45,
   "news": [
+    {
+      "id": "47ad6fdf6e56",
+      "title": "Uutta tietoa ADHD-lääkkeistä",
+      "published": "2026-12-17T09:38:00+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa65692bd3d",
+      "title": "Viivi Lehikoinen: POTS",
+      "published": "2026-12-14T15:22:00+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f466012a6e5b",
       "title": "Asiantuntijoiden mukaan varhaisvaiheen maha-suolikanavan syöpä voidaan parantaa kokonaan.",
@@ -395,46 +465,6 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "47ad6fdf6e56",
-      "title": "Uutta tietoa ADHD-lääkkeistä",
-      "published": "2026-12-17T09:38:00+00:00",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -973,36 +1003,6 @@
         {
           "name": "懂球帝",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            },
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "faa65692bd3d",
-      "title": "Viivi Lehikoinen: POTS",
-      "published": "2026-12-14T15:22:00+00:00",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
         }
       ],
       "keywords": [

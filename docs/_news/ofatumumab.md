@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Ofatumumab liittyvät terveysuutiset. 4 ennustettua käyttöaihetta."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Ofatumumab – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Ofatumumab on?">
-Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>12 uutista</strong> ja 4 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>16 uutista</strong> ja 4 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Tämä sivu yhdistää lääkkeen Ofatumumab tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (12)
+## Aiheeseen liittyvät uutiset (16)
+
+### [Tällainen muhkura kiveksessä herättää huolen – Vaatii hoitoa, mutta ei ole syöpä](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”Follikulaarinen lymfooma (follicular lymphoma)” (L2)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUo4TFI2UHg1em9HMjM3bDRKTWxUek5JWXhaWUJBc2FFcXlvUUxtQk5paF9QY1JFY01zU2p4QXR1MFlWY3AxLVhqRXIzVHZjRVFXbUktdG9wX3FDNjhPNTcydlF0MGZnU0EzaS1HSWZLamNvRFA0TXEzU3lVMC1xZWZmaTM?oc=5)
+
+---
+
+### [Parantaa kykyä havaita syöpä varhaisessa vaiheessa naisilla.](https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”Follikulaarinen lymfooma (follicular lymphoma)” (L2)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE43ZEtXMXk1RjJMUFJXaFM2SlA3SnFjWkpkMEE5UElVMkt4TE9OLWZzeHhIQTdEd2I3T2wzeXRzSkY0VTVhSzdYSEtmYXNsRzVCN3VWUVBMUURtTE5WR3BiNURrODFMY2U0UEZQZngzaXdrVGdYZnZXdjhXMlo4bm8?oc=5)
+
+---
 
 ### [MS-tauti vei jyväskyläläisen Maarit Siltamäen tärkeimmän työvälineen – "Monet oireistani ovat rankkoja, mutta niitä ei huomaa ulospäin"](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5)
 
@@ -45,6 +65,26 @@ Tämä sivu yhdistää lääkkeen Ofatumumab tekoälyn ennustamat käyttöaiheet
 <span class="news-basis">Yhteys: “MS-tauti” → alkuperäinen käyttöaihe</span>
 
 Lähde: [Keskisuomalainen](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QLUpFZmV3a3l0M1FfeTVQdWptSE9XMHMzbHo4aUxLb0F4d1hSMDh0d3lZZDhoZFJ6c2w0NElIcGplcHUwRER2SzJaaUF5MVpYX3c?oc=5)
+
+---
+
+### [Suomen tappavin syöpä jää tunnistamatta ilman seulontaa](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZX2VYQjNZWGpPYXV3ZHVzUHp2VFhxN0Yzal96bzl2Zmh1TzdtM0pRLXpXTFVtZnJadkF2Q3dMbnBFOE1YQ1U1czhzSTA4R0dsRTJmamhuYXI2d1VuRzB3Zi1BY2RCZmV1Ukp5d2J4VVZVSUU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”Follikulaarinen lymfooma (follicular lymphoma)” (L2)</span>
+
+Lähde: [Aamulehti](https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZX2VYQjNZWGpPYXV3ZHVzUHp2VFhxN0Yzal96bzl2Zmh1TzdtM0pRLXpXTFVtZnJadkF2Q3dMbnBFOE1YQ1U1czhzSTA4R0dsRTJmamhuYXI2d1VuRzB3Zi1BY2RCZmV1Ukp5d2J4VVZVSUU?oc=5)
+
+---
+
+### [Yksi syöpä yleistyy nyt vauhdilla: Tässä syy](https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”Follikulaarinen lymfooma (follicular lymphoma)” (L2)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMieEFVX3lxTE9kU01XYmhzNGlmbkJfY2RRTzFabVdRS2N4ZmZRM1ppcUwzcy1hMlFNNUJwU1RNa250RGlqRGs5WGtOOGVxS0xSWWtRcVFrZWtWblNYQWlibG1FSFBVVTVJTlNQbEhMLW14cVVndVJQSkpKRzRZRHlhTA?oc=5)
 
 ---
 

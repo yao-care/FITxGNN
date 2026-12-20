@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Velpatasvir liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Velpatasvir – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Velpatasvir on?">
-Lääkkeestä <strong>Velpatasvir</strong> on tällä hetkellä <strong>2 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Velpatasvir</strong> on tällä hetkellä <strong>4 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Tämä sivu yhdistää lääkkeen Velpatasvir tekoälyn ennustamat käyttöaihee
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (2)
+## Aiheeseen liittyvät uutiset (4)
+
+### [Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.](https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatiitti B</span>
+
+<span class="news-basis">Yhteys: “hepatiitti B” → ennustettu käyttöaihe ”Hepatiitti B -virusinfektio (hepatitis B virus infection)” (L3)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5)
+
+---
+
+### [Positiivinen HBsAg hepatiitti B -rokotteen jälkeen: Milloin testi tulee uusia? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEhYNjVnVEZSdW1HV0VpODAzdUZTZnhOWDczM1g5eUdzbmZVX0hkNFkwRThSanJ5UzlYd0FZSEx0czRzM05IcXJ1Q0dadVVVU3hLbUEtT0VqcjFObTlHRElpUlJMclJ4alJtNEpQSzZxQldnajJmTDgya3d4RFNMamdHdHZKdzFBanpTc3dYOEVVbU14MEhCZl9RUkhwZy1NTHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hepatiitti B</span>
+
+<span class="news-basis">Yhteys: “hepatiitti B” → ennustettu käyttöaihe ”Hepatiitti B -virusinfektio (hepatitis B virus infection)” (L3)</span>
+
+Lähde: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEhYNjVnVEZSdW1HV0VpODAzdUZTZnhOWDczM1g5eUdzbmZVX0hkNFkwRThSanJ5UzlYd0FZSEx0czRzM05IcXJ1Q0dadVVVU3hLbUEtT0VqcjFObTlHRElpUlJMclJ4alJtNEpQSzZxQldnajJmTDgya3d4RFNMamdHdHZKdzFBanpTc3dYOEVVbU14MEhCZl9RUkhwZy1NTHc?oc=5)
+
+---
 
 ### [Veripalvelu aloitti verenluovuttajien hepatiitti E -testauksen](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhtTXQ1SUFrTkpxRl9QMWlkSHo1U3BTOGpIUzRlWldMT1ZjT3hzc0Q1QXpha1dHX1JkZjVCcHdLTUV3LTJUMk4wNWdBY0c4aFprcktUU0FtYVFldkF0b0xMRW5kajRQTFRhcFBDQXlGck5PMkl4SWgwcDdXa3FyLVZBTHA1UW9qaFdmX1dOcHF6T3M?oc=5)
 

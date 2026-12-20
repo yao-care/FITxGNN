@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta ADHD (attention deficit-hyperactivity disorder). 5 uutista, 4 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta ADHD (attention deficit-hyperactivity disorder). 7 uutista, 4 liittyvää lääkettä."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä ADHD (attention deficit-hyperactivity disorder) on?">
-Aiheesta <strong>ADHD (attention deficit-hyperactivity disorder)</strong> on tällä hetkellä <strong>5 uutista</strong> ja 4 siihen liittyvää lääkettä.
+Aiheesta <strong>ADHD (attention deficit-hyperactivity disorder)</strong> on tällä hetkellä <strong>7 uutista</strong> ja 4 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”ADHD” ja listaa eriks
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (5)
+## Aiheeseen liittyvät uutiset (7)
+
+### [Uutta tietoa ADHD-lääkkeistä](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+2026-12-17
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
+
+---
+
+### [Älyvaate paljasti ADHD-oireet – tutkijat seurasivat lasten liikkeitä kotona ja koulussa](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
+
+2026-12-10
+
+Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHFCcjh1c1VsemgtNllyZ1h3Y0FVUHE0S2dLY29LT0puaEZHZFhIaHpuZGhHRndaNUJBbnpJcW9LLTk3MEF6YWNxRlpWUmdHaUtURDBmS0pfZTVCNkRJdDd5b2p3M2pMSzdPLUZqTzNXQ1ljbE5ZWjVUSmI0VGVuVFkxZkVTTkxyQ052WVRzaFdlMHBiVlh0UTlwSEhLTkZ1TXhhSHZZcXB5RGJ5SEV2dlFiNGk2YVNqblBESEQ5RG5uVGdJOW9xSg?oc=5)
+
+---
 
 ### [Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTRYSmVDdUI1cWszendhdVBxem1FRXE0UDV6WnVyVHNDVEtnem9feVFtXzVJcXVWeTh6d0VLcHVIeEhTUWs5S0tLQl9iWlVsSFlKMDZvbC1xbVBJVExRUWJ2WlZSb2tOR0d6Z1FEczRwa09UZUNZYVdZQmRZM3JNXzFpUW1WNEs0aVlxaEczczJ5MGZFVnZWZXNRb2hrM2FWT09HZVNOZWM3MWNtUUp3RWtlcFB5akgwX1lMbF9adGNnZw?oc=5)
 

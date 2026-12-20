@@ -23,16 +23,52 @@
       "count": 1
     }
   ],
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "Atosiban – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hiustenlähtö (alopecia) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "Bimatoprost – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hiustenlähtö (alopecia) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/bupropion/": [
     {
       "url": "/news/bupropion/",
       "title": "Bupropion – uutiset",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 5
+      "count": 7
+    }
+  ],
+  "/drugs/cetuximab/": [
+    {
+      "url": "/news/cetuximab/",
+      "title": "Cetuximab – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "syövän esiaste (pre-malignant neoplasm) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/cladribine/": [
@@ -51,12 +87,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Clofarabine – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/clopidogrel/": [
@@ -75,54 +111,59 @@
     {
       "url": "/news/cytarabine/",
       "title": "Cytarabine – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Dasatinib – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Doxorubicin – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/elbasvir/": [
     {
       "url": "/news/elbasvir/",
       "title": "Elbasvir – uutiset",
+      "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
       "count": 2
     },
     {
@@ -147,12 +188,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Everolimus – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -171,6 +212,11 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Glecaprevir – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
       "count": 2
     },
     {
@@ -198,6 +244,11 @@
       "count": 2
     },
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
+      "count": 2
+    },
+    {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "hepatiitti E (hepatitis e virus infection) – uutiset",
       "count": 2
@@ -207,12 +258,12 @@
     {
       "url": "/news/guanfacine/",
       "title": "Guanfacine – uutiset",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -224,12 +275,24 @@
     {
       "url": "/news/idelalisib/",
       "title": "Idelalisib – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
+    }
+  ],
+  "/drugs/imiquimod/": [
+    {
+      "url": "/news/imiquimod/",
+      "title": "Imiquimod – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "syövän esiaste (pre-malignant neoplasm) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/inclisiran/": [
@@ -270,6 +333,11 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Ledipasvir – uutiset",
+      "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
       "count": 2
     },
     {
@@ -282,12 +350,12 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Lenalidomide – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/linaclotide/": [
@@ -330,12 +398,12 @@
     {
       "url": "/news/maraviroc/",
       "title": "Maraviroc – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/memantine/": [
@@ -359,12 +427,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Mercaptopurine – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/midazolam/": [
@@ -391,6 +459,18 @@
       "count": 2
     }
   ],
+  "/drugs/niraparib/": [
+    {
+      "url": "/news/niraparib/",
+      "title": "Niraparib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "syövän esiaste (pre-malignant neoplasm) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/ocrelizumab/": [
     {
       "url": "/news/ocrelizumab/",
@@ -407,12 +487,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab – uutiset",
-      "count": 12
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -424,12 +504,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin – uutiset",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/palonosetron/": [
@@ -448,30 +528,35 @@
     {
       "url": "/news/panobinostat/",
       "title": "Panobinostat – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Pazopanib – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/pibrentasvir/": [
     {
       "url": "/news/pibrentasvir/",
       "title": "Pibrentasvir – uutiset",
+      "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
       "count": 2
     },
     {
@@ -484,12 +569,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Pitolisant – uutiset",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/insomnia/",
@@ -501,12 +586,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Plerixafor – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/prasugrel/": [
@@ -571,12 +656,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Regorafenib – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
     }
   ],
   "/drugs/remimazolam/": [
@@ -607,17 +692,17 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine – uutiset",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/selpercatinib/": [
@@ -636,6 +721,11 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Sofosbuvir – uutiset",
+      "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
       "count": 2
     },
     {
@@ -648,12 +738,17 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Solriamfetol – uutiset",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) – uutiset",
+      "count": 2
     },
     {
       "url": "/news/insomnia/",
@@ -665,12 +760,24 @@
     {
       "url": "/news/sunitinib/",
       "title": "Sunitinib – uutiset",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
-      "count": 10
+      "count": 14
+    }
+  ],
+  "/drugs/tagraxofusp/": [
+    {
+      "url": "/news/tagraxofusp/",
+      "title": "Tagraxofusp – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "syövän esiaste (pre-malignant neoplasm) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/tasimelteon/": [
@@ -682,6 +789,18 @@
     {
       "url": "/news/insomnia/",
       "title": "unihäiriö (insomnia) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/temoporfin/": [
+    {
+      "url": "/news/temoporfin/",
+      "title": "Temoporfin – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "syövän esiaste (pre-malignant neoplasm) – uutiset",
       "count": 1
     }
   ],
@@ -701,12 +820,12 @@
     {
       "url": "/news/tryptophan/",
       "title": "Tryptophan – uutiset",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
@@ -714,22 +833,56 @@
       "count": 1
     }
   ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Tyrosine – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) – uutiset",
+      "count": 2
+    }
+  ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Valsartan – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "sydänsairaus (heart disease) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/varenicline/": [
     {
       "url": "/news/varenicline/",
       "title": "Varenicline – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "hiustenlähtö (alopecia) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/velpatasvir/",
       "title": "Velpatasvir – uutiset",
+      "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
       "count": 2
     },
     {
@@ -742,6 +895,11 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Voxilaprevir – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "hepatiitti B (hepatitis b virus infection) – uutiset",
       "count": 2
     },
     {

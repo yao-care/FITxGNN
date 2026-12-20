@@ -846,6 +846,17 @@
     "x": 0
    },
    {
+    "t": "Ranibizumab",
+    "u": "/drugs/ranibizumab/",
+    "l": "L5",
+    "i": "immature cataract",
+    "lt": 11,
+    "lv": 11,
+    "r": 5,
+    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä (peruutettujen lupien syyt ja mahdollinen uusi lupa tai käyttö…",
+    "x": 0
+   },
+   {
     "t": "Trastuzumab",
     "u": "/drugs/trastuzumab/",
     "l": "L5",
@@ -887,17 +898,6 @@
     "lv": 10,
     "r": 3,
     "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu ja v”",
-    "x": 0
-   },
-   {
-    "t": "Ranibizumab",
-    "u": "/drugs/ranibizumab/",
-    "l": "L5",
-    "i": "immature cataract",
-    "lt": 10,
-    "lv": 10,
-    "r": 5,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä (peruutettujen lupien syyt ja mahdollinen uusi lupa tai käyttö…",
     "x": 0
    },
    {
@@ -1851,6 +1851,17 @@
     "u": "/drugs/ertapenem/",
     "l": "L5",
     "i": "Bakteeriperäinen niveltulehdus",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": 0
+   },
+   {
+    "t": "Ezetimibe",
+    "u": "/drugs/ezetimibe/",
+    "l": "L5",
+    "i": "Kolesterolin esterinsiirtoproteiinin puutos",
     "lt": 2,
     "lv": 2,
     "r": 1,
@@ -2995,17 +3006,6 @@
     "u": "/drugs/evolocumab/",
     "l": "L5",
     "i": "Hemofilian oireinen muoto naispuolisilla kantajilla",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
-    "x": 0
-   },
-   {
-    "t": "Ezetimibe",
-    "u": "/drugs/ezetimibe/",
-    "l": "L5",
-    "i": "Kolesterolin esterinsiirtoproteiinin puutos",
     "lt": 1,
     "lv": 1,
     "r": 1,

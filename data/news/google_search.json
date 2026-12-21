@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T16:06:58.977913+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-21T16:17:02.297541+00:00",
+  "count": 2,
   "queries": [
     "neovaskulaarinen glaukooma",
     "neuroblastooma",
@@ -64,6 +64,33 @@
     "rhabdomyosarcoma",
     "riniitti"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 9,
+  "news": [
+    {
+      "id": "791c1781ee9f",
+      "title": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana. - Vietnam.vn",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5"
+        }
+      ],
+      "query": "pahanlaatuinen kasvain"
+    },
+    {
+      "id": "10879bbeff04",
+      "title": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken - Ilta-Sanomat",
+      "published": "2026-12-15T16:00:00+00:00",
+      "summary": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRThWUjVoQnlHZ2s1VmpHUEhSWjUwNEVmaWZ1RHdhZFEyMWxJZEVUd2w3bWRMSUtOYXJhZXhfbHV1TFNnR25PT2lfUlJSN3VtNVJCWW9EVTRtWkM0?oc=5"
+        }
+      ],
+      "query": "pakko-oireinen häiriö"
+    }
+  ]
 }

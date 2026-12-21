@@ -1,7 +1,107 @@
 {
-  "generated": "2026-12-21T16:14:45.689987+00:00",
-  "count": 45,
+  "generated": "2026-12-21T16:17:50.018679+00:00",
+  "count": 46,
   "news": [
+    {
+      "id": "791c1781ee9f",
+      "title": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.",
+      "published": "2026-12-21T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b0524c95fd74",
       "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta",

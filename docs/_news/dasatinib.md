@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Dasatinib liittyvät terveysuutiset. 9 ennustettua käyttöaihetta."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Dasatinib – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Dasatinib on?">
-Lääkkeestä <strong>Dasatinib</strong> on tällä hetkellä <strong>16 uutista</strong> ja 9 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Dasatinib</strong> on tällä hetkellä <strong>17 uutista</strong> ja 9 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Tämä sivu yhdistää lääkkeen Dasatinib tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (16)
+## Aiheeseen liittyvät uutiset (17)
+
+### [Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kasvain</span>
+
+<span class="news-basis">Yhteys: “kasvain” → ennustettu käyttöaihe ”Ewingin sarkooma (Ewing sarcoma)” (L2)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5)
+
+---
 
 ### [Asiantuntijoiden mukaan varhaisvaiheen maha-suolikanavan syöpä voidaan parantaa kokonaan.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFRdTNkNVQ1SEgzWjhXRFZsOVBUcTVjR3RmWFh5eFNITG91VnF0TFZ1VERWSXUxVDhqdFV6NllCeFE4MVBnZUtDYW5lUTU3b3FUSzhsS1B1ZnB1Y1o2MWxfUmF1bnNlZzB4ajVMTjVMMm5qNmpnMlYtUU95WG5XYXNFMk5QOVlnR1F5aFR5aHZCY3FHd0h2OHExbjJQZW1OM1E?oc=5)
 

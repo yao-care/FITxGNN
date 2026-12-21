@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T06:14:19.871777+00:00",
-  "total_count": 62,
+  "last_updated": "2026-12-21T06:23:59.570005+00:00",
+  "total_count": 63,
   "matched_count": 45,
   "news": [
     {
@@ -64,6 +64,19 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYU5DbHV3eFI1SThIOUJoZ3E3RzV5SE91ZmxDQ1BpVmQ3d3BIWmI3VHFoRjEzbGRsazNuQnNEZVAyanYxWDk4bkNSUWRjS21GYTA4WXpmaGhNN0V3bC1LaUR3NmFOMWxFLTZvbERJN2JhUWFVSmpQU0pXNjdLT1JuVlhvVjFWT3ZXRW5fVktjUzExakU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "10c0578edbe0",
+      "title": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari.",
+      "published": "2026-12-17T12:21:36+00:00",
+      "summary": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uZE5Za3hLZXRtMEQtejdlUUt2NWplbHV3bmtYOU5TNGppUG4tZ3o4a19ESW9LX01fekhRa0FCanhYal9sTW8yWlpjc2ZqTlRnS3diR1VwRXJCZTc2YmhIWDR5Q2pTWjBjQWctREd3eU52b3VwNW1Kbzl2RkhBUQ?oc=5"
         }
       ],
       "matched_keywords": []

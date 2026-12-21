@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T06:13:24.993016+00:00",
-  "count": 9,
+  "fetched_at": "2026-12-21T06:23:04.349803+00:00",
+  "count": 10,
   "queries": [
     "rintasyövän normaalin kaltainen alatyyppi",
     "ruokatorven haava",
@@ -104,6 +104,19 @@
         }
       ],
       "query": "sepelvaltimotauti"
+    },
+    {
+      "id": "10c0578edbe0",
+      "title": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari. - Vietnam.vn",
+      "published": "2026-12-17T12:21:36+00:00",
+      "summary": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uZE5Za3hLZXRtMEQtejdlUUt2NWplbHV3bmtYOU5TNGppUG4tZ3o4a19ESW9LX01fekhRa0FCanhYal9sTW8yWlpjc2ZqTlRnS3diR1VwRXJCZTc2YmhIWDR5Q2pTWjBjQWctREd3eU52b3VwNW1Kbzl2RkhBUQ?oc=5"
+        }
+      ],
+      "query": "sydämen vajaatoiminta"
     },
     {
       "id": "4d4ee0f57ef8",

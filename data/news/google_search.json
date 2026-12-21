@@ -1,200 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T06:23:04.349803+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-21T16:06:58.977913+00:00",
+  "count": 0,
   "queries": [
-    "rintasyövän normaalin kaltainen alatyyppi",
-    "ruokatorven haava",
-    "ruokatorven haavauma",
-    "ruokatorven kandidiaasi",
-    "ruokatorven sairaus",
-    "ruokatorven sammas",
-    "ruokatorven suonikohjut",
-    "ruokatorven suonikohjuvuoto",
-    "salmonella",
-    "salmonellatartunta",
-    "salmonelloosi",
-    "sappirefluksi",
-    "scleroderma",
-    "seborrooinen dermatiitti",
-    "seborrooinen ihottuma",
-    "seborrooinen keratoosi",
-    "selkäydinkanavan ahtauma",
-    "selkäydintulehdus",
-    "sentronukleaarinen myopatia",
-    "sepelvaltimoahtauma",
-    "sepelvaltimon spontaani dissekaatio",
-    "sepelvaltimotauti",
-    "septinen artriitti",
-    "sidekalvotulehdus",
-    "siirtymäepiteelikarsinooma",
-    "sikiön erytroblastoosi",
-    "silmäkuopan selluliitti",
-    "silmänpainetauti",
-    "silmävyöruusu",
-    "sinuiitti",
-    "sisäänpäinkarsastus",
-    "sivuontelotulehdus",
-    "skitsofrenia",
-    "skitsoidi persoonallisuushäiriö",
-    "skitsotyyppinen persoonallisuushäiriö",
-    "spitaali",
-    "spondylartriitti",
-    "spondyliitti",
-    "stafylokokki-infektio",
-    "stafylokokkikeuhkokuume",
-    "stiff person -oireyhtymä",
-    "strongyloidiaasi",
-    "subarachnoid hemorrhage",
-    "suolentukkeuma",
-    "suolitukos",
-    "suonikohjut",
-    "suonikohjutauti",
-    "suun sieni-infektio",
-    "sydämen vajaatoiminta",
-    "sydänkasvain",
-    "sydänlihaksen hapenpuute",
-    "sydänlihasiskemia",
-    "sydänläppävika",
-    "sydänsairaus",
-    "sydäntauti",
-    "syklinen neutropenia",
-    "sylkirauhaskasvain",
-    "sytomegalovirus",
-    "sytomegalovirusinfektio",
-    "syylänkaltainen pigmenttiluomi"
+    "neovaskulaarinen glaukooma",
+    "neuroblastooma",
+    "neuroosi",
+    "neurotrofinen keratopatia",
+    "nuha",
+    "näärännäppy",
+    "obsolete hypertelorism",
+    "obsolete hyperuricemia",
+    "obsolete neurogenic bladder",
+    "okasolusyöpä",
+    "pahanlaatuinen kasvain",
+    "pakko-oireinen häiriö",
+    "papillaarinen sidekalvotulehdus",
+    "paranasal sinus neoplasm",
+    "paranoidinen persoonallisuushäiriö",
+    "parapsoriaasi",
+    "paratyfus",
+    "peptinen haava",
+    "peptinen haavatauti",
+    "perinnöllinen angioödeema",
+    "perinnöllinen hemokromatoosi",
+    "perinnöllinen kaljuuntuminen",
+    "periodinen paralyysi",
+    "pitkäaikainen masennus",
+    "pitkäaikainen poskiontelotulehdus",
+    "pneumokystiskeuhkokuume",
+    "pneumokystoosi",
+    "pohjukaissuolen haava",
+    "pohjukaissuolen tukos",
+    "polttava suu -oireyhtymä",
+    "ponnihäntäoireyhtymä",
+    "poskiontelotulehdus",
+    "posturaalinen takykardiaoireyhtymä",
+    "pre-eklampsia",
+    "preeklampsia",
+    "priapismi",
+    "primaarinen amyloidoosi",
+    "primaarinen hyperoksaluria",
+    "primaarinen ihon B-solulymfooma",
+    "progesteronireseptorinegatiivinen rintasyöpä",
+    "pseudoakondroplasia",
+    "pseudoallergia",
+    "psoriaasi",
+    "pulmonaalihypertensio",
+    "pulmonary arteriovenous malformation",
+    "pusutauti",
+    "pyelonefriitti",
+    "pyruvaattikinaasin puutos",
+    "rabdoidikasvain",
+    "rakkulainen märkärupi",
+    "rasitusanafylaksia",
+    "raskausmyrkytys",
+    "raskausosteoporoosi",
+    "relapsoiva MS-tauti",
+    "relapsoiva-remittoiva multippeliskleroosi",
+    "renal cell carcinoma",
+    "retiniitti",
+    "reumatoidiartriitti",
+    "rhabdomyosarcoma",
+    "riniitti"
   ],
-  "failed": 2,
-  "news": [
-    {
-      "id": "7730a698c973",
-      "title": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi. - Vietnam.vn",
-      "published": "2026-12-19T09:43:46+00:00",
-      "summary": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3g5WDdkMUk4Z2Vndl84NGZXR3QtRENjNXJPcUUwcVhOMlhQdWpPZ1NQVHlramVHYVlIdWs4V1NhS0RPOHhnZW85WWVZSTdGWlNSSkdtNWg2c1hHTTR0SGg2ZkY3ZV9uTmJSMzUtdTZ0Y1J3dHBqNVgtaW1oYVp3UEpjc3dYZ2QyNEthMTF3ZFBrMGtjbkZaMkRSZExnLXhOUk9rdA?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "622304fc1ccf",
-      "title": "Helsinkiläinen lihatukku ei tutkinut salmonellaa tarpeeksi – sai uhkasakot | Paikalliset - Helsingin Uutiset",
-      "published": "2026-12-19T07:00:00+00:00",
-      "summary": "Helsinkiläinen lihatukku ei tutkinut salmonellaa tarpeeksi – sai uhkasakot | Paikalliset&nbsp;&nbsp;Helsingin Uutiset",
-      "sources": [
-        {
-          "name": "Helsingin Uutiset",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzRkJ3STlpWDlrSklzdXFXaU5UaDgxeFA3MVg5cjlNekJIWDFpNXZPbjhyWkVMVHBreUI4c1BDQmFOWkxFbDBTVk02d21zckNCbFF5XzhXQnk1VzB4Ung5VE9n?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "8732914dfb1b",
-      "title": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan” - Aamulehti",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan”&nbsp;&nbsp;Aamulehti",
-      "sources": [
-        {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ma3hDTmVIVE1VWVNqNU5lZDViR0U4eDVGM3JEQmlQMDN4dDZwVVFrSGktVHgwRkJPSF9hZFhQcFM1M3Q3RzM1T2tKQllXNGJHUFZSMGdhVlRVNlc3cWVnN08xWll1Zw?oc=5"
-        }
-      ],
-      "query": "sepelvaltimotauti"
-    },
-    {
-      "id": "10c0578edbe0",
-      "title": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari. - Vietnam.vn",
-      "published": "2026-12-17T12:21:36+00:00",
-      "summary": "Terveysvakuutus - jokaisen perheen turvallisuuden tukipilari.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uZE5Za3hLZXRtMEQtejdlUUt2NWplbHV3bmtYOU5TNGppUG4tZ3o4a19ESW9LX01fekhRa0FCanhYal9sTW8yWlpjc2ZqTlRnS3diR1VwRXJCZTc2YmhIWDR5Q2pTWjBjQWctREd3eU52b3VwNW1Kbzl2RkhBUQ?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "4d4ee0f57ef8",
-      "title": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\" - Vietnam.vn",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtQW9SLWxmYUxxWkpic1ZUbzI3dUxRbGFMRUdzdTRrMmprdUF0eHVrSUdPb3lhVU1rczVDYWxCdzhXRGM1MF9fSlRpV1ZUUVc1aHNla0RidnlseXNmMlkwY2N5Zm5jTnNLT3ZFSjlPQQ?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "88243eb3dfa8",
-      "title": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVV4ZTBWdVNRdVBCWURqTU50YnVScXBvbVhVVHpvOWdFMnoxUV9tcElfaVBwQ3RRdkJhUjVPdGl4N0lnRk1yRnVwRWtNQ1ZTamlfQUxVNEZnS2dPSGI5QjNXODNJcUd6Z2hrd21JYjhENWktR0lEZlB3YjJQTWozY0hHU3lqbVdQZUJn?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "10ab1d66f70f",
-      "title": "Korkea kaliumtaso: syyt, uusintatesti, hälytysmerkit - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Korkea kaliumtaso: syyt, uusintatesti, hälytysmerkit&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQko4MVE2LTBjdmdUNkhmM1lJRjNHQndyTDl0VFU1OHpjaHhVNlZCMGNvMHRDYWctNHp5Umt1Mzh3NENBd3JWR3VaOXMyczVRVDZibUs2eGlHTjJlekt5QVJ5SlNfS1VqOXdSdUVYaEg1M3FwR29MMFk1OXNBS2p0RDBXM084aHRjZlAxdUF3YmFCT3hhV0hR?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "3a8868aa8841",
-      "title": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FoZ0lrTlRweUNCMVczaDQ3dEtZQUtOY01RVXpSeVFxNVhhVEpRSkUySVNqc3h3SXhxTUVzVDVPSEQyUWlZRktOckpQajhWeFZWelpjdHJGcTBVby1yRnFOZUR1b0k2RDVjWjZHR0tGN3h0RXNCdkxKdmg2YmVBSjhzSkpWU3A5YXlQeDNtZ2FOdEZZWmlGUkpDZkVXZw?oc=5"
-        }
-      ],
-      "query": "sydämen vajaatoiminta"
-    },
-    {
-      "id": "09b2aa902082",
-      "title": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa. - Vietnam.vn",
-      "published": "2026-12-17T18:24:27+00:00",
-      "summary": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYU5DbHV3eFI1SThIOUJoZ3E3RzV5SE91ZmxDQ1BpVmQ3d3BIWmI3VHFoRjEzbGRsazNuQnNEZVAyanYxWDk4bkNSUWRjS21GYTA4WXpmaGhNN0V3bC1LaUR3NmFOMWxFLTZvbERJN2JhUWFVSmpQU0pXNjdLT1JuVlhvVjFWT3ZXRW5fVktjUzExakU?oc=5"
-        }
-      ],
-      "query": "sydänsairaus"
-    },
-    {
-      "id": "b0524c95fd74",
-      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta - Anna.fi",
-      "published": "2026-12-16T04:30:00+00:00",
-      "summary": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta&nbsp;&nbsp;Anna.fi",
-      "sources": [
-        {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
-        }
-      ],
-      "query": "sydänsairaus"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }

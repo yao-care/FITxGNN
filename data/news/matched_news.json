@@ -1,27 +1,8 @@
 {
-  "last_updated": "2026-12-21T16:17:49.919607+00:00",
-  "total_count": 55,
+  "last_updated": "2026-12-21T23:15:15.281989+00:00",
+  "total_count": 53,
   "matched_count": 46,
   "news": [
-    {
-      "id": "791c1781ee9f",
-      "title": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.",
-      "published": "2026-12-21T12:00:00+00:00",
-      "summary": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kasvain"
-        }
-      ]
-    },
     {
       "id": "88ace6fa9d2a",
       "title": "Joulun polttavaan pulmaan löytyy apua - Hyvä Terveys",
@@ -31,19 +12,6 @@
         {
           "name": "Hyvä Terveys",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWVENFRVSnNybElGX1lCNzRlZ044ZE04UVJWbDgxTktESGdjdTNSVE5xaUhCUjJfUGMwdVVnQjlGdFJ1aW1hTjhTYklrWk9DcWVWUFlDMDFWdWtZbXFNSjhMd1FiWGtFMDk4VTJGT0w5RzNlZGpsUzNGcFdWN3NKWUVqMl9ZcS1aNlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "10879bbeff04",
-      "title": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRThWUjVoQnlHZ2s1VmpHUEhSWjUwNEVmaWZ1RHdhZFEyMWxJZEVUd2w3bWRMSUtOYXJhZXhfbHV1TFNnR25PT2lfUlJSN3VtNVJCWW9EVTRtWkM0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -88,19 +56,6 @@
       "matched_keywords": []
     },
     {
-      "id": "7d8a632d7428",
-      "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYXQyR2NpNHZfemQxeVBmWnlXWDNicTdvc1g4ZmNxaWM5NVJvZHhRcEF6YWdxMnlJYmNHVFRXd2Y4WnFtb0F1dGsyMS1uUEJSbXpSMW1aOXpaVzND?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "1cd2a0f1102f",
       "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
       "published": "2026-12-04T08:00:00+00:00",
@@ -138,6 +93,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "791c1781ee9f",
+      "title": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain"
+        }
+      ]
     },
     {
       "id": "b0524c95fd74",

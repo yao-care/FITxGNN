@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-20T23:53:06.328849+00:00",
+  "generated": "2026-12-21T06:14:20.007022+00:00",
   "count": 45,
   "news": [
+    {
+      "id": "b0524c95fd74",
+      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta",
+      "published": "2026-12-16T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Anna.fi",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sydänsairaus",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä",
@@ -580,31 +605,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b0524c95fd74",
-      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta",
-      "published": "2026-12-16T04:30:00+00:00",
-      "sources": [
-        {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "sydänsairaus",
-          "related_drugs": [
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
             }
           ]
         }

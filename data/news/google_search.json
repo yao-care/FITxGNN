@@ -1,291 +1,187 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T23:52:10.445965+00:00",
-  "count": 17,
+  "fetched_at": "2026-12-21T06:13:24.993016+00:00",
+  "count": 9,
   "queries": [
-    "Lewyn kappaleiden tauti",
-    "Liposarkooma",
-    "Luminaalinen A- tai B-rintakasvain",
-    "Luokittelematon munuaissolusyöpä",
-    "Lymen tauti",
-    "Lääkkeen aiheuttama osteoporoosi",
-    "MALS",
-    "MEN-oireyhtymä",
-    "MGUS",
-    "MS-tauti",
-    "Maksainfarkti",
-    "Maksaporfyria",
-    "Manian kaksisuuntainen mielialahäiriö",
-    "Matomainen ihoatrofia",
-    "May-Thurnerin oireyhtymä",
-    "Migreeni",
-    "Mitokondrion oksidatiivisen fosforylaation häiriö",
-    "Monirauhasneoplasia",
-    "Multippeli endokriininen neoplasia",
-    "Munuaisluustotauti",
-    "Munuaisperäinen hypourikemia",
-    "Munuaistiehyeiden asidoosi",
-    "Myelodysplastinen oireyhtymä",
-    "Mönckebergin skleroosi",
-    "Naisen rintasyöpä",
-    "Nefrogeeninen antidiureesioireyhtymä",
-    "Nenänielun teratoomaa",
-    "Nenäontelon sairaus",
-    "Neuroottinen häiriö",
-    "Nikamasairaus",
-    "Obstruktiivinen keuhkosairaus",
-    "Omskin verenvuotokuume",
-    "PCP-keuhkokuume",
-    "PLA2G6-liitännäinen neurodegeneraatio",
-    "POTS",
-    "PPHN",
-    "Pagetin tauti",
-    "Pancoastin kasvain",
-    "Parameningeaalinen alkioperäinen rabdomyosarkooma",
-    "Paratyfoidikuume",
-    "Phelan-McDermidin oireyhtymä",
-    "Pienisoluinen keuhkosyöpä",
-    "Pistemäinen epiteelin keratokonjunktiviitti",
-    "Pohjukaissuolen haavauma",
-    "Postmenopausaalinen osteoporoosi",
-    "Primaarinen ihon T-solulymfooma",
-    "Primaarinen perinnöllinen glaukooma",
-    "Primaarinen verihiutaleiden vapautumishäiriö",
-    "Prinzmetalin angina",
-    "Progesteronireseptoripositiivinen rintasyöpä",
-    "Proksimaalinen 16p11.2-mikrodeleetiosyndrooma",
-    "Pseudo-von Willebrandin tauti",
-    "Pälvikaljuus",
-    "Päänahan yksinkertainen hypotrikoosi",
-    "Päänsärkyhäiriö",
-    "Quincken edeema",
-    "Rapykkä",
-    "Rasmussenin enkefaliitti",
-    "Rasmussenin subakuutti enkefaliitti",
-    "Raynaud'n oireyhtymä"
+    "rintasyövän normaalin kaltainen alatyyppi",
+    "ruokatorven haava",
+    "ruokatorven haavauma",
+    "ruokatorven kandidiaasi",
+    "ruokatorven sairaus",
+    "ruokatorven sammas",
+    "ruokatorven suonikohjut",
+    "ruokatorven suonikohjuvuoto",
+    "salmonella",
+    "salmonellatartunta",
+    "salmonelloosi",
+    "sappirefluksi",
+    "scleroderma",
+    "seborrooinen dermatiitti",
+    "seborrooinen ihottuma",
+    "seborrooinen keratoosi",
+    "selkäydinkanavan ahtauma",
+    "selkäydintulehdus",
+    "sentronukleaarinen myopatia",
+    "sepelvaltimoahtauma",
+    "sepelvaltimon spontaani dissekaatio",
+    "sepelvaltimotauti",
+    "septinen artriitti",
+    "sidekalvotulehdus",
+    "siirtymäepiteelikarsinooma",
+    "sikiön erytroblastoosi",
+    "silmäkuopan selluliitti",
+    "silmänpainetauti",
+    "silmävyöruusu",
+    "sinuiitti",
+    "sisäänpäinkarsastus",
+    "sivuontelotulehdus",
+    "skitsofrenia",
+    "skitsoidi persoonallisuushäiriö",
+    "skitsotyyppinen persoonallisuushäiriö",
+    "spitaali",
+    "spondylartriitti",
+    "spondyliitti",
+    "stafylokokki-infektio",
+    "stafylokokkikeuhkokuume",
+    "stiff person -oireyhtymä",
+    "strongyloidiaasi",
+    "subarachnoid hemorrhage",
+    "suolentukkeuma",
+    "suolitukos",
+    "suonikohjut",
+    "suonikohjutauti",
+    "suun sieni-infektio",
+    "sydämen vajaatoiminta",
+    "sydänkasvain",
+    "sydänlihaksen hapenpuute",
+    "sydänlihasiskemia",
+    "sydänläppävika",
+    "sydänsairaus",
+    "sydäntauti",
+    "syklinen neutropenia",
+    "sylkirauhaskasvain",
+    "sytomegalovirus",
+    "sytomegalovirusinfektio",
+    "syylänkaltainen pigmenttiluomi"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "cf5a60d70595",
-      "title": "Terveyserot | Naiset ovat sairaampia kuin miehet, ja syy voi olla lääketieteessä - Jämsän Seutu",
-      "published": "2026-12-19T10:00:00+00:00",
-      "summary": "Terveyserot | Naiset ovat sairaampia kuin miehet, ja syy voi olla lääketieteessä&nbsp;&nbsp;Jämsän Seutu",
-      "sources": [
-        {
-          "name": "Jämsän Seutu",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95N1VrQmhweE8xQXh4RkllckZodjdPZmdMMXBTZ1F3Y2NpZWJqa2V3ZW5FbHQwcWdFU25rMjZSRzFOdXljaTU0VS1aRTdndFgwVWhWSTI0M1JuMEk5ZHZvSW9wWnBubVNhSDhSSw?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "fd8fb9812a85",
-      "title": "Kansanedustaja pahoittelee käytöstään ravintolassa: “Minäkin voin epäonnistua” - Iltalehti",
-      "published": "2026-12-17T14:37:36+00:00",
-      "summary": "Kansanedustaja pahoittelee käytöstään ravintolassa: “Minäkin voin epäonnistua”&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBleGxSbEJoZWZxM2oxeFhJMUU2TUhGTi0tY21vUnlteHRtckZvVmN3SDdlY1VkRnhCaGM0dDU2UU1OZjVrUldNZmhCVFl6Vm1WUnZkMHNGUDBTQmRjT2ZDS2xUSFJ5TVhnVDV6VDM1elhYYk5QSy1TajltRQ?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "ccff333553be",
-      "title": "Ville Merinen kertoo: Viimeisillään raskaana olevaa ja MS-tautia sairastavaa vaimoa uhkaillaan Seiskan nostattaman ravintolakohun jälkeen - Gekkonen",
-      "published": "2026-12-17T10:55:00+00:00",
-      "summary": "Ville Merinen kertoo: Viimeisillään raskaana olevaa ja MS-tautia sairastavaa vaimoa uhkaillaan Seiskan nostattaman ravintolakohun jälkeen&nbsp;&nbsp;Gekkonen",
-      "sources": [
-        {
-          "name": "Gekkonen",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV2JQYXd3ajlKQ3F0WnJQNW82MEFtMEZRQTZEd1dybk5yX1N3TFhMY05Vd1N1amdGbEwtVnRZb0dPRC1Db0p1MGtDS3VkeTRqVGptck5neFJzSkdDVzJSbkN5UnlPQVh6SThDT2hUZmthSjVZVi1ZSjdOaU51dXFQbXNXQURXMlE3RXd5Tm5QT1RQU3ZnS0FIWDE5TmFoUTI5N3NjTVhkZzl0ZkljUkJvSDUwTTBNcXdZLXZVdGxpWWdLOE1MM2ZKRXQ5Zk9WNGdYbnZ4SDhqRGlVTWoyMXJTVXRoeGo4Zw?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "b9b8b1b51376",
-      "title": "Christina Applegate kärsii piinaavista oireista – surullinen tilanne paljastui - Ilta-Sanomat",
-      "published": "2026-12-16T20:25:00+00:00",
-      "summary": "Christina Applegate kärsii piinaavista oireista – surullinen tilanne paljastui&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IRnJwd1VzMEFpSEJkMUI4NXJmZk0zS1YxN0llaGlfeWpqZ051LWJpRmhkMW1SQW9QQmd5Q09mb3FlNG5VREhxemM2WE96amR0ZGh6aHdPM1BNZVk?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "0e189d5fa7c5",
-      "title": "Kolumni: Kannattiko säästää? - Kainuun Sanomat",
-      "published": "2026-12-14T18:45:00+00:00",
-      "summary": "Kolumni: Kannattiko säästää?&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWHcxV0RsZW5zTlM3cFQyMkE5ZjEzc2syQ2huWnc2MWR1dVo0STR6OXZLRVo3S3NHVWVvWl84MnhTaFI1UTh3ZFd4RC1tb29kVC00WWJoQTEwRGxYSEpuX3JBOU5VeV9mX3p5RjVHMzd5Ml9B?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "468114de9845",
-      "title": "Pääkirjoitus 15.12.2026 | Rydmanin lahtikirves iskee Gloriaan - Keskisuomalainen",
-      "published": "2026-12-14T18:00:00+00:00",
-      "summary": "Pääkirjoitus 15.12.2026 | Rydmanin lahtikirves iskee Gloriaan&nbsp;&nbsp;Keskisuomalainen",
-      "sources": [
-        {
-          "name": "Keskisuomalainen",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fNk9ZbzlfMy1KLTN4SHdBNHRTcXkyRDY0NlVHcXcwaFFwM1Q1U2JUVnJqZENPSVpMR3d6eUFKd2RsZ2x3R015ajE0bk1KV3Q3OWlvdEdnLTNyZGZQZ2dseg?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "3b605f468d92",
-      "title": "Narskuttelu unessa ja valveilla liittyy eri terveystekijöihin: käsi-ihottuma oli uusi löydös - Findance.com",
-      "published": "2026-12-16T08:45:00+00:00",
-      "summary": "Narskuttelu unessa ja valveilla liittyy eri terveystekijöihin: käsi-ihottuma oli uusi löydös&nbsp;&nbsp;Findance.com",
-      "sources": [
-        {
-          "name": "Findance.com",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZktwVWJIZjB6Tm55RFhVUlUzcktIcFlmeVN2Vk16aDBBeURjVUFaekl5X0JGZ2R4QnV2SGFWSnNCZkJTSE81U0E3TWRhcFV1Z1BnNUY5bV9CTmN3LUZFMGdGSmY4d2l1Z1Q5MlpEVVo5a1Njc1pSa1M5OG9KN0hDYjBWNGVVSDcwTzJQRkFJM0cydGVqYUZCampVbV9yZ3RQalQtQS1ocy12MWp0bXUwV1h2LW5RVWtHUWRtay1hYi1GUEZXWHVEeGhwOWc?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "4f6b9080e7d2",
-      "title": "Hampaiden narskutteluun liittyvät terveystekijät vaihtelevat unessa ja valveilla | Oulun yliopisto - STT Info",
-      "published": "2026-12-16T04:44:00+00:00",
-      "summary": "Hampaiden narskutteluun liittyvät terveystekijät vaihtelevat unessa ja valveilla | Oulun yliopisto&nbsp;&nbsp;STT Info",
-      "sources": [
-        {
-          "name": "STT Info",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbmxybEF6QzY0WGdnNGdrZTVvRFM0QTBScjhwS2loeE9rQUs0LWZ4SE9pbGYtd200eXJHMmZMM2xNQkFaaFdzcV9GcHdVY0d1QmRQYmFOSHFocnMxT0VqYV9FV3ZRSEVQbDg5Y2xpQ25iWUtVMnY2VTlxTl9zSUkwR1ZUb3AwOGliTDBlUHp0X1Fhbi1QdTJENUZ5T0FaaWVXS2J3a3NyMnU0eDM4TnV5ek1FQ2J0M2dLWGF2Ylg0S0MyUzVxRHp3YWJYNXdYWUVZWlZXSTRuZEwzcVoyYmtEVnB2RQ?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "c0e7f412c246",
-      "title": "”Monien sairauksien ymmärrys perustuu miehiltä kerättyyn dataan” - Lääkärilehti",
-      "published": "2026-12-15T06:43:00+00:00",
-      "summary": "”Monien sairauksien ymmärrys perustuu miehiltä kerättyyn dataan”&nbsp;&nbsp;Lääkärilehti",
-      "sources": [
-        {
-          "name": "Lääkärilehti",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdVlzRHM1UmxPMTdrek56N1l0U2ZERlRCWmNoTkV2YXhVN1RwVE1BYWt1RW00QnpmTl9Ub3FqdzdncEs5S19xSXZzY1p2Qi1NUHBiVTVaR3l5eFY5WFl1ZFFtalM2NnFrVVQtRHM4NUtEYUlmUERocWM3LU1jUVpDYTBzN2lPTlQxVDJ1b0pfVmNsMDRWeDNaV1NobFVvUENNMzZVMkhWSjVHZkk?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "797b69a804af",
-      "title": "Novo Nordiskin Glemway sai FDA:n hyväksynnän pitkäaikaiseen painonpudotukseen - Securities.io",
-      "published": "2026-12-17T22:47:05+00:00",
-      "summary": "Novo Nordiskin Glemway sai FDA:n hyväksynnän pitkäaikaiseen painonpudotukseen&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGgyRkw5VHdjYThLY1JwY0luWWFuOW1PZE9rWGppQVVJcHVEMmRSN1NZM05QTm9zVzRIOWg5LTM3X1RKdU9LRk5ZV3JBY0lrWVdKRk1CMGd4ODM3dHR6UHJuOFpPU3VFa0pXVlJwQzl4RjBZamtkUjVhSy02Z28tTVJqUXlsSzFmZDBHQlAtZ0ZtbW9KMm5mNzlvNkw?oc=5"
-        }
-      ],
-      "query": "Multippeli endokriininen neoplasia"
-    },
-    {
-      "id": "af03f51c7dc1",
-      "title": "Varhainen havaitseminen ja tehokas hoito vähentävät tarttumattomien tautien aiheuttamaa taakkaa. - Vietnam.vn",
-      "published": "2026-12-19T15:35:10+00:00",
-      "summary": "Varhainen havaitseminen ja tehokas hoito vähentävät tarttumattomien tautien aiheuttamaa taakkaa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7730a698c973",
+      "title": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi. - Vietnam.vn",
+      "published": "2026-12-19T09:43:46+00:00",
+      "summary": "Hung Yen: Ehdotettuja ratkaisuja tuoreen lihan mikrobikontaminaation torjumiseksi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHdCUzVtWnUwX05QbzN0aWdSYVhGODRkWmxSSUltRTA3bGR0N2QwdUdZeXBabFhjMlpLbHo5cV8wRURUaFlUY1dVcG1WWG42OGVsOTJvRXlVTUxyOHV1VWQ1RlVvUTgyZFRRZ2w5NVVUSVB5SFZzNjdQd1Z5Tlg0QXJRX3Q0M3hPSGc0Z0J4UDE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3g5WDdkMUk4Z2Vndl84NGZXR3QtRENjNXJPcUUwcVhOMlhQdWpPZ1NQVHlramVHYVlIdWs4V1NhS0RPOHhnZW85WWVZSTdGWlNSSkdtNWg2c1hHTTR0SGg2ZkY3ZV9uTmJSMzUtdTZ0Y1J3dHBqNVgtaW1oYVp3UEpjc3dYZ2QyNEthMTF3ZFBrMGtjbkZaMkRSZExnLXhOUk9rdA?oc=5"
         }
       ],
-      "query": "Obstruktiivinen keuhkosairaus"
+      "query": "salmonella"
     },
     {
-      "id": "9ae45e547b65",
-      "title": "Yleisurheilija Viivi Lehikoiselle tehtiin 40 minuutin testi – sykelukemat pysäyttävät: ”Ilman, että tein mitään” - Apu360",
-      "published": "2026-12-16T15:14:53+00:00",
-      "summary": "Yleisurheilija Viivi Lehikoiselle tehtiin 40 minuutin testi – sykelukemat pysäyttävät: ”Ilman, että tein mitään”&nbsp;&nbsp;Apu360",
+      "id": "622304fc1ccf",
+      "title": "Helsinkiläinen lihatukku ei tutkinut salmonellaa tarpeeksi – sai uhkasakot | Paikalliset - Helsingin Uutiset",
+      "published": "2026-12-19T07:00:00+00:00",
+      "summary": "Helsinkiläinen lihatukku ei tutkinut salmonellaa tarpeeksi – sai uhkasakot | Paikalliset&nbsp;&nbsp;Helsingin Uutiset",
       "sources": [
         {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMVdyV29McGtMb2tjQ0c2YVprZ2ZnWWNMX2lLTW5UNTdXWUZHaVV3OTdzMjBwRjRDdzNSOFRQVndxbmt3NDB2c29lb2Nwa2duOGpIcHZxUVBKbkhzQlp4ZDFFakFRSU02b3kxOWl2UXhsNzZNaVB4ZUJZa1JfNmlMV29yZWFDWHFtQzRFZ3ZEOFNhUjA5U0d6WmNoTFA4TGpGSDhMaUZfQjdGSm1BemkzM3poYXZxeG9HSHRIeWVJYVNWMlp6eW9ta0kzYzkyQV9NSHZBVUFNd3BFQWt2?oc=5"
+          "name": "Helsingin Uutiset",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzRkJ3STlpWDlrSklzdXFXaU5UaDgxeFA3MVg5cjlNekJIWDFpNXZPbjhyWkVMVHBreUI4c1BDQmFOWkxFbDBTVk02d21zckNCbFF5XzhXQnk1VzB4Ung5VE9n?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "salmonella"
     },
     {
-      "id": "9febb7f03b6e",
-      "title": "Yleisurheilu | Viivi Lehikoisen sairauteen ei ole parantavaa pilleriä, sanoo ylilääkäri - HS.fi",
-      "published": "2026-12-16T09:25:00+00:00",
-      "summary": "Yleisurheilu | Viivi Lehikoisen sairauteen ei ole parantavaa pilleriä, sanoo ylilääkäri&nbsp;&nbsp;HS.fi",
+      "id": "8732914dfb1b",
+      "title": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan” - Aamulehti",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "Sydänlääkäri varoittaa joulun vaarallisesta ajatusvirheestä – ”Meillä on valitettavasti lukuisia tällaisia tapauksia koko ajan”&nbsp;&nbsp;Aamulehti",
       "sources": [
         {
-          "name": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UeXZhZk40SEdZbTl2eUFxZzJhekxGZ2VGZ1dqb1pfVXk5cFJXYXp6aVNMd01PQk5hZ0hHZDgxV2t6WDVIaWFxclpqSFpVNGI0UGhGUnFXTmlWV243?oc=5"
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ma3hDTmVIVE1VWVNqNU5lZDViR0U4eDVGM3JEQmlQMDN4dDZwVVFrSGktVHgwRkJPSF9hZFhQcFM1M3Q3RzM1T2tKQllXNGJHUFZSMGdhVlRVNlc3cWVnN08xWll1Zw?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "sepelvaltimotauti"
     },
     {
-      "id": "ff11c4610557",
-      "title": "Viivi Lehikoinen sai diagnoosin – Tällaisesta sairaudesta on kyse - Iltalehti",
-      "published": "2026-12-14T16:43:32+00:00",
-      "summary": "Viivi Lehikoinen sai diagnoosin – Tällaisesta sairaudesta on kyse&nbsp;&nbsp;Iltalehti",
+      "id": "4d4ee0f57ef8",
+      "title": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\" - Vietnam.vn",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Kun vaatteita voidaan käyttää \"lääketieteellisenä stetoskooppina\"&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOODZjaDcwb2NLODYwOFcxX1RTOEhaZTNsbW1pYmlCVVlHWGc3TnpoSVdMaEFEX2Q4SHV1YWxGbHcxcUhLcUV4N0RaRGZEbFF0eWJwaVBaMGRRVEdacVdHVjM0Xzg4WW8xZU15eEtZR2x4OVlpYWhFWHV3YzJDOUpVWGdn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtQW9SLWxmYUxxWkpic1ZUbzI3dUxRbGFMRUdzdTRrMmprdUF0eHVrSUdPb3lhVU1rczVDYWxCdzhXRGM1MF9fSlRpV1ZUUVc1aHNla0RidnlseXNmMlkwY2N5Zm5jTnNLT3ZFSjlPQQ?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "sydämen vajaatoiminta"
     },
     {
-      "id": "faa65692bd3d",
-      "title": "Viivi Lehikoinen: POTS - Ilta-Sanomat",
-      "published": "2026-12-14T15:22:00+00:00",
-      "summary": "Viivi Lehikoinen: POTS&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "88243eb3dfa8",
+      "title": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Onko korkea NT-proBNP vaarallista? Raja-arvot ja syyt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVV4ZTBWdVNRdVBCWURqTU50YnVScXBvbVhVVHpvOWdFMnoxUV9tcElfaVBwQ3RRdkJhUjVPdGl4N0lnRk1yRnVwRWtNQ1ZTamlfQUxVNEZnS2dPSGI5QjNXODNJcUd6Z2hrd21JYjhENWktR0lEZlB3YjJQTWozY0hHU3lqbVdQZUJn?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "sydämen vajaatoiminta"
     },
     {
-      "id": "572c294dd128",
-      "title": "Viivi Lehikoisella diagnosoitiin autonomisen hermoston häiriö – ”Nyt meillä on hoitosuunnitelma” - Yle",
-      "published": "2026-12-14T13:18:16+00:00",
-      "summary": "Viivi Lehikoisella diagnosoitiin autonomisen hermoston häiriö – ”Nyt meillä on hoitosuunnitelma”&nbsp;&nbsp;Yle",
+      "id": "10ab1d66f70f",
+      "title": "Korkea kaliumtaso: syyt, uusintatesti, hälytysmerkit - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Korkea kaliumtaso: syyt, uusintatesti, hälytysmerkit&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KLWppNnZlRC1weEtuSkFpaTliS0tXNXZZbkI0SmN0WjFKOWdDVEkyWmtXSS13SUhFTHlXcXZsMTVTQQ?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQko4MVE2LTBjdmdUNkhmM1lJRjNHQndyTDl0VFU1OHpjaHhVNlZCMGNvMHRDYWctNHp5Umt1Mzh3NENBd3JWR3VaOXMyczVRVDZibUs2eGlHTjJlekt5QVJ5SlNfS1VqOXdSdUVYaEg1M3FwR29MMFk1OXNBS2p0RDBXM084aHRjZlAxdUF3YmFCT3hhV0hR?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "sydämen vajaatoiminta"
     },
     {
-      "id": "bd771cefd981",
-      "title": "CStone sopinut FDA:n kanssa kahdesta ehdotetusta CS2009-keuhkosyöpätutkimuksesta - Securities.io",
-      "published": "2026-12-14T04:33:09+00:00",
-      "summary": "CStone sopinut FDA:n kanssa kahdesta ehdotetusta CS2009-keuhkosyöpätutkimuksesta&nbsp;&nbsp;Securities.io",
+      "id": "3a8868aa8841",
+      "title": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Mitä korkea laktaatti tarkoittaa? Sepsiksen tuolla puolen&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDRNZVJVakFzWHVHQ2NwYkl3U2RKQkZpMFA4akhPQUduTERobk5GZmh1TzRSaVNWTzBtT2NmWmlkbHNBRDZCY3pxcEJtN1JlaWhvaXM0c2d6RnctMHNYa0dDaEE2WklFbFVsOVdyQlNpcUlTd002a1lZbmVMeXBzRVpRakl2RWx4eGpLb0Z1TlJ6azNvRG1fTDFn?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FoZ0lrTlRweUNCMVczaDQ3dEtZQUtOY01RVXpSeVFxNVhhVEpRSkUySVNqc3h3SXhxTUVzVDVPSEQyUWlZRktOckpQajhWeFZWelpjdHJGcTBVby1yRnFOZUR1b0k2RDVjWjZHR0tGN3h0RXNCdkxKdmg2YmVBSjhzSkpWU3A5YXlQeDNtZ2FOdEZZWmlGUkpDZkVXZw?oc=5"
         }
       ],
-      "query": "Pienisoluinen keuhkosyöpä"
+      "query": "sydämen vajaatoiminta"
+    },
+    {
+      "id": "09b2aa902082",
+      "title": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa. - Vietnam.vn",
+      "published": "2026-12-17T18:24:27+00:00",
+      "summary": "Perinteisen ja modernin lääketieteen yhdistäminen kihtin ja aivohalvauksen hoidossa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYU5DbHV3eFI1SThIOUJoZ3E3RzV5SE91ZmxDQ1BpVmQ3d3BIWmI3VHFoRjEzbGRsazNuQnNEZVAyanYxWDk4bkNSUWRjS21GYTA4WXpmaGhNN0V3bC1LaUR3NmFOMWxFLTZvbERJN2JhUWFVSmpQU0pXNjdLT1JuVlhvVjFWT3ZXRW5fVktjUzExakU?oc=5"
+        }
+      ],
+      "query": "sydänsairaus"
+    },
+    {
+      "id": "b0524c95fd74",
+      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta - Anna.fi",
+      "published": "2026-12-16T04:30:00+00:00",
+      "summary": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta&nbsp;&nbsp;Anna.fi",
+      "sources": [
+        {
+          "name": "Anna.fi",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
+        }
+      ],
+      "query": "sydänsairaus"
     }
   ]
 }

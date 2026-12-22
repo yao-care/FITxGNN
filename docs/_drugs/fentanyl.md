@@ -5,6 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 188
 evidence_level: L5
 indication_count: 2
+drugbank_id: DB00813
 last_modified_at: 2026-11-24
 monitor_inn: "FENTANYL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]

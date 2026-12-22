@@ -3,7 +3,7 @@ layout: default
 title: Pelkkä mallin ennuste (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "442 lääkettä näytön tasolla L5 tällä sivustolla (Suomi), esim. Denosumab, Metformin, Metformin Hydrochloride, kunkin tärkein ennustettu käyttöaihe, keskitettyä EU-myyntilupaa (EMA) ja tarkistusloki."
+description: "435 lääkettä näytön tasolla L5 tällä sivustolla (Suomi), esim. Denosumab, Metformin, Metformin Hydrochloride, kunkin tärkein ennustettu käyttöaihe, keskitettyä EU-myyntilupaa (EMA) ja tarkistusloki."
 ---
 
 # Pelkkä mallin ennuste (L5)

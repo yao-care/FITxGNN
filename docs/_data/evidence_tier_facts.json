@@ -825,14 +825,14 @@
   }
  },
  "low": {
-  "count": 442,
+  "count": 435,
   "by_level": {
-   "L5": 442
+   "L5": 435
   },
-  "with_current": 438,
+  "with_current": 431,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 431,
+  "with_reviews": 425,
   "rows": [
    {
     "t": "Denosumab",
@@ -1088,17 +1088,6 @@
     "x": 0
    },
    {
-    "t": "Indacaterol Acetate",
-    "u": "/drugs/indacaterol-acetate/",
-    "l": "L5",
-    "i": "Nefrogeeninen antidiureesin sopimattoman erityksen oireyhtymä",
-    "lt": 10,
-    "lv": 8,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
-    "x": null
-   },
-   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -1108,17 +1097,6 @@
     "r": 4,
     "rs": "Poistettu: ”(nykyiset luvat peruutettu)”",
     "x": 0
-   },
-   {
-    "t": "Memantine Hydrochloride",
-    "u": "/drugs/memantine-hydrochloride/",
-    "l": "L5",
-    "i": "Keuhkoverenpainetauti",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
-    "x": null
    },
    {
     "t": "Telmisartan",
@@ -1418,17 +1396,6 @@
     "x": 0
    },
    {
-    "t": "Ivabradine Hydrochloride",
-    "u": "/drugs/ivabradine-hydrochloride/",
-    "l": "L5",
-    "i": "Hypertrikoosi",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
-    "x": null
-   },
-   {
     "t": "Miglustat",
     "u": "/drugs/miglustat/",
     "l": "L5",
@@ -1726,17 +1693,6 @@
     "x": 0
    },
    {
-    "t": "Fentanyl Citrate",
-    "u": "/drugs/fentanyl-citrate/",
-    "l": "L5",
-    "i": "Nefrogeeninen sopimaton antidiureesin oireyhtymä",
-    "lt": 3,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Golimumab",
     "u": "/drugs/golimumab/",
     "l": "L5",
@@ -1768,17 +1724,6 @@
     "r": 5,
     "rs": "Poistettu: ”Selvitys valmisteen nykyisestä saatavuudesta ja myyntiluvan tilasta Suomessa (peruutettujen…",
     "x": 0
-   },
-   {
-    "t": "Palonosetron Hydrochloride",
-    "u": "/drugs/palonosetron-hydrochloride/",
-    "l": "L5",
-    "i": "Migreeni",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
-    "x": null
    },
    {
     "t": "Pantoprazole",
@@ -2166,17 +2111,6 @@
     "x": 0
    },
    {
-    "t": "Degarelix Acetate",
-    "u": "/drugs/degarelix-acetate/",
-    "l": "L5",
-    "i": "hypertrichosis (disease)",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
-    "x": null
-   },
-   {
     "t": "Dexamethasone",
     "u": "/drugs/dexamethasone/",
     "l": "L5",
@@ -2263,17 +2197,6 @@
     "r": 3,
     "rs": "Poistettu: ”Lisäksi valmisteiden myyntiluvat Suomessa on peruutettu”",
     "x": 0
-   },
-   {
-    "t": "Ganirelix Acetate",
-    "u": "/drugs/ganirelix-acetate/",
-    "l": "L5",
-    "i": "hypertrichosis (disease)",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
-    "x": null
    },
    {
     "t": "Glucagon",

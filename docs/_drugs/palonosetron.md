@@ -5,6 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 327
 evidence_level: L4
 indication_count: 4
+drugbank_id: DB00377
 last_modified_at: 2026-11-24
 description: "Palonosetron: ennustettu uusi käyttöaihe Migreeni (migraine disorder) (näytön taso L4). Alkuperäinen käyttöaihe: Oksentelu, pahoinvointi (syöpähoitoihin liittyvä)"
 monitor_inn: "PALONOSETRON"

@@ -5,6 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 280
 evidence_level: L5
 indication_count: 4
+drugbank_id: DB01043
 last_modified_at: 2026-11-24
 monitor_inn: "MEMANTINE"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]

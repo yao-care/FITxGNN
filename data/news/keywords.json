@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 527,
+  "drug_count": 520,
   "drugs": [
     {
       "slug": "abacavir",
@@ -1378,17 +1378,6 @@
       "url": "/drugs/degarelix/"
     },
     {
-      "slug": "degarelix-acetate",
-      "name": "Degarelix Acetate",
-      "keywords": {
-        "en": [
-          "degarelix acetate"
-        ],
-        "fi": []
-      },
-      "url": "/drugs/degarelix-acetate/"
-    },
-    {
       "slug": "delamanid",
       "name": "Delamanid",
       "keywords": {
@@ -2104,17 +2093,6 @@
       "url": "/drugs/fentanyl/"
     },
     {
-      "slug": "fentanyl-citrate",
-      "name": "Fentanyl Citrate",
-      "keywords": {
-        "en": [
-          "fentanyl citrate"
-        ],
-        "fi": []
-      },
-      "url": "/drugs/fentanyl-citrate/"
-    },
-    {
       "slug": "ferric-maltol",
       "name": "Ferric Maltol",
       "keywords": {
@@ -2245,17 +2223,6 @@
         "fi": []
       },
       "url": "/drugs/ganirelix/"
-    },
-    {
-      "slug": "ganirelix-acetate",
-      "name": "Ganirelix Acetate",
-      "keywords": {
-        "en": [
-          "ganirelix acetate"
-        ],
-        "fi": []
-      },
-      "url": "/drugs/ganirelix-acetate/"
     },
     {
       "slug": "gefitinib",
@@ -2621,17 +2588,6 @@
       "url": "/drugs/indacaterol/"
     },
     {
-      "slug": "indacaterol-acetate",
-      "name": "Indacaterol Acetate",
-      "keywords": {
-        "en": [
-          "indacaterol acetate"
-        ],
-        "fi": []
-      },
-      "url": "/drugs/indacaterol-acetate/"
-    },
-    {
       "slug": "inotersen-sodium",
       "name": "Inotersen Sodium",
       "keywords": {
@@ -2773,17 +2729,6 @@
         "fi": []
       },
       "url": "/drugs/ivabradine/"
-    },
-    {
-      "slug": "ivabradine-hydrochloride",
-      "name": "Ivabradine Hydrochloride",
-      "keywords": {
-        "en": [
-          "ivabradine hydrochloride"
-        ],
-        "fi": []
-      },
-      "url": "/drugs/ivabradine-hydrochloride/"
     },
     {
       "slug": "ivosidenib",
@@ -3246,17 +3191,6 @@
         "fi": []
       },
       "url": "/drugs/memantine/"
-    },
-    {
-      "slug": "memantine-hydrochloride",
-      "name": "Memantine Hydrochloride",
-      "keywords": {
-        "en": [
-          "memantine hydrochloride"
-        ],
-        "fi": []
-      },
-      "url": "/drugs/memantine-hydrochloride/"
     },
     {
       "slug": "mepolizumab",
@@ -3862,17 +3796,6 @@
         "fi": []
       },
       "url": "/drugs/palonosetron/"
-    },
-    {
-      "slug": "palonosetron-hydrochloride",
-      "name": "Palonosetron Hydrochloride",
-      "keywords": {
-        "en": [
-          "palonosetron hydrochloride"
-        ],
-        "fi": []
-      },
-      "url": "/drugs/palonosetron-hydrochloride/"
     },
     {
       "slug": "panitumumab",
@@ -6216,7 +6139,6 @@
       "related_basis": {},
       "original_drugs": [
         "memantine",
-        "memantine-hydrochloride",
         "rivastigmine"
       ]
     },
@@ -7607,8 +7529,7 @@
         "ibuprofen",
         "leflunomide",
         "prasugrel",
-        "rivaroxaban",
-        "upadacitinib"
+        "rivaroxaban"
       ],
       "related_basis": {
         "abatacept": [
@@ -7684,12 +7605,6 @@
           }
         ],
         "rivaroxaban": [
-          {
-            "name": "brachydactyly-syndactyly syndrome",
-            "level": "L5"
-          }
-        ],
-        "upadacitinib": [
           {
             "name": "brachydactyly-syndactyly syndrome",
             "level": "L5"
@@ -7824,7 +7739,6 @@
         "lasmiditan",
         "lasmiditan-succinate",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "rimegepant",
         "thyrotropin-alfa"
@@ -7857,12 +7771,6 @@
         "palonosetron": [
           {
             "name": "atrofoderma vermiculata (atrophoderma vermiculata)",
-            "level": "L5"
-          }
-        ],
-        "palonosetron-hydrochloride": [
-          {
-            "name": "atrophoderma vermiculata",
             "level": "L5"
           }
         ],
@@ -7900,7 +7808,6 @@
         "lasmiditan",
         "lasmiditan-succinate",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "rimegepant",
         "thyrotropin-alfa"
@@ -7925,12 +7832,6 @@
           }
         ],
         "palonosetron": [
-          {
-            "name": "ulerythema ophryogenesis",
-            "level": "L5"
-          }
-        ],
-        "palonosetron-hydrochloride": [
           {
             "name": "ulerythema ophryogenesis",
             "level": "L5"
@@ -8132,7 +8033,6 @@
         "caffeine-citrate",
         "dexmedetomidine-hydrochloride",
         "indacaterol",
-        "indacaterol-acetate",
         "ketorolac",
         "phenylephrine"
       ],
@@ -8162,12 +8062,6 @@
           }
         ],
         "indacaterol": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "trigeminal autonomic cephalalgia",
             "level": "L5"
@@ -8658,13 +8552,8 @@
         "en": [
           "pseudo-von willebrand disease"
         ],
-        "fi": [
-          "Pseudo-von Willebrandin tauti"
-        ]
+        "fi": []
       },
-      "auto_terms": [
-        "Pseudo-von Willebrandin tauti"
-      ],
       "related_drugs": [
         "albutrepenonacog-alfa",
         "andexanet-alfa",
@@ -8692,8 +8581,7 @@
         "romiplostim",
         "simoctocog-alfa",
         "susoctocog-alfa",
-        "turoctocog-alfa",
-        "turoctocog-alfa-pegol"
+        "turoctocog-alfa"
       ],
       "related_basis": {
         "albutrepenonacog-alfa": [
@@ -8857,12 +8745,6 @@
             "name": "Pseudo-von Willebrandin tauti (pseudo-von Willebrand disease)",
             "level": "L5"
           }
-        ],
-        "turoctocog-alfa-pegol": [
-          {
-            "name": "pseudo-von Willebrand disease",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -8915,7 +8797,6 @@
         "simoctocog-alfa",
         "susoctocog-alfa",
         "turoctocog-alfa",
-        "turoctocog-alfa-pegol",
         "vonicog-alfa"
       ],
       "related_basis": {
@@ -9099,12 +8980,6 @@
             "level": "L5"
           }
         ],
-        "turoctocog-alfa-pegol": [
-          {
-            "name": "Ensisijainen verihiutaleiden vapautumishäiriö (primary release disorder of platelets)",
-            "level": "L5"
-          }
-        ],
         "vonicog-alfa": [
           {
             "name": "Verihiutaleiden primaarinen vapautumishäiriö (primary release disorder of platelets)",
@@ -9153,7 +9028,6 @@
         "simoctocog-alfa",
         "susoctocog-alfa",
         "turoctocog-alfa",
-        "turoctocog-alfa-pegol",
         "vonicog-alfa"
       ],
       "related_basis": {
@@ -9307,12 +9181,6 @@
             "level": "L5"
           }
         ],
-        "turoctocog-alfa-pegol": [
-          {
-            "name": "Glanzmann thrombasthenia",
-            "level": "L5"
-          }
-        ],
         "vonicog-alfa": [
           {
             "name": "Glanzmannin trombasteenia (Glanzmann thrombasthenia)",
@@ -9344,7 +9212,6 @@
         "simoctocog-alfa",
         "susoctocog-alfa",
         "turoctocog-alfa",
-        "turoctocog-alfa-pegol",
         "vonicog-alfa"
       ],
       "related_basis": {
@@ -9426,12 +9293,6 @@
             "level": "L5"
           }
         ],
-        "turoctocog-alfa-pegol": [
-          {
-            "name": "Scott syndrome",
-            "level": "L5"
-          }
-        ],
         "vonicog-alfa": [
           {
             "name": "Scott syndrome",
@@ -9461,7 +9322,6 @@
         "simoctocog-alfa",
         "susoctocog-alfa",
         "turoctocog-alfa",
-        "turoctocog-alfa-pegol",
         "vonicog-alfa"
       ],
       "related_basis": {
@@ -9526,12 +9386,6 @@
           }
         ],
         "turoctocog-alfa": [
-          {
-            "name": "bleeding diathesis due to a collagen receptor defect",
-            "level": "L5"
-          }
-        ],
-        "turoctocog-alfa-pegol": [
           {
             "name": "bleeding diathesis due to a collagen receptor defect",
             "level": "L5"
@@ -9566,7 +9420,6 @@
         "simoctocog-alfa",
         "susoctocog-alfa",
         "turoctocog-alfa",
-        "turoctocog-alfa-pegol",
         "vonicog-alfa"
       ],
       "related_basis": {
@@ -9631,12 +9484,6 @@
           }
         ],
         "turoctocog-alfa": [
-          {
-            "name": "hemorrhagic disorder due to a constitutional thrombocytopenia",
-            "level": "L5"
-          }
-        ],
-        "turoctocog-alfa-pegol": [
           {
             "name": "hemorrhagic disorder due to a constitutional thrombocytopenia",
             "level": "L5"
@@ -11128,7 +10975,6 @@
         "corifollitropin-alfa",
         "erdafitinib",
         "memantine",
-        "memantine-hydrochloride",
         "mexiletine-hydrochloride",
         "parecoxib-sodium",
         "prasugrel",
@@ -11162,12 +11008,6 @@
           }
         ],
         "memantine": [
-          {
-            "name": "Keuhkoverenpainetauti (pulmonary hypertension)",
-            "level": "L5"
-          }
-        ],
-        "memantine-hydrochloride": [
           {
             "name": "Keuhkoverenpainetauti (pulmonary hypertension)",
             "level": "L5"
@@ -11226,11 +11066,8 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -11270,33 +11107,15 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
           {
             "name": "Hampaiden ja/tai ientenkudosten osatekijän sisältävä epämuodostumaoireyhtymä (malformation syndrome with odontal and/or periodontal component)",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
           {
             "name": "Hampaiden ja/tai ientenkudosten osatekijän sisältävä epämuodostumaoireyhtymä (malformation syndrome with odontal and/or periodontal component)",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
             "level": "L5"
           }
         ],
@@ -11458,7 +11277,6 @@
         "ganirelix",
         "indacaterol",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -11514,12 +11332,6 @@
             "level": "L5"
           }
         ],
-        "ivabradine-hydrochloride": [
-          {
-            "name": "Hypertrikoosi (hypertrichosis (disease))",
-            "level": "L5"
-          }
-        ],
         "mexiletine-hydrochloride": [
           {
             "name": "Hypertrikoosi (hypertrichosis (disease))",
@@ -11567,11 +11379,8 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -11609,31 +11418,13 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "syndrome with a Dandy-Walker malformation as major feature",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
           {
             "name": "syndrome with a Dandy-Walker malformation as major feature",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
-          {
-            "name": "syndrome with a Dandy-Walker malformation as major feature",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
-          {
-            "name": "syndrome with a Dandy-Walker malformation as major feature",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
           {
             "name": "syndrome with a Dandy-Walker malformation as major feature",
             "level": "L5"
@@ -13120,10 +12911,8 @@
         "inclisiran",
         "lacosamide",
         "memantine",
-        "memantine-hydrochloride",
         "mexiletine-hydrochloride",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "parecoxib-sodium",
         "prasugrel",
@@ -13189,12 +12978,6 @@
             "level": "L5"
           }
         ],
-        "memantine-hydrochloride": [
-          {
-            "name": "migraine disorder",
-            "level": "L5"
-          }
-        ],
         "mexiletine-hydrochloride": [
           {
             "name": "migraine disorder",
@@ -13205,12 +12988,6 @@
           {
             "name": "Migreeni (migraine disorder)",
             "level": "L4"
-          }
-        ],
-        "palonosetron-hydrochloride": [
-          {
-            "name": "Migreeni (migraine disorder)",
-            "level": "L5"
           }
         ],
         "parathyroid-hormone": [
@@ -13291,13 +13068,10 @@
         "aprepitant",
         "dexmedetomidine-hydrochloride",
         "fentanyl",
-        "fentanyl-citrate",
         "fosaprepitant",
         "granisetron",
         "indacaterol",
-        "indacaterol-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "lacosamide",
         "mannitol",
         "mexiletine-hydrochloride",
@@ -13322,12 +13096,6 @@
             "level": "L5"
           }
         ],
-        "fentanyl-citrate": [
-          {
-            "name": "Nefrogeeninen sopimaton antidiureesin oireyhtymä (nephrogenic syndrome of inappropriate antidiuresis)",
-            "level": "L5"
-          }
-        ],
         "fosaprepitant": [
           {
             "name": "Nefrogeeninen antidiureesioireyhtymä (nephrogenic syndrome of inappropriate antidiuresis)",
@@ -13346,21 +13114,9 @@
             "level": "L5"
           }
         ],
-        "indacaterol-acetate": [
-          {
-            "name": "Nefrogeeninen antidiureesin sopimattoman erityksen oireyhtymä (nephrogenic syndrome of inappropriate antidiuresis)",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
           {
             "name": "Nefrogeeninen antidiureesioireyhtymä (nephrogenic syndrome of inappropriate antidiuresis)",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
-          {
-            "name": "nephrogenic syndrome of inappropriate antidiuresis",
             "level": "L5"
           }
         ],
@@ -13488,13 +13244,9 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "indacaterol",
-        "indacaterol-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -13528,21 +13280,9 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
           {
             "name": "Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus (Ambras type hypertrichosis universalis congenita)",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
             "level": "L5"
           }
         ],
@@ -13552,21 +13292,9 @@
             "level": "L5"
           }
         ],
-        "indacaterol-acetate": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
           {
             "name": "Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus (Ambras type hypertrichosis universalis congenita)",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
             "level": "L5"
           }
         ],
@@ -13629,7 +13357,6 @@
         "corifollitropin-alfa",
         "erdafitinib",
         "memantine",
-        "memantine-hydrochloride",
         "prasugrel",
         "tadalafil",
         "thyrotropin-alfa"
@@ -13660,12 +13387,6 @@
           }
         ],
         "memantine": [
-          {
-            "name": "kyphoscoliotic heart disease",
-            "level": "L5"
-          }
-        ],
-        "memantine-hydrochloride": [
           {
             "name": "kyphoscoliotic heart disease",
             "level": "L5"
@@ -13705,11 +13426,8 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -13740,31 +13458,13 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "isolated genetic hair shaft abnormality",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
           {
             "name": "isolated genetic hair shaft abnormality",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
-          {
-            "name": "isolated genetic hair shaft abnormality",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
-          {
-            "name": "isolated genetic hair shaft abnormality",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
           {
             "name": "isolated genetic hair shaft abnormality",
             "level": "L5"
@@ -16492,10 +16192,8 @@
         "inclisiran",
         "lacosamide",
         "memantine",
-        "memantine-hydrochloride",
         "mexiletine-hydrochloride",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "parecoxib-sodium",
         "prasugrel",
@@ -16556,12 +16254,6 @@
             "level": "L5"
           }
         ],
-        "memantine-hydrochloride": [
-          {
-            "name": "migraine with brainstem aura",
-            "level": "L5"
-          }
-        ],
         "mexiletine-hydrochloride": [
           {
             "name": "migraine with brainstem aura",
@@ -16571,12 +16263,6 @@
         "palonosetron": [
           {
             "name": "Aivorunkoauraiseen migreeni (migraine with brainstem aura)",
-            "level": "L5"
-          }
-        ],
-        "palonosetron-hydrochloride": [
-          {
-            "name": "migraine with brainstem aura",
             "level": "L5"
           }
         ],
@@ -16659,7 +16345,6 @@
       "related_drugs": [
         "avapritinib",
         "cobimetinib",
-        "lusutrombopag",
         "pemigatinib",
         "riluzole",
         "tasimelteon"
@@ -16674,12 +16359,6 @@
         "cobimetinib": [
           {
             "name": "Aksiaalinen spondylometafyysinen dysplasia (axial spondylometaphyseal dysplasia)",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
-          {
-            "name": "axial spondylometaphyseal dysplasia",
             "level": "L5"
           }
         ],
@@ -16718,7 +16397,6 @@
         "avatrombopag-maleate",
         "cabozantinib",
         "cobimetinib",
-        "lusutrombopag",
         "riluzole",
         "tasimelteon"
       ],
@@ -16748,12 +16426,6 @@
           }
         ],
         "cobimetinib": [
-          {
-            "name": "bilateral parasagittal parieto-occipital polymicrogyria",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
           {
             "name": "bilateral parasagittal parieto-occipital polymicrogyria",
             "level": "L5"
@@ -16796,7 +16468,6 @@
         "cabozantinib",
         "cobimetinib",
         "erdafitinib",
-        "lusutrombopag",
         "pemigatinib",
         "tasimelteon"
       ],
@@ -16834,12 +16505,6 @@
         "erdafitinib": [
           {
             "name": "Amyotrofinen lateraaliskleroosi (ALS) (amyotrophic lateral sclerosis)",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
-          {
-            "name": "amyotrophic lateral sclerosis",
             "level": "L5"
           }
         ],
@@ -16950,7 +16615,6 @@
         "avatrombopag",
         "avatrombopag-maleate",
         "cobimetinib",
-        "lusutrombopag",
         "riluzole",
         "tasimelteon"
       ],
@@ -16974,12 +16638,6 @@
           }
         ],
         "cobimetinib": [
-          {
-            "name": "lower motor neuron syndrome with late-adult onset",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
           {
             "name": "lower motor neuron syndrome with late-adult onset",
             "level": "L5"
@@ -17159,7 +16817,6 @@
         "avatrombopag",
         "avatrombopag-maleate",
         "lomitapide",
-        "lusutrombopag",
         "ribociclib-succinate"
       ],
       "related_basis": {
@@ -17176,12 +16833,6 @@
           }
         ],
         "lomitapide": [
-          {
-            "name": "marcothrombocytopenia with mitral valve insufficiency",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
           {
             "name": "marcothrombocytopenia with mitral valve insufficiency",
             "level": "L5"
@@ -17256,8 +16907,7 @@
       "related_drugs": [
         "avatrombopag",
         "avatrombopag-maleate",
-        "lomitapide",
-        "lusutrombopag"
+        "lomitapide"
       ],
       "related_basis": {
         "avatrombopag": [
@@ -17273,12 +16923,6 @@
           }
         ],
         "lomitapide": [
-          {
-            "name": "transient neonatal thrombocytopenia",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
           {
             "name": "transient neonatal thrombocytopenia",
             "level": "L5"
@@ -17298,8 +16942,7 @@
       "related_drugs": [
         "avatrombopag",
         "avatrombopag-maleate",
-        "lomitapide",
-        "lusutrombopag"
+        "lomitapide"
       ],
       "related_basis": {
         "avatrombopag": [
@@ -17315,12 +16958,6 @@
           }
         ],
         "lomitapide": [
-          {
-            "name": "dense granule disease",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
           {
             "name": "dense granule disease",
             "level": "L5"
@@ -18384,13 +18021,8 @@
         "en": [
           "fetal and neonatal alloimmune thrombocytopenia"
         ],
-        "fi": [
-          "FNAIT"
-        ]
+        "fi": []
       },
-      "auto_terms": [
-        "FNAIT"
-      ],
       "related_drugs": [
         "belimumab",
         "caplacizumab",
@@ -18399,8 +18031,7 @@
         "emicizumab",
         "filgrastim",
         "romiplostim",
-        "simoctocog-alfa",
-        "turoctocog-alfa-pegol"
+        "simoctocog-alfa"
       ],
       "related_basis": {
         "belimumab": [
@@ -18446,12 +18077,6 @@
           }
         ],
         "simoctocog-alfa": [
-          {
-            "name": "fetal and neonatal alloimmune thrombocytopenia",
-            "level": "L5"
-          }
-        ],
-        "turoctocog-alfa-pegol": [
           {
             "name": "fetal and neonatal alloimmune thrombocytopenia",
             "level": "L5"
@@ -23908,8 +23533,7 @@
       ],
       "related_drugs": [
         "cetrorelix",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -23919,12 +23543,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "persistent fetal circulation syndrome",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "persistent fetal circulation syndrome",
             "level": "L5"
@@ -23944,9 +23562,7 @@
       "related_drugs": [
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "silodosin",
         "tadalafil"
       ],
@@ -23963,19 +23579,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "familial isolated trichomegaly",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "familial isolated trichomegaly",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "familial isolated trichomegaly",
             "level": "L5"
@@ -24007,9 +23611,7 @@
       "related_drugs": [
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -24024,19 +23626,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "familial male-limited precocious puberty",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "familial male-limited precocious puberty",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "familial male-limited precocious puberty",
             "level": "L5"
@@ -24055,8 +23645,7 @@
       },
       "related_drugs": [
         "cetrorelix",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -24066,12 +23655,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "aromatase excess syndrome",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "aromatase excess syndrome",
             "level": "L5"
@@ -24091,9 +23674,7 @@
       "related_drugs": [
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -24108,19 +23689,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "centra precocious puberty 1",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "centra precocious puberty 1",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "centra precocious puberty 1",
             "level": "L5"
@@ -25189,8 +24758,7 @@
         "doxorubicin",
         "doxorubicin-hydrochloride",
         "everolimus",
-        "methotrexate",
-        "paclitaxel"
+        "methotrexate"
       ],
       "related_basis": {
         "cladribine": [
@@ -25224,12 +24792,6 @@
           }
         ],
         "methotrexate": [
-          {
-            "name": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
-            "level": "L5"
-          }
-        ],
-        "paclitaxel": [
           {
             "name": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
             "level": "L5"
@@ -27308,7 +26870,6 @@
       ],
       "related_drugs": [
         "degarelix",
-        "degarelix-acetate",
         "delamanid",
         "granisetron",
         "pseudoephedrine"
@@ -27317,12 +26878,6 @@
         "degarelix": [
           {
             "name": "Allerginen nokkosihottuma (allergic urticaria)",
-            "level": "L5"
-          }
-        ],
-        "degarelix-acetate": [
-          {
-            "name": "allergic urticaria",
             "level": "L5"
           }
         ],
@@ -27364,17 +26919,10 @@
       ],
       "related_drugs": [
         "degarelix",
-        "degarelix-acetate",
         "granisetron"
       ],
       "related_basis": {
         "degarelix": [
-          {
-            "name": "cold urticaria",
-            "level": "L5"
-          }
-        ],
-        "degarelix-acetate": [
           {
             "name": "cold urticaria",
             "level": "L5"
@@ -27739,7 +27287,6 @@
       "related_drugs": [
         "dexmedetomidine-hydrochloride",
         "indacaterol",
-        "indacaterol-acetate",
         "ketorolac",
         "mexiletine-hydrochloride",
         "varenicline"
@@ -27754,12 +27301,6 @@
         "indacaterol": [
           {
             "name": "Päänsärkyhäiriö (headache disorder)",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
-          {
-            "name": "headache disorder",
             "level": "L5"
           }
         ],
@@ -29374,7 +28915,6 @@
         "moroctocog-alfa",
         "simoctocog-alfa",
         "turoctocog-alfa",
-        "turoctocog-alfa-pegol",
         "vonicog-alfa"
       ],
       "related_basis": {
@@ -29403,12 +28943,6 @@
           }
         ],
         "turoctocog-alfa": [
-          {
-            "name": "acquired coagulation factor deficiency",
-            "level": "L5"
-          }
-        ],
-        "turoctocog-alfa-pegol": [
           {
             "name": "acquired coagulation factor deficiency",
             "level": "L5"
@@ -29966,7 +29500,6 @@
         "emicizumab",
         "moroctocog-alfa",
         "turoctocog-alfa",
-        "turoctocog-alfa-pegol",
         "vonicog-alfa"
       ],
       "related_basis": {
@@ -29983,12 +29516,6 @@
           }
         ],
         "turoctocog-alfa": [
-          {
-            "name": "flood factor deficiency",
-            "level": "L5"
-          }
-        ],
-        "turoctocog-alfa-pegol": [
           {
             "name": "flood factor deficiency",
             "level": "L5"
@@ -32041,7 +31568,6 @@
       ],
       "related_drugs": [
         "fentanyl",
-        "fentanyl-citrate",
         "granisetron",
         "guanfacine",
         "guanfacine-hydrochloride",
@@ -32050,12 +31576,6 @@
       ],
       "related_basis": {
         "fentanyl": [
-          {
-            "name": "Tourette syndrome",
-            "level": "L5"
-          }
-        ],
-        "fentanyl-citrate": [
           {
             "name": "Tourette syndrome",
             "level": "L5"
@@ -34594,17 +34114,10 @@
         "fi": []
       },
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
-          {
-            "name": "paratenonitis",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "paratenonitis",
             "level": "L5"
@@ -34631,17 +34144,10 @@
         "kalkkeutuva jännetulehdus"
       ],
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
-          {
-            "name": "calcific tendinitis",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "calcific tendinitis",
             "level": "L5"
@@ -34664,19 +34170,12 @@
         "Keuhkoputkisairaus"
       ],
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
           {
             "name": "Keuhkoputkisairaus (bronchial disease)",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
-          {
-            "name": "bronchial disease",
             "level": "L5"
           }
         ]
@@ -34699,17 +34198,10 @@
         "lihastulehdus"
       ],
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
-          {
-            "name": "myositis",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "myositis",
             "level": "L5"
@@ -34737,19 +34229,12 @@
       ],
       "related_drugs": [
         "indacaterol",
-        "indacaterol-acetate",
         "regadenoson"
       ],
       "related_basis": {
         "indacaterol": [
           {
             "name": "Anafylaksia (anaphylaxis)",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
-          {
-            "name": "anaphylaxis",
             "level": "L5"
           }
         ],
@@ -35825,17 +35310,10 @@
         "fi": []
       },
       "related_drugs": [
-        "lomitapide",
-        "lusutrombopag"
+        "lomitapide"
       ],
       "related_basis": {
         "lomitapide": [
-          {
-            "name": "platelet storage pool deficiency",
-            "level": "L5"
-          }
-        ],
-        "lusutrombopag": [
           {
             "name": "platelet storage pool deficiency",
             "level": "L5"
@@ -41391,8 +40869,7 @@
         "fi": []
       },
       "related_drugs": [
-        "turoctocog-alfa",
-        "turoctocog-alfa-pegol"
+        "turoctocog-alfa"
       ],
       "related_basis": {
         "turoctocog-alfa": [
@@ -41400,10 +40877,210 @@
             "name": "hereditary thrombocytosis with transverse limb defect",
             "level": "L5"
           }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "pseudo-von willebrandin tauti",
+      "keywords": {
+        "en": [
+          "pseudo-von willebrandin tauti"
         ],
+        "fi": []
+      },
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
         "turoctocog-alfa-pegol": [
           {
-            "name": "hereditary thrombocytosis with transverse limb defect",
+            "name": "Pseudo-von Willebrandin tauti",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "glanzmannin trombastenia",
+      "keywords": {
+        "en": [
+          "glanzmannin trombastenia"
+        ],
+        "fi": [
+          "Glanzmannin tauti"
+        ]
+      },
+      "auto_terms": [
+        "Glanzmannin tauti"
+      ],
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "Glanzmannin trombastenia",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "hankinnainen hyytymistekijäpuutos",
+      "keywords": {
+        "en": [
+          "hankinnainen hyytymistekijäpuutos"
+        ],
+        "fi": [
+          "hankinnainen hyytymistekijän puutos"
+        ]
+      },
+      "auto_terms": [
+        "hankinnainen hyytymistekijän puutos"
+      ],
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "Hankinnainen hyytymistekijäpuutos",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "scottin oireyhtymä",
+      "keywords": {
+        "en": [
+          "scottin oireyhtymä"
+        ],
+        "fi": []
+      },
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "Scottin oireyhtymä",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "kollageenireseptoridefektin aiheuttama verenvuotoalttius",
+      "keywords": {
+        "en": [
+          "kollageenireseptoridefektin aiheuttama verenvuotoalttius"
+        ],
+        "fi": []
+      },
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "Kollageenireseptoridefektin aiheuttama verenvuotoalttius",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "synnynnäiseen trombosytopeniaan liittyvä verenvuotosairaus",
+      "keywords": {
+        "en": [
+          "synnynnäiseen trombosytopeniaan liittyvä verenvuotosairaus"
+        ],
+        "fi": []
+      },
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "Synnynnäiseen trombosytopeniaan liittyvä verenvuotosairaus",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "\"flood factor deficiency\"",
+      "keywords": {
+        "en": [
+          "\"flood factor deficiency\""
+        ],
+        "fi": []
+      },
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "\"Flood factor deficiency\"",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "perinnöllinen trombosytoosi ja raajavika",
+      "keywords": {
+        "en": [
+          "perinnöllinen trombosytoosi ja raajavika"
+        ],
+        "fi": []
+      },
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "Perinnöllinen trombosytoosi ja raajavika",
+            "level": "L5"
+          }
+        ]
+      },
+      "original_drugs": []
+    },
+    {
+      "name": "sikiön ja vastasyntyneen alloimmuunitrombosytopenia",
+      "keywords": {
+        "en": [
+          "sikiön ja vastasyntyneen alloimmuunitrombosytopenia"
+        ],
+        "fi": [
+          "vastasyntyneen alloimmuunitrombosytopenia",
+          "sikiön alloimmuunitrombosytopenia"
+        ]
+      },
+      "auto_terms": [
+        "vastasyntyneen alloimmuunitrombosytopenia",
+        "sikiön alloimmuunitrombosytopenia"
+      ],
+      "related_drugs": [
+        "turoctocog-alfa-pegol"
+      ],
+      "related_basis": {
+        "turoctocog-alfa-pegol": [
+          {
+            "name": "Sikiön ja vastasyntyneen alloimmuunitrombosytopenia",
             "level": "L5"
           }
         ]
@@ -41999,6 +41676,6 @@
     }
   },
   "category_max_level": 4,
-  "indication_count": 876,
+  "indication_count": 885,
   "links_note": "related_drugs＝預測適應症對上（related_basis 記是哪個預測）；original_drugs＝原適應症含此詞，不是預測。由 scripts/news_links.py 依 search-index.json 重算。"
 }

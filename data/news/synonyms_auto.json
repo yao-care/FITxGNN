@@ -1264,14 +1264,6 @@
         "Naispuolisen rintasyövän karsinooma": "page"
       }
     },
-    "fetal and neonatal alloimmune thrombocytopenia": {
-      "terms": [
-        "FNAIT"
-      ],
-      "sources": {
-        "FNAIT": "llm"
-      }
-    },
     "fetal erythroblastosis": {
       "terms": [
         "vastasyntyneen hemolyyttinen tauti",
@@ -1400,6 +1392,14 @@
         "Glanzmannin trombasteenia": "page"
       }
     },
+    "glanzmannin trombastenia": {
+      "terms": [
+        "Glanzmannin tauti"
+      ],
+      "sources": {
+        "Glanzmannin tauti": "llm"
+      }
+    },
     "glaucoma": {
       "terms": [
         "Glaukooma",
@@ -1496,6 +1496,14 @@
       ],
       "sources": {
         "keuhkojen hamartooma": "llm"
+      }
+    },
+    "hankinnainen hyytymistekijäpuutos": {
+      "terms": [
+        "hankinnainen hyytymistekijän puutos"
+      ],
+      "sources": {
+        "hankinnainen hyytymistekijän puutos": "llm"
       }
     },
     "headache disorder": {
@@ -3008,14 +3016,6 @@
         "16p11.2-mikrodeleetio": "llm"
       }
     },
-    "pseudo-von willebrand disease": {
-      "terms": [
-        "Pseudo-von Willebrandin tauti"
-      ],
-      "sources": {
-        "Pseudo-von Willebrandin tauti": "page"
-      }
-    },
     "pseudoachondroplasia": {
       "terms": [
         "pseudoakondroplasia"
@@ -3410,6 +3410,16 @@
       "sources": {
         "sirppisoluanemia": "llm",
         "sirppisolutauti": "llm"
+      }
+    },
+    "sikiön ja vastasyntyneen alloimmuunitrombosytopenia": {
+      "terms": [
+        "vastasyntyneen alloimmuunitrombosytopenia",
+        "sikiön alloimmuunitrombosytopenia"
+      ],
+      "sources": {
+        "vastasyntyneen alloimmuunitrombosytopenia": "llm",
+        "sikiön alloimmuunitrombosytopenia": "llm"
       }
     },
     "simian immunodeficiency virus infection": {
@@ -3958,14 +3968,23 @@
     "feline acquired immunodeficiency syndrome": {
       "FIV": "長度不在 4～60 字或超過 6 個詞"
     },
+    "fetal and neonatal alloimmune thrombocytopenia": {
+      "FNAIT": "同一個詞指到 2 個預測病名（['fetal and neonatal alloimmune thrombocytopenia', 'sikiön ja vastasyntyneen alloimmuunitrombosytopenia']）"
+    },
     "fibromyalgia": {
       "fibromyalgia": "跟英文標準名相同（已是比對鍵）"
     },
     "gastric adenocarcinoma and proximal polyposis of the stomach": {
       "Mahalaukun adenokarsinooma ja mahalaukun proksimaalinen polypoosi": "長度不在 4～60 字或超過 6 個詞"
     },
+    "glanzmannin trombastenia": {
+      "Glanzmannin trombastenia": "跟英文標準名相同（已是比對鍵）"
+    },
     "granulomatous disease, chronic, autosomal recessive": {
       "Krooninen granulomatoottinen tauti, autosomaalinen resessiivinen": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
+    },
+    "hankinnainen hyytymistekijäpuutos": {
+      "hankinnainen hyytymistekijäpuutos": "跟英文標準名相同（已是比對鍵）"
     },
     "heparin cofactor 2 deficiency": {
       "hepariinikofaktori 2:n puutos": "含標點（不是單一說法）"
@@ -4071,6 +4090,12 @@
     "pityriasis lichenoides": {
       "pityriasis lichenoides": "跟英文標準名相同（已是比對鍵）"
     },
+    "pseudo-von willebrand disease": {
+      "Pseudo-von Willebrandin tauti": "同一個詞指到 2 個預測病名（['pseudo-von willebrand disease', 'pseudo-von willebrandin tauti']）"
+    },
+    "pseudo-von willebrandin tauti": {
+      "pseudo-von Willebrandin tauti": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['pseudo-von willebrand disease', 'pseudo-von willebrandin tauti']）"
+    },
     "psoriasis": {
       "psoriasis": "跟英文標準名相同（已是比對鍵）"
     },
@@ -4088,6 +4113,13 @@
     },
     "sclerosing cholangitis": {
       "PSC": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "scottin oireyhtymä": {
+      "Scottin oireyhtymä": "跟英文標準名相同（已是比對鍵）"
+    },
+    "sikiön ja vastasyntyneen alloimmuunitrombosytopenia": {
+      "sikiön ja vastasyntyneen alloimmuunitrombosytopenia": "跟英文標準名相同（已是比對鍵）",
+      "FNAIT": "同一個詞指到 2 個預測病名（['fetal and neonatal alloimmune thrombocytopenia', 'sikiön ja vastasyntyneen alloimmuunitrombosytopenia']）"
     },
     "simian immunodeficiency virus infection": {
       "SIV": "長度不在 4～60 字或超過 6 個詞"
@@ -4986,6 +5018,15 @@
     "paroxysmal nocturnal hemoglobinuria": "2026-12-21",
     "peritonitis": "2026-12-21",
     "pulmonary arteriovenous malformation": "2026-12-21",
-    "sickle cell disease and related diseases": "2026-12-21"
+    "sickle cell disease and related diseases": "2026-12-21",
+    "\"flood factor deficiency\"": "2026-12-22",
+    "glanzmannin trombastenia": "2026-12-22",
+    "hankinnainen hyytymistekijäpuutos": "2026-12-22",
+    "kollageenireseptoridefektin aiheuttama verenvuotoalttius": "2026-12-22",
+    "perinnöllinen trombosytoosi ja raajavika": "2026-12-22",
+    "pseudo-von willebrandin tauti": "2026-12-22",
+    "scottin oireyhtymä": "2026-12-22",
+    "sikiön ja vastasyntyneen alloimmuunitrombosytopenia": "2026-12-22",
+    "synnynnäiseen trombosytopeniaan liittyvä verenvuotosairaus": "2026-12-22"
   }
 }

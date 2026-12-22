@@ -1,7 +1,132 @@
 {
-  "generated": "2026-12-20T11:13:07.871506+00:00",
-  "count": 42,
+  "generated": "2026-12-22T04:18:23.902639+00:00",
+  "count": 46,
   "news": [
+    {
+      "id": "b0524c95fd74",
+      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta",
+      "published": "2026-12-16T04:30:00+00:00",
+      "sources": [
+        {
+          "name": "Anna.fi",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sydänsairaus",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "791c1781ee9f",
+      "title": "Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.",
+      "published": "2026-12-21T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä",
@@ -43,150 +168,289 @@
       ]
     },
     {
-      "id": "a025899926d0",
-      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
-      "published": "2026-12-13T16:09:00+00:00",
+      "id": "faa65692bd3d",
+      "title": "Viivi Lehikoinen: POTS",
+      "published": "2026-12-14T15:22:00+00:00",
       "sources": [
         {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
           "related_drugs": [
             {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
             },
             {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "20e779bd7fc4",
-      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.",
-      "published": "2026-12-18T04:11:11+00:00",
+      "id": "f466012a6e5b",
+      "title": "Asiantuntijoiden mukaan varhaisvaiheen maha-suolikanavan syöpä voidaan parantaa kokonaan.",
+      "published": "2026-12-20T03:19:06+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFRdTNkNVQ1SEgzWjhXRFZsOVBUcTVjR3RmWFh5eFNITG91VnF0TFZ1VERWSXUxVDhqdFV6NllCeFE4MVBnZUtDYW5lUTU3b3FUSzhsS1B1ZnB1Y1o2MWxfUmF1bnNlZzB4ajVMTjVMMm5qNmpnMlYtUU95WG5XYXNFMk5QOVlnR1F5aFR5aHZCY3FHd0h2OHExbjJQZW1OM1E?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatiitti B",
+          "name": "cancer",
+          "keyword": "syöpä",
           "related_drugs": [
             {
-              "slug": "elbasvir",
-              "name": "Elbasvir",
-              "url": "/drugs/elbasvir/"
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
             },
             {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "pibrentasvir",
-              "name": "Pibrentasvir",
-              "url": "/drugs/pibrentasvir/"
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
             },
             {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
             },
             {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
             }
           ]
         }
       ]
     },
     {
-      "id": "a40fb61b6ae7",
-      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa",
-      "published": "2026-12-17T20:57:01+00:00",
+      "id": "06e848e11e78",
+      "title": "Jalka lähes piti amputoida, sitten iski syöpä – alppirinteiden kaunotar Lindsey Vonn ei silti luovuta",
+      "published": "2026-12-19T15:52:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
+          "name": "Atleetti.fi",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjBLWXdmbDNKT0tqcVpPUUluZ2RObVlKTFJ1WFpkekNqZ182QVBQSWE5X2dGMTV5cmNmeVdEUUg5NW9jcnQ2bkd6VHQ1eV9JMlF4TVhjb1laMDh3bG90X044bXM0RlRrcmVuaVNNU2hDM3dDUE9mZmRHc1NkSzhESEVuX2NHRnhXcTNmZl94Wll6NUlFT2V5V0xwdlpfc2g3UTdzNURTN0U0LWZhYzhBUTkyX0thWlNSZ1Yw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "alopecia",
-          "keyword": "hiustenlähtö",
+          "name": "cancer",
+          "keyword": "syöpä",
           "related_drugs": [
             {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
             },
             {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
             }
           ]
         }
       ]
     },
     {
-      "id": "b0524c95fd74",
-      "title": "Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta",
-      "published": "2026-12-16T04:30:00+00:00",
+      "id": "a1f789abf2f6",
+      "title": "Heidi Suomi katuu auringonottoa – kasvoilta paljastui syövän esiaste - Newsner Suomi",
+      "published": "2026-12-19T15:30:00+00:00",
       "sources": [
         {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5"
+          "name": "Newsner Suomi",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jbjh5eDhvc2piZW9zNlFwbEJWS3duUVlkUVNvYkZIYnFrVUloeGlSQjVfVFZLN0ZmY3ZNcWxjeVNyWVNyc2J1YUlTT3lZaWlLYk9iVDZiZUlsS2FYT3BhVTFQNW1vd2UzT05GRHZsYnE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "heart disease",
-          "keyword": "sydänsairaus",
+          "name": "pre-malignant neoplasm",
+          "keyword": "syövän esiaste",
           "related_drugs": [
             {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
+              "slug": "cetuximab",
+              "name": "Cetuximab",
+              "url": "/drugs/cetuximab/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "niraparib",
+              "name": "Niraparib",
+              "url": "/drugs/niraparib/"
+            },
+            {
+              "slug": "tagraxofusp",
+              "name": "Tagraxofusp",
+              "url": "/drugs/tagraxofusp/"
+            },
+            {
+              "slug": "temoporfin",
+              "name": "Temoporfin",
+              "url": "/drugs/temoporfin/"
             }
           ]
         }
       ]
     },
     {
-      "id": "80bd162d0ea0",
-      "title": "Heidi Suomi julkaisi kuvia kasvoistaan – ”Syövän esiaste”",
-      "published": "2026-12-18T11:37:59+00:00",
+      "id": "c5d63bc819eb",
+      "title": "Heidi Suomi julkaisi dramaattiset kuvat kasvoistaan: \"Syövän esiaste\"",
+      "published": "2026-12-18T11:38:43+00:00",
       "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0tMUE8wUU50cE04b2ZjSXgzWmxpNzJvX2xxbk5rZ21kei16U1NNdjVOQ1EyUlhpMjdWVDV4OWp0X1JQWUkteU9FOUdyTG1jQ0Jlc2ZjN2VENkR5VXRCNVllQjgzZlA4TngzZ2pnT3FwMEMxV2ZYaUpTLVJxWGZtaFRXdDFBZVZCdlpJbkhNSVJkUHRLdUZLQVpWX3hYbjdVWWMydlMzNA?oc=5"
+        },
         {
           "name": "Ilta-Sanomat",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcHRNVWw0emlhSno2V002amhrSjhXd2lRSVFrbDBfdmNXMjdULWRvTGhUX2xZYmhKblBCcWMzUFlzNnF0RldNU0RYU2lCelNOSEs4TFQ3UDhBVms?oc=5"
@@ -326,6 +590,121 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20e779bd7fc4",
+      "title": "Maksasyöpä voi kehittyä myös ilman kirroosia; älä ole omahyväinen, jos sinulla on hepatiitti B -virus.",
+      "published": "2026-12-18T04:11:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVgzNUNKMXY5OUktTFJpTnlHTXRZR0dGRTc5MHRYejZ2Q0ZDRXhGcFpEUEpENjZuM3lEYXZfanVmYkdwalk2QXU5UXdpSTB4bE05SUxfdkNIX3F5WEpwVm41LVIxb183Q01WTlZ2cUtYaGpjSU5lYVR0RkRnTU5lTW1WY19zX1A4d3R5NVZrUF9VdHF1azZxWk9GSDdvaHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatiitti B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a025899926d0",
+      "title": "Levottomat jalat voivat pilata yöunet – asiantuntija kertoo kaksi tyypillistä tunnusmerkkiä",
+      "published": "2026-12-13T16:09:00+00:00",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORFg2QWZDZi1rNjV4LTNrOHFUVldVX3dzeE14YWFvN3RYVC0tM2ZDc21oVVIyMzlFWS1ZOG4yYUJORlVuNnhKRzJFUFlZd3BjaURRcWNUN3FyaGhxMFFxeTUxYmFSaEItYzhQcHRiSUdaTXlLdV83WHNTci1vQWFUbWI2Qm9PSFNRclJmQlVRcnVkbXZaQXUzNEZiTWxVY1FSMUpIaGFjM3l2YlptVXBpcXpuOERwdkZLcUZqckpobXpqTFFyZGU2NFVLdFM1QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "levottomat jalat",
+          "related_drugs": [
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a40fb61b6ae7",
+      "title": "Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa",
+      "published": "2026-12-17T20:57:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hiustenlähtö",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -724,36 +1103,6 @@
         {
           "name": "懂球帝",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbWJIcU43TWRWWThWYnp6R0FRMDBZQk96LVYtZ3VZOF91aVp1VUdUQWJJTXBXT0NzT1NBV1VidWJEQ2ZidHNIMWU0WkpGOW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            },
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "faa65692bd3d",
-      "title": "Viivi Lehikoinen: POTS",
-      "published": "2026-12-14T15:22:00+00:00",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ybHRhMzZIaUhGaERDXzlkQkRCOS1PTzgwN25xWm5wbmVRZWJ6R0hEMU1PTkQ0Q0VEcTZZc1pXamV6YzYtTVhuWFM1T1lDN1JYbDFtdWFyUmk4bk9MXzltXzc5dw?oc=5"
         }
       ],
       "keywords": [

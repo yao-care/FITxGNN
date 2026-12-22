@@ -3,7 +3,7 @@ layout: default
 title: "MS-tauti (multiple sclerosis) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta MS-tauti (multiple sclerosis). 2 uutista, 7 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta MS-tauti (multiple sclerosis). 2 uutista, 6 liittyvää lääkettä."
 permalink: /news/multiple-sclerosis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä MS-tauti (multiple sclerosis) on?">
-Aiheesta <strong>MS-tauti (multiple sclerosis)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 7 siihen liittyvää lääkettä.
+Aiheesta <strong>MS-tauti (multiple sclerosis)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 6 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

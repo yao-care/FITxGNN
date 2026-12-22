@@ -3,7 +3,7 @@ layout: default
 title: "levottomat jalat (restless legs syndrome) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta levottomat jalat (restless legs syndrome). 4 uutista, 6 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta levottomat jalat (restless legs syndrome). 4 uutista, 5 liittyvää lääkettä."
 permalink: /news/restless-legs-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä levottomat jalat (restless legs syndrome) on?">
-Aiheesta <strong>levottomat jalat (restless legs syndrome)</strong> on tällä hetkellä <strong>4 uutista</strong> ja 6 siihen liittyvää lääkettä.
+Aiheesta <strong>levottomat jalat (restless legs syndrome)</strong> on tällä hetkellä <strong>4 uutista</strong> ja 5 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

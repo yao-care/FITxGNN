@@ -9,7 +9,7 @@ drugbank_id: DB12825
 monitor_inn: "Lefamulin"
 predicted_indications: ["leishmaniasis, diffuse cutaneous", "polyclonal hyperviscosity syndrome", "hyperamylasemia"]
 last_modified_at: 2026-12-22
-description: "Lefamulin Acetate: ennustettu uusi käyttöaihe Leishmaniasis, diffuse cutaneous (näytön taso L5). Alkuperäinen käyttöaihe: Pneumonia, Bacterial"
+description: "Lefamulin Acetate: ennustettu uusi käyttöaihe Diffuusi ihon leishmaniaasi (leishmaniasis, diffuse cutaneous) (näytön taso L5). Alkuperäinen käyttöaihe: Pneumonia, Bacterial"
 ---
 
 # Lefamulin Acetate
@@ -34,58 +34,42 @@ Näytön taso: **L5** | Ennustetut käyttöaiheet: **3** kpl
 
 </div>
 
-## Lefamulin Acetate: Leishmaniasis, diffuse cutaneous
+## Lefamulin Acetate: Diffuusi ihon leishmaniaasi (leishmaniasis, diffuse cutaneous)
 {: .text-alpha }
 
 ## Yhden lauseen yhteenveto
 
-Lefamulin asetaatti on lääke, jolla ei ole löytynyt aktiivista Taiwanin markkinavaltuutusta tässä aineistossa.
-TxGNN-malli ei palauttanut **yhtään ennustettua uutta indikaatiota** tälle yhdisteelle nykyisessä putkilinjan ajossa,
-ja kriittinen tieto, mukaan lukien alkuperäinen indikaatio, toimintamekanismi ja turvallisuusprofiili, puuttuvat kokonaan — mikä tekee täydellisen uudelleenosittamisen arvioinnin mahdottomaksi tässä vaiheessa.
+Lefamuliini on pleuromutiliiniryhmän antibiootti, joka estää bakteerien proteiinisynteesiä. TxGNN-malli ennustaa sen mahdolliseksi lääkkeeksi indikaatioon **diffuusi ihon leishmaniaasi (leishmaniasis, diffuse cutaneous)**. Ennusteen tueksi ei tässä raportissa käytetyssä aineistossa ole yhtään kliinistä tutkimusta eikä julkaisua, joten näyttö perustuu pelkästään mallin ennusteeseen.
 
----
+## Pikakatsaus
 
-## Nopea yleiskatsaus
-
-| Kohde | Sisältö |
-|-------|---------|
-| Alkuperäinen indikaatio | Pneumonia, Bacterial;Community-Acquired Infections |
+| Kohta | Sisältö |
+|------|------|
+| Alkuperäinen käyttöaihe | Pneumonia, Bacterial;Community-Acquired Infections |
+| Ennustettu uusi käyttöaihe | Diffuusi ihon leishmaniaasi (leishmaniasis, diffuse cutaneous) |
+| TxGNN-ennustepistemäärä | 0.9924 |
+| Näytön taso | L5 |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
-| Ennustettu uusi indikaatio | Leishmaniasis, diffuse cutaneous |
-| TxGNN-ennustepisteet | 0.9924 |
-| Näyttötaso | L5 — Vain mallin ennuste (ennusteita ei luotu) |
-| Taiwanin markkinatila | ✗ Ei markkinoilla |
-| Hyväksyntöjen lukumäärä | 0 |
-| Suositeltu päätös | **Odota** |
+| Suositeltu päätös | Hold (odota) |
 
----
+## Miksi ennuste voisi olla perusteltu?
 
-## Miksi tämä ennuste on järkevä?
+Lefamuliini on pleuromutiliiniantibiootti. Se sitoutuu bakteeriribosomin 50S-alayksikön peptidyylitransferaasikeskukseen ja estää näin proteiinisynteesiä. ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Lefamulin Acetate vaikutusmekanismiksi (epävirallinen käännös): ”Bakteerin 70S-ribosomin estäjä”. Englanninkielinen alkuteksti: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309), CC BY-SA 3.0; haettu 2026-12-22).
 
-Lefamulin asetaatille ei palautettu TxGNN-ennusteita tässä putkilinjan ajossa. Ilman ennustettua indikaatiota mekanistisen perustelun analyysiä ei voida rakentaa.
+Leishmania on alkueläinloinen (eukaryootti), joten suora antibakteerinen vaikutus ei ole ilmeinen sopivuus. Spekulatiivinen yhteys voisi liittyä loisen mitokondrioiden tai kinetoplastin ribosomeihin, mutta tästä ei ole tukevaa dataa. Korkea pistemäärä on pelkkä laskennallinen ennuste, jota mikään tutkimus tai julkaisu ei tue.
 
-ChEMBL-tietokantaan (EMBL-EBI) on kirjattu valmisteen Lefamulin Acetate vaikutusmekanismiksi (epävirallinen käännös): ”Bakteerin 70S-ribosomin estäjä”. Englanninkielinen alkuteksti: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309), CC BY-SA 3.0; haettu 2026-12-21). Ilman tietoa siitä, miten tämä lääke toimii molekyylitasolla, ei ole mahdollista luoda uskottavaa biologista yhteyttä minkään alkuperäisen ja uuden indikaation välille.
+Samalla mallin ennusteissa on myös muita kohteita (polyklonaalinen hyperviskositeettioireyhtymä ja hyperamylasemia), joille mekanistinen yhteys on vielä heikompi. Tämä viittaa siihen, että mallin signaali ei yksinään riitä perustelemaan käyttöä.
 
-Tämän osan avaamiseksi seuraavat tiedot on haettava ensin: DrugBank MOA -merkintä, alkuperäisen hyväksytyn indikaation teksti (TFDA:n pakkausselosteesta tai maailmanlaajuisista sääntelykannoista) ja TxGNN-putkilinjan uudelleenjuoksu sen jälkeen, kun lääkkeen graafin solmukuvaus on vahvistettu oikeaksi.
+## Kliininen tutkimusnäyttö
 
----
+Tästä käyttöaiheesta ei ole tällä hetkellä rekisteröityjä kliinisiä tutkimuksia.
 
-## Kliinisen tutkimuksen näyttö
+## Kirjallisuusnäyttö
 
-Tällä hetkellä ei ole rekisteröityjä asiaan liittyviä kliinisiä tutkimuksia (ei ennustettua indikaatiota saatavilla kyselyä varten).
+Aiheesta ei ole tällä hetkellä saatavilla kirjallisuutta.
 
----
-
-## Kirjallisuuden näyttö
-
-Tällä hetkellä kirjallisuutta ei ole saatavilla (ei ennustettua indikaatiota saatavilla kyselyä varten).
-
----
-
-## Taiwanin markkinatiedot
-
-Hyväksyntöjä ei löytynyt. Lefamulin asetaatilla on **0** aktiivista lisenssiä Taiwanin TFDA-tietokannassa (2026-04-20).
+## Suomen markkinatiedot
 
 <!-- licenses:begin -->
 
@@ -97,29 +81,22 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
----
+## Turvallisuushuomioita
 
-## Turvallisuusnäkökulmat
+Turvallisuustiedot on tarkistettava valmisteyhteenvedosta. Lääkkeiden yhteisvaikutuksista ei löytynyt tietoja tässä käytetystä aineistosta.
 
-Katso turvallisuustiedot pakkausselosteesta. Kaikki turvallisuuskentät (tärkeimmät varoitukset, vasta-aiheet, lääkkeiden väliset vuorovaikutukset) eivät palauttaneet käyttökelpoista tietoa tässä putkilinjan ajossa.
+## Johtopäätös ja seuraavat askeleet
 
----
-
-## Johtopäätös ja seuraavat vaiheet
-
-**Päätös: Odota**
+**Päätös: Hold (odota)**
 
 **Perustelut:**
-Nykyinen Evidence Pack ei sisällä TxGNN-ennustettuja indikaatioita, ei alkuperäisen indikaation tekstiä, ei MOA:ta ja ei turvallisuustietoja — yhtään arvioideltavissa olevaa perustaa uudelleenosittamisen suositukselle ei ole tässä vaiheessa.
+Ennuste perustuu yksinomaan TxGNN-mallin pistemäärään (0,9924) ilman kliinisiä tutkimuksia, julkaisuja tai selkeää mekanistista yhteyttä. Lefamuliinin antibakteerinen vaikutustapa ei sovi suoraan alkueläinloiseen.
 
-**Jatkamiseksi tarvitaan seuraava:**
-
-- **[Blocking — DG001]** Nouda TFDA:n pakkausseloste (仿單) hyväksytyn indikaation tekstin, tärkeimpien varoitusten ja vasta-aiheisten poimimiseksi; TFDA:n virallisella verkkosivustolla on vahvistettu tulos (kysely 4 onnistui, 1 tulos — PDF on jäsennettävä)
-- **[High — DG002]** Kysy DrugBank API:sta saadaksesi toimintamekanismin; kysely 3 onnistui 1 tuloksella — nämä tiedot on poimittava ja täydennettävä
-- **[Pipeline]** Vahvista, että Lefamulin asetaatilla on kelvollinen solmun mappaus TxGNN-tietokaaviosssa; tyhjä `predicted_indications`-taulukko ehdottaa, että yhdiste ei ehkä ole kartoitettu tai pisteytetty — vahvista solmun tunnus ja käynnistä ennuste uudelleen
-- **[Regulatory]** Tarkista kansainvälinen sääntelystatus (FDA, EMA) alkuperäisen indikaation määrittämiseksi, jos TFDA-tiedot pysyvät harvakseltaan
-
-Kun yllä olevat puutteet on ratkaistu, luodaan Evidence Pack uudelleen ja arvioidaan uudelleen.
+**Etenemiseksi tarvitaan:**
+- Lefamuliinin vaikutusmekanismin tarkka kuvaus ja arvio mahdollisesta vaikutuksesta Leishmania-loiseen
+- In vitro- ja prekliiniset kokeet lefamuliinin tehosta Leishmania-lajeja vastaan
+- Valmisteyhteenvedon varoitusten ja vasta-aiheiden läpikäynti
+- Reittien ja lääkemuodon soveltuvuuden arviointi ihoinfektiolle
 
 <!-- review:begin log -->
 
@@ -131,6 +108,8 @@ Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoj
 |------|------|------|------|
 | 2026-12-21 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
 | 2026-12-21 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
+| 2026-12-22 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
+| 2026-12-22 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
 
 <!-- review:end log -->
 

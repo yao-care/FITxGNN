@@ -106,6 +106,11 @@
       "original": "Alkuperäinen käyttöaihe: Ei kirjattu paikallisiin tietoihin",
       "date": "2026-11-19"
     },
+    "meropenem_trihydrate": {
+      "tail": "Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)",
+      "original": "Alkuperäinen käyttöaihe: Ei kirjattu paikallisiin tietoihin",
+      "date": "2026-12-22"
+    },
     "metformin": {
       "tail": "Keskitetyt EU-myyntiluvat (EMA): 19 (voimassa: 19)",
       "original": "Alkuperäinen käyttöaihe: Ei kirjattu paikallisiin tietoihin",
@@ -561,6 +566,13 @@
       "date": "2026-12-22",
       "from": "\"Tipiracil Hydrochloride: ennustettu uusi käyttöaihe Umpisuolen villoosi adenooma (cecum villous adenoma) (näytön taso L5). Alkuperäinen käyttöaihe: Ei kirjattu paikallisiin tietoihin\"",
       "to": "\"Tipiracil Hydrochloride: ennustettu uusi käyttöaihe Umpisuolen villoosi adenooma (cecum villous adenoma) (näytön taso L5). Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: ennustettu uusi käyttöaihe Bakteeriperäinen niveltulehdus (bacterial arthritis) (näytön taso L5). Alkuperäinen käyttöaihe: Ei kirjattu paikallisiin tietoihin\"",
+      "to": "\"Meropenem Trihydrate: ennustettu uusi käyttöaihe Bakteeriperäinen niveltulehdus (bacterial arthritis) (näytön taso L5). Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

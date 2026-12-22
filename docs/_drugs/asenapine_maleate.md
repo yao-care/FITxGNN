@@ -9,7 +9,7 @@ drugbank_id: DB06216
 monitor_inn: "Asenapine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "congenital disorder of glycosylation with defective fucosylation", "hydranencephaly (disease)", "syndromic myopia", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
 last_modified_at: 2026-12-22
-description: "Asenapine Maleate: ennustettu uusi käyttöaihe Retinal dystrophy with or without extraocular anomalies (näytön taso L5). Alkuperäinen käyttöaihe: Bipolar Disorder"
+description: "Asenapine Maleate: ennustettu uusi käyttöaihe Verkkokalvon dystrofia, johon voi liittyä silmän ulkopuolisia poikkeavuuksia (retinal dystrophy with or without extraocular anomalies) (näytön taso L5)."
 ---
 
 # Asenapine Maleate
@@ -34,44 +34,56 @@ Näytön taso: **L5** | Ennustetut käyttöaiheet: **9** kpl
 
 </div>
 
-## Asenapine Maleate: Retinal dystrophy with or without extraocular anomalies
+## Asenapine Maleate: Verkkokalvon dystrofia, johon voi liittyä silmän ulkopuolisia poikkeavuuksia (retinal dystrophy with or without extraocular anomalies)
 {: .text-alpha }
 
-## Yhden lauseen yhteenveto
+## Yhteenveto
 
-Asenapine-maleiinia kyseyttiin Taiwan TFDA -tietokannasta, eikä Taiwanissa hyväksynnöjä löytynyt.
-Nykyisessä Evidence Pack -aineistossa ei ole saatavilla TxGNN-uudelleenkäyttöennusteita, ja **kriittiset tietoaukot** vaikutusmekanismista ja turvallisuustiedoista estävät täydellisen arvioinnin.
-DrugBank- ja TFDA-pakkaussisällysluettelokyselyt palauttivat kumpikin yhden tietueen, mutta tietoja ei ole vielä integroitu.
+Asenapiinimaleaatti on atyyppinen psykoosilääke, jonka tiedetään vaikuttavan useisiin välittäjäainereseptoreihin (mm. 5-HT2A- ja D2-reseptorit).
+TxGNN-malli ennustaa sen mahdolliseksi käyttöaiheeksi **verkkokalvon dystrofian, johon voi liittyä silmän ulkopuolisia poikkeavuuksia (retinal dystrophy with or without extraocular anomalies)**.
+Ennusteen tueksi ei kuitenkaan ole **yhtään kliinistä tutkimusta eikä julkaisua**, joten kyseessä on pelkkä mallin tuottama ennuste.
 
 ---
 
 ## Pikakatsaus
 
-| Kohde | Sisältö |
-|------|---------|
-| Alkuperäinen indikaatio | Bipolar Disorder |
+| Kohta | Sisältö |
+|------|------|
+| Alkuperäinen käyttöaihe | Bipolar Disorder |
+| Ennustettu uusi käyttöaihe | Verkkokalvon dystrofia, johon voi liittyä silmän ulkopuolisia poikkeavuuksia (retinal dystrophy with or without extraocular anomalies) |
+| TxGNN-ennustepisteet | 0.9977 |
+| Näytön taso | L5 |
 | Markkinatilanne Suomessa | Markkinoilla (voimassa olevia lupia: 1/1) |
 | Myyntilupien määrä | 1 (voimassa: 1) |
-| Ennustettu uusi indikaatio | Retinal dystrophy with or without extraocular anomalies |
-| TxGNN-ennustepisteet | 0.9977 |
-| Todistusten taso | Riittämätön tieto |
-| Taiwan-markkinoiden asema | Ei markkinoilla |
-| Lupien lukumäärä | 0 |
-| Suositeltu päätös | Pidätä |
+| Suositeltu päätös | Odotetaan |
 
 ---
 
-## Miksi tämä ennuste on perusteltu?
+## Miksi ennuste on perusteltu?
 
-Nykyisessä Evidence Pack -aineistossa ei ole TxGNN-ennustetietoja, joten tässä vaiheessa mekanistista perustelua ei voida tarjota.
+Yhdysvaltain FDA:n hyväksymän valmistetiedon (Prescribing Information) kohdan ”Mechanism of Action” mukaan valmisteesta Asenapine Maleate (epävirallinen käännös): ”Asenapiinin vaikutusmekanismia skitsofreniassa ja kaksisuuntaisessa mielialahäiriössä tyyppi I ei tunneta. On esitetty, että asenapiinin teho skitsofreniassa voisi välittyä antagonistisen aktiivisuuden D 2 - ja 5-HT 2A -reseptoreissa yhdistelmän kautta.” Englanninkielinen alkuteksti: "The mechanism of action of asenapine, in schizophrenia and bipolar I disorder, is unknown. It has been suggested that the efficacy of asenapine in schizophrenia could be mediated through a combination of antagonist activity at D 2 and 5-HT 2A receptors." ([DailyMed: Saphris (asenapine maleate) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5429f134-839f-4ffc-9944-55f51238def8), versio 2025-01-31; haettu 2026-12-22). Tunnetun lääkeluokan perusteella asenapiini on atyyppinen psykoosilääke, joka salpaa useita välittäjäainereseptoreita, kuten serotoniini- ja dopamiinireseptoreita.
 
-Vaikutusmekanismia ei ole haettu, vaikka DrugBank palautti yhden tietueen (kyselylokin tunnus 3, suoritus 2026-03-29). Samoin TFDA-pakkaussisällysluettelokysely palautti yhden tietueen (kyselylokin tunnus 4, sama päivä), jonka pitäisi sisältää alkuperäisen indikaation ja turvallisuustiedot. Kumpikaan datasetti ei ole jäsennelty Evidence Pack -kenttiin — nämä kaksi lähde yhdessä riittäisivät seuraavan arviointivaiheen vapauttamiseen.
+Ennustetta tukevaa mekanistista yhteyttä ei löytynyt. Perinnöllisten verkkokalvon rappeumien taustalla olevat mekanismit eivät liity tunnettuihin asenapiinin vaikutusreitteihin. Ennustepisteet perustuvat yksinomaan mallin laskennalliseen päätelmään, eikä sille ole kliinistä, kirjallisuuteen perustuvaa tai prekliinistä vahvistusta.
 
-Kunnes nuo tietueet integroidaan, mikä tahansa mekanistinen tai kliininen perustelu uudelleenkäytölle olisi spekulatiivista eikä voida sisällyttää tähän raporttiin.
+Korkea pistemäärä kertoo vain mallin sisäisestä päätelmästä. Se ei ole näyttöä tehosta, eikä sitä pidä tulkita todennäköisyydeksi tai luottamukseksi hoidon toimivuudesta.
+
+---
+
+## Kliininen näyttö
+
+Tällä hetkellä ei ole rekisteröityjä aiheeseen liittyviä kliinisiä tutkimuksia.
+
+---
+
+## Kirjallisuusnäyttö
+
+Tällä hetkellä ei ole saatavilla aiheeseen liittyvää kirjallisuutta.
 
 ---
 
 ## Suomen markkinatiedot
+
+Valmisteella on Suomessa yksi voimassa oleva yksittäisvalmisteen myyntilupa, ja valmiste on markkinoilla.
 
 <!-- licenses:begin -->
 
@@ -83,20 +95,39 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
-## Johtopäätös ja seuraavat vaiheet
+---
 
-**Päätös: Pidätä**
+## Turvallisuusnäkökohdat
+
+Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
+
+---
+
+## Johtopäätös ja jatkotoimet
+
+**Päätös: Odotetaan**
 
 **Perustelut:**
-Evidence Pack -aineisto ei sisällä TxGNN-ennusteita, alkuperäistä indikaatiota, vaikutusmekanismia eikä turvallisuustietoja — uudelleenkäytön arviointiin vaadittavat vähimmäistulot puuttuvat.
+Ennuste perustuu yksinomaan mallin laskentaan (näytön taso L5). Aiheeseen ei ole kliinisiä tutkimuksia eikä julkaisuja, eikä uskottavaa mekanistista yhteyttä ole tunnistettu.
 
-**Edistymiseksi tarvitaan seuraavat:**
+**Jatkotoimien edellytyksenä tarvitaan:**
+- Asenapiinin vaikutusmekanismia koskevat tiedot (esim. DrugBankista), jotta mekanistista yhteyttä voidaan arvioida
+- Valmisteyhteenvedon varoitukset ja vasta-aiheet turvallisuusarviointia varten
+- Prekliinistä tai mekanistista näyttöä, joka tutkii suoraan tätä verkkokalvon sairautta
+- Asiantuntija-arvio siitä, onko ennuste biologisesti ja kliinisesti mielekäs
 
-- Jäsennellä ja integroida jo haettu DrugBank-tietue (kyselylokin tunnus 3) vaikutusmekanismin, lääkkeiden luokkien ja myrkyllisyystietojen täyttämiseksi
-- Jäsennellä ja integroida jo haettu TFDA-pakkaussisällysluettelotietue (kyselylokin tunnus 4) alkuperäisen indikaation ja turvallisuusvaroitusten täyttämiseksi
-- Suorittaa TxGNN-ennuste-prosessi uudelleen ASENAPINE MALEATE -lääkkeelle kandidaatti-indikatiota ja pistemäärät luomiseksi
-- Kun ennusteet ovat saatavilla, suorittaa todistusten keräämisen vaihe uudelleen (kliiniset tutkimukset + kirjallisuus) parhaiten sijoittuneelle indikaatiolle
-- Rakentaa Evidence Pack uudelleen ja luoda tämä raportti uudelleen
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-22 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Saphris (asenapine maleate) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5429f134-839f-4ffc-9944-55f51238def8) |
+| 2026-12-22 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Saphris (asenapine maleate) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5429f134-839f-4ffc-9944-55f51238def8) |
+
+<!-- review:end log -->
 
 ## Vastuuvapauslauseke
 

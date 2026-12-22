@@ -1,96 +1,239 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T12:08:27.621788+00:00",
-  "count": 2,
+  "fetched_at": "2026-12-22T19:39:48.817688+00:00",
+  "count": 13,
   "queries": [
-    "mykoplasmakeuhkokuume",
-    "myofaskiaalinen kipuoireyhtymä",
-    "myosiitti",
-    "märkärupi",
-    "naudan tarttuva rinotrakeiitti",
-    "nefrogeeninen diabetes insipidus",
-    "nefroosi",
-    "nefroottinen oireyhtymä",
-    "neovaskulaarinen glaukooma",
-    "neuroblastooma",
-    "neuroosi",
-    "neurotrofinen keratopatia",
-    "nuha",
-    "näärännäppy",
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "okasolusyöpä",
-    "pahanlaatuinen kasvain",
-    "pakko-oireinen häiriö",
-    "papillaarinen sidekalvotulehdus",
-    "paranasal sinus neoplasm",
-    "paranoidinen persoonallisuushäiriö",
-    "parapsoriaasi",
-    "paratyfus",
-    "paroksysmaalinen nokturnaalinen hemoglobinuria",
-    "peptinen haava",
-    "peptinen haavatauti",
-    "perinnöllinen angioödeema",
-    "perinnöllinen hemokromatoosi",
-    "perinnöllinen kaljuuntuminen",
-    "periodinen paralyysi",
-    "peritoniitti",
-    "pitkäaikainen masennus",
-    "pitkäaikainen poskiontelotulehdus",
-    "pneumokystiskeuhkokuume",
-    "pneumokystoosi",
-    "pohjukaissuolen haava",
-    "pohjukaissuolen tukos",
-    "polttava suu -oireyhtymä",
-    "ponnihäntäoireyhtymä",
-    "poskiontelotulehdus",
-    "posturaalinen takykardiaoireyhtymä",
-    "pre-eklampsia",
-    "preeklampsia",
-    "priapismi",
-    "primaarinen amyloidoosi",
-    "primaarinen hyperoksaluria",
-    "primaarinen ihon B-solulymfooma",
-    "progesteronireseptorinegatiivinen rintasyöpä",
-    "pseudoakondroplasia",
-    "pseudoallergia",
-    "psoriaasi",
-    "pulmonaalihypertensio",
-    "pulmonary arteriovenous malformation",
-    "pusutauti",
-    "pyelonefriitti",
-    "pyruvaattikinaasin puutos",
-    "rabdoidikasvain",
-    "rakkotulehdus"
+    "Sklerosoiva kolangiitti",
+    "Stafylokokin aiheuttama kuoriutuva ihosyndrooma",
+    "Staphylococcus aureus -infektio",
+    "Suolistomatotauti",
+    "Sydämen fibrosarkooma",
+    "Syklinen hematopoieesi",
+    "Tarkkaavaisuus- ja ylivilkkaushäiriö",
+    "Tarkkaavuus- ja ylivilkkaushäiriö",
+    "Tateyaman tyypin distaalinen myopatia",
+    "Tay-Sachsin tauti",
+    "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia",
+    "Tourette",
+    "Touretten oireyhtymä",
+    "Turnerin oireyhtymä",
+    "Umpisuolen karvainen adenooma",
+    "Uretertuberkuloosi",
+    "Vaikea ei-proliferatiivinen diabeettinen retinopatia",
+    "Vatsakalvon pahanlaatuinen mesotelioma",
+    "Verihiutaleiden primaarinen vapautumishäiriö",
+    "Virtsatieinfektio",
+    "Vulvan käänteinen follikulaarinen keratoosi",
+    "Vulvovaginaalinen kandidoosi",
+    "Wernicke-Korsakoffin oireyhtymä",
+    "Wernicken enkefalopatia",
+    "X-kromosomaalinen iktyoosi",
+    "aaltoileva MS-tauti",
+    "aaltomainen MS-tauti",
+    "acute lymphoblastic leukemia",
+    "adenosarkooma",
+    "aggressiivinen systeeminen mastosytoosi",
+    "ahdaskulmaglaukooma",
+    "aids",
+    "aivensisäinen verenvuoto",
+    "aivoabsessi",
+    "aivoaneurysma",
+    "aivohalvaus",
+    "aivoinfarkti",
+    "aivoinfarktin",
+    "aivopaise",
+    "aivorunkoaurainen migreeni",
+    "aivorunkoinfarktin",
+    "aivovaltimon aneurysma",
+    "aivovaltimon pullistuma",
+    "aivovaltimotukos",
+    "aivoverenkiertohäiriö",
+    "aivoverisuonisairaus",
+    "akuutin naisen lantion peritoniitin",
+    "akuutti bronkiitti",
+    "akuutti lymfaattinen leukemia",
+    "akuutti lymfoblastileukemia",
+    "allerginen astma",
+    "alopekia",
+    "ammatti-ihottuma",
+    "amyloidosis",
+    "anafylaktinen reaktio",
+    "anafylaktinen sokki",
+    "analbuminemia",
+    "angioedeema",
+    "angiolipooma",
+    "angioödeema"
   ],
-  "failed": 3,
+  "failed": 0,
   "news": [
     {
-      "id": "e1893f49ae0c",
-      "title": "3-vuotiailta Helinältä ja Hertalta löytyi synnynnäinen sairaus – tällaista on raastava arki elinsiirtojonossa - Ilta-Sanomat",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "3-vuotiailta Helinältä ja Hertalta löytyi synnynnäinen sairaus – tällaista on raastava arki elinsiirtojonossa&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "ae825ef44151",
+      "title": "Kuukaudessa työelämästä hoivalaitokseen – Alkoholin katala seuraus jätti alle viisikymppisen miehen elämään samaa päivää yhä uudelleen - Iltalehti",
+      "published": "2026-12-20T13:00:19+00:00",
+      "summary": "Kuukaudessa työelämästä hoivalaitokseen – Alkoholin katala seuraus jätti alle viisikymppisen miehen elämään samaa päivää yhä uudelleen&nbsp;&nbsp;Iltalehti",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OUW93RHJfMkt3b2U0ZFNVaUxxdjZqRTV3VkJpbG43QV9CT0pHLTRHMXVmRk54c183bzNoRjdvd1Z5MzV1LUJfUTRFTlhDZC01YmdCY1hidDJnVV81UFMtMGs4MFhqUQ?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkhWWXV4THc4UjE1OGkxaEFfemtkVVN1UE9mTEdrOUotV2JHRnQzbkpGSnEtb2cwT0dJeWJGOTJkbmhZNHlFdldxYzh1Sm51VDNXS3luUnkxcFl3Vl82Z3o3TU81VXNoNnBsdU0tUzQ3cnRsb0Q0NVFYU0x1X1BTemFvZXc?oc=5"
         }
       ],
-      "query": "nefroosi"
+      "query": "Wernicke-Korsakoffin oireyhtymä"
     },
     {
-      "id": "10879bbeff04",
-      "title": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken - Ilta-Sanomat",
-      "published": "2026-12-15T16:00:00+00:00",
-      "summary": "Lamauttava ahdistus teki Timon elämästä helvettiä – poikkeuksellinen hoitokeino muutti kaiken&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "a28205901827",
+      "title": "Itoophiyaa fi Ameerikaan tumsa yeroo dheeraa qaban damee fayyaatiinis cimsuuf kutannoo isaanii mirkaneessan - ENA English",
+      "published": "2026-12-22T13:58:36+00:00",
+      "summary": "Itoophiyaa fi Ameerikaan tumsa yeroo dheeraa qaban damee fayyaatiinis cimsuuf kutannoo isaanii mirkaneessan&nbsp;&nbsp;ENA English",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRThWUjVoQnlHZ2s1VmpHUEhSWjUwNEVmaWZ1RHdhZFEyMWxJZEVUd2w3bWRMSUtOYXJhZXhfbHV1TFNnR25PT2lfUlJSN3VtNVJCWW9EVTRtWkM0?oc=5"
+          "name": "ENA English",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MZDh0U1JoNGRScFJwUUNOSUx4bnFmM1JYRFlpNmZyR3N2azVTaGtzZXc2MzVGRXU5SDBFTFQ1bU82VkNqSDJWM2w0eWMyaGxuQVp3?oc=5"
         }
       ],
-      "query": "pakko-oireinen häiriö"
+      "query": "aids"
+    },
+    {
+      "id": "1d072123a681",
+      "title": "Tartuntatautien ja HIV/AIDSin ennakoiva ehkäisy ja torjunta. - Vietnam.vn",
+      "published": "2026-12-20T08:00:00+00:00",
+      "summary": "Tartuntatautien ja HIV/AIDSin ennakoiva ehkäisy ja torjunta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS2JZclV3RXdpVjNEakptbmVLeDIzbTF1N3lNYXpHcnVZNGtFaXV0ZW5icFpTbEc0ZVA2WU1ERUFiLWJNTEZwWUhwVi1ONXRQYTNIS3I4RU1ndExCS2pialJORWhpUnAwR3JCSVhVT1F5clBVQk9XNGpjREhNLWFBRHN3?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "96a3d5f30b99",
+      "title": "Lao Cai toteuttaa toimia vastauksena kansainvälisen tartuntatautien ehkäisyn ja valvonnan päivään. - Vietnam.vn",
+      "published": "2026-12-19T20:29:34+00:00",
+      "summary": "Lao Cai toteuttaa toimia vastauksena kansainvälisen tartuntatautien ehkäisyn ja valvonnan päivään.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaEVoSDhPMjBEVjZxTFBuaDBOU0NXbmlDTWxybTAzWXhpeHg5ODZ2YnBwT2o4M25NazdLZmdZTzJTQ2RGa3RnZFBaUTRQNFI3V2R2SWs5ZGxqeFU5NlRvZFBta0UweUxVbEpGd2tWZUNFTmczaVRwNWNTTmk4VDlvZmJWRmV5MzlUNWpaTXpYd0RvUnhKY3hnSVJ4Z3NnaEhkeHNldm1n?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "48c1d53a89fc",
+      "title": "Tay Ninh: Yhteenveto HIV/AIDSin ehkäisyä ja torjuntaa koskevan Global Fund -teknisen avun hankkeen toiminnasta vuonna 2026 - Vietnam.vn",
+      "published": "2026-12-18T15:48:48+00:00",
+      "summary": "Tay Ninh: Yhteenveto HIV/AIDSin ehkäisyä ja torjuntaa koskevan Global Fund -teknisen avun hankkeen toiminnasta vuonna 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNajEwcmRvYTdTOTc1ZFV4S01yOUdaajUxdXdTWWowUmtfUW9GLUpIYWg5TktuSFFNUmpycF92RW5QVjN3cThZTGt0QXZkTzg1UlY2ZEZUNmUzRVVycW9USlRMcFBIckdUWmRPVHkxc0FFOFQ4THNLZWVTNDBvU1l6YXk4c19GdllJajZBVUN3ejUxRC1IQ1FIU0N0emRwTkhqdUlNTlFWXzBWc3pGQ3drM0F2WHNUaW1RNVE?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "0a5163a85210",
+      "title": "\"AIDSin lopettaminen alkaa saatavuudesta.\" - Vietnam.vn",
+      "published": "2026-12-17T11:42:26+00:00",
+      "summary": "\"AIDSin lopettaminen alkaa saatavuudesta.\"&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83Q1M5TG5YenVSV19uSk5QT1Rfbnp6TTdqQmlqUTVGMm9pZl9pTW9qNTRrcWRfVm1LYUNEai0tRzFJaW1ONFdaM20zdXZPZGdaRXJoVS1uZndSRzMzRE5CNkdkOWVGNDN1SkJheE5ER2RsM0RMVlpz?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "a08170e2824b",
+      "title": "Hieno matka surulliselle seudulle – arviossa Yan Lianken Veren ja unien kylä - Kulttuuritoimitus",
+      "published": "2026-12-15T22:19:28+00:00",
+      "summary": "Hieno matka surulliselle seudulle – arviossa Yan Lianken Veren ja unien kylä&nbsp;&nbsp;Kulttuuritoimitus",
+      "sources": [
+        {
+          "name": "Kulttuuritoimitus",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmdzSGtSQlpBVFdGTE1QaTYySlppVl9HMWRBemZQUWVSdFAxMlBDXzRUUlAzSVRpeWdWc2l4ak5KT0ZnT284dTdYOEJ4THJDUW9xN1FyTlEycklLUmhSZHgwVm14ajdza0E0YW1pQlFpLThnX0RPX1ZoeHlrTlNSaFdjM29sUXBEaGwyNWd6SFNtVzA0akNjRjNLc2tzbTlvY3I5c1dFNU1MeVE1Vk54aERuTXdjU2M3WE11d2pDMU5NWGNLY29sd003V3ZDYVV4clpr?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "dc2f6309372d",
+      "title": "Kylmä sää lisää aivohalvauksen ja sydänkohtauksen riskiä: Näin ehkäiset niitä. - Vietnam.vn",
+      "published": "2026-12-21T11:48:38+00:00",
+      "summary": "Kylmä sää lisää aivohalvauksen ja sydänkohtauksen riskiä: Näin ehkäiset niitä.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaloyZDlWRGZTUEl0WU5sdjRkUnFPNUk1bjRrcFhjMG0tdGZfU1g0UGlJRjFIY0E2dVJIRlJIdVU2MGluWkxLZlctR19VTmV2WC1KWDZ1S05DYUNpV1FQVVVLTDE5eDRseXJyTTdSR2Jiek10WGlVLWs4N3N1S2lBVFliSHhlWkhNeVgxLWxuYl9sRkpxRmd3bA?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "c7fa63d04d43",
+      "title": "Kuntoutuksen rooli aivohalvauksen jälkeen - Vietnam.vn",
+      "published": "2026-12-18T05:59:09+00:00",
+      "summary": "Kuntoutuksen rooli aivohalvauksen jälkeen&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpLWZvZUNjY3RENGprbnYyVWFXMVlqVjZLdGgwbWlJX3d3NWNGRjJGMUowaU5PMDR1LUZ0R2FRZk1OWUIyQTJPZDJfUEFpaXVNV0pwZ2E2NnZZdzh0VngyNV90TEhKcnlpR05sYlM4cTFzZndyVDU4?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "bc23d1e767f3",
+      "title": "Arvio | Juha Sallan salaviisas veijariromaani on rakkaudentunnustus Itä-Lapille ja sen sinnikoille asukkaille - Lapin Kansa",
+      "published": "2026-12-20T15:10:09+00:00",
+      "summary": "Arvio | Juha Sallan salaviisas veijariromaani on rakkaudentunnustus Itä-Lapille ja sen sinnikoille asukkaille&nbsp;&nbsp;Lapin Kansa",
+      "sources": [
+        {
+          "name": "Lapin Kansa",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkFXR3YyNWxKZ3NHVDB2QTBXN08tX3RGaEdrUmsyLTFfZzhtX1BMSk00bDlmZ0ZWRFF1Z0JtM2NkTmJET2thV2ttUEQ0UWtlWnI5OXFWaDdmZnpBbDFCZm8yNWxyTVBWVHpTYW5MWGRrTURSSlhadEtnM1BRQndKZ3ZGMDhpbTIwbmMxdXZn?oc=5"
+        }
+      ],
+      "query": "aivoinfarkti"
+    },
+    {
+      "id": "e13c468b9852",
+      "title": "Aki luuli huonovointisuuttaa norovirukseksi – Ambulanssi vei sairaalaan: \"Olin saanut hengenvaarallisen aivoinfarktin\" - Seura.fi",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Aki luuli huonovointisuuttaa norovirukseksi – Ambulanssi vei sairaalaan: \"Olin saanut hengenvaarallisen aivoinfarktin\"&nbsp;&nbsp;Seura.fi",
+      "sources": [
+        {
+          "name": "Seura.fi",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmtjME1WdFl0d2h4RFZuQ3M2MV9oX2h0dEM5OGZhOHNpT1RvSWVqZ0huYXpOVjNKbmZ0bFFmOXFZX1dkX25RTW04Z1VxX1NfZUhBTGVPMTdYT0pScGdoblIzVEJ1Vk53U1FHTU1LU0RpOGZCX016Y21lNnpQcHRrclVR?oc=5"
+        }
+      ],
+      "query": "aivoinfarkti"
+    },
+    {
+      "id": "58710f04bbd7",
+      "title": "Nicko McBrain kertoo, mitä kaipaa eniten Iron Maidenissa: \"Kaipaan viittä veljeäni\" - Kaaoszine",
+      "published": "2026-12-17T19:38:47+00:00",
+      "summary": "Nicko McBrain kertoo, mitä kaipaa eniten Iron Maidenissa: \"Kaipaan viittä veljeäni\"&nbsp;&nbsp;Kaaoszine",
+      "sources": [
+        {
+          "name": "Kaaoszine",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWU2VDlHVm15RFpidlBJSXFhN0J5cDExZzJVZ3FibVpuUEpSdUJCMkpzWFM2Y3l4N3FOaktPLV9ERm1SRXEzTkRDX0I1eVJ5bjBSeHNoZXloYm1pd1NpN1ZDcTlJWGJBYnJZaXVfMmU5T3BZVmQ1aUtBdXZmdzE1R3dkX0o0S21vM3d1enczeHdSb0lzOTkxcXJHbjluOE0ySUpr?oc=5"
+        }
+      ],
+      "query": "aivoverenkiertohäiriö"
+    },
+    {
+      "id": "3f6bfee1cd45",
+      "title": "Keskustelu muuttui sekavaksi – ChatGPT tunnisti miehen sairauskohtauksen - Stara.fi",
+      "published": "2026-12-16T08:45:43+00:00",
+      "summary": "Keskustelu muuttui sekavaksi – ChatGPT tunnisti miehen sairauskohtauksen&nbsp;&nbsp;Stara.fi",
+      "sources": [
+        {
+          "name": "Stara.fi",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT25MOEhab3kyakRKT1hvT05uN0NBaEtxVmMyVk1NZVNxTVdhX0hjelZiSHRpNXlXRjE2WW5pZGNPcFJJeHVhSnF4UU52QUs2TEtHbHQtR1VUMVZxcXNUQ3dma3Nac3RqdVYydmdQQnRUQzhLUzl3MWcxSEhqTk15cHo5d1MzSmJjOE9HN0phS2xXVkhhdEp1MWE0azhFb2tRQk1HajN3?oc=5"
+        }
+      ],
+      "query": "aivoverenkiertohäiriö"
     }
   ]
 }

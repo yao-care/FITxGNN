@@ -3,9 +3,9 @@ layout: default
 title: "kasvain (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta kasvain (cancer). 17 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta kasvain (cancer). 17 uutista, 18 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # kasvain (cancer) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä kasvain (cancer) on?">
-Aiheesta <strong>kasvain (cancer)</strong> on tällä hetkellä <strong>17 uutista</strong> ja 17 siihen liittyvää lääkettä.
+Aiheesta <strong>kasvain (cancer)</strong> on tällä hetkellä <strong>17 uutista</strong> ja 18 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

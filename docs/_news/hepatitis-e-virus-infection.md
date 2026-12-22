@@ -3,9 +3,9 @@ layout: default
 title: "hepatiitti E (hepatitis e virus infection) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta hepatiitti E (hepatitis e virus infection). 2 uutista, 10 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta hepatiitti E (hepatitis e virus infection). 2 uutista, 11 liittyvää lääkettä."
 permalink: /news/hepatitis-e-virus-infection/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # hepatiitti E (hepatitis e virus infection) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä hepatiitti E (hepatitis e virus infection) on?">
-Aiheesta <strong>hepatiitti E (hepatitis e virus infection)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 10 siihen liittyvää lääkettä.
+Aiheesta <strong>hepatiitti E (hepatitis e virus infection)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 11 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

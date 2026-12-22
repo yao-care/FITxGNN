@@ -3,9 +3,9 @@ layout: default
 title: "Alzheimer (alzheimer disease) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta Alzheimer (alzheimer disease). 1 uutista, 2 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta Alzheimer (alzheimer disease). 1 uutista, 3 liittyvää lääkettä."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-22
 ---
 
 # Alzheimer (alzheimer disease) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Alzheimer (alzheimer disease) on?">
-Aiheesta <strong>Alzheimer (alzheimer disease)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 2 siihen liittyvää lääkettä.
+Aiheesta <strong>Alzheimer (alzheimer disease)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 3 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta ADHD (attention deficit-hyperactivity disorder). 7 uutista, 4 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta ADHD (attention deficit-hyperactivity disorder). 7 uutista, 6 liittyvää lääkettä."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä ADHD (attention deficit-hyperactivity disorder) on?">
-Aiheesta <strong>ADHD (attention deficit-hyperactivity disorder)</strong> on tällä hetkellä <strong>7 uutista</strong> ja 4 siihen liittyvää lääkettä.
+Aiheesta <strong>ADHD (attention deficit-hyperactivity disorder)</strong> on tällä hetkellä <strong>7 uutista</strong> ja 6 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

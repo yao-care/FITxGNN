@@ -3,9 +3,9 @@ layout: default
 title: "mania (manic bipolar affective disorder) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta mania (manic bipolar affective disorder). 1 uutista, 5 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta mania (manic bipolar affective disorder). 1 uutista, 6 liittyvää lääkettä."
 permalink: /news/manic-bipolar-affective-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # mania (manic bipolar affective disorder) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä mania (manic bipolar affective disorder) on?">
-Aiheesta <strong>mania (manic bipolar affective disorder)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 5 siihen liittyvää lääkettä.
+Aiheesta <strong>mania (manic bipolar affective disorder)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 6 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

@@ -3,6 +3,7 @@ layout: default
 title: Ertapenem
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 175
+drugbank_id: DB00303
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Ertapenem"

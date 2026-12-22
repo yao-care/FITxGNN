@@ -3,6 +3,7 @@ layout: default
 title: Bupropion
 parent: Vahva näyttö (L1-L2)
 nav_order: 90
+drugbank_id: DB01156
 evidence_level: L1
 indication_count: 10
 monitor_inn: "Bupropion"

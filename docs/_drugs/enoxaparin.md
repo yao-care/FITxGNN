@@ -3,6 +3,7 @@ layout: default
 title: Enoxaparin
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 165
+drugbank_id: DB01225
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Enoxaparin"

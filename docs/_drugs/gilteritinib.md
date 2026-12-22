@@ -3,6 +3,7 @@ layout: default
 title: Gilteritinib
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 201
+drugbank_id: DB12141
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Gilteritinib"

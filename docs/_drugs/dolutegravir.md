@@ -3,6 +3,7 @@ layout: default
 title: Dolutegravir
 parent: Kohtalainen näyttö (L3-L4)
 nav_order: 144
+drugbank_id: DB08930
 evidence_level: L4
 indication_count: 3
 last_modified_at: 2026-11-24

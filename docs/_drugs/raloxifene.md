@@ -3,6 +3,7 @@ layout: default
 title: Raloxifene
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 362
+drugbank_id: DB00481
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-24

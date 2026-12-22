@@ -3,6 +3,7 @@ layout: default
 title: Icatibant
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 218
+drugbank_id: DB06196
 evidence_level: L5
 indication_count: 6
 monitor_inn: "ICATIBANT"

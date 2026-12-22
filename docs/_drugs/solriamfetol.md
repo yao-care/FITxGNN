@@ -3,6 +3,7 @@ layout: default
 title: Solriamfetol
 parent: Vahva näyttö (L1-L2)
 nav_order: 408
+drugbank_id: DB14754
 evidence_level: L2
 indication_count: 10
 last_modified_at: 2026-11-24

@@ -7,6 +7,7 @@ last_modified_at: 2026-11-24
 description: "Ozanimod: tunnetut käyttöaiheet ja markkinatilanne Suomessa; tällä hetkellä ei uutta ehdokasindikaatiota"
 predicted_indications: []
 indication_count: 0
+drugbank_id: DB12612
 evidence_level: N/A
 ---
 

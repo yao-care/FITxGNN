@@ -3,6 +3,7 @@ layout: default
 title: Meropenem
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 283
+drugbank_id: DB00760
 evidence_level: L5
 indication_count: 7
 last_modified_at: 2026-11-24

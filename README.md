@@ -19,7 +19,7 @@ Laakkeiden uudelleenkayton ennusteita EU:n keskitetyn myyntiluvan (EMA) saaneill
 
 | Kohde | Maaerae |
 |------|------|
-| **Laaekeraportteja** | 520 |
+| **Laaekeraportteja** | 459 |
 | **Ennusteita yhteensae** | 2,645,422 |
 | **Ainutlaatuisia laaekkeitae** | 673 |
 | **Ainutlaatuisia indikaatioita** | 17,041 |

@@ -3,6 +3,7 @@ layout: default
 title: Entecavir
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 167
+drugbank_id: DB00442
 evidence_level: L5
 indication_count: 9
 monitor_inn: "ENTECAVIR"

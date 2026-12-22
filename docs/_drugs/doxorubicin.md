@@ -3,6 +3,7 @@ layout: default
 title: Doxorubicin
 parent: Vahva näyttö (L1-L2)
 nav_order: 146
+drugbank_id: DB00997
 evidence_level: L2
 indication_count: 8
 monitor_inn: "Doxorubicin"

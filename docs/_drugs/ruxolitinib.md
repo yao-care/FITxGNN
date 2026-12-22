@@ -3,6 +3,7 @@ layout: default
 title: Ruxolitinib
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 391
+drugbank_id: DB08877
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

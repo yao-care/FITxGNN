@@ -3,6 +3,7 @@ layout: default
 title: Dalbavancin
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 124
+drugbank_id: DB06219
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Dalbavancin"

@@ -3,6 +3,7 @@ layout: default
 title: Melphalan
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 279
+drugbank_id: DB01042
 evidence_level: L5
 indication_count: 6
 last_modified_at: 2026-11-24

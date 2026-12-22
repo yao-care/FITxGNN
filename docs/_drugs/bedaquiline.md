@@ -3,6 +3,7 @@ layout: default
 title: Bedaquiline
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 71
+drugbank_id: DB08903
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Bedaquiline"

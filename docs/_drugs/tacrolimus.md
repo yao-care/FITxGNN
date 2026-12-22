@@ -3,6 +3,7 @@ layout: default
 title: Tacrolimus
 parent: Vahva näyttö (L1-L2)
 nav_order: 414
+drugbank_id: DB00864
 evidence_level: L1
 indication_count: 2
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Cilastatin
 parent: Kohtalainen näyttö (L3-L4)
 nav_order: 113
+drugbank_id: DB01597
 evidence_level: L3
 indication_count: 9
 monitor_inn: "Cilastatin"

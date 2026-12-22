@@ -3,6 +3,7 @@ layout: default
 title: Clopidogrel
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 116
+drugbank_id: DB00758
 evidence_level: L5
 indication_count: 7
 monitor_inn: "CLOPIDOGREL"

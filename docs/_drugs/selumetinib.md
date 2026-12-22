@@ -3,6 +3,7 @@ layout: default
 title: Selumetinib
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 399
+drugbank_id: DB11689
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

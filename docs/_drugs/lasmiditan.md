@@ -3,6 +3,7 @@ layout: default
 title: Lasmiditan
 parent: Pelkkä mallin ennuste (L5)
 nav_order: 249
+drugbank_id: DB11732
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-11-24

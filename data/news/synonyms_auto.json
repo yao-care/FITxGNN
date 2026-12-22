@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "acne": {
       "terms": [
@@ -238,6 +238,20 @@
         "antisyntetaasioireyhtymä": "llm"
       }
     },
+    "appendicitis": {
+      "terms": [
+        "umpilisäketulehdus",
+        "umpilisäkkeen tulehdus",
+        "umpisuolentulehdus",
+        "umpisuolen tulehdus"
+      ],
+      "sources": {
+        "umpilisäketulehdus": "llm",
+        "umpilisäkkeen tulehdus": "llm",
+        "umpisuolentulehdus": "llm",
+        "umpisuolen tulehdus": "llm"
+      }
+    },
     "atopic conjunctivitis": {
       "terms": [
         "atooppinen sidekalvotulehdus"
@@ -304,12 +318,14 @@
       "terms": [
         "Autosomaalinen resessiivinen familiaalinen Välimeren kuume",
         "familiaalinen välimerenkuume",
-        "välimerenkuume"
+        "välimerenkuume",
+        "Autosomaalinen resessiivinen perinnöllinen Välimeren kuume"
       ],
       "sources": {
         "Autosomaalinen resessiivinen familiaalinen Välimeren kuume": "page",
         "familiaalinen välimerenkuume": "llm",
-        "välimerenkuume": "llm"
+        "välimerenkuume": "llm",
+        "Autosomaalinen resessiivinen perinnöllinen Välimeren kuume": "page"
       }
     },
     "autosomal recessive severe congenital neutropenia due to g6pc3 deficiency": {
@@ -318,6 +334,14 @@
       ],
       "sources": {
         "Autosomaalinen resessiivinen vaikea synnynnäinen neutropenia": "page"
+      }
+    },
+    "autosomal thrombocytopenia with normal platelets": {
+      "terms": [
+        "Autosomaalinen trombosytopenia normaaleilla verihiutaleilla"
+      ],
+      "sources": {
+        "Autosomaalinen trombosytopenia normaaleilla verihiutaleilla": "page"
       }
     },
     "axial spondylometaphyseal dysplasia": {
@@ -360,10 +384,12 @@
     },
     "benign paroxysmal torticollis of infancy": {
       "terms": [
-        "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula"
+        "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula",
+        "Imeväisiän hyvänlaatuinen kohtauksittainen kierokaula"
       ],
       "sources": {
-        "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula": "page"
+        "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula": "page",
+        "Imeväisiän hyvänlaatuinen kohtauksittainen kierokaula": "page"
       }
     },
     "blast phase chronic myelogenous leukemia, bcr-abl1 positive": {
@@ -812,6 +838,20 @@
         "kystinoosi": "llm"
       }
     },
+    "cystitis": {
+      "terms": [
+        "virtsarakkotulehdus",
+        "rakkotulehdus",
+        "virtsarakon tulehdus",
+        "kystiitti"
+      ],
+      "sources": {
+        "virtsarakkotulehdus": "llm",
+        "rakkotulehdus": "llm",
+        "virtsarakon tulehdus": "llm",
+        "kystiitti": "llm"
+      }
+    },
     "cytomegalovirus infection": {
       "terms": [
         "sytomegalovirusinfektio",
@@ -902,7 +942,11 @@
         "obsolete hyperuricemia",
         "bronchial neoplasm",
         "histrionic personality disorder",
-        "obsolete hypertelorism"
+        "obsolete hypertelorism",
+        "Hypertrichosis",
+        "Duodenal ulcer",
+        "urinary tract infection",
+        "insomnia"
       ],
       "sources": {
         "scleroderma": "page",
@@ -927,7 +971,19 @@
         "obsolete hyperuricemia": "page",
         "bronchial neoplasm": "page",
         "histrionic personality disorder": "page",
-        "obsolete hypertelorism": "page"
+        "obsolete hypertelorism": "page",
+        "Hypertrichosis": "page",
+        "Duodenal ulcer": "page",
+        "urinary tract infection": "page",
+        "insomnia": "page"
+      }
+    },
+    "distal myopathy, tateyama type": {
+      "terms": [
+        "Tateyaman tyypin distaalinen myopatia"
+      ],
+      "sources": {
+        "Tateyaman tyypin distaalinen myopatia": "page"
       }
     },
     "drug-induced osteoporosis": {
@@ -1200,10 +1256,12 @@
     },
     "female breast carcinoma": {
       "terms": [
-        "Naisen rintasyöpä"
+        "Naisen rintasyöpä",
+        "Naispuolisen rintasyövän karsinooma"
       ],
       "sources": {
-        "Naisen rintasyöpä": "page"
+        "Naisen rintasyöpä": "page",
+        "Naispuolisen rintasyövän karsinooma": "page"
       }
     },
     "fetal and neonatal alloimmune thrombocytopenia": {
@@ -1236,10 +1294,12 @@
     },
     "fibromatosis, gingival": {
       "terms": [
-        "Ientenfibromatoosi"
+        "Ientenfibromatoosi",
+        "Ikenen fibromatoosi"
       ],
       "sources": {
-        "Ientenfibromatoosi": "page"
+        "Ientenfibromatoosi": "page",
+        "Ikenen fibromatoosi": "page"
       }
     },
     "focal stiff limb syndrome": {
@@ -1744,6 +1804,14 @@
         "Hypervitaminoosi": "page"
       }
     },
+    "hypoalphalipoproteinemia": {
+      "terms": [
+        "Matala HDL-kolesteroli"
+      ],
+      "sources": {
+        "Matala HDL-kolesteroli": "page"
+      }
+    },
     "hypokalemic periodic paralysis": {
       "terms": [
         "hypokaleeminen jaksoittainen halvaus"
@@ -1804,6 +1872,20 @@
       "sources": {
         "IBR-tauti": "llm",
         "naudan tarttuva rinotrakeiitti": "llm"
+      }
+    },
+    "infectious meningitis": {
+      "terms": [
+        "bakteerimeningiitti",
+        "virusmeningiitti",
+        "bakteerin aiheuttama aivokalvontulehdus",
+        "viruksen aiheuttama aivokalvontulehdus"
+      ],
+      "sources": {
+        "bakteerimeningiitti": "llm",
+        "virusmeningiitti": "llm",
+        "bakteerin aiheuttama aivokalvontulehdus": "llm",
+        "viruksen aiheuttama aivokalvontulehdus": "llm"
       }
     },
     "infectious mononucleosis": {
@@ -2056,6 +2138,14 @@
         "lymfosarkooma": "llm"
       }
     },
+    "malignant hypertensive renal disease": {
+      "terms": [
+        "Maligni hypertensiivinen munuaissairaus"
+      ],
+      "sources": {
+        "Maligni hypertensiivinen munuaissairaus": "page"
+      }
+    },
     "malignant peritoneal mesothelioma": {
       "terms": [
         "Vatsakalvon pahanlaatuinen mesotelioma",
@@ -2104,14 +2194,24 @@
         "melanoomat": "llm"
       }
     },
-    "meningococcemia": {
+    "meningococcal infection": {
       "terms": [
-        "meningokokkisepsis",
-        "meningokokkitauti"
+        "meningokokki",
+        "meningokokki-infektio",
+        "meningokokin aiheuttama aivokalvontulehdus"
       ],
       "sources": {
-        "meningokokkisepsis": "llm",
-        "meningokokkitauti": "llm"
+        "meningokokki": "llm",
+        "meningokokki-infektio": "llm",
+        "meningokokin aiheuttama aivokalvontulehdus": "llm"
+      }
+    },
+    "meningococcemia": {
+      "terms": [
+        "meningokokkisepsis"
+      ],
+      "sources": {
+        "meningokokkisepsis": "llm"
       }
     },
     "metachromatic leukodystrophy": {
@@ -2147,11 +2247,13 @@
     "migraine with brainstem aura": {
       "terms": [
         "Aivorunkoauraiseen migreeni",
-        "aivorunkoaurainen migreeni"
+        "aivorunkoaurainen migreeni",
+        "Aivorunkoauraan liittyvä migreeni"
       ],
       "sources": {
         "Aivorunkoauraiseen migreeni": "page",
-        "aivorunkoaurainen migreeni": "llm"
+        "aivorunkoaurainen migreeni": "llm",
+        "Aivorunkoauraan liittyvä migreeni": "page"
       }
     },
     "mitochondrial oxidative phosphorylation disorder due to nuclear dna anomalies": {
@@ -2356,10 +2458,14 @@
     },
     "nephrogenic syndrome of inappropriate antidiuresis": {
       "terms": [
-        "Nefrogeeninen antidiureesioireyhtymä"
+        "Nefrogeeninen antidiureesioireyhtymä",
+        "Nefrogeeninen sopimaton antidiureesi -oireyhtymä",
+        "Nefrogeeninen sopimaton antidiureesin oireyhtymä"
       ],
       "sources": {
-        "Nefrogeeninen antidiureesioireyhtymä": "page"
+        "Nefrogeeninen antidiureesioireyhtymä": "page",
+        "Nefrogeeninen sopimaton antidiureesi -oireyhtymä": "page",
+        "Nefrogeeninen sopimaton antidiureesin oireyhtymä": "page"
       }
     },
     "nephrotic syndrome": {
@@ -2436,6 +2542,20 @@
       ],
       "sources": {
         "familiaalinen yhdistynyt hyperlipidemia": "llm"
+      }
+    },
+    "obsolete vitamin d deficiency": {
+      "terms": [
+        "D-vitamiinin puute",
+        "D-vitamiinin puutos",
+        "D-vitamiininpuute",
+        "D-vitamiinivaje"
+      ],
+      "sources": {
+        "D-vitamiinin puute": "llm",
+        "D-vitamiinin puutos": "llm",
+        "D-vitamiininpuute": "llm",
+        "D-vitamiinivaje": "llm"
       }
     },
     "obstructive lung disease": {
@@ -2576,6 +2696,16 @@
         "paratyfus": "llm"
       }
     },
+    "paroxysmal nocturnal hemoglobinuria": {
+      "terms": [
+        "kohtauksittainen yöllinen hemoglobinuria",
+        "paroksysmaalinen nokturnaalinen hemoglobinuria"
+      ],
+      "sources": {
+        "kohtauksittainen yöllinen hemoglobinuria": "llm",
+        "paroksysmaalinen nokturnaalinen hemoglobinuria": "llm"
+      }
+    },
     "pelvic varices": {
       "terms": [
         "lantion suonikohjut",
@@ -2596,6 +2726,18 @@
         "mahahaava": "llm",
         "peptinen haava": "llm",
         "peptinen haavatauti": "llm"
+      }
+    },
+    "peritonitis": {
+      "terms": [
+        "vatsakalvontulehdus",
+        "vatsakalvotulehdus",
+        "peritoniitti"
+      ],
+      "sources": {
+        "vatsakalvontulehdus": "llm",
+        "vatsakalvotulehdus": "llm",
+        "peritoniitti": "llm"
       }
     },
     "persistent fetal circulation syndrome": {
@@ -2644,6 +2786,14 @@
       "sources": {
         "falciparum-malaria": "llm",
         "trooppinen malaria": "llm"
+      }
+    },
+    "pleural adenomatoid tumor": {
+      "terms": [
+        "Pleuran adenomatoidikasvain"
+      ],
+      "sources": {
+        "Pleuran adenomatoidikasvain": "page"
       }
     },
     "pleural mesothelioma": {
@@ -2890,6 +3040,14 @@
         "psoriaasi": "llm"
       }
     },
+    "pulmonary arteriovenous malformation": {
+      "terms": [
+        "Keuhkojen valtimolaskimomuodostuma"
+      ],
+      "sources": {
+        "Keuhkojen valtimolaskimomuodostuma": "page"
+      }
+    },
     "pulmonary blastoma": {
       "terms": [
         "keuhkoblastooma"
@@ -3114,10 +3272,12 @@
     },
     "rosacea conjunctivitis": {
       "terms": [
-        "Ruusufinnin sidekalvotulehdus"
+        "Ruusufinnin sidekalvotulehdus",
+        "Ruusufinnikonjunktiviitti"
       ],
       "sources": {
-        "Ruusufinnin sidekalvotulehdus": "page"
+        "Ruusufinnin sidekalvotulehdus": "page",
+        "Ruusufinnikonjunktiviitti": "page"
       }
     },
     "salmonellosis": {
@@ -3218,10 +3378,12 @@
     },
     "serpinopathy with toxic serpin polymerization": {
       "terms": [
-        "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia"
+        "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia",
+        "Serpinopatia ja toksinen serpiinin polymerisaatio"
       ],
       "sources": {
-        "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia": "page"
+        "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia": "page",
+        "Serpinopatia ja toksinen serpiinin polymerisaatio": "page"
       }
     },
     "severe congenital neutropenia": {
@@ -3240,12 +3402,26 @@
         "Vaikea ei-proliferatiivinen diabeettinen retinopatia": "page"
       }
     },
-    "simian immunodeficiency virus infection": {
+    "sickle cell disease and related diseases": {
       "terms": [
-        "Apinoiden immuunikatovirusinfektio"
+        "sirppisoluanemia",
+        "sirppisolutauti"
       ],
       "sources": {
-        "Apinoiden immuunikatovirusinfektio": "page"
+        "sirppisoluanemia": "llm",
+        "sirppisolutauti": "llm"
+      }
+    },
+    "simian immunodeficiency virus infection": {
+      "terms": [
+        "Apinoiden immuunikatovirusinfektio",
+        "Simiaaninen immuunikatovirusinfektio",
+        "Simiaani-immuunikatovirusinfektio"
+      ],
+      "sources": {
+        "Apinoiden immuunikatovirusinfektio": "page",
+        "Simiaaninen immuunikatovirusinfektio": "page",
+        "Simiaani-immuunikatovirusinfektio": "page"
       }
     },
     "sinusitis": {
@@ -3532,6 +3708,14 @@
         "virtsa- ja sukuelintuberkuloosi": "llm"
       }
     },
+    "uterine corpus perivascular epithelioid cell tumor": {
+      "terms": [
+        "Kohdun PEComa"
+      ],
+      "sources": {
+        "Kohdun PEComa": "page"
+      }
+    },
     "uterine inflammatory disease": {
       "terms": [
         "kohtutulehdus"
@@ -3640,16 +3824,26 @@
         "lasiaisen irtauma": "llm"
       }
     },
+    "vulvar inverted follicular keratosis": {
+      "terms": [
+        "Vulvan käänteinen follikulaarinen keratoosi"
+      ],
+      "sources": {
+        "Vulvan käänteinen follikulaarinen keratoosi": "page"
+      }
+    },
     "vulvovaginal candidiasis": {
       "terms": [
         "Vulvovaginaalinen kandidoosi",
         "emätinsieni",
-        "emättimen hiivatulehdus"
+        "emättimen hiivatulehdus",
+        "vulvovaginaalinen kandidiaasi"
       ],
       "sources": {
         "Vulvovaginaalinen kandidoosi": "page",
         "emätinsieni": "llm",
-        "emättimen hiivatulehdus": "llm"
+        "emättimen hiivatulehdus": "llm",
+        "vulvovaginaalinen kandidiaasi": "page"
       }
     },
     "wernicke-korsakoff syndrome": {
@@ -3818,11 +4012,20 @@
     "malformation syndrome with odontal and/or periodontal component": {
       "Hampaiden ja/tai ientenkudosten osatekijän sisältävä epämuodostumaoireyhtymä": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
+    "meningococcal infection": {
+      "meningokokkitauti": "同一個詞指到 2 個預測病名（['meningococcal infection', 'meningococcemia']）"
+    },
+    "meningococcemia": {
+      "meningokokkitauti": "同一個詞指到 2 個預測病名（['meningococcal infection', 'meningococcemia']）"
+    },
     "metachromatic leukodystrophy": {
       "MLD": "長度不在 4～60 字或超過 6 個詞"
     },
     "methemoglobinemia": {
       "methemoglobinemia": "跟英文標準名相同（已是比對鍵）"
+    },
+    "migraine with brainstem aura": {
+      "Aurallinen migreeni, jossa aivorunkooireet": "含標點（不是單一說法）"
     },
     "moderate multiminicore disease with hand involvement": {
       "Kohtalainen moniminikeskussairaus, johon liittyy käden osallisuus": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
@@ -3835,6 +4038,9 @@
     },
     "myelodysplastic syndrome": {
       "MDS": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "nephrogenic syndrome of inappropriate antidiuresis": {
+      "Nefrogeeninen antidiureesin sopimattoman erityksen oireyhtymä": "長度不在 4～60 字或超過 6 個詞"
     },
     "neuralgia": {
       "L5": "長度不在 4～60 字或超過 6 個詞",
@@ -4765,6 +4971,21 @@
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
     "xeroderma pigmentosum": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "appendicitis": "2026-12-21",
+    "cystitis": "2026-12-21",
+    "eosinophilic angiocentric fibrosis": "2026-12-21",
+    "igg4-related aortitis": "2026-12-21",
+    "igg4-related mesenteritis": "2026-12-21",
+    "igg4-related pachymeningitis": "2026-12-21",
+    "igg4-related retroperitoneal fibrosis": "2026-12-21",
+    "infectious meningitis": "2026-12-21",
+    "meningococcal infection": "2026-12-21",
+    "non-infectious meningitis": "2026-12-21",
+    "obsolete vitamin d deficiency": "2026-12-21",
+    "paroxysmal nocturnal hemoglobinuria": "2026-12-21",
+    "peritonitis": "2026-12-21",
+    "pulmonary arteriovenous malformation": "2026-12-21",
+    "sickle cell disease and related diseases": "2026-12-21"
   }
 }

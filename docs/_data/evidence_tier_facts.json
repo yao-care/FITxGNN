@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 30,
+  "count": 34,
   "by_level": {
-   "L1": 8,
+   "L1": 12,
    "L2": 22
   },
-  "with_current": 29,
+  "with_current": 33,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 30,
+  "with_reviews": 34,
   "rows": [
    {
     "t": "Bupropion",
@@ -21,6 +21,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Bupropion Hydrochloride",
+    "u": "/drugs/bupropion-hydrochloride/",
+    "l": "L1",
+    "i": "Tarkkaavaisuus- ja ylivilkkaushäiriö",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Busulfan",
@@ -43,6 +54,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Doxorubicin Hydrochloride",
+    "u": "/drugs/doxorubicin-hydrochloride/",
+    "l": "L1",
+    "i": "Ewingin sarkooma",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Grazoprevir",
@@ -89,6 +111,17 @@
     "x": 0
    },
    {
+    "t": "Solriamfetol Hydrochloride",
+    "u": "/drugs/solriamfetol-hydrochloride/",
+    "l": "L1",
+    "i": "ADHD",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Tacrolimus",
     "u": "/drugs/tacrolimus/",
     "l": "L1",
@@ -98,6 +131,17 @@
     "r": 4,
     "rs": "Poistettu: ”Suomen myyntilupatilanteen selvittämistä, koska kaikki lupatiedot ovat peruutettuja, sekä…",
     "x": 0
+   },
+   {
+    "t": "Tacrolimus Monohydrate",
+    "u": "/drugs/tacrolimus-monohydrate/",
+    "l": "L1",
+    "i": "Seborrooinen ihottuma",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Brentuximab Vedotin",
@@ -358,15 +402,15 @@
   }
  },
  "medium": {
-  "count": 34,
+  "count": 36,
   "by_level": {
-   "L3": 9,
-   "L4": 25
+   "L3": 10,
+   "L4": 26
   },
-  "with_current": 33,
+  "with_current": 35,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 34,
+  "with_reviews": 36,
   "rows": [
    {
     "t": "Abatacept",
@@ -422,6 +466,17 @@
     "r": 4,
     "rs": "Poistettu: ”koska voimassa olevaa myyntilupaa ei ole”",
     "x": 0
+   },
+   {
+    "t": "Parecoxib Sodium",
+    "u": "/drugs/parecoxib-sodium/",
+    "l": "L3",
+    "i": "Migreeni",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
    },
    {
     "t": "Pazopanib",
@@ -554,6 +609,17 @@
     "r": 4,
     "rs": "Poistettu: ”Selvitys dolutegraviirin myyntilupien peruuntumisen syistä Suomessa”",
     "x": 0
+   },
+   {
+    "t": "Dolutegravir Sodium",
+    "u": "/drugs/dolutegravir-sodium/",
+    "l": "L4",
+    "i": "Simiaaninen immuunikatovirusinfektio",
+    "lt": 4,
+    "lv": 4,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Dronedarone",
@@ -759,14 +825,14 @@
   }
  },
  "low": {
-  "count": 370,
+  "count": 442,
   "by_level": {
-   "L5": 370
+   "L5": 442
   },
-  "with_current": 366,
+  "with_current": 438,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 367,
+  "with_reviews": 431,
   "rows": [
    {
     "t": "Denosumab",
@@ -791,6 +857,17 @@
     "x": 0
    },
    {
+    "t": "Metformin Hydrochloride",
+    "u": "/drugs/metformin-hydrochloride/",
+    "l": "L5",
+    "i": "Fokaalinen jäykän raajan oireyhtymä",
+    "lt": 19,
+    "lv": 19,
+    "r": 4,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Emtricitabine",
     "u": "/drugs/emtricitabine/",
     "l": "L5",
@@ -813,6 +890,17 @@
     "x": 0
    },
    {
+    "t": "Clopidogrel Hydrochloride",
+    "u": "/drugs/clopidogrel-hydrochloride/",
+    "l": "L5",
+    "i": "Aivorunkoauraan liittyvä migreeni",
+    "lt": 16,
+    "lv": 16,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Aflibercept",
     "u": "/drugs/aflibercept/",
     "l": "L5",
@@ -822,6 +910,17 @@
     "r": 4,
     "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä, koska voimassa olevia lupia ei ole”",
     "x": 0
+   },
+   {
+    "t": "Tenofovir Disoproxil Maleate",
+    "u": "/drugs/tenofovir-disoproxil-maleate/",
+    "l": "L5",
+    "i": "simiaaninen immuunikatovirusinfektio",
+    "lt": 14,
+    "lv": 14,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Pegfilgrastim",
@@ -901,6 +1000,17 @@
     "x": 0
    },
    {
+    "t": "Irbesartan Hydrochloride",
+    "u": "/drugs/irbesartan-hydrochloride/",
+    "l": "L5",
+    "i": "Maligni hypertensiivinen munuaissairaus",
+    "lt": 10,
+    "lv": 10,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Lamivudine",
     "u": "/drugs/lamivudine/",
     "l": "L5",
@@ -945,6 +1055,17 @@
     "x": 0
    },
    {
+    "t": "Amlodipine Besilate",
+    "u": "/drugs/amlodipine-besilate/",
+    "l": "L5",
+    "i": "Aivorunkoinfarkti",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Desloratadine",
     "u": "/drugs/desloratadine/",
     "l": "L5",
@@ -967,6 +1088,17 @@
     "x": 0
    },
    {
+    "t": "Indacaterol Acetate",
+    "u": "/drugs/indacaterol-acetate/",
+    "l": "L5",
+    "i": "Nefrogeeninen antidiureesin sopimattoman erityksen oireyhtymä",
+    "lt": 10,
+    "lv": 8,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
+   },
+   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -976,6 +1108,17 @@
     "r": 4,
     "rs": "Poistettu: ”(nykyiset luvat peruutettu)”",
     "x": 0
+   },
+   {
+    "t": "Memantine Hydrochloride",
+    "u": "/drugs/memantine-hydrochloride/",
+    "l": "L5",
+    "i": "Keuhkoverenpainetauti",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Telmisartan",
@@ -998,6 +1141,17 @@
     "r": 4,
     "rs": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat…",
     "x": 0
+   },
+   {
+    "t": "Tenofovir Alafenamide Fumarate",
+    "u": "/drugs/tenofovir-alafenamide-fumarate/",
+    "l": "L5",
+    "i": "Kissan hankinnainen immuunikatooireyhtymä",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Teriparatide",
@@ -1110,6 +1264,17 @@
     "x": 0
    },
    {
+    "t": "Pioglitazone Hydrochloride",
+    "u": "/drugs/pioglitazone-hydrochloride/",
+    "l": "L5",
+    "i": "opsismodysplasia",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Pregabalin",
     "u": "/drugs/pregabalin/",
     "l": "L5",
@@ -1130,6 +1295,17 @@
     "r": 4,
     "rs": "Poistettu: ”Rilpiviriinin myyntiluvat Suomessa on lisäksi peruutettu”",
     "x": 0
+   },
+   {
+    "t": "Rilpivirine Hydrochloride",
+    "u": "/drugs/rilpivirine-hydrochloride/",
+    "l": "L5",
+    "i": "Kissan hankinnainen immuunikatooireyhtymä",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Rivastigmine",
@@ -1174,6 +1350,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Duloxetine Hydrochloride",
+    "u": "/drugs/duloxetine-hydrochloride/",
+    "l": "L5",
+    "i": "Imeväisiän hyvänlaatuinen kohtauksittainen kierokaula",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Entacapone",
@@ -1229,6 +1416,17 @@
     "r": 3,
     "rs": "Poistettu: ”ja kaikki Suomen myyntiluvat on peruutettu”",
     "x": 0
+   },
+   {
+    "t": "Ivabradine Hydrochloride",
+    "u": "/drugs/ivabradine-hydrochloride/",
+    "l": "L5",
+    "i": "Hypertrikoosi",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Miglustat",
@@ -1374,6 +1572,17 @@
     "x": 0
    },
    {
+    "t": "Buprenorphine Hydrochloride",
+    "u": "/drugs/buprenorphine-hydrochloride/",
+    "l": "L5",
+    "i": "Akuutti ajoittainen porfyria",
+    "lt": 4,
+    "lv": 3,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Cholecalciferol",
     "u": "/drugs/cholecalciferol/",
     "l": "L5",
@@ -1383,6 +1592,28 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
     "x": 0
+   },
+   {
+    "t": "Ciclosporin",
+    "u": "/drugs/ciclosporin/",
+    "l": "L5",
+    "i": "autosomaalinen resessiivinen",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
+    "t": "Colecalciferol",
+    "u": "/drugs/colecalciferol/",
+    "l": "L5",
+    "i": "Campailla–Martinelli-tyyppi",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
    },
    {
     "t": "Cyclosporine",
@@ -1440,6 +1671,17 @@
     "x": 0
    },
    {
+    "t": "Entecavir Monohydrate",
+    "u": "/drugs/entecavir-monohydrate/",
+    "l": "L5",
+    "i": "Krooninen hepatiitti C -virusinfektio",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Enzalutamide",
     "u": "/drugs/enzalutamide/",
     "l": "L5",
@@ -1462,6 +1704,17 @@
     "x": 0
    },
    {
+    "t": "Eribulin Mesylate",
+    "u": "/drugs/eribulin-mesylate/",
+    "l": "L5",
+    "i": "Autosomaalinen resessiivinen perinnöllinen Välimeren kuume",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Fentanyl",
     "u": "/drugs/fentanyl/",
     "l": "L5",
@@ -1471,6 +1724,17 @@
     "r": 4,
     "rs": "Poistettu: ”Valmisteilla ei ole voimassa olevia myyntilupia Suomessa, ja y”",
     "x": 0
+   },
+   {
+    "t": "Fentanyl Citrate",
+    "u": "/drugs/fentanyl-citrate/",
+    "l": "L5",
+    "i": "Nefrogeeninen sopimaton antidiureesin oireyhtymä",
+    "lt": 3,
+    "lv": 3,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Golimumab",
@@ -1506,6 +1770,17 @@
     "x": 0
    },
    {
+    "t": "Palonosetron Hydrochloride",
+    "u": "/drugs/palonosetron-hydrochloride/",
+    "l": "L5",
+    "i": "Migreeni",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -1526,6 +1801,17 @@
     "r": 3,
     "rs": "Poistettu: ”Kaikki neljä suomalaista myyntilupaa on peruutettu, joten saatavuus on selvitettävä”",
     "x": 0
+   },
+   {
+    "t": "Pemetrexed Disodium",
+    "u": "/drugs/pemetrexed-disodium/",
+    "l": "L5",
+    "i": "Pleuran adenomatoidikasvain",
+    "lt": 4,
+    "lv": 3,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Pirfenidone",
@@ -1559,6 +1845,17 @@
     "r": 4,
     "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
     "x": 0
+   },
+   {
+    "t": "Rasagiline Tartrate",
+    "u": "/drugs/rasagiline-tartrate/",
+    "l": "L5",
+    "i": "PLA2G6-associated neurodegeneration",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Silodosin",
@@ -1649,6 +1946,28 @@
     "x": 0
    },
    {
+    "t": "Amifampridine Phosphate",
+    "u": "/drugs/amifampridine-phosphate/",
+    "l": "L5",
+    "i": "Glaukooma",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
+    "t": "Anagrelide Hydrochloride",
+    "u": "/drugs/anagrelide-hydrochloride/",
+    "l": "L5",
+    "i": "Reaktiivinen trombosytoosi",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Apixaban",
     "u": "/drugs/apixaban/",
     "l": "L5",
@@ -1680,6 +1999,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
     "x": 0
+   },
+   {
+    "t": "Avibactam Sodium",
+    "u": "/drugs/avibactam-sodium/",
+    "l": "L5",
+    "i": "ureter tuberculosis",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Bempedoic Acid",
@@ -1759,6 +2089,17 @@
     "x": 0
    },
    {
+    "t": "Caffeine Citrate",
+    "u": "/drugs/caffeine-citrate/",
+    "l": "L5",
+    "i": "Nenäontelon sairaus",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Cladribine",
     "u": "/drugs/cladribine/",
     "l": "L5",
@@ -1779,6 +2120,17 @@
     "r": 4,
     "rs": "Poistettu: ”Markkinatilanteen selvitys, koska kaikki Suomen myyntiluvat on peruutettu”",
     "x": 0
+   },
+   {
+    "t": "Dasatinib Monohydrate",
+    "u": "/drugs/dasatinib-monohydrate/",
+    "l": "L5",
+    "i": "Ewingin sarkooma",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Decitabine",
@@ -1812,6 +2164,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Degarelix Acetate",
+    "u": "/drugs/degarelix-acetate/",
+    "l": "L5",
+    "i": "hypertrichosis (disease)",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Dexamethasone",
@@ -1858,6 +2221,17 @@
     "x": 0
    },
    {
+    "t": "Ertapenem Sodium",
+    "u": "/drugs/ertapenem-sodium/",
+    "l": "L5",
+    "i": "Bakteeriartriitti",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Ezetimibe",
     "u": "/drugs/ezetimibe/",
     "l": "L5",
@@ -1891,6 +2265,17 @@
     "x": 0
    },
    {
+    "t": "Ganirelix Acetate",
+    "u": "/drugs/ganirelix-acetate/",
+    "l": "L5",
+    "i": "hypertrichosis (disease)",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Glucagon",
     "u": "/drugs/glucagon/",
     "l": "L5",
@@ -1913,6 +2298,17 @@
     "x": 0
    },
    {
+    "t": "Guanfacine Hydrochloride",
+    "u": "/drugs/guanfacine-hydrochloride/",
+    "l": "L5",
+    "i": "Faciodigitogenitaalinen oireyhtymä",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Ibuprofen",
     "u": "/drugs/ibuprofen/",
     "l": "L5",
@@ -1933,6 +2329,17 @@
     "r": 2,
     "rs": "„Kummankin myyntiluvan tila on voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
     "x": 0
+   },
+   {
+    "t": "Icatibant Acetate",
+    "u": "/drugs/icatibant-acetate/",
+    "l": "L5",
+    "i": "Serpinopatia ja toksinen serpiinin polymerisaatio",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Imiquimod",
@@ -2078,6 +2485,17 @@
     "x": 0
    },
    {
+    "t": "Raloxifene Hydrochloride",
+    "u": "/drugs/raloxifene-hydrochloride/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": 3,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Riluzole",
     "u": "/drugs/riluzole/",
     "l": "L5",
@@ -2098,6 +2516,17 @@
     "r": 4,
     "rs": "„ Lupien määrä  2 (molemmat peruutettu) “ → „(poistettu)“",
     "x": 0
+   },
+   {
+    "t": "Ruxolitinib Phosphate",
+    "u": "/drugs/ruxolitinib-phosphate/",
+    "l": "L5",
+    "i": "Kohdun PEComa",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Sacubitril",
@@ -2221,6 +2650,17 @@
     "x": 0
    },
    {
+    "t": "Alectinib Hydrochloride",
+    "u": "/drugs/alectinib-hydrochloride/",
+    "l": "L5",
+    "i": "Ikenen fibromatoosi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Alglucosidase Alfa",
     "u": "/drugs/alglucosidase-alfa/",
     "l": "L5",
@@ -2265,6 +2705,17 @@
     "x": 0
    },
    {
+    "t": "Amikacin Sulfate",
+    "u": "/drugs/amikacin-sulfate/",
+    "l": "L5",
+    "i": "Paratyfoidikuume",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Anakinra",
     "u": "/drugs/anakinra/",
     "l": "L5",
@@ -2307,6 +2758,17 @@
     "r": 3,
     "rs": "Poistettu: ”Suomessa ei ole voimassa olevaa myyntilupaa, ja l”",
     "x": 0
+   },
+   {
+    "t": "Asenapine Maleate",
+    "u": "/drugs/asenapine-maleate/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Asfotase Alfa",
@@ -2375,6 +2837,17 @@
     "x": 0
    },
    {
+    "t": "Avatrombopag Maleate",
+    "u": "/drugs/avatrombopag-maleate/",
+    "l": "L5",
+    "i": "marcothrombocytopenia with mitral valve insufficiency",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Poistettu: ”Jäsennä pakkausseloste — TFDA pakkausseloste -kysely palautti myös 1 tuloksen (resultcount: 1)…",
+    "x": null
+   },
+   {
     "t": "Avelumab",
     "u": "/drugs/avelumab/",
     "l": "L5",
@@ -2428,6 +2901,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Bedaquiline Fumarate",
+    "u": "/drugs/bedaquiline-fumarate/",
+    "l": "L5",
+    "i": "vulvovaginaalinen kandidiaasi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Belimumab",
@@ -2606,6 +3090,17 @@
     "x": 0
    },
    {
+    "t": "Ceftolozane Sulfate",
+    "u": "/drugs/ceftolozane-sulfate/",
+    "l": "L5",
+    "i": "Gonokokki-uretriitti",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
+   },
+   {
     "t": "Cemiplimab",
     "u": "/drugs/cemiplimab/",
     "l": "L5",
@@ -2683,6 +3178,17 @@
     "x": 0
    },
    {
+    "t": "Cilastatin Sodium",
+    "u": "/drugs/cilastatin-sodium/",
+    "l": "L5",
+    "i": "Staphylococcus aureus -infektio",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
+   },
+   {
     "t": "Cobimetinib",
     "u": "/drugs/cobimetinib/",
     "l": "L5",
@@ -2727,6 +3233,17 @@
     "x": 0
    },
    {
+    "t": "Dalbavancin Hydrochloride",
+    "u": "/drugs/dalbavancin-hydrochloride/",
+    "l": "L5",
+    "i": "Infektion jälkeinen vaskuliitti",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Dantrolene",
     "u": "/drugs/dantrolene/",
     "l": "L5",
@@ -2760,6 +3277,17 @@
     "x": 0
    },
    {
+    "t": "Daunorubicin Hydrochloride",
+    "u": "/drugs/daunorubicin-hydrochloride/",
+    "l": "L5",
+    "i": "Hodgkinin lymfooma",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Defibrotide",
     "u": "/drugs/defibrotide/",
     "l": "L5",
@@ -2780,6 +3308,28 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
     "x": 0
+   },
+   {
+    "t": "Dexmedetomidine Hydrochloride",
+    "u": "/drugs/dexmedetomidine-hydrochloride/",
+    "l": "L5",
+    "i": "Nefrogeeninen sopimaton antidiureesi -oireyhtymä",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
+    "t": "Dexrazoxane Hydrochloride",
+    "u": "/drugs/dexrazoxane-hydrochloride/",
+    "l": "L5",
+    "i": "Sklerosoiva kolangiitti",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Dibotermin Alfa",
@@ -2925,6 +3475,17 @@
     "x": 0
    },
    {
+    "t": "Enoxaparin Sodium",
+    "u": "/drugs/enoxaparin-sodium/",
+    "l": "L5",
+    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Epinephrine",
     "u": "/drugs/epinephrine/",
     "l": "L5",
@@ -2969,6 +3530,17 @@
     "x": 0
    },
    {
+    "t": "Esketamine Hydrochloride",
+    "u": "/drugs/esketamine-hydrochloride/",
+    "l": "L5",
+    "i": "agorafobia",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Esomeprazole",
     "u": "/drugs/esomeprazole/",
     "l": "L5",
@@ -2978,6 +3550,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Etelcalcetide Hydrochloride",
+    "u": "/drugs/etelcalcetide-hydrochloride/",
+    "l": "L5",
+    "i": "Hyperfosfatemia",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Ethinylestradiol",
@@ -3024,6 +3607,17 @@
     "x": 0
    },
    {
+    "t": "Fenfluramine Hydrochloride",
+    "u": "/drugs/fenfluramine-hydrochloride/",
+    "l": "L5",
+    "i": "proximal 16p11.2 microdeletion syndrome",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Ferric Maltol",
     "u": "/drugs/ferric-maltol/",
     "l": "L5",
@@ -3068,6 +3662,17 @@
     "x": 0
    },
    {
+    "t": "Fostamatinib Disodium",
+    "u": "/drugs/fostamatinib-disodium/",
+    "l": "L5",
+    "i": "Autosomaalinen trombosytopenia normaaleilla verihiutaleilla",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Fremanezumab",
     "u": "/drugs/fremanezumab/",
     "l": "L5",
@@ -3110,6 +3715,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Gilteritinib Fumarate",
+    "u": "/drugs/gilteritinib-fumarate/",
+    "l": "L5",
+    "i": "Bulbaarinen polio",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Gimeracil",
@@ -3277,6 +3893,17 @@
     "x": 0
    },
    {
+    "t": "Imipenem Monohydrate",
+    "u": "/drugs/imipenem-monohydrate/",
+    "l": "L5",
+    "i": "Diffuusi skleroderma",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
+   },
+   {
     "t": "Inclisiran",
     "u": "/drugs/inclisiran/",
     "l": "L5",
@@ -3286,6 +3913,17 @@
     "r": 3,
     "rs": "Seuraavat vaiheet: myyntilupa ei ole peruttu (Leqvio EMEA/H/C/005333 voimassa)",
     "x": 0
+   },
+   {
+    "t": "Inotersen Sodium",
+    "u": "/drugs/inotersen-sodium/",
+    "l": "L5",
+    "i": "Akuutti ajoittainen porfyria",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
    },
    {
     "t": "Insulin Detemir",
@@ -3343,6 +3981,28 @@
     "x": 0
    },
    {
+    "t": "L-Arginine Hydrochloride",
+    "u": "/drugs/l-arginine-hydrochloride/",
+    "l": "L5",
+    "i": "Gastropareesi",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
+    "t": "L-Lysine Hydrochloride",
+    "u": "/drugs/l-lysine-hydrochloride/",
+    "l": "L5",
+    "i": "Gastropareesi",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Lanadelumab",
     "u": "/drugs/lanadelumab/",
     "l": "L5",
@@ -3398,6 +4058,17 @@
     "x": 0
    },
    {
+    "t": "Lasmiditan Succinate",
+    "u": "/drugs/lasmiditan-succinate/",
+    "l": "L5",
+    "i": "atrophoderma vermiculata",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Lefamulin",
     "u": "/drugs/lefamulin/",
     "l": "L5",
@@ -3407,6 +4078,17 @@
     "r": 3,
     "rs": "Poistettu: ”Lääkkeellä on Suomessa vain peruutettu myyntilupa”",
     "x": 0
+   },
+   {
+    "t": "Lefamulin Acetate",
+    "u": "/drugs/lefamulin-acetate/",
+    "l": "L5",
+    "i": "leishmaniasis, diffuse cutaneous",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
    },
    {
     "t": "Letermovir",
@@ -3585,6 +4267,17 @@
     "x": 0
    },
    {
+    "t": "Melphalan Hydrochloride",
+    "u": "/drugs/melphalan-hydrochloride/",
+    "l": "L5",
+    "i": "Naispuolisen rintasyövän karsinooma",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Mepolizumab",
     "u": "/drugs/mepolizumab/",
     "l": "L5",
@@ -3605,6 +4298,17 @@
     "r": 1,
     "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
     "x": 0
+   },
+   {
+    "t": "Meropenem Trihydrate",
+    "u": "/drugs/meropenem-trihydrate/",
+    "l": "L5",
+    "i": "bacterial arthritis",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Methionine",
@@ -3640,6 +4344,17 @@
     "x": 0
    },
    {
+    "t": "Methylphenidate Hydrochloride",
+    "u": "/drugs/methylphenidate-hydrochloride/",
+    "l": "L5",
+    "i": "Faciodigitogenitaalinen oireyhtymä",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Metreleptin",
     "u": "/drugs/metreleptin/",
     "l": "L5",
@@ -3649,6 +4364,17 @@
     "r": 4,
     "rs": "Poistettu: ”Selvitys peruutetun myyntiluvan syistä ja lääkkeen saatavuudesta Suomessa”",
     "x": 0
+   },
+   {
+    "t": "Mexiletine Hydrochloride",
+    "u": "/drugs/mexiletine-hydrochloride/",
+    "l": "L5",
+    "i": "Hypertrikoosi",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Mogamulizumab",
@@ -3750,6 +4476,17 @@
     "x": 0
    },
    {
+    "t": "Octreotide Hydrochloride",
+    "u": "/drugs/octreotide-hydrochloride/",
+    "l": "L5",
+    "i": "Vulvan käänteinen follikulaarinen keratoosi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Olopatadine",
     "u": "/drugs/olopatadine/",
     "l": "L5",
@@ -3759,6 +4496,17 @@
     "r": 4,
     "rs": "Poistettu: ”Myyntilupatilanteen selvitys, sillä ainoa tunnettu myyntilupa on peruutettu”",
     "x": 0
+   },
+   {
+    "t": "Olopatadine Hydrochloride",
+    "u": "/drugs/olopatadine-hydrochloride/",
+    "l": "L5",
+    "i": "Ruusufinnikonjunktiviitti",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Oritavancin",
@@ -3882,6 +4630,17 @@
     "x": 0
    },
    {
+    "t": "Pentosan Polysulfate Sodium",
+    "u": "/drugs/pentosan-polysulfate-sodium/",
+    "l": "L5",
+    "i": "Verihiutaleiden primaarinen vapautumishäiriö",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Perampanel",
     "u": "/drugs/perampanel/",
     "l": "L5",
@@ -3981,6 +4740,17 @@
     "x": 0
    },
    {
+    "t": "Propranolol Hydrochloride",
+    "u": "/drugs/propranolol-hydrochloride/",
+    "l": "L5",
+    "i": "Tateyaman tyypin distaalinen myopatia",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Prucalopride",
     "u": "/drugs/prucalopride/",
     "l": "L5",
@@ -3990,6 +4760,17 @@
     "r": 3,
     "rs": "Poistettu: ”Lisäksi lääkkeen myyntilupa Suomessa on peruutettu”",
     "x": 0
+   },
+   {
+    "t": "Prucalopride Succinate",
+    "u": "/drugs/prucalopride-succinate/",
+    "l": "L5",
+    "i": "Matala HDL-kolesteroli",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Pseudoephedrine",
@@ -4080,6 +4861,17 @@
     "x": 0
    },
    {
+    "t": "Relebactam Monohydrate",
+    "u": "/drugs/relebactam-monohydrate/",
+    "l": "L5",
+    "i": "hyperamylasemia",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
+   },
+   {
     "t": "Remdesivir",
     "u": "/drugs/remdesivir/",
     "l": "L5",
@@ -4111,6 +4903,17 @@
     "r": 4,
     "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
     "x": 0
+   },
+   {
+    "t": "Ribociclib Succinate",
+    "u": "/drugs/ribociclib-succinate/",
+    "l": "L5",
+    "i": "myeloinen leukemia",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
    },
    {
     "t": "Rimegepant",
@@ -4276,6 +5079,17 @@
     "r": 4,
     "rs": "Poistettu: ”(peruutetun luvan syy)”",
     "x": 0
+   },
+   {
+    "t": "Selumetinib Sulfate",
+    "u": "/drugs/selumetinib-sulfate/",
+    "l": "L5",
+    "i": "familial generalized lentiginosis",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Serine",
@@ -4520,6 +5334,17 @@
     "x": 0
    },
    {
+    "t": "Tipiracil Hydrochloride",
+    "u": "/drugs/tipiracil-hydrochloride/",
+    "l": "L5",
+    "i": "Umpisuolen villoosi adenooma",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Tipranavir",
     "u": "/drugs/tipranavir/",
     "l": "L5",
@@ -4619,6 +5444,17 @@
     "x": 0
    },
    {
+    "t": "Treprostinil Sodium",
+    "u": "/drugs/treprostinil-sodium/",
+    "l": "L5",
+    "i": "Keuhkojen valtimolaskimomuodostuma",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "x": null
+   },
+   {
     "t": "Turoctocog Alfa",
     "u": "/drugs/turoctocog-alfa/",
     "l": "L5",
@@ -4696,6 +5532,17 @@
     "x": 0
    },
    {
+    "t": "Vernakalant Hydrochloride",
+    "u": "/drugs/vernakalant-hydrochloride/",
+    "l": "L5",
+    "i": "Aivohalvaus",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
+   },
+   {
     "t": "Verteporfin",
     "u": "/drugs/verteporfin/",
     "l": "L5",
@@ -4727,6 +5574,17 @@
     "r": 3,
     "rs": "Poistettu: ”Suomessa vismodegibin myyntiluvat on peruutettu, ja t”",
     "x": 0
+   },
+   {
+    "t": "Volanesorsen Sodium",
+    "u": "/drugs/volanesorsen-sodium/",
+    "l": "L5",
+    "i": "megaloblastic anemia (disease)",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "x": null
    },
    {
     "t": "Vonicog Alfa",

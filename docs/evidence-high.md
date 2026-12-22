@@ -3,7 +3,7 @@ layout: default
 title: Vahva näyttö (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "30 lääkettä näytön tasolla L1–L2 tällä sivustolla (Suomi), esim. Bupropion, Busulfan, Clofarabine, kunkin tärkein ennustettu käyttöaihe, keskitettyä EU-myyntilupaa (EMA) ja tarkistusloki."
+description: "34 lääkettä näytön tasolla L1–L2 tällä sivustolla (Suomi), esim. Bupropion, Bupropion Hydrochloride, Busulfan, kunkin tärkein ennustettu käyttöaihe, keskitettyä EU-myyntilupaa (EMA) ja tarkistusloki."
 ---
 
 # Vahva näyttö (L1-L2)

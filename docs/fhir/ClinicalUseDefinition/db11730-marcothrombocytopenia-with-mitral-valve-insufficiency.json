@@ -1,16 +1,16 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "db05039-hypertrichosis-(disease)",
+  "id": "db11730-marcothrombocytopenia-with-mitral-valve-insufficiency",
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/db05039"
+      "reference": "MedicationKnowledge/db11730"
     }
   ],
   "indication": {
     "diseaseSymptomProcedure": {
       "concept": {
-        "text": "hypertrichosis (disease)"
+        "text": "marcothrombocytopenia with mitral valve insufficiency"
       }
     }
   },
@@ -18,10 +18,6 @@
     {
       "url": "https://fitxgnn.yao.care/fhir/StructureDefinition/evidence-level",
       "valueCode": "L5"
-    },
-    {
-      "url": "https://fitxgnn.yao.care/fhir/StructureDefinition/txgnn-score",
-      "valueDecimal": 0.9923
     }
   ]
 }

@@ -3,7 +3,7 @@ layout: default
 title: Kohtalainen näyttö (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "34 lääkettä näytön tasolla L3–L4 tällä sivustolla (Suomi), esim. Abatacept, Cilastatin, Cytarabine, kunkin tärkein ennustettu käyttöaihe, keskitettyä EU-myyntilupaa (EMA) ja tarkistusloki."
+description: "36 lääkettä näytön tasolla L3–L4 tällä sivustolla (Suomi), esim. Abatacept, Cilastatin, Cytarabine, kunkin tärkein ennustettu käyttöaihe, keskitettyä EU-myyntilupaa (EMA) ja tarkistusloki."
 ---
 
 # Kohtalainen näyttö (L3-L4)

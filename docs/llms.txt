@@ -13,7 +13,7 @@
 ## Sivuston tiedot
 
 - Lääkeaineisto: EMA Medicines report (EU:n keskitetyssä menettelyssä myyntiluvan saaneet lääkkeet; Fimean kansallisia myyntilupia ei ole mukana) — https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx
-- Näytön tasot 446 lääkeraportissa: L1 8 · L2 22 · L3 9 · L4 25 · L5 370 · N/A 12 (N/A = Vain tunnetut käytöt (ei uusia ennusteita))
+- Näytön tasot 527 lääkeraportissa: L1 12 · L2 22 · L3 10 · L4 26 · L5 442 · N/A 15 (N/A = Vain tunnetut käytöt (ei uusia ennusteita))
 <!-- site-data:end -->
 
 ## Tärkeimmät sivut

@@ -24,18 +24,18 @@ Laakkeiden uudelleenkayton ennusteita EU:n keskitetyn myyntiluvan (EMA) saaneill
 | **Ainutlaatuisia laaekkeitae** | 673 |
 | **Ainutlaatuisia indikaatioita** | 17,041 |
 | **DDI-tiedot** | 160,235 |
-| **FHIR-resurssit** | 446 MK / 2,578 CUD |
+| **FHIR-resurssit** | 455 MK / 2,634 CUD |
 
 ### Naeytoetasojakauma
 
 | Naeytoetaso | Raporttien maaerae | Kuvaus |
 |---------|-------|------|
-| **L1** | 8 | Useita vaiheen 3 RCT:itae |
+| **L1** | 12 | Useita vaiheen 3 RCT:itae |
 | **L2** | 22 | Yksittaeinen RCT tai useita vaiheen 2 |
-| **L3** | 9 | Havainnointitutkimuksia |
-| **L4** | 25 | Prekliinisiaeresearchaanistisia tutkimuksia |
-| **L5** | 370 | Vain laskennallinen ennuste |
-| **N/A** | 12 | Vain tunnetut käytöt (ei uusia ennusteita) |
+| **L3** | 10 | Havainnointitutkimuksia |
+| **L4** | 26 | Prekliinisiaeresearchaanistisia tutkimuksia |
+| **L5** | 442 | Vain laskennallinen ennuste |
+| **N/A** | 15 | Vain tunnetut käytöt (ei uusia ennusteita) |
 
 ### Lahteen mukaan
 

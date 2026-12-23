@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "kasvain (cancer) – uutiset"
+title: "syöpä (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta kasvain (cancer). 17 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta syöpä (cancer). 18 uutista, 17 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# kasvain (cancer) – uutiset
+# syöpä (cancer) – uutiset
 
 [← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Mitä uutisia lääkkeestä kasvain (cancer) on?">
-Aiheesta <strong>kasvain (cancer)</strong> on tällä hetkellä <strong>17 uutista</strong> ja 17 siihen liittyvää lääkettä.
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä syöpä (cancer) on?">
+Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>18 uutista</strong> ja 17 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
-Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”kasvain” ja listaa erikseen FITxGNN-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu, sekä lääkkeet, joiden alkuperäinen käyttöaihe mainitsee sen.
+Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa erikseen FITxGNN-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu, sekä lääkkeet, joiden alkuperäinen käyttöaihe mainitsee sen.
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”kasvain” ja listaa er
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (17)
+## Aiheeseen liittyvät uutiset (18)
+
+### [Potilaat, joilla diagnosoidaan äkillisesti pitkälle edennyt syöpä.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcW1DajJMVUdIajRfRXo2SlBhVjNZel9mRWZwd3VzOW9mRUFCbWFzT3ZIQzM5MVdmckhWclhIaDdVcTZUNTVGRXprNjJzRE5xZTVIb09YaERfektYZnRoZGhydmprSl9oTzRTd3BCazZvNWZQMEdxb09zNkMxZEF3cFFETG9uRnZUdVpJ?oc=5)
+
+2026-12-22
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcW1DajJMVUdIajRfRXo2SlBhVjNZel9mRWZwd3VzOW9mRUFCbWFzT3ZIQzM5MVdmckhWclhIaDdVcTZUNTVGRXprNjJzRE5xZTVIb09YaERfektYZnRoZGhydmprSl9oTzRTd3BCazZvNWZQMEdxb09zNkMxZEF3cFFETG9uRnZUdVpJ?oc=5)
+
+---
 
 ### [Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5)
 

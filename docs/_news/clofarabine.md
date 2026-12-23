@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Clofarabine liittyvät terveysuutiset. 8 ennustettua käyttöaihetta."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Clofarabine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Clofarabine on?">
-Lääkkeestä <strong>Clofarabine</strong> on tällä hetkellä <strong>17 uutista</strong> ja 8 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Clofarabine</strong> on tällä hetkellä <strong>18 uutista</strong> ja 8 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Tämä sivu yhdistää lääkkeen Clofarabine tekoälyn ennustamat käyttöaihee
 <p><a href="{{ '/drugs/clofarabine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (17)
+## Aiheeseen liittyvät uutiset (18)
+
+### [Potilaat, joilla diagnosoidaan äkillisesti pitkälle edennyt syöpä.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcW1DajJMVUdIajRfRXo2SlBhVjNZel9mRWZwd3VzOW9mRUFCbWFzT3ZIQzM5MVdmckhWclhIaDdVcTZUNTVGRXprNjJzRE5xZTVIb09YaERfektYZnRoZGhydmprSl9oTzRTd3BCazZvNWZQMEdxb09zNkMxZEF3cFFETG9uRnZUdVpJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”myeloinen leukemia (myeloid leukemia)” (L1)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcW1DajJMVUdIajRfRXo2SlBhVjNZel9mRWZwd3VzOW9mRUFCbWFzT3ZIQzM5MVdmckhWclhIaDdVcTZUNTVGRXprNjJzRE5xZTVIb09YaERfektYZnRoZGhydmprSl9oTzRTd3BCazZvNWZQMEdxb09zNkMxZEF3cFFETG9uRnZUdVpJ?oc=5)
+
+---
 
 ### [Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5)
 

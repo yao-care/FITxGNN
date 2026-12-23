@@ -857,6 +857,18 @@
       "count": 1
     }
   ],
+  "/drugs/vandetanib/": [
+    {
+      "url": "/news/vandetanib/",
+      "title": "Vandetanib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/renal-carcinoma/",
+      "title": "munuaissyöpä (renal carcinoma) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/varenicline/": [
     {
       "url": "/news/varenicline/",

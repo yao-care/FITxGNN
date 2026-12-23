@@ -1,227 +1,71 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T14:23:43.301671+00:00",
-  "count": 23,
+  "fetched_at": "2026-12-23T20:13:37.615010+00:00",
+  "count": 4,
   "queries": [
-    "invertoiva papillooma",
-    "iskeeminen sairaus",
-    "johtumishäiriö",
-    "julkisten paikkojen pelko",
-    "juoppohulluus",
-    "jännetulehdus",
-    "jäykän ihmisen oireyhtymä",
-    "kaliumin puutos",
-    "kalkkeutuva jännetulehdus",
-    "kalkkiolkapää",
-    "kalkkitendiniitti",
-    "kammioväliseinän aukko",
-    "kandidiaasi",
-    "karvasoluleukemia",
-    "kasvain",
-    "kasvukarsastus",
-    "kaulan keskilinjan kysta",
-    "keliakiarungon puristusoireyhtymä",
-    "keuhkoahtaumatauti",
-    "keuhkoblastooma",
-    "keuhkojen hamartooma",
-    "keuhkon hamartooma",
-    "keuhkopussin mesoteliooma",
-    "keuhkopussin syöpä",
-    "keuhkosydän",
-    "keuhkovaltimoläpän sairaus",
-    "keuhkoverenpaine",
-    "kielen hyvänlaatuinen kasvain",
-    "kielikipu",
-    "kihti",
-    "kihtiniveltulehdus",
-    "kihtitauti",
-    "kirkassoluinen munuaissyöpä",
-    "kissan aids",
-    "kiveskasvain",
-    "kivessyöpä",
-    "klebsiella-infektio",
-    "klebsiellainfektio",
-    "kohdun polyyppi",
-    "kohtauksittainen yöllinen hemoglobinuria",
-    "kohtupolyyppi",
-    "kohtutulehdus",
-    "kokkygodynia",
-    "kolesteryyliesterin kertymätauti",
-    "kolibakteeri-infektio",
-    "kondrooma",
-    "konjunktiviitti",
-    "kontaktidermatiitti",
-    "koroideremia",
-    "kortisoniosteoporoosi",
-    "kosketusekseema",
-    "kosketusihottuma",
-    "krooninen B-hepatiitti",
-    "krooninen C-hepatiitti",
-    "krooninen hepatiitti B",
-    "krooninen hepatiitti C",
-    "krooninen myelooinen leukemia",
-    "krooninen poskiontelotulehdus",
-    "krooninen rinosinuiitti",
-    "krooninen tic-häiriö"
+    "Allerginen nokkosihottuma",
+    "Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus",
+    "Amenorrea",
+    "Amyotrofinen lateraaliskleroosi",
+    "Anafylaksia",
+    "Apinoiden immuunikatovirusinfektio",
+    "Autoimmuuninen munasarjatulehdus",
+    "Autosomaalinen resessiivinen familiaalinen Välimeren kuume",
+    "Autosomaalinen resessiivinen perinnöllinen Välimeren kuume",
+    "Autosomaalinen resessiivinen vaikea synnynnäinen neutropenia",
+    "Autosomaalinen trombosytopenia normaaleilla verihiutaleilla",
+    "B-hepatiitti",
+    "B-hepatiittivirus",
+    "Bechterewin tauti",
+    "Blaun oireyhtymä",
+    "Brennerin kasvain",
+    "Bulbaarinen polio",
+    "C-hepatiitti",
+    "C-hepatiittivirus",
+    "C1-estäjän puutos",
+    "CETP-puutos",
+    "CMV-infektio",
+    "COPD",
+    "Cauda equina -oireyhtymä",
+    "Chagasin kardiomyopatia",
+    "D-vitamiinin puute",
+    "D-vitamiinin puutos",
+    "D-vitamiininpuute",
+    "D-vitamiinivaje",
+    "Dermatiitti",
+    "Diabeettinen kaihi",
+    "Diffuusi skleroderma",
+    "Duodenaalinen tukos",
+    "Duodenal ulcer",
+    "E-hepatiitti",
+    "E-hepatiittivirus",
+    "E. coli -infektio",
+    "EHEC",
+    "Ei-syndrooma ruokatorven epämuodostuma",
+    "Ekstrakutaaninen mastosytooma",
+    "Ensisijainen verihiutaleiden vapautumishäiriö",
+    "Epiglottiksen kasvain",
+    "Esisyövällinen kasvain",
+    "Eturauhasen leiomyooma",
+    "Ewingin sarkooma",
+    "Faciodigitogenitaalinen oireyhtymä",
+    "Fokaalinen jäykän raajan oireyhtymä",
+    "Follikulaarinen lymfooma",
+    "GAPPS",
+    "Gastriinin erityksen poikkeavuus",
+    "Gastroduodeniitti",
+    "Gastropareesi",
+    "Gaucherin tauti",
+    "Glanzmannin trombasteenia",
+    "Glaukooma",
+    "Glottisen levyepiteelisyöpä",
+    "Gonokokki-uretriitti",
+    "Griscellin oireyhtymä",
+    "HER2-positiivinen rintasyöpä",
+    "HIV-infektio"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
-    {
-      "id": "d448315dc71b",
-      "title": "Pauliina, 38, oli raskaana ja ihmetteli kummallisia jälkiä kehossaan – järkyttävä diagnoosi varmistui pian synnytyksen jälkeen - Anna.fi",
-      "published": "2026-12-22T18:54:00+00:00",
-      "summary": "Pauliina, 38, oli raskaana ja ihmetteli kummallisia jälkiä kehossaan – järkyttävä diagnoosi varmistui pian synnytyksen jälkeen&nbsp;&nbsp;Anna.fi",
-      "sources": [
-        {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wYVMwUmwyT2llS0RwV2t6WDhKREdRSWtvT1A3YVFBUWxDNzJ0Q2dxQldaMnQ0OEF6VDFxMm1NVkNpeEFiOUdDV1ZhaUUxejNiSmVF?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "3fc6f59c40a6",
-      "title": "Kim Nhalla on aivokasvain. - Vietnam.vn",
-      "published": "2026-12-22T08:08:06+00:00",
-      "summary": "Kim Nhalla on aivokasvain.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QVTJQQko1bzljbzR6d2ZEbHR3OVpEeUFFRDM0dThMc1B2WHhkNGZKTktmeUpGSVdYdWFqWXBHQ3RTTHE3UDhKZllYOV9UZWE4bmVIMl9B?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "069becd6973e",
-      "title": "Syöpään sairastuneet Kimmo Vehviläinen ja Peppi-tytär ajoivat hiuksensa pois – koskettava video - Hymy",
-      "published": "2026-12-22T07:59:13+00:00",
-      "summary": "Syöpään sairastuneet Kimmo Vehviläinen ja Peppi-tytär ajoivat hiuksensa pois – koskettava video&nbsp;&nbsp;Hymy",
-      "sources": [
-        {
-          "name": "Hymy",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMW1fVU51VjdxNHZLSUlTY3pudGo0R01KUUxvQTBfMUQxYUhvamdMZERCYXdnMkJsQmw5VU9pWGJCeUk5Qk8zUm9TSWp6U3B4STBXOHM3dFlfMEpWVnNvVWNIcjVFbkh5S01FX2tKSUc1dE5Uc2lVcER3dzlsYm5aY1dDN2hKSngxRDBCOUdpOU9nWnBxUWVyN3g2S3o4bDJ3QnBXVm1mSjdrYmRFRGU2ZjBCWFZHSVc1dGc?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "28027fd547e0",
-      "title": "Nenän poskionteloiden musta sieni-infektio, potilas menettää näön toisesta silmästä. - Vietnam.vn",
-      "published": "2026-12-21T08:03:21+00:00",
-      "summary": "Nenän poskionteloiden musta sieni-infektio, potilas menettää näön toisesta silmästä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmtTWEJYOVpURWlYV0tRTGtwS0tuUmtmOWc5QkVVbnlrNnZTTlNZTE1oNFptcTRlX0ZISWVZZlRuUnFhUjVwVjU2a053Y0ZQVU1OOFl4dlNxczdFUWwxelpWNi1qdkMzWDUxdTJvSzRhLXRqVkE3N2M0RW5pYlF3Y0EtTEVoT0U?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "63dbf1fadffc",
-      "title": "Kahden epätavallisen oireen perusteella tyttö meni tarkastukseen ja hänellä todettiin munuaissyöpä. - Vietnam.vn",
-      "published": "2026-12-21T05:15:58+00:00",
-      "summary": "Kahden epätavallisen oireen perusteella tyttö meni tarkastukseen ja hänellä todettiin munuaissyöpä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEpCTEJKbVNER0hFNE16bTI4RFh3eUF2dHpIYTQ1QlFRaFc5djAwSG1NMDlJSkJlMW1KZnM5NU9BNllORGkteWxWa3RWM0Z0bUdpdGlXUHlQaGswWHNRZWVpZkZ6NjhzQ0FFcXlDM051SXRrOUp5ZHV2OU00N0JMQ0JoVy1rRk1FUTdPNQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "f7a3fc699228",
-      "title": "Kaksi näennäisesti terveellistä hot pot -dippiainesosaa aiheuttavat salaa painonnousua. - Vietnam.vn",
-      "published": "2026-12-20T17:05:12+00:00",
-      "summary": "Kaksi näennäisesti terveellistä hot pot -dippiainesosaa aiheuttavat salaa painonnousua.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMmpVekVlZ2xRMG9OUG9OUThqcm5rMExyckxMM2sxWEtpSTc5REY0Mm13SnpSSzRMUTZGRXJ0dUJXUnJJcl9nUEZzWUNHZXg3NWFObExiU01GeGpnRERpZzlHNGVkY0tZRUZOaDd4OHpMcHVuME1HUzk1TXp5eVNMNHlWWFloRDRpcmxEaA?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "b8176347daaa",
-      "title": "Julkisen terveydenhuoltojärjestelmän laadun parantaminen. - Vietnam.vn",
-      "published": "2026-12-20T14:00:15+00:00",
-      "summary": "Julkisen terveydenhuoltojärjestelmän laadun parantaminen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBINzdoekVqS1VVVUlpSUtRQl9sVlVEZm03S2p2Sk5ya2tOVUlkWVZGNmpPNENGaS1CRFh1RVN6NkpzUzlUZkk1bzBscDF4dHNkMUZ3WWRYOWE3OVlMdzhfY0Zha2hNRUpXVlNpNHRubHNSa245aGtJ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "c77954c1ce3f",
-      "title": "Kardiologi kertoo, pitäisikö verenpaine mitata vasemmasta vai oikeasta kädestä. - Vietnam.vn",
-      "published": "2026-12-20T13:54:51+00:00",
-      "summary": "Kardiologi kertoo, pitäisikö verenpaine mitata vasemmasta vai oikeasta kädestä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1RZaWlvdll4SEZ3RGRfU1U3My11TFl3RExqbWpkd1lHSGJUZVF0d0RUSjJqeTY5Z0NjdkdfTng4SEh3NTVlVmxRUEtJR2pEVnJLMjVZTlFoS3ZKUDRVd1diNTdoUERiOEdrSDUtRzY1U0tIZVdkVWpBb2JUUzdMWWRaZmxkNk1ta3JGOGRnVQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "93f170c3af50",
-      "title": "Elämä | Porilaismiehen ei tarvinnut kuulla Satasairaalassa kuin kaksi sanaa – ”Soitin liikkeeseen, että otatteko uuden autoni kuitenkin takaisin” - Satakunnan Kansa",
-      "published": "2026-12-19T08:00:00+00:00",
-      "summary": "Elämä | Porilaismiehen ei tarvinnut kuulla Satasairaalassa kuin kaksi sanaa – ”Soitin liikkeeseen, että otatteko uuden autoni kuitenkin takaisin”&nbsp;&nbsp;Satakunnan Kansa",
-      "sources": [
-        {
-          "name": "Satakunnan Kansa",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jN3laTTFPQko2bld0VTBYT3dlbGp6ejR2cXZNdWhuc2ZFVTF3Uk9SSDFGbExYbFFUVmNETTB2SzlaQWZfOEQwREc4a2dpbThpU3JmWW9seXphSkozMHZWZFNyNTY4ZmprdjVtXy1B?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "91a10849c6cf",
-      "title": "Madonnan ex-rakas kuoli 55-vuotiaana – Oli rajussa leikkauksessa ennen kuolemaansa - Iltalehti",
-      "published": "2026-12-18T20:51:37+00:00",
-      "summary": "Madonnan ex-rakas kuoli 55-vuotiaana – Oli rajussa leikkauksessa ennen kuolemaansa&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDlIcE9ZTzI5UmhYOTVRaFRwRjN6MTFFM2JSdDdhSDZsWmRKTnYwWUxDcmd4WDh4N2hkYmhhSnFyVnJXeFhGaDNicVJlekxQcUR2d05VZzh3X2I3aEd4VVAtcUlrSDFLX3dSZjZ2QjUyd0Q5UUFtZG45V1I3ZDhYdjNMTQ?oc=5"
-        }
-      ],
-      "query": "kasvain"
-    },
-    {
-      "id": "e5fafab2064d",
-      "title": "Heille influenssa on vaarallisin - Ilta-Sanomat",
-      "published": "2026-12-23T09:00:00+00:00",
-      "summary": "Heille influenssa on vaarallisin&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fVTY2TjFNZlhmSVNnQ01nbldDUWV0N21YUGtBMDE5V2o5WVpzVDV4WmRVN3lwVy1iMnhnblhtU2N4RkRlWUdoTjRaX3I3NE9ZWEpKV09VZlNmeGFB?oc=5"
-        }
-      ],
-      "query": "keuhkoahtaumatauti"
-    },
-    {
-      "id": "fe5a096ef8a4",
-      "title": "Heille influenssa on erityisen vaarallinen – Näistä oireista heti lääkäriin - Iltalehti",
-      "published": "2026-12-22T07:54:11+00:00",
-      "summary": "Heille influenssa on erityisen vaarallinen – Näistä oireista heti lääkäriin&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOG1ud1FhcTQ3emk5cmFHME9QS3hsUHFoRV96eU42X0tNbkU5RGotZnpuTEp2Smkyc3BEeHdrZk8yRTBRUkJtTEZsaElOUUozQTl5MWl2bENNa0Q1ek1hSUJ0dG1hdUR6S0hWSVl4U1lDVVBsUk1wcS1tbzY1Q2txTHJXSWc?oc=5"
-        }
-      ],
-      "query": "keuhkoahtaumatauti"
-    },
     {
       "id": "efde402c2a0b",
       "title": "Mitä korkea IgG tarkoittaa? Syyt ja seuraavat toimenpiteet - Kantesti - AI Blood Test Analyzer",
@@ -233,137 +77,46 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTRMcWVWOGVyTk0wV1QwbkphSXpGdTZpZS1ld2Jqc0lfVFgzQjlST0pqQ2I0TENQUm9RNExiNjF1V0M5ZlZiNHVtWng2dkFiNXJlV0FsdVp5YXhPM2NsbUttNnZPVUlIalIyd3VYVW9lOUxEM0xXTEY5SGZBLUZBd2Z4RjlaQmJ1TlZXOTdtc2RLS3lDdXJ3N3FQVQ?oc=5"
         }
       ],
-      "query": "krooninen hepatiitti C"
+      "query": "B-hepatiitti"
     },
     {
-      "id": "0fac3e230f8d",
-      "title": "Hävitä aktiivisesti hyttysiä ja hyttysentoukkia jokaisessa kotitaloudessa. - Vietnam.vn",
-      "published": "2026-12-23T03:43:42+00:00",
-      "summary": "Hävitä aktiivisesti hyttysiä ja hyttysentoukkia jokaisessa kotitaloudessa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f278fbe6a2f2",
+      "title": "Kroonista keuhkosairautta sairastavien hoidon tehokkuuden parantaminen ja kustannusten vähentäminen. - Vietnam.vn",
+      "published": "2026-12-17T16:14:47+00:00",
+      "summary": "Kroonista keuhkosairautta sairastavien hoidon tehokkuuden parantaminen ja kustannusten vähentäminen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VeDFObjMwd09kU1lwQWxHNjdFWUZiUFBpbTZ0V0hlYklVb3dqWE8tbE5IU3hMUGtrRnJrclNpNFAzRWdTd3Q4Z0h6eG9lZ0xJSmJHM3pyRlBZUkNXbk1JQTljdlRCV0NKc3hWdUNGbkdXNUdVVFJvNVpoelZCZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlJuRzkwN3A1VnoyaTk0aUxXdjFVMFdMODZvZmM0cVVuS1FZMEtZMHh6STJQYkMydzQwNlhnck9LR05LWEg4aEUySnB4WnhDbTh3VWx3ZUpfQXJRb2cyOGZRemZwdm81R28zQVZkM1FGcGdmZTNGb2FZRmMwLXFOYkdzQmhsa0pKOF94VjNiVGZiS3lQVE9jM2VxYVQtWEE?oc=5"
         }
       ],
-      "query": "krooninen rinosinuiitti"
+      "query": "COPD"
     },
     {
-      "id": "c585bcdbf7e4",
-      "title": "Terveysministeriö suosittelee toimenpiteitä MERS-CoV:n ehkäisemiseksi. - Vietnam.vn",
-      "published": "2026-12-23T03:43:38+00:00",
-      "summary": "Terveysministeriö suosittelee toimenpiteitä MERS-CoV:n ehkäisemiseksi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4d9faa29f662",
+      "title": "Annatko lapselle D-vitamiinia? Suuri annos heikensi tutkimuksessa kasvua - Tekniikan Maailma",
+      "published": "2026-12-17T14:42:07+00:00",
+      "summary": "Annatko lapselle D-vitamiinia? Suuri annos heikensi tutkimuksessa kasvua&nbsp;&nbsp;Tekniikan Maailma",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XNUIxc0k2aTdSNzhzeW8xUWQ5UVRTaWFpVUFsRkN3VWRqbTZ0MG5aVXdZeFllRlM2Z3Awb2h2bFB2X3R1cmRMZW54cU1femlVbnlfNDU2OTNRTmFBQ0h5TVlndHhXcG44SUN0akgxNDl6dw?oc=5"
+          "name": "Tekniikan Maailma",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZmVkeWlqOHVYRUtsdDR4ZTVaY0ltVmFlR201b3BCU2xaZHlraWdZQ0JET2RUM3pFanhqS0pRai1Kd1pjN2xka3Nkd0ZwVWxpSlpCZ2syV1pJT0xfbGMzMk1xUXdCQ3d3WkxqRDdYZnd6ak5LczN4ZDhfajB3TU5Gd1R4N0ptQVZfdFdEOTFJYTViaGhkWTJUdjczVWNmMlBNTk5TTkFTYVdCWFdXRWU1NENTMEh1MHpGcWpyNU1WR085NFF4QnkyMGMwREwtcDhDS0hxUGw1SUo5Qm1FQ05ZZXBTdVlYd1YxWnF1dFJZZ0E?oc=5"
         }
       ],
-      "query": "krooninen rinosinuiitti"
+      "query": "D-vitamiinin puute"
     },
     {
-      "id": "a1a5d25376cc",
-      "title": "Eräälle toiselle tytölle kehittyi akuutti rabdomyolyysi kyykistyttyään yli sata kertaa ystävän kanssa. - Vietnam.vn",
-      "published": "2026-12-23T03:43:34+00:00",
-      "summary": "Eräälle toiselle tytölle kehittyi akuutti rabdomyolyysi kyykistyttyään yli sata kertaa ystävän kanssa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f217c289ac91",
+      "title": "Etenkin influenssatapaukset ovat yleistyneet merkittävästi Suomessa.\n\n👉 https://www.mtvuutiset.fi/artikkeli/tautien-triplapiina-laittoi-sairaalat-valmiustilaan-ruotsissa-suomen-tilanne-pahenemassa/9436528 - Facebook",
+      "published": "2026-12-18T06:00:08+00:00",
+      "summary": "Etenkin influenssatapaukset ovat yleistyneet merkittävästi Suomessa. 👉 https://www.mtvuutiset.fi/artikkeli/tautien-triplapiina-laittoi-sairaalat-valmiustilaan-ruotsissa-suomen-tilanne-pahenemassa/9436528&nbsp;&nbsp;Facebook",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWRDYmpjUVplMmVLRXdPV1F3dVl2eVRVbF9ReS04OGtWbHN4RU4td192VjlSaW5vb0Y0QmRrNlV4NzRBVTh4bkdpNXhCMXpfU1UwTnJ5Z1lFT0t5R0ZPMVNYaGZRelJxRFR4d2xMemZqR0ZBaElCOHp2b0l6YTBjc3Z2alJiZ3EzMDFTMDVtMTdLc1k4cFZUYnNmZw?oc=5"
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVlRCXzVFNGd0dm1DeVBHajZiWEhKVElscmVPb3p4cEVlNnpqeEVpZlZYQ18xbjN1SlItaHpKQkdjVmtfTmZSZGc3OEVnVkNWenZiTWRPa2g5OGpENXNRVWN0am1aX0F3N01RLURjY1NIc3NsNmVNb3F1YUp0S0Q3bTNOcXhlYmJQU1d1LUlUMmY3ZWZ1ZjlyekJZMzFpMmZMYXBEcmRrZDA0Qk1NbGVFNkRzcWZ6RzJlaXdjc0xmQWo0MkZUQ2VTS05UanV2SUVCUEJB?oc=5"
         }
       ],
-      "query": "krooninen rinosinuiitti"
-    },
-    {
-      "id": "48e42b585acf",
-      "title": "Ha Tinhin maakunnassa epäiltyä ruokamyrkytystapausta hoidetaan kiireellisesti Duc Minhin kunnassa. - Vietnam.vn",
-      "published": "2026-12-23T03:43:32+00:00",
-      "summary": "Ha Tinhin maakunnassa epäiltyä ruokamyrkytystapausta hoidetaan kiireellisesti Duc Minhin kunnassa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa28zMUZhVElkVVExYXktaktMRjVHSlRvQWhaRmhKQWt6cW9XcEtuckJrOE5sNlFzZF9Hdy1HM1dRX05fMmN6d0RtUzhMVkswVXFKV2hmd3F1c1FGMTlUWkozQVhCS0JLOGNGS1Q1emEtWlhrc3FyMkpXdzQ2RjRSeC1mR1B2LVFLUXF2ektJRGJzSEFKdnd6SA?oc=5"
-        }
-      ],
-      "query": "krooninen rinosinuiitti"
-    },
-    {
-      "id": "9793a03e414c",
-      "title": "Ole valppaana RSV:n varalta pienillä lapsilla, kun sää kylmenee. - Vietnam.vn",
-      "published": "2026-12-23T03:07:57+00:00",
-      "summary": "Ole valppaana RSV:n varalta pienillä lapsilla, kun sää kylmenee.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd2djdTJLQzREbjZJejIwbmFWWmtsRjBtWGQzamtMRGNUdkt6YUlBMTVLdHlRUzlOb193dGdSM2RMaXl6Vzh3SUN0aF9sbHRJdDJPdm5aQlo1dzRLUUdkQkJoUEk3cmNwZWdiVUZjbllBbEtqekh4Y01QNEdISm5RUA?oc=5"
-        }
-      ],
-      "query": "krooninen rinosinuiitti"
-    },
-    {
-      "id": "926bf220a92c",
-      "title": "mRNA-rokotteet: Lisää toivoa virtsarakon syövän uusiutumisen ehkäisyssä. - Vietnam.vn",
-      "published": "2026-12-23T02:46:30+00:00",
-      "summary": "mRNA-rokotteet: Lisää toivoa virtsarakon syövän uusiutumisen ehkäisyssä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWHBHRlExMXhnc2VJdk1mQjAzT2tQQ3hNNUJadE5DcjlBWnJaYmdnR01sVWt5ZWJmYnlUczVBdi1TUGFYRWQ5VmRmLTBzQmtSMXJZaXVyMVB4Vm1JdXNCa1pTTW52ZkxrekllbTdMOWRsbzJjTVpBbkx4clpaaXJEWlVzbGxXN2Vud1BFcQ?oc=5"
-        }
-      ],
-      "query": "krooninen rinosinuiitti"
-    },
-    {
-      "id": "56f071c940b6",
-      "title": "Siberian Wellness pääsi Vietnamin kymmenen luotettavimman tuotteen listalle vuonna 2026. - Vietnam.vn",
-      "published": "2026-12-23T02:46:28+00:00",
-      "summary": "Siberian Wellness pääsi Vietnamin kymmenen luotettavimman tuotteen listalle vuonna 2026.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVERjNUpobjFVX29CMVpxcHUyelFMMjdRdDM1Y001RVVnbUdPVlN6NkM3UGZfTTl0TkZJcUdnM0hpVm5jVzJLMTRZVTU3bHNEeWZjSG80VnhJbE8yRzEwTEhGa3otXzFtejJ5Y2Y2a2lqYkZfMjlxVzBraFlXUy1qRGVjVGRhUHhGSXljSDU1dw?oc=5"
-        }
-      ],
-      "query": "krooninen rinosinuiitti"
-    },
-    {
-      "id": "45c60b7b761a",
-      "title": "Lääkärit poistavat \"madon kaltaisen\" vierasesineen miehen sukupuolielimistä. - Vietnam.vn",
-      "published": "2026-12-23T02:24:34+00:00",
-      "summary": "Lääkärit poistavat \"madon kaltaisen\" vierasesineen miehen sukupuolielimistä.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEFsU0sxRUxMZHZOalE3bE92NjV0NWhlSXpjQXFXS3A4b0RDcGJzQjJXekhxZ3B1V0hMVklTQ0M4THNiTUVBelhCNW9JeGFidXFPY1RrRW9NUDJNRGdBYml3eEViOXlGMDhaTnBXX29rRk1mWUllTWdLVGRGb2xZN2wtZXotR1BUTzhqRg?oc=5"
-        }
-      ],
-      "query": "krooninen rinosinuiitti"
-    },
-    {
-      "id": "88b508e7121f",
-      "title": "Miksi kardiologi päätti muuttaa tapaansa, koska hän jätti aamiaisen säännöllisesti väliin? - Vietnam.vn",
-      "published": "2026-12-22T20:54:38+00:00",
-      "summary": "Miksi kardiologi päätti muuttaa tapaansa, koska hän jätti aamiaisen säännöllisesti väliin?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWVVMlFXUG5TTHpXcjd3Z2pjQmJHRmZVeXNhRW81OUh6NkktUlRTUVBrSmZsMjNwUHpoQTZrYnRmVXJ6X3FWZ09sejd5S1Z6cUtPeFBqbnNlU1NBZE00YTRXbjBNdWxqeml3azlQYUtJRldaMzVzb01iR1FyZHpFT1owVHRwakVSNVEweV9JRjJteFItY29PSjliZWxQZTBj?oc=5"
-        }
-      ],
-      "query": "krooninen rinosinuiitti"
-    },
-    {
-      "id": "3d4eb12de7eb",
-      "title": "Näitä ihmisiä odottaa mahdollisuus päästä syöpäseulontaan. - Vietnam.vn",
-      "published": "2026-12-21T04:44:20+00:00",
-      "summary": "Näitä ihmisiä odottaa mahdollisuus päästä syöpäseulontaan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KM1p2LW5KUHBGektObklTME5iUEZMRGRpYmJmb2k2VlpsR2dWSkhpY2lpcWNVcnZ1dnRSMDNNVWlsS0cxLUdwS0ZYVExfY2FHa2xJRXBzWEZsNHFiX0QzX2h4cnljT1hRWFg4aS01bjhUdzA1ZGdMWHYyTFlxazg?oc=5"
-        }
-      ],
-      "query": "krooninen rinosinuiitti"
+      "query": "D-vitamiinin puutos"
     }
   ]
 }

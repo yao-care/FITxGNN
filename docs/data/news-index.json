@@ -1,32 +1,7 @@
 {
-  "generated": "2026-12-23T14:24:37.743544+00:00",
+  "generated": "2026-12-23T20:14:27.984805+00:00",
   "count": 48,
   "news": [
-    {
-      "id": "63dbf1fadffc",
-      "title": "Kahden epätavallisen oireen perusteella tyttö meni tarkastukseen ja hänellä todettiin munuaissyöpä.",
-      "published": "2026-12-21T05:15:58+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEpCTEJKbVNER0hFNE16bTI4RFh3eUF2dHpIYTQ1QlFRaFc5djAwSG1NMDlJSkJlMW1KZnM5NU9BNllORGkteWxWa3RWM0Z0bUdpdGlXUHlQaGswWHNRZWVpZkZ6NjhzQ0FFcXlDM051SXRrOUp5ZHV2OU00N0JMQ0JoVy1rRk1FUTdPNQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "munuaissyöpä",
-          "related_drugs": [
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä",
@@ -62,6 +37,31 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "63dbf1fadffc",
+      "title": "Kahden epätavallisen oireen perusteella tyttö meni tarkastukseen ja hänellä todettiin munuaissyöpä.",
+      "published": "2026-12-21T05:15:58+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEpCTEJKbVNER0hFNE16bTI4RFh3eUF2dHpIYTQ1QlFRaFc5djAwSG1NMDlJSkJlMW1KZnM5NU9BNllORGkteWxWa3RWM0Z0bUdpdGlXUHlQaGswWHNRZWVpZkZ6NjhzQ0FFcXlDM051SXRrOUp5ZHV2OU00N0JMQ0JoVy1rRk1FUTdPNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "munuaissyöpä",
+          "related_drugs": [
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
             }
           ]
         }

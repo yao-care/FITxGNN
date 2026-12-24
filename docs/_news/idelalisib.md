@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Idelalisib liittyvät terveysuutiset. 6 ennustettua käyttöaihetta."
 permalink: /news/idelalisib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Idelalisib – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Idelalisib on?">
-Lääkkeestä <strong>Idelalisib</strong> on tällä hetkellä <strong>17 uutista</strong> ja 6 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Idelalisib</strong> on tällä hetkellä <strong>18 uutista</strong> ja 6 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Tämä sivu yhdistää lääkkeen Idelalisib tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/idelalisib/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (17)
+## Aiheeseen liittyvät uutiset (18)
+
+### [Potilaat, joilla diagnosoidaan äkillisesti pitkälle edennyt syöpä.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcW1DajJMVUdIajRfRXo2SlBhVjNZel9mRWZwd3VzOW9mRUFCbWFzT3ZIQzM5MVdmckhWclhIaDdVcTZUNTVGRXprNjJzRE5xZTVIb09YaERfektYZnRoZGhydmprSl9oTzRTd3BCazZvNWZQMEdxb09zNkMxZEF3cFFETG9uRnZUdVpJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”mantle cell lymphoma” (L2)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcW1DajJMVUdIajRfRXo2SlBhVjNZel9mRWZwd3VzOW9mRUFCbWFzT3ZIQzM5MVdmckhWclhIaDdVcTZUNTVGRXprNjJzRE5xZTVIb09YaERfektYZnRoZGhydmprSl9oTzRTd3BCazZvNWZQMEdxb09zNkMxZEF3cFFETG9uRnZUdVpJ?oc=5)
+
+---
 
 ### [Harvinainen välikarsinan pahanlaatuinen kasvain, joka löydettiin jatkuvan rintakivun aikana.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdINk5feFVabGl4dUFibkZJbW10cWxmQWt3aHpkV1pjemVDeDFvWmVlRFVnZmlUamVDNnRPZUZDLU9iLTVlM3gyWEI2VHRUcjRpYm94alBfdmdMdVVKaVFxRHR6MGs1NlU3dGo4d3h3RkxaQnNGSkxBT05kc0dCZkNTcnp3d2NncTNPWkNpdlg4QzZQSnhjaDFQMA?oc=5)
 

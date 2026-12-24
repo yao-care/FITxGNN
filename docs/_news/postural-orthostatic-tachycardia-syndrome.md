@@ -3,7 +3,7 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta POTS (postural orthostatic tachycardia syndrome). 2 uutista, 4 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta POTS (postural orthostatic tachycardia syndrome). 2 uutista, 3 liittyvää lääkettä."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä POTS (postural orthostatic tachycardia syndrome) on?">
-Aiheesta <strong>POTS (postural orthostatic tachycardia syndrome)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 4 siihen liittyvää lääkettä.
+Aiheesta <strong>POTS (postural orthostatic tachycardia syndrome)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 3 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

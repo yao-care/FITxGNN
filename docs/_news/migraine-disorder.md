@@ -3,7 +3,7 @@ layout: default
 title: "Migreeni (migraine disorder) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta Migreeni (migraine disorder). 2 uutista, 22 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta Migreeni (migraine disorder). 2 uutista, 19 liittyvää lääkettä."
 permalink: /news/migraine-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Migreeni (migraine disorder) on?">
-Aiheesta <strong>Migreeni (migraine disorder)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 22 siihen liittyvää lääkettä.
+Aiheesta <strong>Migreeni (migraine disorder)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 19 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">

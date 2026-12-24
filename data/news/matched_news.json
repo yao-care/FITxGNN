@@ -1,8 +1,104 @@
 {
-  "last_updated": "2026-12-24T00:53:18.348489+00:00",
-  "total_count": 54,
-  "matched_count": 48,
+  "last_updated": "2026-12-24T07:54:30.436613+00:00",
+  "total_count": 70,
+  "matched_count": 52,
   "news": [
+    {
+      "id": "e5fafab2064d",
+      "title": "Heille influenssa on vaarallisin",
+      "published": "2026-12-23T09:00:00+00:00",
+      "summary": "Heille influenssa on vaarallisin&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fVTY2TjFNZlhmSVNnQ01nbldDUWV0N21YUGtBMDE5V2o5WVpzVDV4WmRVN3lwVy1iMnhnblhtU2N4RkRlWUdoTjRaX3I3NE9ZWEpKV09VZlNmeGFB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "789a382d8149",
+      "title": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille",
+      "published": "2026-12-23T06:38:57+00:00",
+      "summary": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille&nbsp;&nbsp;Lääkärilehti",
+      "sources": [
+        {
+          "name": "Lääkärilehti",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "0502ef70fbb3",
+      "title": "Asuntojen hintojen alamäki jatkuu – vuodessa 2,8 prosentin lasku",
+      "published": "2026-12-23T06:23:43+00:00",
+      "summary": "Asuntojen hintojen alamäki jatkuu – vuodessa 2,8 prosentin lasku&nbsp;&nbsp;Länsi-Savo",
+      "sources": [
+        {
+          "name": "Länsi-Savo",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94c1FoUTU0d2FRbXB6aV92QkZyaWZDM0FqWWFhVnp1RkFKQVpTamp5YjhrclRpVGRpY1lDVkNvNzZXQWVnZGpjbjZZWFlTbXVhZTE4VjVpX1piNWdBZEotRA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "494e882fef9a",
+      "title": "ADHD vai ei? La 09.01.2027 klo 00.30",
+      "published": "2026-12-23T03:21:58+00:00",
+      "summary": "ADHD vai ei? La 09.01.2027 klo 00.30&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4YmEzc0JMUnBYejFxQnd3VlpoQkZtMTYyWDVWeThNSlpXWmlJTDFINlFSVHBWMHJCaGxJQXEzREtoeWtJSTA1RlFFaFhhbEJCcTRITTNDbDgwS0V6M3hDRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "37864227b86b",
+      "title": "LS kysyi | \"Muutos oli uskomaton\" – Eska­ri­lainen sai avun adhd-​lääkityksestä",
+      "published": "2026-12-23T02:00:00+00:00",
+      "summary": "LS kysyi | \"Muutos oli uskomaton\" – Eska­ri­lainen sai avun adhd-​lääkityksestä&nbsp;&nbsp;Länsi-Savo",
+      "sources": [
+        {
+          "name": "Länsi-Savo",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINHhpM0p3Rmc3Rnh0eGlrWGkyb0FhNTFrMjlJWmZzeXFIdnV5N2syNG1PckxDbEtCVk5ZcjUtVzhKNmJWaHlPT2w4WHNpODV5ZXdlNm1uRkcyQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "86cb2a2f0053",
+      "title": "Diagnooseja Ma 25.01.2027 klo 11.21",
+      "published": "2026-12-22T16:47:50+00:00",
+      "summary": "Diagnooseja Ma 25.01.2027 klo 11.21&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8waG1uOU5haGZHMmx6ZEs3SmtFdjlHbE5oUGd6VnVIQWZnYlIxVGNYbmwtaGRkMWJlWEkxT1E4VTlESFpFQzZOLTZOck1lUDFoOXBUQUs3azMzRm4wNVI2Y0ZtTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "4d9d09fc6710",
       "title": "Pitäisikö kolesterolilääke ottaa aamulla vai illalla? - Hyvä Terveys",
@@ -12,6 +108,103 @@
         {
           "name": "Hyvä Terveys",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeVExTE4tVHZNM0hwNlQyYVpoTGlhVWxLRzYtRHZmRGJaemYzeDI3TWE4RE0wWVhLNnB3UUQ1QktIZkMzbkZieHpkMXVwSEtFaWtjZ0xkcWhWdW1hVkIyZlllT3prZ3FRQUc0WUthWTJlb285LUxzdnZQVElGalhpUnNTc0t3cHNTaHFhYnR5Vi12aEl5R2NIMmJkTFp2UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fe5a096ef8a4",
+      "title": "Heille influenssa on erityisen vaarallinen – Näistä oireista heti lääkäriin",
+      "published": "2026-12-22T07:53:48+00:00",
+      "summary": "Heille influenssa on erityisen vaarallinen – Näistä oireista heti lääkäriin&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOG1ud1FhcTQ3emk5cmFHME9QS3hsUHFoRV96eU42X0tNbkU5RGotZnpuTEp2Smkyc3BEeHdrZk8yRTBRUkJtTEZsaElOUUozQTl5MWl2bENNa0Q1ek1hSUJ0dG1hdUR6S0hWSVl4U1lDVVBsUk1wcS1tbzY1Q2txTHJXSWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b6d15816504",
+      "title": "Pääkirjoitus: Päivä alkaa pidentyä – taloudessa valon ennustetta rukattiin alaspäin",
+      "published": "2026-12-21T18:00:00+00:00",
+      "summary": "Pääkirjoitus: Päivä alkaa pidentyä – taloudessa valon ennustetta rukattiin alaspäin&nbsp;&nbsp;Keskipohjanmaa",
+      "sources": [
+        {
+          "name": "Keskipohjanmaa",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX19WUXpDVS1XZms1NEpSU2xtMU53RV9TektXTVZHWi1FZzFsTUNQRmczNVNMVjNzZHF5M2tVT3h1Q0JBc3ZfWmRwcUg0WDRnZUEzaXZzWmVxbXlKOWFJaDFqd3UzY0ltelpUejdqU1RMaVhaUHpVV2xLVmFIc0RlR3dmR2RvaEtZQzd3alhQcWJlSHRhN3pfWTVmZDFRcldNcG5zRHRDRWYzcFlPbFd6YU5va244UWE1WnFfeQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5d1a1743009f",
+      "title": "Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?",
+      "published": "2026-12-20T02:59:00+00:00",
+      "summary": "Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?&nbsp;&nbsp;Karjalainen",
+      "sources": [
+        {
+          "name": "Karjalainen",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcGZyTGIwSVJ0NE45UEJuYzhQdVdqalZVR1N2ZE1YczBpdzhOYTJ6aHpiNGNMM3BGY2ZaYms0Q2pqTHA0d0g2QU5EZDJRTUJuWVhhYmVPTy1SQ2s?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "5dab99915fc8",
+      "title": "Diagnooseja La 23.01.2027 klo 18.50",
+      "published": "2026-12-20T02:57:31+00:00",
+      "summary": "Diagnooseja La 23.01.2027 klo 18.50&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKSUtDZ19rLUdnaHJTdlh1QkU5b0ZxSTczcnd4ZC1oVUFVMm93dUszcURub0lwMzRuMXVXNkRLQzF2UFd6eVpEZ1hMUW5wdEFIREc5VjJBX2duejdIeU5ZREdEVQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "47c5d67453e5",
+      "title": "Moni sydänoireista kärsivä lykkää jouluna hoitoon hakeutumista - Valkeakosken Sanomat",
+      "published": "2026-12-18T13:50:00+00:00",
+      "summary": "Moni sydänoireista kärsivä lykkää jouluna hoitoon hakeutumista&nbsp;&nbsp;Valkeakosken Sanomat",
+      "sources": [
+        {
+          "name": "Valkeakosken Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82blpWQVZmWVdiUlpUN1ZaSWpHeVVNcXJoMTkyWFlvdi1Fbmd5ckdETGhTWDFhdUU5UmplOVE4LXdRTWJNSERaeDhQeklZSGE1VXpaWEhKSXF4RVY4TC1oa1BtTkdpLVBnbjdWLWsyNVFWRzQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f0284aaa887b",
+      "title": "Aivotutkija: Keskittymisvaikeudet eivät tarkoita, ettei ihminen pystyisi keskittymään",
+      "published": "2026-12-18T13:18:00+00:00",
+      "summary": "Aivotutkija: Keskittymisvaikeudet eivät tarkoita, ettei ihminen pystyisi keskittymään&nbsp;&nbsp;Findance.com",
+      "sources": [
+        {
+          "name": "Findance.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcUkyNmhUN2NLbGtsRUw4cVVFN3hWR2gwc3k0YkRQd2dvdVp5QWpBSGdxZklqVjAxcDBEN1piQzhUanRIWm9fbmRmQWpfbzVaZjY2VHRuMEJOcEIyb1BCYi04aDdqVThkUUI2blZFcTNBT21wRGloZ1F3M2I0eFpVem1HLXBGcTE5NF9WQ0JiM09fNDBHUUE0ajg1REVKRmthRFp5d0ZpV1NSM0tGNW9SMlltYjVhVW1JUWZCT19aZVpQdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c42ad0f9ef58",
+      "title": "Televisioarvio: Löytyykö uusi Hildur Lapista? – Oona Airola on kansainvälisen sarjan pätevä poliisi",
+      "published": "2026-12-18T13:00:00+00:00",
+      "summary": "Televisioarvio: Löytyykö uusi Hildur Lapista? – Oona Airola on kansainvälisen sarjan pätevä poliisi&nbsp;&nbsp;Keskipohjanmaa",
+      "sources": [
+        {
+          "name": "Keskipohjanmaa",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS3ZiU0JDOGhQd09wakhJeGR6OXFJZzVsX3F4QXRyQWQ1SFYtTnVNRGdMbGVoZk5ORW43WjQ4TVhKTUQzd3BMMS1HbTRfNVNNT2dpeVJZTTF0Q2F3VFVMQm1LWTY3YWZ2ZlJIUzBDUGh2TDBCekEtU0NMZks1LXlhSm9OS1lINU0tNnpuZ2pyMHYzbW9NMWFWVG5rVmJkR1NzcURycHFIeVp2aHV6UDcyaE4zUy1Dam03VHp4STNtSGlSRnFQZ1Q1Qi0xNXQ1WXV6?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,10 +223,36 @@
       "matched_keywords": []
     },
     {
+      "id": "ca3df677c921",
+      "title": "Listasimme, ketkä ovat asettuneet ehdolle eduskuntavaaleihin Keskipohjanmaan alueelta",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Listasimme, ketkä ovat asettuneet ehdolle eduskuntavaaleihin Keskipohjanmaan alueelta&nbsp;&nbsp;Keskipohjanmaa",
+      "sources": [
+        {
+          "name": "Keskipohjanmaa",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0Fwbjd6dWZ2Q295aFNrVWZHZHA4bWtkVXdGUGZMZUIzdm51MndPZWRKaGVOLURhamN2OXowMHlNdV9hQWVyUi1qekRZWURnQzA5bk5KZmtEbnpFOUZaQXFEWUdwTXRJMXRMVkF5UWcwcDd2cTZKVVEtbUI3VElqVDJCZEw4cXdvLU5KMGRSTXh4NTJya1o5NG1EX0dmdGYwRzJKUEFNTlJZY0dkY2dEV3plZURMbkZJMXpzLXdneFZ1dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "34666b19197a",
+      "title": "Kokkolalaisen taiteilijan Anni Laukan varjoveistoksilla on hurja suosio ‒ Tänä vuonna 11 näyttelyä",
+      "published": "2026-12-17T13:00:00+00:00",
+      "summary": "Kokkolalaisen taiteilijan Anni Laukan varjoveistoksilla on hurja suosio ‒ Tänä vuonna 11 näyttelyä&nbsp;&nbsp;Keskipohjanmaa",
+      "sources": [
+        {
+          "name": "Keskipohjanmaa",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdGJqVG56Q25yX0p4X3B1N3F5UVhyT0FLVjNZNFh1RmtjZ1RTdW9DMTZHa1lfVkZsX0VacHRQSDMzVml3S2hiaF9NYklPbmZlRFRHZlMtT3VwMWVjSl94Qm5aZFFhYnJKZEVVUFpRamVqampWMEZoVkhObUJsQWJldnczaE9VQV9CUlV4SlVHTlZvUmM4YWUyWXdkQmkzZ1N6SmYtNzlSUnFvdFV6RXlDOWo0Uzk3cnhYNGpMcU1zNGMySU9CUUhFTG1CMjBVX2drVldTWm1kdThxZ01sc0RJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "47ad6fdf6e56",
       "title": "Uutta tietoa ADHD-lääkkeistä",
       "published": "2026-12-17T09:38:00+00:00",
-      "summary": "",
+      "summary": "Uutta tietoa ADHD-lääkkeistä&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
           "name": "Ilta-Sanomat",
@@ -47,6 +266,19 @@
           "keyword": "ADHD"
         }
       ]
+    },
+    {
+      "id": "efde402c2a0b",
+      "title": "Mitä korkea IgG tarkoittaa? Syyt ja seuraavat toimenpiteet - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Mitä korkea IgG tarkoittaa? Syyt ja seuraavat toimenpiteet&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTRMcWVWOGVyTk0wV1QwbkphSXpGdTZpZS1ld2Jqc0lfVFgzQjlST0pqQ2I0TENQUm9RNExiNjF1V0M5ZlZiNHVtWng2dkFiNXJlV0FsdVp5YXhPM2NsbUttNnZPVUlIalIyd3VYVW9lOUxEM0xXTEY5SGZBLUZBd2Z4RjlaQmJ1TlZXOTdtc2RLS3lDdXJ3N3FQVQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "93c0b0140b74",

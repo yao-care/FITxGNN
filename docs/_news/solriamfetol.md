@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Solriamfetol liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/solriamfetol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Solriamfetol – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Solriamfetol on?">
-Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>10 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Solriamfetol</strong> on tällä hetkellä <strong>14 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Tämä sivu yhdistää lääkkeen Solriamfetol tekoälyn ennustamat käyttöaihe
 <p><a href="{{ '/drugs/solriamfetol/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (10)
+## Aiheeseen liittyvät uutiset (14)
+
+### [Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Lääkärilehti](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5)
+
+---
+
+### [ADHD vai ei? La 09.01.2027 klo 00.30](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4YmEzc0JMUnBYejFxQnd3VlpoQkZtMTYyWDVWeThNSlpXWmlJTDFINlFSVHBWMHJCaGxJQXEzREtoeWtJSTA1RlFFaFhhbEJCcTRITTNDbDgwS0V6M3hDRQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4YmEzc0JMUnBYejFxQnd3VlpoQkZtMTYyWDVWeThNSlpXWmlJTDFINlFSVHBWMHJCaGxJQXEzREtoeWtJSTA1RlFFaFhhbEJCcTRITTNDbDgwS0V6M3hDRQ?oc=5)
+
+---
+
+### [LS kysyi | "Muutos oli uskomaton" – Eska­ri­lainen sai avun adhd-​lääkityksestä](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINHhpM0p3Rmc3Rnh0eGlrWGkyb0FhNTFrMjlJWmZzeXFIdnV5N2syNG1PckxDbEtCVk5ZcjUtVzhKNmJWaHlPT2w4WHNpODV5ZXdlNm1uRkcyQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Länsi-Savo](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINHhpM0p3Rmc3Rnh0eGlrWGkyb0FhNTFrMjlJWmZzeXFIdnV5N2syNG1PckxDbEtCVk5ZcjUtVzhKNmJWaHlPT2w4WHNpODV5ZXdlNm1uRkcyQQ?oc=5)
+
+---
+
+### [Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcGZyTGIwSVJ0NE45UEJuYzhQdVdqalZVR1N2ZE1YczBpdzhOYTJ6aHpiNGNMM3BGY2ZaYms0Q2pqTHA0d0g2QU5EZDJRTUJuWVhhYmVPTy1SQ2s?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Karjalainen](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcGZyTGIwSVJ0NE45UEJuYzhQdVdqalZVR1N2ZE1YczBpdzhOYTJ6aHpiNGNMM3BGY2ZaYms0Q2pqTHA0d0g2QU5EZDJRTUJuWVhhYmVPTy1SQ2s?oc=5)
+
+---
 
 ### [Uutta tietoa ADHD-lääkkeistä](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fYWF3YWF4a2ZRTnI1QjF6dThHU29SN0tTRG02QWJjNGZpOWJoRkxtbWY0Q3ZWMEZLOVFiX280NzF5NEw1YkVvYWpFM0EyVVJTcThVRGNVSzU5Z25a?oc=5)
 

@@ -59,6 +59,18 @@
       "count": 11
     }
   ],
+  "/drugs/carfilzomib/": [
+    {
+      "url": "/news/carfilzomib/",
+      "title": "Carfilzomib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanooma (melanoma) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/cetuximab/": [
     {
       "url": "/news/cetuximab/",
@@ -105,6 +117,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    }
+  ],
+  "/drugs/cobimetinib/": [
+    {
+      "url": "/news/cobimetinib/",
+      "title": "Cobimetinib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanooma (melanoma) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/cytarabine/": [
@@ -305,6 +329,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
       "count": 2
+    }
+  ],
+  "/drugs/ipilimumab/": [
+    {
+      "url": "/news/ipilimumab/",
+      "title": "Ipilimumab – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanooma (melanoma) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/lacosamide/": [
@@ -546,6 +582,18 @@
       "url": "/news/cancer/",
       "title": "syöpä (cancer) – uutiset",
       "count": 18
+    }
+  ],
+  "/drugs/pembrolizumab/": [
+    {
+      "url": "/news/pembrolizumab/",
+      "title": "Pembrolizumab – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanooma (melanoma) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -813,6 +861,18 @@
     {
       "url": "/news/leprosy/",
       "title": "Lepra (leprosy) – uutiset",
+      "count": 1
+    }
+  ],
+  "/drugs/trametinib/": [
+    {
+      "url": "/news/trametinib/",
+      "title": "Trametinib – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "melanooma (melanoma) – uutiset",
       "count": 1
     }
   ],

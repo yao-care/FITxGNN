@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-24T07:54:30.552029+00:00",
-  "count": 52,
+  "generated": "2026-12-24T15:57:26.050966+00:00",
+  "count": 53,
   "news": [
+    {
+      "id": "44903daceed6",
+      "title": "Melanooma löydettiin tummasta läiskästä oikeassa varpaassa.",
+      "published": "2026-12-22T08:49:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTFkM1ZzWTRITzBmemFvWmhBQ05rWHkxYUdvVkszR0JxcTRFZHpjbDNaN0VmYTAwblpEaFRXdDh0ZGVrWmx1NFUwQ1VhY2ExdVNLT2VRZGx6V2VIeWhwZjM3d2tVVHJQa0dDWDc1b3lmSDUybE1BYnJyN255WUxyLVo0ejN5VlNtRXdJTWM2VFlRY25LeUJWVWR1U0x5MEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "melanooma",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "789a382d8149",
       "title": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille",

@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Prasugrel liittyvät terveysuutiset. 9 ennustettua käyttöaihetta."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-24
 ---
 
 # Prasugrel – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Prasugrel on?">
-Lääkkeestä <strong>Prasugrel</strong> on tällä hetkellä <strong>3 uutista</strong> ja 9 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Prasugrel</strong> on tällä hetkellä <strong>4 uutista</strong> ja 9 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Tämä sivu yhdistää lääkkeen Prasugrel tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (3)
+## Aiheeseen liittyvät uutiset (4)
+
+### [Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Migreeni</span>
+
+<span class="news-basis">Yhteys: “Migreeni” → ennustettu käyttöaihe ”Migreeni (migraine disorder)” (L5)</span>
+
+Lähde: [Ylä-Karjala](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
+
+---
 
 ### [Lepra ei ole täysin "kadonnut" ja se on helposti erehtyvästi sekoittunut ihottumaan.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR1lqaWdPcW1UQ1J5TUdJNnlJVlRoc3VNSWh0YkluQUt6UzZoLTcyVVM1OFJmU3VsLWdLQ2tsVmhKQVJNR2RIQjRIdmRVNHlnbExQT21ZVFRvd0hmdlEtTVVDR0laU21ZemVOQ2FHT1paajZyZmRMNWpCYS1rWXJJMEMxa0xPeTQ?oc=5)
 

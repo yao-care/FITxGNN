@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Varenicline liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Varenicline – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Varenicline on?">
-Lääkkeestä <strong>Varenicline</strong> on tällä hetkellä <strong>3 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Varenicline</strong> on tällä hetkellä <strong>4 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Varenicline tekoälyn ennustamat käyttöaihee
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (3)
+## Aiheeseen liittyvät uutiset (4)
+
+### [Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Migreeni</span>
+
+<span class="news-basis">Yhteys: “Migreeni” → ennustettu käyttöaihe ”Migreeni (migraine disorder)” (L5)</span>
+
+Lähde: [Ylä-Karjala](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
+
+---
 
 ### [Liiallinen hiustenlähtö: 3 mahdollista terveysongelmaa](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1RaLS0yenloczNWanB6ckVaZ19OSXB5Y1dPZWhwYk03N2FCcjk3TDQ0RURIcDNBMjdhSm1QbHVvNzM0NHVDbFZ5WklqMmtESUE5YVIxay1VVU43TmVDOHpLSTgwQ3hTbEt6WEhsNUk2ck5La21TRGtUeUlMUGdfcDh3Z0tsNzAyTWRrZEgxTUxoRk82Wnc?oc=5)
 

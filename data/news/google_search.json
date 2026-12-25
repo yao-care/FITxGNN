@@ -1,69 +1,161 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T16:52:55.348252+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-25T22:12:22.578753+00:00",
+  "count": 7,
   "queries": [
-    "polttava suu -oireyhtymä",
-    "ponnihäntäoireyhtymä",
-    "poskiontelotulehdus",
-    "posturaalinen takykardiaoireyhtymä",
-    "pre-eklampsia",
-    "preeklampsia",
-    "priapismi",
-    "primaarinen amyloidoosi",
-    "primaarinen hyperoksaluria",
-    "primaarinen ihon B-solulymfooma",
-    "progesteronireseptorinegatiivinen rintasyöpä",
-    "pseudoakondroplasia",
-    "pseudoallergia",
-    "psoriaasi",
-    "pulmonaalihypertensio",
-    "pulmonary arteriovenous malformation",
-    "pusutauti",
-    "pyelonefriitti",
-    "pyruvaattikinaasin puutos",
-    "rabdoidikasvain",
-    "rakkotulehdus",
-    "rakkulainen märkärupi",
-    "rasitusanafylaksia",
-    "raskausmyrkytys",
-    "raskausosteoporoosi",
-    "relapsoiva MS-tauti",
-    "relapsoiva-remittoiva multippeliskleroosi",
-    "renal cell carcinoma",
-    "retiniitti",
-    "reumatoidiartriitti",
-    "rhabdomyosarcoma",
-    "riniitti",
-    "rintasyövän normaalin kaltainen alatyyppi",
-    "ruokatorven haava",
-    "ruokatorven haavauma",
-    "ruokatorven kandidiaasi",
-    "ruokatorven sairaus",
-    "ruokatorven sammas",
-    "ruokatorven suonikohjut",
-    "ruokatorven suonikohjuvuoto",
-    "salmonella",
-    "salmonellatartunta",
-    "salmonelloosi",
-    "sappirefluksi",
-    "scleroderma",
-    "seborrooinen dermatiitti",
-    "seborrooinen ihottuma",
-    "seborrooinen keratoosi",
-    "selkäydinkanavan ahtauma",
-    "selkäydintulehdus",
-    "sentronukleaarinen myopatia",
-    "sepelvaltimoahtauma",
-    "sepelvaltimon spontaani dissekaatio",
-    "sepelvaltimotauti",
-    "septinen artriitti",
-    "sidekalvotulehdus",
-    "siirtymäepiteelikarsinooma",
-    "sikiön erytroblastoosi",
-    "silmäkuopan selluliitti",
-    "silmänpainetauti"
+    "Rasmussenin subakuutti enkefaliitti",
+    "Raynaud'n oireyhtymä",
+    "Raynaud'n tauti",
+    "Reaktiivinen trombosytoosi",
+    "Richterin oireyhtymä",
+    "Ruokatorven suonikohjut ilman verenvuotoa",
+    "Ruusufinnikonjunktiviitti",
+    "Ruusufinnin sidekalvotulehdus",
+    "SCAD",
+    "SSSS",
+    "Sanfilippon oireyhtymä",
+    "Sanfilippon tauti",
+    "Sappirakon adenoskvamoosisyöpä",
+    "Scheien oireyhtymä",
+    "Serpinopatia ja toksinen serpiinin polymerisaatio",
+    "Silmäsairaus",
+    "Simiaani-immuunikatovirusinfektio",
+    "Simiaaninen immuunikatovirusinfektio",
+    "Sklerosoiva kolangiitti",
+    "Stafylokokin aiheuttama kuoriutuva ihosyndrooma",
+    "Staphylococcus aureus -infektio",
+    "Suolistomatotauti",
+    "Sydämen fibrosarkooma",
+    "Syklinen hematopoieesi",
+    "Tarkkaavaisuus- ja ylivilkkaushäiriö",
+    "Tarkkaavuus- ja ylivilkkaushäiriö",
+    "Tateyaman tyypin distaalinen myopatia",
+    "Tay-Sachsin tauti",
+    "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia",
+    "Tourette",
+    "Touretten oireyhtymä",
+    "Turnerin oireyhtymä",
+    "Umpisuolen karvainen adenooma",
+    "Uretertuberkuloosi",
+    "Vaikea ei-proliferatiivinen diabeettinen retinopatia",
+    "Vatsakalvon pahanlaatuinen mesotelioma",
+    "Verihiutaleiden primaarinen vapautumishäiriö",
+    "Virtsatieinfektio",
+    "Vulvan käänteinen follikulaarinen keratoosi",
+    "Vulvovaginaalinen kandidoosi",
+    "Wernicke-Korsakoffin oireyhtymä",
+    "Wernicken enkefalopatia",
+    "X-kromosomaalinen iktyoosi",
+    "aaltoileva MS-tauti",
+    "aaltomainen MS-tauti",
+    "acute lymphoblastic leukemia",
+    "adenosarkooma",
+    "aggressiivinen systeeminen mastosytoosi",
+    "ahdaskulmaglaukooma",
+    "aids",
+    "aivensisäinen verenvuoto",
+    "aivoabsessi",
+    "aivoaneurysma",
+    "aivohalvaus",
+    "aivoinfarkti",
+    "aivoinfarktin",
+    "aivopaise",
+    "aivorunkoaurainen migreeni",
+    "aivorunkoinfarktin",
+    "aivovaltimon aneurysma"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 2,
+  "news": [
+    {
+      "id": "94904b8f91b1",
+      "title": "Suomalainen Pekka, 40, on maailman nopein - Ilta-Sanomat",
+      "published": "2026-12-24T20:15:00+00:00",
+      "summary": "Suomalainen Pekka, 40, on maailman nopein&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rYXVGMDFpLUZkVkpkVmhMczI2U3FINHNCR3FPaDJNN2RzMTlkbS1CeGRCaWZYLWZCWkR3OUoybkpPbmRfVVZQLVJoLVF1ZnF3RjA3WVktUzZWVVRq?oc=5"
+        }
+      ],
+      "query": "Touretten oireyhtymä"
+    },
+    {
+      "id": "a28205901827",
+      "title": "Itoophiyaa fi Ameerikaan tumsa yeroo dheeraa qaban damee fayyaatiinis cimsuuf kutannoo isaanii mirkaneessan - ENA English",
+      "published": "2026-12-22T13:58:36+00:00",
+      "summary": "Itoophiyaa fi Ameerikaan tumsa yeroo dheeraa qaban damee fayyaatiinis cimsuuf kutannoo isaanii mirkaneessan&nbsp;&nbsp;ENA English",
+      "sources": [
+        {
+          "name": "ENA English",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MZDh0U1JoNGRScFJwUUNOSUx4bnFmM1JYRFlpNmZyR3N2azVTaGtzZXc2MzVGRXU5SDBFTFQ1bU82VkNqSDJWM2w0eWMyaGxuQVp3?oc=5"
+        }
+      ],
+      "query": "aids"
+    },
+    {
+      "id": "fd760760170e",
+      "title": "Ole varovainen autoimmuunisairauksien, kuten Raynaudin oireyhtymän, suhteen, joka voi aiheuttaa kuolion vakavassa kylmässä säässä. - Vietnam.vn",
+      "published": "2026-12-25T08:11:47+00:00",
+      "summary": "Ole varovainen autoimmuunisairauksien, kuten Raynaudin oireyhtymän, suhteen, joka voi aiheuttaa kuolion vakavassa kylmässä säässä.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVNzVGNrUnp2YmhJMDN2NlVXWC1ScmhvUVZCYldoODZIREMzV1M2dVNVRnRIcjRZQm9uMWJQV0NPV25aelhGSGgtbVhYQnVERlU2WE14WmlPOG1sZ1JrRzU3ckZBaWs0V0xUTE9PcXdNRkpxb1pYZmxEZVRDV1pHb2RHTFFoYURTT2doekhSckxWRnJVQ1QyX3VDcw?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "808cc76796ed",
+      "title": "Hai Phong pilotoi sairaalaa edeltäviä ensihoitopalveluita digitaalisella alustalla. - Vietnam.vn",
+      "published": "2026-12-25T03:31:21+00:00",
+      "summary": "Hai Phong pilotoi sairaalaa edeltäviä ensihoitopalveluita digitaalisella alustalla.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUlZyT0FETnJzeTRWTlhmdU5HUzE3dEhOY21TYmUxYnhjOFd2WTZucEZFMmZfem9uNDEyYnduSFo2UG5lR2VkZkdMMzF1Q2RqTzFIUWNHWWFCUXFsT29XWW9LSGxmQkdLYTV6RUU3N2RhdDJDZDZyNHVBajdWamtTeEJtUU0zdTQ?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "3d348414ec53",
+      "title": "Älä aliarvioi aivohalvauksen riskiä, ​​kun sää kylmenee. - Vietnam.vn",
+      "published": "2026-12-23T02:44:33+00:00",
+      "summary": "Älä aliarvioi aivohalvauksen riskiä, ​​kun sää kylmenee.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmlsR3Ixb1ZPLXo4bU1ULTdka1lGYmxodE1HcHo2VXlIQ1lFRGxucmdnc1ltSFpoTWtaQ0l4enpwSnBQV3JzWkl4Z1B4UHhSWXhuQllJbGVUcmVjck5iRWozZk9pUXJzdEJreW45SzdFOFpUVXJzSUMtN1pxWUlXc2xSRGY?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "000d3af38c8a",
+      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan - Ilta-Sanomat",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
+        }
+      ],
+      "query": "aivoinfarkti"
+    },
+    {
+      "id": "bc23d1e767f3",
+      "title": "Arvio | Juha Sallan salaviisas veijariromaani on rakkaudentunnustus Itä-Lapille ja sen sinnikoille asukkaille - Lapin Kansa",
+      "published": "2026-12-21T16:39:09+00:00",
+      "summary": "Arvio | Juha Sallan salaviisas veijariromaani on rakkaudentunnustus Itä-Lapille ja sen sinnikoille asukkaille&nbsp;&nbsp;Lapin Kansa",
+      "sources": [
+        {
+          "name": "Lapin Kansa",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkFXR3YyNWxKZ3NHVDB2QTBXN08tX3RGaEdrUmsyLTFfZzhtX1BMSk00bDlmZ0ZWRFF1Z0JtM2NkTmJET2thV2ttUEQ0UWtlWnI5OXFWaDdmZnpBbDFCZm8yNWxyTVBWVHpTYW5MWGRrTURSSlhadEtnM1BRQndKZ3ZGMDhpbTIwbmMxdXZn?oc=5"
+        }
+      ],
+      "query": "aivoinfarkti"
+    }
+  ]
 }

@@ -179,6 +179,18 @@
       "count": 18
     }
   ],
+  "/drugs/dronedarone/": [
+    {
+      "url": "/news/dronedarone/",
+      "title": "Dronedarone – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "aivoinfarkti (stroke) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/elbasvir/": [
     {
       "url": "/news/elbasvir/",

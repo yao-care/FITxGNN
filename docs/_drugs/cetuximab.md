@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "CETUXIMAB"
 predicted_indications: ["bronchial adenomas/carcinoids childhood", "non-seminomatous lesion", "ductal or ductular proliferation", "chondroid hamartoma", "tumor of testis and paratestis", "odontogenic cyst", "thyroglossal duct cyst", "cystic neoplasm", "epiglottis neoplasm", "pre-malignant neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cetuximab: ennustettu uusi käyttöaihe Lapsuusiän keuhkoputken adenoomat/karsinoidit (bronchial adenomas/carcinoids childhood) (näytön taso L5). Alkuperäinen käyttöaihe: Head and Neck Neoplasms"
 ---
 
@@ -82,6 +82,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-cetuximab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Erbitux-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000558), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Erbitux-valmistetta käytetään sellaisten potilaiden hoitoon, joilla on epidermaalisen kasvutekijän reseptoreita (EGFR) ilmentävä, RAS-villityypin metastasoitunut kolorektaalisyöpä
+> • yhdessä irinotekaanipohjaisen solunsalpaajahoidon kanssa
+
+Lähde: [Erbitux — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/erbitux-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000558; valmistetiedot päivitetty 15/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-cetuximab-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -120,11 +133,12 @@ Valmisteyhteenvedon varoituksia ja vasta-aiheita ei ole tässä aineistossa saat
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
+| 2026-12-25 | Erbitux-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Erbitux — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/erbitux-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

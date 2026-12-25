@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 262
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "LEVODOPA"
 predicted_indications: ["Rasmussen subacute encephalitis"]
 description: "Levodopa: ennustettu uusi käyttöaihe Rasmussenin subakuutti enkefaliitti (Rasmussen subacute encephalitis) (näytön taso L5). Alkuperäinen käyttöaihe: Parkinson Disease"
@@ -83,6 +83,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-levodopa-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Inbrija-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004786), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Inbrija on tarkoitettu jaksoittain esiintyvien motorisen tilanvaihteluiden (off-vaiheiden) ajoittaiseen hoitoon Parkinsonin tautia sairastaville aikuispotilaille, joita hoidetaan levodopalla ja dopadekarboksylaasin estäjällä.
+
+Lähde: [Inbrija — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/inbrija-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004786; valmistetiedot päivitetty 09/12/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-levodopa-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietämysgraafiin perustuvat vasta-aiheet** (PrimeKG-tietämysgraafin lääke–sairaus-yhteydet, ei valmisteyhteenvedon teksti): muun muassa epilepsia, psykoottiset häiriöt, ahdaskulmaglaukooma, sydäninfarkti ja sydämen rytmi- tai johtumishäiriöt, maksa- ja munuaissairaus, mahahaava, diabetes ja diabeettinen ketoasidoosi, melanooma, ortostaattinen hypotensio sekä lääkkeen aiheuttama dyskinesia. Epilepsia on erityisen merkityksellinen, koska Rasmussenin enkefaliitin keskeinen oire on kohtauksellisuus.
@@ -121,6 +133,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kaikki neljä myyntilupaa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”ja kaikki Suomen myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Inbrija (levodopa) prescribing information, Merz Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=077c0f39-a3a2-4b2b-a184-09131889dcfb) |
+| 2026-12-25 | Inbrija-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Inbrija — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/inbrija-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

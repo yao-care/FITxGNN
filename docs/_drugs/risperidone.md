@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 382
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RISPERIDONE"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "amelocerebrohypohidrotic syndrome", "Phelan-McDermid syndrome", "trichotillomania"]
 description: "Risperidone: ennustettu uusi käyttöaihe Gaze palsy, familial horizontal, with progressive scoliosis (näytön taso L5). Alkuperäinen käyttöaihe: Schizophrenia"
@@ -96,6 +96,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-risperidone-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Okedi-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005406), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> OKEDI on tarkoitettu skitsofrenian hoitoon aikuisille, joilla risperidonin siedettävyys ja teho on varmistettu suun kautta otettavalla risperidonilla.
+
+Lähde: [Okedi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/okedi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005406; valmistetiedot päivitetty 14/10/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-risperidone-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Pakkausselosteen varoituksia ja vasta-aiheita ei ole saatavilla tässä raportissa. Katso turvallisuustiedot valmisteyhteenvedosta.
@@ -152,6 +164,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Tämä myyntilupa on tilassa "peruutettu". Voimassa olevia yhden tai useamman vaikuttavan aineen valmisteiden myyntilupia ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Lisäksi risperidonilla ei ole Suomessa voimassa olevaa myyntilupaa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
+| 2026-12-25 | Okedi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Okedi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/okedi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

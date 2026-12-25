@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 447
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOREMIFENE"
 predicted_indications: ["HIV infectious disease"]
 description: "Toremifene: ennustettu uusi käyttöaihe HIV-infektio (HIV infectious disease) (näytön taso L5). Alkuperäinen käyttöaihe: Breast Neoplasms"
@@ -95,6 +95,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-toremifene-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Fareston-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000091), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Metastasoituneen hormoniriippuvaisen rintasyövän ensilinjan hormonihoito postmenopausaalisille potilaille.
+> Fareston-valmistetta ei suositella potilaille, joilla on estrogeenireseptorinegatiivinen syöpäkasvain.
+
+Lähde: [Fareston — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/fareston-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000091; valmistetiedot päivitetty 30/07/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-toremifene-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ole saatavilla tämän raportin tietoaineistossa, joten ne tulee tarkistaa valmisteyhteenvedosta.
@@ -144,6 +157,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa ja” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Fareston (EMEA/H/C/000091) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Fareston (toremifene citrate) prescribing information, Kyowa Kirin, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2cab8dd1-3a10-48e6-86ce-0e5275ed49e5) |
+| 2026-12-25 | Fareston-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Fareston — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/fareston-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

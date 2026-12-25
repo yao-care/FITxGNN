@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 287
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Methoxy Polyethylene Glycol-Epoetin Beta: ennustettu uusi käyttöaihe Verihiutaleiden primaarinen vapautumishäiriö (näytön taso L5). Alkuperäinen käyttöaihe: Anemia"
 monitor_inn: "METHOXY POLYETHYLENE GLYCOL-EPOETIN BETA"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease", "severe nonproliferative diabetic retinopathy", "heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
@@ -112,6 +112,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Mircera-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000739), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aikuisten krooniseen munuaistautiin liittyvän oireisen anemian hoito (ks. kohta 5.1).
+> Pediatristen (iältään 3 kuukaudesta alle 18-vuotiaisiin) potilaiden krooniseen munuaistautiin liittyvän oireisen anemian hoito, kun potilas siirtyy toisen erytropoieesia stimuloivan aineen (ESA) käytöstä sen jälkeen, kun hemoglobiinipitoisuus on vakiintunut aiemmalla erytropoieesia stimuloivalla aineella (ks.
+
+Lähde: [Mircera — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mircera-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000739; valmistetiedot päivitetty 09/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Lääkkeen tunnettu luokkavaikutus on tromboosiriskin lisääntyminen, mikä on erityisen huolestuttavaa ennustetuissa käyttöaiheissa, joihin liittyy veren hyytymishäiriö tai tromboosialttius. Diabeettisessa retinopatiassa EPO-signalointi voi lisätä verisuonten uudismuodostusta.
@@ -157,6 +170,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi ainoa myyntilupa Suomessa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Markkinatilanteen selvittämistä, koska voimassa olevaa myyntilupaa ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Mircera (methoxy polyethylene glycol-epoetin beta) prescribing information, Vifor (International) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=22c56f2a-f73c-60e7-e054-00144ff88e88) |
+| 2026-12-25 | Mircera-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Mircera — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mircera-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

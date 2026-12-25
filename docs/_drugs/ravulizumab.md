@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 369
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ravulizumab: ennustettu uusi käyttöaihe Autosomaalinen resessiivinen vaikea synnynnäinen neutropenia (G6PC3-puutos) (näytön taso L5). Alkuperäinen käyttöaihe: Paroksysmaalinen hemoglobinuria"
 monitor_inn: "RAVULIZUMAB"
 predicted_indications: ["autosomal recessive severe congenital neutropenia due to G6PC3 deficiency", "cyclic hematopoiesis", "primary hyperoxaluria", "severe congenital neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "pseudo-von Willebrand disease", "X-linked severe congenital neutropenia", "primary release disorder of platelets", "megaloblastic anemia (disease)"]
@@ -82,6 +82,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-ravulizumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Ultomiris-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004954), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Paroksysmaalinen nokturnaalinen hemoglobinuria (PNH)
+> Ultomiris on tarkoitettu aikuisten ja vähintään 10 kg painavien pediatristen potilaiden PNH:n hoitoon:
+> - hemolyysipotilailla, joilla on hyvin aktiiviseen sairauteen viittaavia kliinisiä oireita
+> - potilailla, jotka ovat kliiniseltä tilaltaan vakaita saatuaan hoitoa ekulitsumabilla vähintään viimeisten 6 kuukauden ajan.
+
+Lähde: [Ultomiris — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ultomiris-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004954; valmistetiedot päivitetty 21/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ravulizumab-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset:** Yhteisvaikutuksia löytyi 4, kaikki tasoa *vähäinen*: ihmisen immunoglobuliini G (laskimoon, ihon alle, lihakseen sekä laskimoon ja ihon alle annettavat valmisteet).
@@ -122,6 +137,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja Suomessa lääkkeen ainoa myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Ultomiris (EMEA/H/C/004954) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
+| 2026-12-25 | Ultomiris-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Ultomiris — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ultomiris-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

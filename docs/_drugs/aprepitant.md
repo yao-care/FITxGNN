@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "APREPITANT"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "hypertrichosis (disease)", "pulmonary hypertension", "leprosy", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "kyphoscoliotic heart disease", "syndrome with a Dandy-Walker malformation as major feature", "subarachnoid hemorrhage (disease)", "isolated genetic hair shaft abnormality"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aprepitant: ennustettu uusi käyttöaihe Nefrogeeninen antidiureesin epäasianmukaisen erityksen oireyhtymä (nephrogenic syndrome of inappropriate antidiuresis) (näytön taso L5). Alkuperäinen käyttöaihe…"
 ---
 
@@ -86,6 +86,19 @@ Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.
 
 <!-- review:end fi-lic-20261201s-aprepitant-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-aprepitant-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Emend-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000527), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Pahoinvoinnin ja oksentelun ehkäisy syöpäsairauksien hoitoon käytettävän voimakkaasti tai kohtalaisesti pahoinvointia aiheuttavan solunsalpaajalääkityksen yhteydessä aikuisilla ja nuorilla 12 vuoden iästä lähtien.
+> EMEND 125 mg/80 mg annetaan yhdistelmähoidon osana (ks. kohta 4.2).
+
+Lähde: [Emend — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/emend-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000527; valmistetiedot päivitetty 24/10/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-aprepitant-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeaineyhteisvaikutukset:** Yhteisvaikutushaussa löytyi yhteensä 100 yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat muun muassa fentanyyli, alfentaniili ja akalabrutinibi. Kohtalaisia (Moderate) ovat muun muassa paklitakseli, abemasiklibi, lidokaiini, nifedipiini, ibuprofeeni, hydrokortisoni, fluvoksamiini ja gefitinibi. Vähäinen (Minor) on dolutegraviiri.
@@ -115,6 +128,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cinvanti (aprepitant) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4) |
 | 2026-12-01 | „Valmisteen markkinatilanne Suomessa on tietojen mukaan "markkinoilla".“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Emend-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Emend — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/emend-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

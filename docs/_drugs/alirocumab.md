@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "ALIROCUMAB"
 predicted_indications: ["ichthyosis, X-linked, without steroid sulfatase deficiency", "disorder of other vitamins and cofactors metabolism and transport", "xanthomatosis (disease)", "46,XY disorder of sexual development due to dihydrotestosterone backdoor pathway biosynthesis defect", "cholesterol catabolic process disease", "46,XY disorder of sex development due to a cholesterol synthesis defect", "dappled diaphyseal dysplasia", "neutral lipid storage disease", "3-hydroxyacyl-CoA dehydrogenase deficiency", "spastic paraplegia-optic atrophy-neuropathy and spastic paraplegia-optic atrophy-neuropathy-related disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alirocumab: ennustettu uusi käyttöaihe X-kromosomaalinen iktyoosi ilman steroidisulfataasin puutosta (ichthyosis, X-linked… (näytön taso L5). Alkuperäinen käyttöaihe: Dyslipidemias"
 ---
 
@@ -78,6 +78,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-alirocumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Praluent-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003882), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Primaarinen hyperkolesterolemia ja sekamuotoinen dyslipidemia
+> Praluent on tarkoitettu käytettäväksi ruokavalion lisänä aikuisille, joilla on primaarinen hyperkolesterolemia (heterotsygoottinen familiaalinen tai ei-familiaalinen) tai sekamuotoinen dyslipidemia, ja vähintään 8-vuotiaille pediatrisille potilaille, joilla on heterotsygoottinen familiaalinen hyperkolesterolemia:
+> - yhdistettynä statiinihoitoon, mahdollisesti muiden rasva-arvoja alentavien hoitojen kanssa, potilaille, jotka eivät saavuta LDL-kolesterolitavoitteita suurimmalla siedetyllä statiiniannoksella tai
+> - yksin tai yhdessä muiden rasva-arvoja alentavien hoitojen kanssa potilaille, jotka eivät siedä statiineja tai joille statiinin käyttö on vasta-aiheista.
+
+Lähde: [Praluent — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/praluent-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003882; valmistetiedot päivitetty 09/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-alirocumab-1 -->
+
 ## Turvallisuushuomiot
 
 Turvallisuustietoja varten tulee tutustua valmisteyhteenvetoon.
@@ -100,11 +115,12 @@ Lääkeyhteisvaikutuksista on koottu yksi farmakologinen merkintä: alirokumabin
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Praluent (alirocumab) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172) |
+| 2026-12-25 | Praluent-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Praluent — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/praluent-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

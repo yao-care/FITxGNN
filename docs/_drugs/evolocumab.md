@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "EVOLOCUMAB"
 predicted_indications: ["symptomatic form of hemophilia in female carriers", "familial apolipoprotein C-II deficiency", "thrombocytopenic purpura", "factor XI deficiency", "hemophilia A with vascular abnormality", "disease of catalytic activity"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Evolocumab: ennustettu uusi käyttöaihe Hemofilian oireinen muoto naispuolisilla kantajilla (symptomatic form of hemophilia in female carriers) (näytön taso L5). Alkuperäinen käyttöaihe: Dyslipidemias"
 ---
 
@@ -80,6 +80,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-evolocumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Repatha-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003766), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Hyperkolesterolemia ja sekamuotoinen dyslipidemia
+> Repatha on tarkoitettu aikuisille primaarisen (heterotsygoottisen familiaalisen ja ei-familiaalisen) hyperkolesterolemian tai sekamuotoisen dyslipidemian hoitoon ja 10 vuotta täyttäneille lapsipotilaille heterotsygoottisen familiaalisen hyperkolesterolemian hoitoon, ruokavalion ohella:
+> • yhdessä statiinin kanssa tai statiinin ja muiden veren rasva-arvoja alentavien hoitojen kanssa potilaille, joiden LDL-kolesterolipitoisuus ei laske tavoitetasolle suurimmalla siedetyllä statiiniannoksella, tai
+> • yksinään tai yhdessä muiden veren rasva-arvoja alentavien hoitojen kanssa, kun potilas ei siedä statiinia tai statiini on vasta-aiheinen.
+
+Lähde: [Repatha — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/repatha-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003766; valmistetiedot päivitetty 14/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-evolocumab-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset**: Aineistossa on yksi farmakologinen merkintä, jonka mukaan evolokumabin kohde on PCSK9 (proproteiinikonvertaasi subtilisiini/keksiini tyyppi 9). Kyseessä on lääkkeen kohdeproteiini, ei kliinisesti merkittävä yhteisvaikutus toisen lääkkeen kanssa.
@@ -102,11 +117,12 @@ Muita turvallisuustietoja (varoitukset, vasta-aiheet) ei ole saatavilla tässä 
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
+| 2026-12-25 | Repatha-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Repatha — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/repatha-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

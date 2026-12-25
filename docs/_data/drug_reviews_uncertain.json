@@ -440,6 +440,845 @@
     "ChEMBL drug mechanism"
    ],
    "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'l' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'l'"
+  },
+  {
+   "file": "acetylsalicylic_acid.md",
+   "drug": "acetylsalicylic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/001143",
+    "EMA-tuotenumero: EMEA/H/C/001144",
+    "EMA-tuotenumero: EMEA/H/C/004996"
+   ],
+   "reason": "tämän lääkkeen 3 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "amikacin.md",
+   "drug": "amikacin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/005264 → https://www.ema.europa.eu/fi/documents/product-information/arikayce-liposomal-epar-product-information_fi.pdf (HTTP 404)"
+   ],
+   "reason": "löytyneissä suomenkielisissä valmisteyhteenvedoissa ei ole käyttökelpoista kohtaa 4.1 Käyttöaiheet"
+  },
+  {
+   "file": "amlodipine.md",
+   "drug": "amlodipine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000716",
+    "EMA-tuotenumero: EMEA/H/C/000774",
+    "EMA-tuotenumero: EMEA/H/C/000776",
+    "EMA-tuotenumero: EMEA/H/C/001068",
+    "EMA-tuotenumero: EMEA/H/C/001159",
+    "EMA-tuotenumero: EMEA/H/C/001160",
+    "EMA-tuotenumero: EMEA/H/C/001224",
+    "EMA-tuotenumero: EMEA/H/C/004037"
+   ],
+   "reason": "tämän lääkkeen 8 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "avelumab.md",
+   "drug": "avelumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004338"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "avibactam.md",
+   "drug": "avibactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004027",
+    "EMA-tuotenumero: EMEA/H/C/006113"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "aztreonam.md",
+   "drug": "aztreonam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/006113"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "bezlotoxumab.md",
+   "drug": "bezlotoxumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004136"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "bictegravir.md",
+   "drug": "bictegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004449"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "brivaracetam.md",
+   "drug": "brivaracetam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003898 → https://www.ema.europa.eu/fi/documents/product-information/briviact-italy-nubriveo-epar-product-information_fi.pdf (HTTP 404)"
+   ],
+   "reason": "löytyneissä suomenkielisissä valmisteyhteenvedoissa ei ole käyttökelpoista kohtaa 4.1 Käyttöaiheet"
+  },
+  {
+   "file": "bupropion.md",
+   "drug": "bupropion",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003687"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "ceftolozane.md",
+   "drug": "ceftolozane",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003772"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "cholecalciferol.md",
+   "drug": "cholecalciferol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000619",
+    "EMA-tuotenumero: EMEA/H/C/000759",
+    "EMA-tuotenumero: EMEA/H/C/001180"
+   ],
+   "reason": "tämän lääkkeen 3 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "cilastatin.md",
+   "drug": "cilastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004808"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "colecalciferol.md",
+   "drug": "colecalciferol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000619",
+    "EMA-tuotenumero: EMEA/H/C/000759",
+    "EMA-tuotenumero: EMEA/H/C/001180"
+   ],
+   "reason": "tämän lääkkeen 3 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "cytarabine.md",
+   "drug": "cytarabine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004282"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "daunorubicin.md",
+   "drug": "daunorubicin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004282"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "duvelisib.md",
+   "drug": "duvelisib",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/005381"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "elbasvir.md",
+   "drug": "elbasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004126"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "elvitegravir.md",
+   "drug": "elvitegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/002574",
+    "EMA-tuotenumero: EMEA/H/C/004042"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "ethinylestradiol.md",
+   "drug": "ethinylestradiol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000410"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "ezetimibe.md",
+   "drug": "ezetimibe",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004959",
+    "EMA-tuotenumero: EMEA/H/C/006517"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "fenofibrate.md",
+   "drug": "fenofibrate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/001243",
+    "EMA-tuotenumero: EMEA/H/C/002559"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "formoterol.md",
+   "drug": "formoterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/002348",
+    "EMA-tuotenumero: EMEA/H/C/003745",
+    "EMA-tuotenumero: EMEA/H/C/003890",
+    "EMA-tuotenumero: EMEA/H/C/003969",
+    "EMA-tuotenumero: EMEA/H/C/004245",
+    "EMA-tuotenumero: EMEA/H/C/004257",
+    "EMA-tuotenumero: EMEA/H/C/004702",
+    "EMA-tuotenumero: EMEA/H/C/004882",
+    "EMA-tuotenumero: EMEA/H/C/004983",
+    "EMA-tuotenumero: EMEA/H/C/005311"
+   ],
+   "reason": "tämän lääkkeen 10 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "gimeracil.md",
+   "drug": "gimeracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/001242"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "glecaprevir.md",
+   "drug": "glecaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004430"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "glimepiride.md",
+   "drug": "glimepiride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000680"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "grazoprevir.md",
+   "drug": "grazoprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004126"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "imipenem.md",
+   "drug": "imipenem",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004808"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "ketorolac.md",
+   "drug": "ketorolac",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003702"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "l-arginine_hydrochloride.md",
+   "drug": "l-arginine_hydrochloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004541"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "l-lysine_hydrochloride.md",
+   "drug": "l-lysine_hydrochloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004541"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "ledipasvir.md",
+   "drug": "ledipasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003850"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "lidocaine.md",
+   "drug": "lidocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/002693"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "lopinavir.md",
+   "drug": "lopinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000368",
+    "EMA-tuotenumero: EMEA/H/C/004025"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "lumacaftor.md",
+   "drug": "lumacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003954"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "lusutrombopag.md",
+   "drug": "lusutrombopag",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004720"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "meropenem.md",
+   "drug": "meropenem",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004669"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "metformin.md",
+   "drug": "metformin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000655",
+    "EMA-tuotenumero: EMEA/H/C/000807",
+    "EMA-tuotenumero: EMEA/H/C/000861",
+    "EMA-tuotenumero: EMEA/H/C/000862",
+    "EMA-tuotenumero: EMEA/H/C/000896",
+    "EMA-tuotenumero: EMEA/H/C/001049",
+    "EMA-tuotenumero: EMEA/H/C/001050",
+    "EMA-tuotenumero: EMEA/H/C/001235",
+    "EMA-tuotenumero: EMEA/H/C/002059",
+    "EMA-tuotenumero: EMEA/H/C/002279",
+    "EMA-tuotenumero: EMEA/H/C/002654",
+    "EMA-tuotenumero: EMEA/H/C/002656",
+    "EMA-tuotenumero: EMEA/H/C/002672",
+    "EMA-tuotenumero: EMEA/H/C/003770",
+    "EMA-tuotenumero: EMEA/H/C/004162",
+    "EMA-tuotenumero: EMEA/H/C/004314",
+    "EMA-tuotenumero: EMEA/H/C/005678",
+    "EMA-tuotenumero: EMEA/H/C/005738",
+    "EMA-tuotenumero: EMEA/H/C/005778"
+   ],
+   "reason": "tämän lääkkeen 19 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "methylphenidate.md",
+   "drug": "methylphenidate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/005975"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "mometasone.md",
+   "drug": "mometasone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/005061"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "norelgestromin.md",
+   "drug": "norelgestromin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000410"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "norethisterone.md",
+   "drug": "norethisterone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/005267"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "oteracil.md",
+   "drug": "oteracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/001242"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "parathyroid_hormone.md",
+   "drug": "parathyroid_hormone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003861"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "phenylephrine.md",
+   "drug": "phenylephrine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003702"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "pibrentasvir.md",
+   "drug": "pibrentasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004430"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "pravastatin.md",
+   "drug": "pravastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/001243"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "prilocaine.md",
+   "drug": "prilocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/002693"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "pseudoephedrine.md",
+   "drug": "pseudoephedrine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000772"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "relebactam.md",
+   "drug": "relebactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004808"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "reteplase.md",
+   "drug": "reteplase",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000105"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "sacubitril.md",
+   "drug": "sacubitril",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004062",
+    "EMA-tuotenumero: EMEA/H/C/004343"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "salmeterol.md",
+   "drug": "salmeterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004881"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "simvastatin.md",
+   "drug": "simvastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/002559"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "sodium_oxybate.md",
+   "drug": "sodium_oxybate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000593"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "sotatercept.md",
+   "drug": "sotatercept",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/005647"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "tazobactam.md",
+   "drug": "tazobactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003772"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "tegafur.md",
+   "drug": "tegafur",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/001242"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "tezacaftor.md",
+   "drug": "tezacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004682",
+    "EMA-tuotenumero: EMEA/H/C/005269",
+    "EMA-tuotenumero: EMEA/H/C/006382"
+   ],
+   "reason": "tämän lääkkeen 3 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "tipiracil.md",
+   "drug": "tipiracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/003897"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "valsartan.md",
+   "drug": "valsartan",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000716",
+    "EMA-tuotenumero: EMEA/H/C/000774",
+    "EMA-tuotenumero: EMEA/H/C/000776",
+    "EMA-tuotenumero: EMEA/H/C/001068",
+    "EMA-tuotenumero: EMEA/H/C/001159",
+    "EMA-tuotenumero: EMEA/H/C/001160",
+    "EMA-tuotenumero: EMEA/H/C/004037",
+    "EMA-tuotenumero: EMEA/H/C/004062",
+    "EMA-tuotenumero: EMEA/H/C/004343"
+   ],
+   "reason": "tämän lääkkeen 9 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "velpatasvir.md",
+   "drug": "velpatasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004210",
+    "EMA-tuotenumero: EMEA/H/C/004350"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "vilanterol.md",
+   "drug": "vilanterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/002673",
+    "EMA-tuotenumero: EMEA/H/C/003754"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "voxilaprevir.md",
+   "drug": "voxilaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/004350"
+   ],
+   "reason": "tämän lääkkeen 1 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
+  },
+  {
+   "file": "zidovudine.md",
+   "drug": "zidovudine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Tälle sivulle ei löytynyt suomenkielistä valmisteyhteenvedon kohtaa 4.1",
+   "searched": [
+    "EMA-tuotenumero: EMEA/H/C/000190",
+    "EMA-tuotenumero: EMEA/H/C/000338"
+   ],
+   "reason": "tämän lääkkeen 2 EMA-tuotenumerolla ei löydy myyntiluvallista, yhden vaikuttavan aineen valmistetta (yhdistelmävalmisteita ei käytetä)"
   }
  ]
 }

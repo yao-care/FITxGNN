@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "ENZALUTAMIDE"
 predicted_indications: ["prostate leiomyoma", "Brenner tumor", "fibroma of prostate", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Enzalutamide: ennustettu uusi käyttöaihe Eturauhasen leiomyooma (prostate leiomyoma) (näytön taso L5). Alkuperäinen käyttöaihe: Prostatic Neoplasms"
 ---
 
@@ -90,6 +90,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 | Seurattavat parametrit | Katso valmisteyhteenvedon varoitukset ja käyttöön liittyvät varotoimet |
 | Käsittelyn suojaus | Katso valmisteyhteenvedon varoitukset ja käyttöön liittyvät varotoimet |
 
+<!-- review:begin fi-lsmpc-20261225-enzalutamide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Enzalutamide Accordpharma-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006612), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Enzalutamide Accordpharma on tarkoitettu:
+> • niiden aikuisten miespotilaiden hoitoon, jotka sairastavat korkean riskin biokemiallisesti uusiutunutta (BCR) ei-metastasoitunutta hormoniherkkää eturauhassyöpää (nmHSPC) ja joille salvage-sädehoito ei sovi, joko yhdessä androgeenideprivaatiohoidon kanssa tai ilman sitä (ks.
+
+Lähde: [Enzalutamide Accordpharma — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/enzalutamide-accordpharma-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006612; valmistetiedot päivitetty —; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-enzalutamide-1 -->
+
 ## Turvallisuushuomiot
 
 Aineistoon on koottu yhteensä 100 lääkeyhteisvaikutusta, joista tässä on esimerkkejä:
@@ -116,11 +129,12 @@ Muiden turvallisuustietojen osalta tarkista valmisteyhteenveto.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Xtandi (enzalutamide) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf) |
+| 2026-12-25 | Enzalutamide Accordpharma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Enzalutamide Accordpharma — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/enzalutamide-accordpharma-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 443
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOCOFERSOLAN"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)"]
 description: "Tocofersolan: ennustettu uusi käyttöaihe Amenorrea (amenorrhea (disease)) (näytön taso L5). Alkuperäinen käyttöaihe: Cholestasis"
@@ -101,6 +101,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-tocofersolan-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Vedrop-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000920), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Vedrop on tarkoitettu ruoansulatuksen imeytymishäiriöstä johtuvan E-vitamiinin puutostilan hoitoon lapsille, joilla on synnynnäinen krooninen kolestaasi tai perinnöllinen krooninen kolestaasi, syntymästä (täysiaikaiset vastasyntyneet) 18 ikävuoteen asti.
+
+Lähde: [Vedrop — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vedrop-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000920; valmistetiedot päivitetty 16/12/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-tocofersolan-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot ovat valmisteyhteenvedossa. Tässä raportissa käytetystä aineistosta ei löytynyt varoituksia, vasta-aiheita eikä lääkeyhteisvaikutustietoja.
@@ -145,6 +157,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja myyntilupa Suomessa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”koska nykyinen lupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL2108106 (tocofersolan): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108106) |
+| 2026-12-25 | Vedrop-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Vedrop — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vedrop-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -3,7 +3,7 @@ layout: default
 title: Olaparib
 parent: Vain tunnetut käytöt (ei uusia ennusteita)
 nav_order: 315
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Olaparib: tunnetut käyttöaiheet ja markkinatilanne Suomessa; tällä hetkellä ei uutta ehdokasindikaatiota"
 predicted_indications: []
 indication_count: 0
@@ -80,6 +80,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-olaparib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Lynparza-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003726), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Munasarjasyöpä
+> Lynparza on tarkoitettu monoterapiana:
+> • pitkälle edennyttä (FIGO-levinneisyysasteet III ja IV) korkean pahanlaatuisuusasteen epiteelistä munasarja-, munanjohdin- tai primaaria peritoneaalista syöpää sairastavien aikuispotilaiden ylläpitohoitoon, kun potilailla on BRCA1/2-mutaatio (ituradan ja/tai somaattinen) ja potilaiden hoitovaste (täydellinen tai osittainen) on säilynyt ensilinjan platinapohjaisen solunsalpaajahoidon päättymisen jälkeen.
+> • uusiutunutta platinaherkkää korkean pahanlaatuisuusasteen epiteelistä munasarja-, munanjohdin- tai primaaria peritoneaalista syöpää sairastavien aikuispotilaiden ylläpitohoitoon, kun potilailla on hoitovaste (täydellinen tai osittainen) platinapohjaiselle solunsalpaajahoidolle.
+
+Lähde: [Lynparza — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/lynparza-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003726; valmistetiedot päivitetty 12/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-olaparib-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -104,6 +119,18 @@ Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut saatavilla; niistä 
 - Lievä (Minor) yhteisvaikutus: prukalopridi.
 
 ---
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Lynparza-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Lynparza — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/lynparza-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
 
 ## Vastuuvapauslauseke
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "VONICOG ALFA"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "hemophilia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "flood factor deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vonicog Alfa: ennustettu uusi käyttöaihe Primaarinen verihiutaleiden vapautumishäiriö (primary release disorder of platelets) (näytön taso L5). Alkuperäinen käyttöaihe: von Willebrand Diseases"
 ---
 
@@ -103,6 +103,19 @@ Myyntilupa on keskitetty EU-lupa; sen ajantasainen tila on yllä olevassa tauluk
 
 <!-- review:end fi-lic-20261201s-vonicog_alfa-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-vonicog_alfa-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Veyvondi-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004454), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Verenvuotojen tai kirurgisiin toimenpiteisiin liittyvien verenvuotojen ehkäisy ja hoito von Willebrandin tautia (VWD) sairastavilla aikuisilla (vähintään 18-vuotiailla), kun desmopressiinihoito (DDAVP) ei yksinään ole tehonnut tai on vasta-aiheista.
+> Verenvuotojen hoito von Willebrandin tautia (VWD) sairastavilla lapsilla (alle 18-vuotiailla), kun desmopressiinihoito (DDAVP) ei yksinään ole tehonnut tai on vasta-aiheista.
+
+Lähde: [Veyvondi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/veyvondi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004454; valmistetiedot päivitetty 15/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-vonicog_alfa-1 -->
+
 ## Turvallisuushuomiot
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta. Lääkeinteraktioita ei löytynyt tässä raportissa käytetystä aineistosta.
@@ -130,6 +143,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL2107873 (vonicog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107873) |
 | 2026-12-01 | „Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on keskitetty EU-lupa; sen ajantasainen tila on yllä olevassa taulukossa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Veyvondi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Veyvondi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/veyvondi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

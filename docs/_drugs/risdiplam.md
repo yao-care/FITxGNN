@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 381
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Risdiplam: ennustettu uusi käyttöaihe Akne (näytön taso L5). Alkuperäinen käyttöaihe: Spinaalinen lihasatrofia"
 monitor_inn: "RISDIPLAM"
 predicted_indications: ["acne (disease)"]
@@ -78,6 +78,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-risdiplam-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Evrysdi-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005145), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Evrysdi on tarkoitettu kromosomiin 5q liittyvän spinaalisen lihasatrofian (SMA, spinal muscular atrophy) hoitoon potilaille, joilla on tyypin 1, tyypin 2 tai tyypin 3 spinaalisen lihasatrofian kliininen diagnoosi tai yhdestä neljään SMN2-kopiota.
+
+Lähde: [Evrysdi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/evrysdi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005145; valmistetiedot päivitetty 21/04/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-risdiplam-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkkeiden yhteisvaikutukset** (kaksi kohtalaista yhteisvaikutusta):
@@ -123,6 +135,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntiluvan peruuntumisen syyn ja nykyisen saatavuuden selvittäminen Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Evrysdi (EMEA/H/C/005145) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Evrysdi (risdiplam) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e) |
+| 2026-12-25 | Evrysdi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Evrysdi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/evrysdi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

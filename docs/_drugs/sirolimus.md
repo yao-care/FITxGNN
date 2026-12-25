@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 405
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SIROLIMUS"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "uterine corpus perivascular epithelioid cell tumor", "benign PEComa", "lung PEComa", "vulva sarcoma"]
 description: "Sirolimus: ennustettu uusi käyttöaihe Liposarkooma (liposarcoma) (näytön taso L5). Alkuperäinen käyttöaihe: Angiofibroma"
@@ -95,6 +95,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- review:end fi-lic-20261201s-sirolimus-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-sirolimus-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Hyftor-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005896), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Hyftor on tarkoitettu tuberoosiskleroosiin liittyvän kasvojen angiofibrooman hoitoon aikuisille ja vähintään 6 vuoden ikäisille pediatrisille potilaille.
+
+Lähde: [Hyftor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/hyftor-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005896; valmistetiedot päivitetty 06/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-sirolimus-1 -->
+
 ## Turvallisuushuomioita
 
 **Lääkkeiden yhteisvaikutukset:** Yhteisvaikutustietokannassa on yhteensä 100 kirjattua yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat muun muassa:
@@ -131,6 +143,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Hyftor (EMEA/H/C/005896), Rapamune (EMEA/H/C/000273)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
 | 2026-12-01 | „&#124; Tilanne Suomessa &#124; Markkinoilla &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Hyftor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Hyftor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/hyftor-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

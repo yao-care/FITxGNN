@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 314
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "OLANZAPINE"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
 description: "Olanzapine: ennustettu uusi käyttöaihe Benign paroxysmal torticollis of infancy (näytön taso L5). Alkuperäinen käyttöaihe: Schizophrenia"
@@ -133,6 +133,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-olanzapine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Olanzapine Glenmark-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001085), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aikuiset
+> Olantsapiinia käytetään skitsofrenian hoitoon.
+> Jatkuvalla olantsapiinihoidolla voidaan ylläpitää kliinistä tehoa potilailla, jotka ovat primaaristi vastanneet hoitoon.
+
+Lähde: [Olanzapine Glenmark — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/olanzapine-glenmark-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001085; valmistetiedot päivitetty 08/05/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-olanzapine-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut tämän raportin aineistossa, joten niitä on tarkasteltava erikseen valmisteyhteenvedosta.
@@ -181,6 +195,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kaikki yhdeksän myyntilupaa ovat tilassa "peruutettu"” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Olantsapiinin myyntiluvat Suomessa on kaikki peruutettu, mikä vaikuttaa käytännön saatavuuteen” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-25 | Olanzapine Glenmark-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Olanzapine Glenmark — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/olanzapine-glenmark-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

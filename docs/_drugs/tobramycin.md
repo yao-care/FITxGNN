@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 441
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOBRAMYCIN"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
 description: "Tobramycin: ennustettu uusi käyttöaihe Exposure keratitis (näytön taso L4). Alkuperäinen käyttöaihe: Respiratory Tract Infections"
@@ -100,6 +100,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-tobramycin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tobi Podhaler-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002155), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> TOBI Podhaler on tarkoitettu Pseudomonas aeruginosan aiheuttaman kroonisen keuhkoinfektion hoitoon aikuisilla sekä 6-vuotiailla ja sitä vanhemmilla lapsilla, jotka sairastavat kystistä fibroosia.
+> Eri ikäryhmiä koskevat tiedot, ks. kohdat 4.4 ja 5.1.
+
+Lähde: [Tobi Podhaler — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tobi-podhaler-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002155; valmistetiedot päivitetty 11/05/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-tobramycin-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeaineyhteisvaikutukset:** Tietoja on yhteensä 100 yhteisvaikutuksesta. Vakavaksi (Major) luokiteltuja ovat **magnesiumsulfaatti** ja **mannitoli**. Keskivaikeita (Moderate) ovat mm. amfoterisiini B, vankomysiini, kanamysiini, neomysiini, asetyylisalisyylihappo, protonipumpun estäjät (omepratsoli, lansopratsoli, pantopratsoli, rabepratsoli, deksalansopratsoli) sekä 5-ASA-valmisteet (mesalatsiini, sulfasalatsiini, olsalatsiini, balsalatsidi).
@@ -139,6 +152,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Tobramysiinillä ei lisäksi ole voimassa olevia myyntilupia Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Vantobra (EMEA/H/C/005086), Tobi Podhaler (EMEA/H/C/002155)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-25 | Tobi Podhaler-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tobi Podhaler — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tobi-podhaler-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 49
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "aspartic acid"
 predicted_indications: ["renal tubular acidosis"]
 description: "Aspartic Acid: ennustettu uusi käyttöaihe Munuaistiehyeiden asidoosi (renal tubular acidosis) (näytön taso L5). Keskitetyt EU-myyntiluvat (EMA): 1 (voimassa: 1)"
@@ -101,6 +101,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-aspartic_acid-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005557), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Maapliv on tarkoitettu synnynnäisen vaahterasiirappitaudin hoitoon, kun potilaalla on taudin äkillinen epätasapainotila ja kun potilaalle ei voida antaa oraalisesti ja enteraalisesti haaraketjuisia aminohappoja sisältämätöntä valmistetta.
+
+Lähde: [Maapliv — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/maapliv-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005557; valmistetiedot päivitetty 30/09/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-aspartic_acid-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Aineistossa ei ole valmisteyhteenvedon varoituksia tai vasta-aiheita, eikä yhteisvaikutuksista löytynyt tietoja. Turvallisuustiedot tulee tarkistaa valmisteyhteenvedosta.
@@ -158,6 +170,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Taulukko: Maapliv (EMEA/H/C/005557) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Alkuperäinen käyttöaihe: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin» | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Maapliv — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/maapliv-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

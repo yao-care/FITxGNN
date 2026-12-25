@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 415
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tadalafil: ennustettu uusi käyttöaihe Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus (Ambras type hyp… (näytön taso L5). Alkuperäinen käyttöaihe: Erektiohäiriö"
 monitor_inn: "TADALAFIL"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
@@ -108,6 +108,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-tadalafil-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Adcirca (previously Tadalafil Lilly)-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001021), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aikuiset
+> Koholla olevan keuhkovaltimopaineen (pulmonary arterial hypertension eli PAH) hoitoon parantamaan niiden potilaiden toimintakykyä, joiden toiminnallinen WHO-luokka on II tai III (ks.
+
+Lähde: [Adcirca (previously Tadalafil Lilly) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/adcirca-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001021; valmistetiedot päivitetty 27/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-tadalafil-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Pakkausselosteen varoitus- ja vasta-aihetietoja ei ollut käytettävissä, joten niihin on tutustuttava valmisteyhteenvedosta.
@@ -149,6 +162,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki tadalafiilin myyntiluvat Suomessa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 5 myyntilupaa (Tadalafil Lilly (EMEA/H/C/004666), Talmanco (EMEA/H/C/004297), Adcirca (EMEA/H/C/001021), Tadalafil Mylan (EMEA/H/C/003787), Cialis (EMEA/H/C/000436)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cialis (tadalafil) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcd8f8ab-81a2-4891-83db-24a0b0e25895) |
+| 2026-12-25 | Adcirca (previously Tadalafil Lilly)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Adcirca (previously Tadalafil Lilly) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/adcirca-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

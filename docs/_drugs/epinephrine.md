@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 169
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Epinephrine: ennustettu uusi käyttöaihe Obstruktiivinen keuhkosairaus (näytön taso L5). Alkuperäinen käyttöaihe: Anafylaksia"
 monitor_inn: "EPINEPHRINE"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
@@ -116,6 +116,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-epinephrine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Eurneffy-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006139), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> EURneffy on tarkoitettu hyönteisen pistosten tai puremien, ruoka-aineiden, lääkevalmisteiden ja muiden allergeenien aiheuttamien allergisten reaktioiden (anafylaksian) sekä idiopaattisen anafylaksian tai rasitusanafylaksian ensihoitoon. Hoito on tarkoitettu aikuisille ja vähintään 4- vuotiaille lapsille, joiden paino on vähintään 15 kg.
+
+Lähde: [Eurneffy — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/eurneffy-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006139; valmistetiedot päivitetty 10/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-epinephrine-1 -->
+
 ## Turvallisuushuomiot
 
 - **Mahdolliset vasta-aiheet (tietämysgraafista, ei valmisteyhteenvedosta):** Tietämysgraafi liittää epinefriiniin mm. seuraavat sairaudet: hypertensio, sepelvaltimotauti, sydäninfarkti, eteisvärinä, sydämen johtumishäiriöt, sydänsairaudet, kilpirauhasen liikatoiminta, diabetes ja diabeettinen ketoasidoosi, ahdaskulmaglaukooma, epilepsia, munuaisten ja maksan sairaudet, myasthenia gravis sekä hengitysvajaus.
@@ -159,6 +171,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Suomessa ainoa myyntilupa on peruutettu, joten valmistetta ei tällä hetkellä ole markkinoilla” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Eurneffy (EMEA/H/C/006139) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
+| 2026-12-25 | Eurneffy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Eurneffy — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/eurneffy-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

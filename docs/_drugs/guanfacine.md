@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Guanfacine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "manic bipolar affective disorder", "restless legs syndrome", "Tourette syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Guanfacine: ennustettu uusi käyttöaihe Faciodigitogenitaalinen oireyhtymä (faciodigitogenital syndrome) (näytön taso L5). Alkuperäinen käyttöaihe: Attention Deficit Disorder with Hyperactivity"
 ---
 
@@ -92,6 +92,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-guanfacine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Intuniv-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003759), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Intuniv on tarkoitettu 6–17 vuoden ikäisten lasten ja nuorten aktiivisuuden ja tarkkaavuuden häiriön (ADHD) hoitoon, kun stimulantit eivät ole soveltuneet potilaalle, potilas ei ole sietänyt stimulantteja tai stimulantit eivät ole olleet tehokkaita.
+> Intuniv-valmistetta on käytettävä osana kokonaisvaltaista ADHD-hoito-ohjelmaa, joka sisältää tavallisesti psykologisia, kasvatuksellisia ja sosiaalisia toimenpiteitä.
+
+Lähde: [Intuniv — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/intuniv-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003759; valmistetiedot päivitetty 18/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-guanfacine-1 -->
+
 ## Turvallisuushuomiot
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ole saatavilla tähän raporttiin koottuina, joten turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -117,11 +130,12 @@ Lääkeyhteisvaikutukset: Farmakologiatietojen mukaan guanfasiini sitoutuu α2A-
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Guanfacine Extended-Release (guanfacine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec4fed6-cafc-49a0-9540-8d70ac435769) |
+| 2026-12-25 | Intuniv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Intuniv — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/intuniv-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

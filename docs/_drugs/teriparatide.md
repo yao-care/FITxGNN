@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 432
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Teriparatide: ennustettu uusi käyttöaihe Pohjukaissuolen haavauma (näytön taso L5). Alkuperäinen käyttöaihe: Osteoporoosi"
 monitor_inn: "TERIPARATIDE"
 predicted_indications: ["duodenal ulcer (disease)", "non-syndromic esophageal malformation", "duodenal obstruction", "duodenogastric reflux", "esophageal disease", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "succinyl-CoA:3-ketoacid CoA transferase deficiency", "amenorrhea (disease)"]
@@ -106,6 +106,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-teriparatide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Forsteo-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000425), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Forsteo on tarkoitettu aikuisten hoitoon.
+> Osteoporoosin hoitoon postmenopausaalisille naisille sekä miehille, joilla on suuri luun murtumavaara (katso kohta 5.1). Nikamamurtumien ja nikaman ulkopuolisten murtumien, mutta ei lonkkaluun murtumien ilmaantuvuuden on osoitettu vähenevän merkitsevästi postmenopausaalisilla naisilla.
+
+Lähde: [Forsteo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/forsteo-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000425; valmistetiedot päivitetty 28/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-teriparatide-1 -->
+
 ## Turvallisuushuomiot
 
 - **Tietämysgraafiin perustuvat vasta-aiheet** (ei valmisteyhteenvedon teksti): hypotensio, hyperkalsemia, nefrokalsinoosi, fosforiaineenvaihdunnan häiriöt, luun osteosarkooma, luun Pagetin tauti, nuorten Pagetin tauti, osteomalasia, riisitauti, virtsakivitauti (urolitiaasi), munuaisperäinen osteodystrofia, fibroottinen osteiitti ja hyperparatyreoosi.
@@ -154,6 +167,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”koska kaikki myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-25 | Forsteo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Forsteo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/forsteo-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

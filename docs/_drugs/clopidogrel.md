@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "CLOPIDOGREL"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clopidogrel: ennustettu uusi käyttöaihe Migreeni, johon liittyy aivorunkoaura (migraine with brainstem aura) (näytön taso L5). Alkuperäinen käyttöaihe: Peripheral Vascular Diseases"
 ---
 
@@ -109,6 +109,23 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-clopidogrel-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Clopidogrel BGR (previously Zylagren)-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001138), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aterotromboottisten tapahtumien sekundaaripreventio
+> Klopidogreeli on tarkoitettu:
+> - Aikuisille potilaille, joilla on ollut sydäninfarkti (josta on muutama vuorokausi, mutta enintään 35 vuorokautta), iskeeminen aivohalvaus (josta on 7 vuorokautta, mutta alle 6 kuukautta) tai todettu ääreisvaltimosairaus.
+> - Aikuisille potilaille, joilla on ollut sepelvaltimotautikohtaus:
+> - Asetyylisalisyylihappoon (ASA) yhdistettynä potilaille, joilla on sepelvaltimotautikohtaus ilman ST-segmentin nousua (epästabiili angina pectoris tai non-Q-aaltoinfarkti) mukaan lukien potilaat, joille asennetaan stentti perkutaanisen sepelvaltimotoimenpiteen yhteydessä.
+> - Asetyylisalisyylihappoon (ASA) yhdistettynä lääkkein hoidetuille potilaille, joilla on akuutti sydäninfarkti, johon liittyy ST-segmentin nousu ja joille soveltuu trombolyyttinen hoito.
+
+Lähde: [Clopidogrel BGR (previously Zylagren) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/clopidogrel-bgr-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001138; valmistetiedot päivitetty 11/03/2020; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-clopidogrel-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkeyhteisvaikutukset** (aineistossa 100 kirjattua yhteisvaikutusta, tärkeimmät):
@@ -136,11 +153,12 @@ Ennustepisteet ovat korkeat, mutta mikään kerätyistä tutkimuksista ei tutki 
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | Clopidogrel BGR (previously Zylagren)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Clopidogrel BGR (previously Zylagren) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/clopidogrel-bgr-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

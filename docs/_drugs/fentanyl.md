@@ -6,7 +6,7 @@ nav_order: 188
 evidence_level: L5
 indication_count: 2
 drugbank_id: DB00813
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "FENTANYL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
 description: "Fentanyl: ennustettu uusi käyttöaihe Nefrogeeninen antidiureesioireyhtymä (nephrogenic syndrome of inappropriate antidiuresis) (näytön taso L5). Alkuperäinen käyttöaihe: Pain"
@@ -95,6 +95,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 Fentanyyli on opioidikipulääke, ei syöpälääke, joten tämä osio ei koske sitä.
 
+<!-- review:begin fi-lsmpc-20261225-fentanyl-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Effentora-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000833), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Effentora on tarkoitettu läpilyöntikivun hoitoon syöpää sairastavilla aikuisilla, jotka jo entuudestaan käyttävät opioideja kroonisen syöpäkivun ylläpitohoitona.
+> Läpilyöntikipu tarkoittaa kivun tilapäistä pahenemista potilaalla, jonka pitkäaikainen kipu on muutoin hallinnassa.
+
+Lähde: [Effentora — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/effentora-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000833; valmistetiedot päivitetty 19/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-fentanyl-1 -->
+
 ## Turvallisuushuomiot
 
 **Tietämyskuvaajaan (TxGNN/PrimeKG) perustuvat vasta-aiheet** (eivät perustu valmisteyhteenvetoon): mm. verenpainetauti, ortostaattinen hypotensio, pitkä QT -oireyhtymä, torsades de pointes, maksan vajaatoiminta ja maksasairaus, munuaissairaus, keuhkoahtaumatauti, astma, haimatulehdus, tulehduksellinen suolistosairaus, ahdistuneisuushäiriöt, hyvänlaatuinen eturauhasen liikakasvu sekä päihteiden väärinkäyttö ja riippuvuus.
@@ -147,6 +160,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Valmisteilla ei ole voimassa olevia myyntilupia Suomessa, ja y” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 3 myyntilupaa (PecFent (EMEA/H/C/001164), Effentora (EMEA/H/C/000833), Instanyl (EMEA/H/C/000959)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
+| 2026-12-25 | Effentora-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Effentora — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/effentora-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

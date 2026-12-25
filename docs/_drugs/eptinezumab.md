@@ -3,7 +3,7 @@ layout: default
 title: Eptinezumab
 parent: Vain tunnetut käytöt (ei uusia ennusteita)
 nav_order: 171
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eptinezumab: tunnetut käyttöaiheet ja markkinatilanne Suomessa; tällä hetkellä ei uutta ehdokasindikaatiota"
 predicted_indications: []
 indication_count: 0
@@ -80,11 +80,35 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-eptinezumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Vyepti-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005287), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> VYEPTI on tarkoitettu migreenin estohoitoon aikuisilla, joilla on vähintään 4 migreenipäivää kuukaudessa.
+
+Lähde: [Vyepti — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vyepti-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005287; valmistetiedot päivitetty 16/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-eptinezumab-1 -->
+
 ## Turvallisuushuomiot
 
 Turvallisuustietoja ei ole saatavilla tämän raportin aineistossa. Katso turvallisuustiedot valmisteyhteenvedosta. Lääkkeiden yhteisvaikutuksia ei löytynyt aineistosta.
 
 Julkaisuissa on nostettu esiin seuraavat seurantaa vaativat aiheet, jotka eivät ole varsinaisia varoituksia: CGRP-estäjien mahdollinen yhteys glaukoomariskiin (PMID 42090640) sekä aivoverenkierron tapahtumien vertailu onabotulinumtoksiini A:han (PMID 42390441).
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Vyepti-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Vyepti — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vyepti-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
 
 ## Vastuuvapauslauseke
 

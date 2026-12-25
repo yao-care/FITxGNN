@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "BROLUCIZUMAB"
 predicted_indications: ["mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "esophageal varices without bleeding", "esophageal varices with bleeding", "exocrine pancreatic insufficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Brolucizumab: ennustettu uusi käyttöaihe Mitokondrion oksidatiivisen fosforylaation häiriö ydin-DNA:n poikkeavuuksien vuoksi (mitochondrial oxidative phosphoryl… (näytön taso L5). Alkuperäinen käyttö…"
 ---
 
@@ -80,6 +80,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-brolucizumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Beovu-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004913), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Beovu on tarkoitettu aikuisille
+> • neovaskulaarisen (kostean) silmänpohjan ikärappeuman (AMD) hoitoon (ks. kohta 5.1)
+
+Lähde: [Beovu — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/beovu-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004913; valmistetiedot päivitetty 07/05/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-brolucizumab-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Aineistossa ei ole lääkevalmisteyhteenvedon varoituksia tai vasta-aiheita. Lääkkeiden yhteisvaikutuksista ei löytynyt tietoja. Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -101,11 +114,12 @@ Ennusteen tueksi ei ole kliinisiä tutkimuksia eikä julkaisuja, eikä uskottava
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Beovu (brolucizumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5d1dc1fa-a2d3-46ed-9e9a-c1a036590d3d) |
+| 2026-12-25 | Beovu-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Beovu — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/beovu-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 359
 drugbank_id: DB00571
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Propranolol: ennustettu uusi käyttöaihe Distaalinen myopatia, Tateyama-tyyppi (näytön taso L5). Alkuperäinen käyttöaihe: Hemangiooma"
 monitor_inn: "Propranolol"
 predicted_indications: ["distal myopathy, Tateyama type", "congenital myopathy with excess of thin filaments", "chondroma", "cirrhotic cardiomyopathy"]
@@ -112,6 +112,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-propranolol-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Hemangiol-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002621), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> HEMANGIOL on tarkoitettu systeemistä hoitoa vaativan proliferoituvan infantiilin hemangiooman hoitoon seuraavissa tilanteissa:
+> • henkeä tai toimintakykyä uhkaava hemangiooma
+> • haavainen hemangiooma, joka aiheuttaa kipua ja/ tai ei reagoi yksinkertaiseen haavanhoitoon
+> • pysyvien arpien tai pysyvän epämuotoisuuden riskin aiheuttava hemangiooma.
+
+Lähde: [Hemangiol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/hemangiol-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002621; valmistetiedot päivitetty 23/06/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-propranolol-1 -->
+
 ## Turvallisuushuomiot
 
 Aineistossa ei ole valmisteyhteenvedosta poimittuja varoituksia tai vasta-aiheita. Tietämyskaaviosta (PrimeKG) on kuitenkin saatu lääkkeen ja sairauden välisiä vasta-aihesuhteita, jotka eivät perustu myyntiluvan tekstiin. Niitä on pidettävä viitteellisinä ja ne on tarkistettava valmisteyhteenvedosta:
@@ -160,6 +175,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Suomessa ainoa myyntilupa on peruutettu, ja vasta-aihesignaalit koskevat myös lihassairauksia” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Hemangiol (EMEA/H/C/002621) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Inderal Xl (propranolol hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ac196ff5-9215-402b-bc57-69aa87f8bade) |
+| 2026-12-25 | Hemangiol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Hemangiol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/hemangiol-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

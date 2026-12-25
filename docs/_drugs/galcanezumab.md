@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "GALCANEZUMAB"
 predicted_indications: ["heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Galcanezumab: ennustettu uusi käyttöaihe Hepariinikofaktori 2:n puutos (heparin cofactor 2 deficiency) (näytön taso L5). Alkuperäinen käyttöaihe: Migraine Disorders"
 ---
 
@@ -80,6 +80,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-galcanezumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Emgality-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004648), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Emgality on tarkoitettu migreenin estohoitoon aikuisilla, joilla on vähintään 4 migreenipäivää kuukaudessa.
+
+Lähde: [Emgality — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/emgality-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004648; valmistetiedot päivitetty 11/09/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-galcanezumab-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -103,11 +115,12 @@ Huomioitavaa: CGRP:llä on verisuonia laajentavia tehtäviä, joten CGRP-salpauk
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Emgality (galcanezumab-gnlm) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33a147be-233a-40e8-a55e-e40936e28db0) |
+| 2026-12-25 | Emgality-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Emgality — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/emgality-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CHENODEOXYCHOLIC ACID"
 predicted_indications: ["homozygous familial hypercholesterolemia", "brain small vessel disease 1 with or without ocular anomalies", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "obsolete familial combined hyperlipidemia", "obsolete hyperuricemia (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Chenodeoxycholic Acid: ennustettu uusi käyttöaihe Homotsygoottinen familiaalinen hyperkolesterolemia (homozygous familial hypercholesterolemia) (näytön taso L5). Alkuperäinen käyttöaihe: Xanthomatosi…"
 ---
 
@@ -84,6 +84,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau)-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004061), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Chenodeoxycholic acid -valmiste on tarkoitettu sellaisten primaaristen sappihappojen synteesin synnynnäisten häiriöiden hoitoon, joiden aiheuttajana on steroli-27-hydroksylaasin puute (ilmenemismuotona serebrotendinoosinen ksantomatoosi, CTX), imeväisille, lapsille ja nuorille 1 kuukauden iästä 18 vuoden ikään sekä aikuisille.
+
+Lähde: [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004061; valmistetiedot päivitetty 24/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
 ## Turvallisuushuomioita
 
 - **Yhteisvaikutukset**: Yhteisvaikutuksia on kirjattu yhteensä 56. Näytetyt vaikutukset ovat luokkaa kohtalainen, mm. etinyyliestradioli, estradioli, konjugoidut estrogeenit, gemfibrotsiili, fenofibraatti, klofibraatti, ezetimibi, kolestyramiini, kolestipoli, kolesevelaami, alumiinihydroksidi, kannabidioli, bedakiliini ja klofarabiini. Sappihappoja sitovat aineet (kolestyramiini, kolestipoli, kolesevelaami) ja alumiinihydroksidi voivat heikentää imeytymistä, ja lipidilääkkeet sekä estrogeenit voivat muuttaa sappitoimintaa.
@@ -103,6 +115,19 @@ Valmisteyhteenvedon varoitukset ja vasta-aiheet ovat saatavilla vain sen kautta.
 - Valmisteyhteenvedon varoitusten ja vasta-aiheiden tarkastelua (maksa- ja sappisairauksien vasta-aiheet)
 - Yksityiskohtaisia mekanismitietoja (MOA)
 - Arviota LDL-kolesterolin nousun riskistä tässä potilasryhmässä
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

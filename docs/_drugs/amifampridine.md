@@ -6,7 +6,7 @@ nav_order: 29
 drugbank_id: DB11640
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Amifampridine: ennustettu uusi käyttöaihe Glaukooma (näytön taso L5). Alkuperäinen käyttöaihe: Lambert-Eatonin myasteeninen oireyhtymä"
 monitor_inn: "AMIFAMPRIDINE"
 predicted_indications: ["glaucoma", "acute intermittent porphyria"]
@@ -88,6 +88,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-amifampridine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Amifampridine SERB-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005839), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aikuisten Lambert-Eatonin myasteenisen oireyhtymän (LEMS) oireiden hoitoon.
+
+Lähde: [Amifampridine SERB — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/amifampridine-serb-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005839; valmistetiedot päivitetty 24/05/2022; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-amifampridine-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeaineyhteisvaikutukset:** Tietokannasta löytyi yhteensä 68 yhteisvaikutusta. Vakavuudeltaan **merkittäväksi (Major)** luokiteltu on bupropioni. Muut esimerkit ovat **kohtalaisia (Moderate)**:
@@ -137,6 +149,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja peruutetut myyntiluvat” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Markkinatilanteen selvittämistä, koska voimassa olevia myyntilupia ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Firdapse (amifampridine phosphate) prescribing information, Catalyst Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f015fe60-3128-4a43-8c31-19fc6b5def3f) |
+| 2026-12-25 | Amifampridine SERB-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Amifampridine SERB — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/amifampridine-serb-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

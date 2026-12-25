@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "EPTIFIBATIDE"
 predicted_indications: ["rheumatoid arthritis", "sickle cell-hemoglobin d disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "sickle cell-hemoglobin E disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-hemoglobin c disease syndrome", "hemoglobinopathy", "female breast carcinoma", "beta-thalassemia with other manifestations", "partial deletion of the short arm of chromosome 16"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eptifibatide: ennustettu uusi käyttöaihe Nivelreuma (rheumatoid arthritis) (näytön taso L5). Alkuperäinen käyttöaihe: Angina, Unstable"
 ---
 
@@ -81,6 +81,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-eptifibatide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Eptifibatide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004104), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Eptifibatide Accord on tarkoitettu käytettäväksi yhdessä asetyylisalisyylihapon ja fraktioimattoman hepariinin kanssa.
+> Eptifibatide Accord on tarkoitettu käytettäväksi estämään varhaista sydäninfarktia aikuisilla, joilla on epästabiili angina pectoris tai non-Q-aaltoinfarkti, kun viimeisin rintakipuepisodi on ollut 24 tunnin sisällä ja siihen liittyy elektrokardiogrammi- eli EKG muutoksia ja/tai sydänentsyymien kohoaminen.
+
+Lähde: [Eptifibatide Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/eptifibatide-accord-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004104; valmistetiedot päivitetty 02/05/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-eptifibatide-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset:** Tietoja on kertynyt 100 yhteisvaikutuksesta. Merkittäviksi (Major) luokiteltuja ovat deferasiroksi, ibritumomabitiuksetaani ja tositumomabi (I-131). Kohtalaisia (Moderate) ovat asetyylisalisyylihappo, deksfenfluramiini, fenfluramiini ja sibutramiini.
@@ -103,11 +116,12 @@ Muilta osin turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: eptifibatide prescribing information, Avenacy, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0781dae-3ef6-4cab-b084-01d2e45f3764) |
+| 2026-12-25 | Eptifibatide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Eptifibatide Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/eptifibatide-accord-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

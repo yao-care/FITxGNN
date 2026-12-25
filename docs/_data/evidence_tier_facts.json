@@ -29,8 +29,8 @@
     "i": "Myelodysplastinen oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Busulfan Fresenius Kabi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -40,8 +40,8 @@
     "i": "Myeloinen leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Evoltra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -73,8 +73,8 @@
     "i": "Silmäsairaus",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Saatavuuden varmistaminen, koska Suomen myyntilupa on peruutettu (mahdolliset muut valmisteet…",
+    "r": 4,
+    "rs": "Nevanac-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -84,8 +84,8 @@
     "i": "hepatitis E virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Valmisteen myyntilupa on kuitenkin Suomessa peruutettu, joten saatavuus on rajoite”",
+    "r": 4,
+    "rs": "Pegasys-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -95,8 +95,8 @@
     "i": "seborrheic dermatitis",
     "lt": 5,
     "lv": 5,
-    "r": 4,
-    "rs": "Poistettu: ”Suomen myyntilupatilanteen selvittämistä, koska kaikki lupatiedot ovat peruutettuja, sekä…",
+    "r": 5,
+    "rs": "Advagraf-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -106,8 +106,8 @@
     "i": "follicular lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi suomalainen myyntilupa on peruutettu ja v”",
+    "r": 4,
+    "rs": "Adcetris-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -117,8 +117,8 @@
     "i": "Ewingin sarkoomaa",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntilupien peruuttamisen syistä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Dasatinib Accord Healthcare-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -128,8 +128,8 @@
     "i": "Ewingin sarkooma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Docetaxel Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -139,8 +139,8 @@
     "i": "Ewingin sarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Caelyx pegylated liposomal-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -150,8 +150,8 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntilupien peruutuksen syistä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Afinitor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -161,8 +161,8 @@
     "i": "Pälvikaljuus",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Alkindi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -172,8 +172,8 @@
     "i": "mantle cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 5,
-    "rs": "Poistettu: ”Myyntilupa on peruutettu, tunnetut vakavat haitat (maksatoksisuus, koliitti, infektiot) ovat…",
+    "r": 6,
+    "rs": "Zydelig-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -194,8 +194,8 @@
     "i": "myeloid leukemia",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”(kaikki kolme myyntilupaa on peruutettu)”",
+    "r": 5,
+    "rs": "Lenalidomide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -205,8 +205,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”(myyntilupa peruutettu)”",
+    "r": 5,
+    "rs": "Xaluprine (previously Mercaptopurine Nova Laboratories)-valmisteen suomenkielisen valmisteyhteenvedon kohta…",
     "x": 0
    },
    {
@@ -216,8 +216,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ainoa myyntilupa on peruutettu, joten valmistetta ei ole saatavilla, ja…",
+    "r": 4,
+    "rs": "Buccolam-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -227,8 +227,8 @@
     "i": "HIV-infektio",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruttu”",
+    "r": 3,
+    "rs": "CellCept-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -238,8 +238,8 @@
     "i": "follicular lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„ Lupien määrä  1 keskitetty myyntilupa (EMEA/H/C) “ → „(poistettu)“",
+    "r": 3,
+    "rs": "Kesimpta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -249,8 +249,8 @@
     "i": "Myeloinen leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 3,
+    "rs": "Farydak-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -260,8 +260,8 @@
     "i": "liposarkooma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Stivarga-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -271,8 +271,8 @@
     "i": "Dermatiitti",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”(nykyinen lupa peruutettu)”",
+    "r": 5,
+    "rs": "Skyrizi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -293,8 +293,8 @@
     "i": "hepatitis B virus infection",
     "lt": 4,
     "lv": 4,
-    "r": 3,
-    "rs": "Poistettu: ”Sofosbuviirilla ei ole tällä hetkellä voimassa olevaa myyntilupaa Suomessa, mikä vaikeuttaa…",
+    "r": 4,
+    "rs": "Sovaldi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -304,8 +304,8 @@
     "i": "Tarkkaavuus- ja ylivilkkaushäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Sunosi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -315,8 +315,8 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Sunitinib Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -326,8 +326,8 @@
     "i": "Selkärankareuma",
     "lt": 4,
     "lv": 4,
-    "r": 4,
-    "rs": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevia myyntilupia”",
+    "r": 5,
+    "rs": "Avtozma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -337,8 +337,8 @@
     "i": "dermatitis",
     "lt": 13,
     "lv": 12,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa kaikki myyntiluvat on lisäksi peruutettu, ja turvallisuustiedot puuttuvat”",
+    "r": 4,
+    "rs": "Fymskina-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    }
   ],
@@ -375,8 +375,8 @@
     "i": "Selkärankareuma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„Markkinatilanne: markkinoilla.“ → „(poistettu)“",
+    "r": 3,
+    "rs": "Orencia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -408,8 +408,8 @@
     "i": "Liposarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+    "r": 4,
+    "rs": "Kisplyx-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -419,8 +419,8 @@
     "i": "urinary tract infection (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska voimassa olevaa myyntilupaa ei ole”",
+    "r": 5,
+    "rs": "Mycamine-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -430,8 +430,8 @@
     "i": "Migreeni",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Dynastat-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -441,8 +441,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntiluvan peruuttamisen syistä ja nykyisestä saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Votrient-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -452,8 +452,8 @@
     "i": "Levottomien jalkojen oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 5,
-    "rs": "note: Alkuperäinen käyttöaihe (vaahterasiirapp",
+    "r": 6,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -463,8 +463,8 @@
     "i": "renal cell carcinoma (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+    "r": 4,
+    "rs": "Caprelsa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -485,8 +485,8 @@
     "i": "reactive thrombocytosis",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”peruutettujen myyntilupien syistä”",
+    "r": 5,
+    "rs": "Anagrelide Viatris (previously Anagrelide Mylan)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1…",
     "x": 0
    },
    {
@@ -496,8 +496,8 @@
     "i": "Simiaaninen immuunikatovirusinfektio",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Atazanavir Viatris (previously Atazanavir Mylan)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1…",
     "x": 0
    },
    {
@@ -507,8 +507,8 @@
     "i": "Liposarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Axitinib Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -518,8 +518,8 @@
     "i": "acute intermittent porphyria",
     "lt": 4,
     "lv": 3,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi kaikki neljä suomalaista myyntilupaa on peruutettu”",
+    "r": 4,
+    "rs": "Buprenorphine Neuraxpharm-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -529,8 +529,8 @@
     "i": "HIV-infektio",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa”",
+    "r": 4,
+    "rs": "Orphacol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -540,8 +540,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 5,
     "lv": 5,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu”",
+    "r": 4,
+    "rs": "Darunavir Krka-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -551,8 +551,8 @@
     "i": "HIV-infektio",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Deferasirox Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -562,8 +562,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 4,
     "lv": 4,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys dolutegraviirin myyntilupien peruuntumisen syistä Suomessa”",
+    "r": 5,
+    "rs": "Tivicay-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -573,8 +573,8 @@
     "i": "Aivohalvaus",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Multaq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -584,8 +584,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 5,
     "lv": 4,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu”",
+    "r": 4,
+    "rs": "Efavirenz Teva-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -606,8 +606,8 @@
     "i": "hyperphosphatemia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys peruutetun myyntiluvan syystä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Parsabiv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -617,8 +617,8 @@
     "i": "Munuaisperäinen hypourikemia",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa kaikki myyntiluvat on lisäksi peruutettu”",
+    "r": 4,
+    "rs": "Adenuric-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -628,8 +628,8 @@
     "i": "HIV infectious disease",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”ja valmisteen saatavuudesta Suomessa myyntilupien peruutuksen jälkeen”",
+    "r": 5,
+    "rs": "Faslodex-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -639,8 +639,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi suun kautta otettavan ketokonatsolin turvallisuusprofiili (mm. maksa- ja QT-aikariskit…",
+    "r": 4,
+    "rs": "Ketoconazole Esteve (previously Ketoconazole HRA)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1…",
     "x": 0
    },
    {
@@ -661,8 +661,8 @@
     "i": "Migreeni",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntilupien peruuttamisen syistä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Aloxi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -716,8 +716,8 @@
     "i": "Apinoiden immuunikatovirusinfektio",
     "lt": 14,
     "lv": 14,
-    "r": 4,
-    "rs": "Poistettu: ”(kaikki 14 lupaa peruutettu)”",
+    "r": 5,
+    "rs": "Tenofovir disoproxil Viatris (previously Tenofovir disoproxil Mylan)-valmisteen suomenkielisen…",
     "x": 0
    },
    {
@@ -727,8 +727,8 @@
     "i": "exposure keratitis",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”Tobramysiinillä ei lisäksi ole voimassa olevia myyntilupia Suomessa”",
+    "r": 4,
+    "rs": "Tobi Podhaler-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -749,8 +749,8 @@
     "i": "Migreenihäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Prialt-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    }
   ],
@@ -777,7 +777,7 @@
   "with_current": 378,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 377,
+  "with_reviews": 381,
   "rows": [
    {
     "t": "Denosumab",
@@ -786,8 +786,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 0,
     "lv": 20,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa kaikki denosumabin myyntiluvat on peruutettu, ja t”",
+    "r": 4,
+    "rs": "Acvybra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -808,8 +808,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 18,
     "lv": 18,
-    "r": 4,
-    "rs": "Poistettu: ”Markkinatilanteen selvittämistä, koska voimassa olevia myyntilupia ei ole”",
+    "r": 5,
+    "rs": "Emtriva-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -819,8 +819,8 @@
     "i": "johon liittyy aivorunkoaura",
     "lt": 16,
     "lv": 16,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Clopidogrel BGR (previously Zylagren)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet…",
     "x": 0
    },
    {
@@ -830,8 +830,8 @@
     "i": "esotropia",
     "lt": 14,
     "lv": 14,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä, koska voimassa olevia lupia ei ole”",
+    "r": 5,
+    "rs": "Afiveg-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -841,8 +841,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 13,
     "lv": 13,
-    "r": 4,
-    "rs": "Poistettu: ”koska nykyiset myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Cavoley-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -852,8 +852,8 @@
     "i": "Häntäluun hypermobiliteetti",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Amgevita-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -863,8 +863,8 @@
     "i": "immature cataract",
     "lt": 11,
     "lv": 11,
-    "r": 5,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä (peruutettujen lupien syyt ja mahdollinen uusi lupa tai käyttö…",
+    "r": 6,
+    "rs": "Byooviz-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -874,8 +874,8 @@
     "i": "malignant cutaneous granular cell skin tumor",
     "lt": 11,
     "lv": 11,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa kaikki myyntiluvat on peruutettu, joten saatavuus on selvitettävä”",
+    "r": 4,
+    "rs": "Dazublys-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -885,8 +885,8 @@
     "i": "Epiglottiksen kasvain",
     "lt": 10,
     "lv": 10,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Abevmy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -907,8 +907,8 @@
     "i": "malignant hypertensive renal disease",
     "lt": 10,
     "lv": 10,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu ja v”",
+    "r": 4,
+    "rs": "Aprovel-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -918,8 +918,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 10,
     "lv": 9,
-    "r": 3,
-    "rs": "Poistettu: ”Lääkkeellä ei myöskään ole voimassa olevia myyntilupia Suomessa”",
+    "r": 4,
+    "rs": "Epivir-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -929,8 +929,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 9,
     "lv": 9,
-    "r": 4,
-    "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Keppra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -940,8 +940,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 9,
     "lv": 9,
-    "r": 3,
-    "rs": "Poistettu: ”Olantsapiinin myyntiluvat Suomessa on kaikki peruutettu, mikä vaikuttaa käytännön saatavuuteen”",
+    "r": 4,
+    "rs": "Olanzapine Glenmark-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -962,8 +962,8 @@
     "i": "Nenäontelon sairaus",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Aerius-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -973,8 +973,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 10,
     "lv": 8,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu, joten kaupallinen ja sääntelyllinen tilanne on…",
+    "r": 4,
+    "rs": "Onbrez Breezhaler-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -984,8 +984,8 @@
     "i": "pulmonary hypertension",
     "lt": 8,
     "lv": 8,
-    "r": 4,
-    "rs": "Poistettu: ”(nykyiset luvat peruutettu)”",
+    "r": 5,
+    "rs": "Axura-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -995,8 +995,8 @@
     "i": "Prinzmetal angina",
     "lt": 12,
     "lv": 8,
-    "r": 4,
-    "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Micardis-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1006,8 +1006,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 8,
     "lv": 8,
-    "r": 4,
-    "rs": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat…",
+    "r": 5,
+    "rs": "Vemlidy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1017,8 +1017,8 @@
     "i": "duodenal ulcer (disease)",
     "lt": 8,
     "lv": 8,
-    "r": 4,
-    "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Forsteo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1028,8 +1028,8 @@
     "i": "primary release disorder of platelets",
     "lt": 7,
     "lv": 7,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntilupien peruuttamisen syistä ja nykyisestä saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Accofil-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1039,8 +1039,8 @@
     "i": "autoimmune oophoritis",
     "lt": 8,
     "lv": 7,
-    "r": 3,
-    "rs": "Poistettu: ”Kaikki Suomen myyntiluvat on peruutettu, joten suositus riippuu valmisteen saatavuudesta ja…",
+    "r": 4,
+    "rs": "Dazparda-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1050,8 +1050,8 @@
     "i": "classic stiff person syndrome",
     "lt": 7,
     "lv": 7,
-    "r": 5,
-    "rs": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi…",
+    "r": 6,
+    "rs": "Galvus-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1061,8 +1061,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 6,
     "lv": 6,
-    "r": 4,
-    "rs": "Poistettu: ”(kaikki luvat peruutettu)”",
+    "r": 5,
+    "rs": "Abilify-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1072,8 +1072,8 @@
     "i": "Atooppinen ekseema",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Jorveza-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1083,8 +1083,8 @@
     "i": "Simiaaninen immuunikatovirusinfektio",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Tybost-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1094,8 +1094,8 @@
     "i": "Autoimmuuninen munasarjatulehdus",
     "lt": 6,
     "lv": 6,
-    "r": 4,
-    "rs": "Poistettu: ”Markkinatilanteen selvitys (kaikki myyntiluvat peruutettu)”",
+    "r": 5,
+    "rs": "Abasaglar (previously Abasria)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -1105,8 +1105,8 @@
     "i": "Rasmussenin subakuutti enkefaliitti",
     "lt": 6,
     "lv": 6,
-    "r": 3,
-    "rs": "Poistettu: ”ja kaikki Suomen myyntiluvat on peruutettu”",
+    "r": 4,
+    "rs": "Inbrija-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1116,8 +1116,8 @@
     "i": "opsismodysplasia",
     "lt": 6,
     "lv": 6,
-    "r": 6,
-    "rs": "Poistettu: ”koska kaikki luvat on peruutettu”",
+    "r": 7,
+    "rs": "Actos-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1127,8 +1127,8 @@
     "i": "tendinitis",
     "lt": 6,
     "lv": 6,
-    "r": 4,
-    "rs": "Poistettu: ”koska keskitetyt myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Lyrica-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1138,8 +1138,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 6,
     "lv": 6,
-    "r": 4,
-    "rs": "Poistettu: ”Rilpiviriinin myyntiluvat Suomessa on lisäksi peruutettu”",
+    "r": 5,
+    "rs": "Edurant-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1149,8 +1149,8 @@
     "i": "glaucoma",
     "lt": 6,
     "lv": 6,
-    "r": 3,
-    "rs": "Poistettu: ”Myyntiluvat on peruutettu, ja s”",
+    "r": 4,
+    "rs": "Exelon-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1160,8 +1160,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 6,
     "lv": 6,
-    "r": 4,
-    "rs": "Poistettu: ”Lisäksi kaikki tadalafiilin myyntiluvat Suomessa on peruutettu”",
+    "r": 5,
+    "rs": "Adcirca (previously Tadalafil Lilly)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet…",
     "x": 0
    },
    {
@@ -1171,8 +1171,8 @@
     "i": "gastric adenocarcinoma and proximal polyposis of the stomach",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Capecitabine Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1182,8 +1182,8 @@
     "i": "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Cymbalta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1193,8 +1193,8 @@
     "i": "PLA2G6-associated neurodegeneration",
     "lt": 7,
     "lv": 5,
-    "r": 4,
-    "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Comtan-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1204,8 +1204,8 @@
     "i": "Atooppinen ihottuma",
     "lt": 5,
     "lv": 5,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu”",
+    "r": 4,
+    "rs": "Avamys-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1215,8 +1215,8 @@
     "i": "autoimmune oophoritis",
     "lt": 5,
     "lv": 5,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ei ole voimassa olevaa myyntilupaa, ja vaikutusmekanismia sekä valmisteyhteenvedon…",
+    "r": 4,
+    "rs": "Actraphane-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1226,8 +1226,8 @@
     "i": "Autoimmuuninen munasarjatulehdus",
     "lt": 5,
     "lv": 5,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä, koska voimassa olevia lupia ei ole”",
+    "r": 5,
+    "rs": "Bysumlog-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1237,8 +1237,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 5,
     "lv": 5,
-    "r": 3,
-    "rs": "Poistettu: ”ja kaikki Suomen myyntiluvat on peruutettu”",
+    "r": 4,
+    "rs": "Corlentor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1248,8 +1248,8 @@
     "i": "autosomal ichthyosis syndrome with fatal disease course",
     "lt": 5,
     "lv": 5,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu, eikä turvallisuusarviointia (S1) voida aloittaa…",
+    "r": 4,
+    "rs": "Miglustat Dipharma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1259,8 +1259,8 @@
     "i": "Kissan hankinnainen immuunikatooireyhtymä",
     "lt": 5,
     "lv": 5,
-    "r": 5,
-    "rs": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
+    "r": 6,
+    "rs": "Norvir-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1270,8 +1270,8 @@
     "i": "cauda equina neoplasm",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Temodal-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1281,8 +1281,8 @@
     "i": "Häntäluun hypermobiliteetti",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Benepali-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1292,8 +1292,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 4,
     "lv": 4,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa kaikki lakosamidin myyntiluvat on peruutettu, mikä vaikuttaa käytännön toteutettavuuteen”",
+    "r": 4,
+    "rs": "Lacosamide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1303,8 +1303,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 4,
-    "rs": "Poistettu: ”peruutettujen myyntilupien syistä”",
+    "r": 5,
+    "rs": "Arava-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1314,8 +1314,8 @@
     "i": "dermatofibrosarcoma protuberans",
     "lt": 4,
     "lv": 4,
-    "r": 4,
-    "rs": "Poistettu: ”koska voimassa olevia myyntilupia ei ole”",
+    "r": 5,
+    "rs": "Nintedanib Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1325,8 +1325,8 @@
     "i": "parameningeal embryonal rhabdomyosarcoma",
     "lt": 4,
     "lv": 4,
-    "r": 5,
-    "rs": "Poistettu: ”koska kaikki aineiston myyntiluvat on peruutettu”",
+    "r": 6,
+    "rs": "Abraxane-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1336,8 +1336,8 @@
     "i": "ectomesenchymoma",
     "lt": 4,
     "lv": 4,
-    "r": 3,
-    "rs": "Poistettu: ”Markkinatilanteen selvitys: Suomessa on vain peruutettuja myyntilupia”",
+    "r": 4,
+    "rs": "Pebrilzo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1347,8 +1347,8 @@
     "i": "Nivelreuma",
     "lt": 4,
     "lv": 4,
-    "r": 4,
-    "rs": "Poistettu: ”Markkinatilanteen selvittäminen, koska voimassa olevia myyntilupia ei ole”",
+    "r": 5,
+    "rs": "Rivaroxaban Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1358,8 +1358,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 4,
     "lv": 3,
-    "r": 3,
-    "rs": "Poistettu: ”sillä myyntiluvat on tällä hetkellä peruutettu”",
+    "r": 4,
+    "rs": "Ziagen-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1380,8 +1380,8 @@
     "i": "luokittelematon",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Arsenic trioxide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -1402,8 +1402,8 @@
     "i": "autosomaalinen resessiivinen",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Verkazia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -1424,8 +1424,8 @@
     "i": "autosomaalinen resessiivinen",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Verkazia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1435,8 +1435,8 @@
     "i": "Sklerosoiva kolangiitti",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Dabigatran Etexilate Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -1446,8 +1446,8 @@
     "i": "Syklinen hematopoieesi",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Poistettu: ”Huomioitava, että kaikki Suomen myyntiluvat ovat peruutettuja, mikä vaikuttaa saatavuuteen”",
+    "r": 4,
+    "rs": "Bekemv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1457,8 +1457,8 @@
     "i": "Fokaalinen jäykän raajan oireyhtymä",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Jardiance-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1468,8 +1468,8 @@
     "i": "Krooninen hepatiitti C -virusinfektio",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Baraclude-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1479,8 +1479,8 @@
     "i": "Eturauhasen leiomyooma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Enzalutamide Accordpharma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -1490,8 +1490,8 @@
     "i": "Autosomaalinen resessiivinen familiaalinen Välimeren kuume",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Eribulin Baxter-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1501,8 +1501,8 @@
     "i": "Nefrogeeninen antidiureesioireyhtymä",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”Valmisteilla ei ole voimassa olevia myyntilupia Suomessa, ja y”",
+    "r": 5,
+    "rs": "Effentora-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1512,8 +1512,8 @@
     "i": "Häntäluun hypermobiliteetti",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Gobivaz-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1523,8 +1523,8 @@
     "i": "Sydämen fibrosarkooma",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”Arvio myyntiluvan peruutusten vaikutuksesta saatavuuteen Suomessa”",
+    "r": 5,
+    "rs": "Glivec-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1534,8 +1534,8 @@
     "i": "autoimmune oophoritis",
     "lt": 3,
     "lv": 3,
-    "r": 5,
-    "rs": "Poistettu: ”Selvitys valmisteen nykyisestä saatavuudesta ja myyntiluvan tilasta Suomessa (peruutettujen…",
+    "r": 6,
+    "rs": "Tresiba-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1545,8 +1545,8 @@
     "i": "duodenal obstruction",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”koska voimassa olevia lupia ei ole”",
+    "r": 5,
+    "rs": "Controloc Control-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1556,8 +1556,8 @@
     "i": "pleural adenomatoid tumor",
     "lt": 4,
     "lv": 3,
-    "r": 3,
-    "rs": "Poistettu: ”Kaikki neljä suomalaista myyntilupaa on peruutettu, joten saatavuus on selvitettävä”",
+    "r": 4,
+    "rs": "Alimta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1567,8 +1567,8 @@
     "i": "Pleuran adenomatoidikasvain",
     "lt": 4,
     "lv": 3,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Alimta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -1578,8 +1578,8 @@
     "i": "extracutaneous mastocytoma",
     "lt": 3,
     "lv": 3,
-    "r": 5,
-    "rs": "Poistettu: ”Myyntiluvan peruuntumisen syiden ja tämän vaikutuksen selvittäminen”",
+    "r": 6,
+    "rs": "Esbriet-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1589,8 +1589,8 @@
     "i": "pneumocystosis",
     "lt": 3,
     "lv": 3,
-    "r": 3,
-    "rs": "Poistettu: ”almisteiden myyntiluvat Suomessa on peruutettu, ja v”",
+    "r": 4,
+    "rs": "Noxafil-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1600,8 +1600,8 @@
     "i": "PLA2G6-associated neurodegeneration",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Azilect-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1611,8 +1611,8 @@
     "i": "Ambras type hypertrichosis universalis congenita",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Silodosin Recordati-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1633,8 +1633,8 @@
     "i": "renal-hepatic-pancreatic dysplasia",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syiden selvitys ja saatavuuden varmistaminen Suomessa”",
+    "r": 5,
+    "rs": "Jinarc-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1644,8 +1644,8 @@
     "i": "female breast carcinoma",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”(kaikki luvat peruutettu)”",
+    "r": 5,
+    "rs": "Hycamtin-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1655,8 +1655,8 @@
     "i": "visceral calciphylaxis",
     "lt": 3,
     "lv": 3,
-    "r": 4,
-    "rs": "Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Izba-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1666,8 +1666,8 @@
     "i": "Keuhkoverenpainetauti",
     "lt": 2,
     "lv": 2,
-    "r": 5,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syiden ja nykyisen saatavuuden selvittämistä”",
+    "r": 6,
+    "rs": "Piqray-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1677,8 +1677,8 @@
     "i": "pulmonary arteriovenous malformation (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ambrisentan Viatris (previously Ambrisentan Mylan)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1…",
     "x": 0
    },
    {
@@ -1688,8 +1688,8 @@
     "i": "glaucoma",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Markkinatilanteen selvittämistä, koska voimassa olevia myyntilupia ei ole”",
+    "r": 5,
+    "rs": "Amifampridine SERB-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1699,8 +1699,8 @@
     "i": "Migreeni",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Apixaban Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1710,8 +1710,8 @@
     "i": "primary hereditary glaucoma",
     "lt": 2,
     "lv": 2,
-    "r": 5,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä, koska voimassa olevia lupia ei ole”",
+    "r": 6,
+    "rs": "Atosiban SUN-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1732,8 +1732,8 @@
     "i": "Kilpirauhasen liikatoiminta",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Poistettu: ”myyntilupatilanteen selvittämistä, koska molemmat luvat on peruttu”",
+    "r": 3,
+    "rs": "Nilemdo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1743,8 +1743,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Lumigan-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1754,8 +1754,8 @@
     "i": "Nivelreuma",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Stayveer-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1765,8 +1765,8 @@
     "i": "Naisen rintasyöpä",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Cabazitaxel Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1776,8 +1776,8 @@
     "i": "Nivelreuma",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”Kabotegraviirin kaikki Suomen myyntiluvat on peruutettu, joten valmiste ei ole tällä hetkellä…",
+    "r": 4,
+    "rs": "Apretude-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1787,8 +1787,8 @@
     "i": "Liposarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Suomen myyntilupien peruutuksen syy ja n”",
+    "r": 5,
+    "rs": "Cabometyx-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1798,8 +1798,8 @@
     "i": "nenäontelon sairaus",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Gencebok-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1809,8 +1809,8 @@
     "i": "Parameningeaalinen alkioperäinen rabdomyosarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Litak-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1820,8 +1820,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Markkinatilanteen selvitys, koska kaikki Suomen myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Cubicin-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1831,8 +1831,8 @@
     "i": "Lapsuusiän refraktaarinen sytopenia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Dacogen-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1842,8 +1842,8 @@
     "i": "Maksaporfyria",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Deferiprone Lipomed-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1853,8 +1853,8 @@
     "i": "Hypertrikoosi",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Degarelix Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1864,8 +1864,8 @@
     "i": "alopecia mucinosa",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Neofordex-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1875,8 +1875,8 @@
     "i": "Kissan hankinnainen immuunipuutosoireyhtymä",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Lisäksi lääkkeen kaikki myyntiluvat Suomessa on peruutettu”",
+    "r": 5,
+    "rs": "Pifeltro-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1897,8 +1897,8 @@
     "i": "Bakteeriperäinen niveltulehdus",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Invanz-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1930,8 +1930,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi valmisteiden myyntiluvat Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Ganirelix Gedeon Richter-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -1941,8 +1941,8 @@
     "i": "Ärtyvän suolen oireyhtymä",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Baqsimi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1952,8 +1952,8 @@
     "i": "Faciodigitogenitaalinen oireyhtymä",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Intuniv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1963,8 +1963,8 @@
     "i": "Hunter-Thompsonin tyyppi",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Pedea-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1974,8 +1974,8 @@
     "i": "Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "„Kummankin myyntiluvan tila on voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+    "r": 3,
+    "rs": "Firazyr-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1985,8 +1985,8 @@
     "i": "Esisyövällinen kasvain",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”(kaikki luvat peruutettu)”",
+    "r": 5,
+    "rs": "Aldara-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -1996,8 +1996,8 @@
     "i": "visceral calciphylaxis",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa kaikki tunnetut myyntiluvat on peruutettu”",
+    "r": 4,
+    "rs": "Catiolanze-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2007,8 +2007,8 @@
     "i": "pulmonary blastoma",
     "lt": 2,
     "lv": 2,
-    "r": 5,
-    "rs": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
+    "r": 6,
+    "rs": "Jylamvo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2018,8 +2018,8 @@
     "i": "Keuhkoputkentulehdus",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa kaikki myyntiluvat on peruutettu”",
+    "r": 4,
+    "rs": "Tyruko-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2029,8 +2029,8 @@
     "i": "dermatofibrosarcoma protuberans",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi lääkkeellä ei ole voimassa olevaa myyntilupaa Suomessa, ja v”",
+    "r": 4,
+    "rs": "Nilotinib Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2040,8 +2040,8 @@
     "i": "epiglottis neoplasm",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”Selvitys myyntilupien peruuntumisen syistä ja nykyisestä saatavuudesta Suomessa”",
+    "r": 4,
+    "rs": "Zejula-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2051,8 +2051,8 @@
     "i": "Munuaisten tubulusasidoosi",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”koska kaikki myyntiluvat on peruutettu”",
+    "r": 5,
+    "rs": "Nityr-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2062,8 +2062,8 @@
     "i": "Bronkiitti",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Omlyclo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2073,8 +2073,8 @@
     "i": "hypervitaminosis",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "„- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoill…“ → „-…",
+    "r": 5,
+    "rs": "Alli (previously Orlistat GSK)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -2084,8 +2084,8 @@
     "i": "Kilpirauhasen liikatoiminta",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys peruutetun myyntiluvan syystä ja nykyisestä saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Ibrance-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2095,8 +2095,8 @@
     "i": "insomnia (disease)",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupien peruutuksen syiden selvittäminen ja lääkemuotojen tiedot”",
+    "r": 5,
+    "rs": "Ozawade-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2106,8 +2106,8 @@
     "i": "CMM7",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntilupien peruutuksen syistä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Mozobil-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2117,8 +2117,8 @@
     "i": "duodenal ulcer (disease)",
     "lt": 3,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”kun voimassa olevia myyntilupia ei ole”",
+    "r": 5,
+    "rs": "Evista-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2128,8 +2128,8 @@
     "i": "Kahdenvälinen parasagittaalinen parieto-oksipitaalinen polymikrogyria",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "„Molemmat myyntiluvat ovat voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
+    "r": 4,
+    "rs": "Rilutek-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2139,8 +2139,8 @@
     "i": "uterine corpus perivascular epithelioid cell tumor",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "„ Lupien määrä  2 (molemmat peruutettu) “ → „(poistettu)“",
+    "r": 5,
+    "rs": "Jakavi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2161,8 +2161,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 2,
     "lv": 2,
-    "r": 5,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syiden ja valmisteen saatavuuden selvittäminen Suomessa”",
+    "r": 6,
+    "rs": "Vihuma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2172,8 +2172,8 @@
     "i": "Liposarkooma",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
+    "r": 4,
+    "rs": "Hyftor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2183,8 +2183,8 @@
     "i": "female breast carcinoma",
     "lt": 2,
     "lv": 2,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntiluvan peruuttamisen syistä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Trabectedin Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2205,8 +2205,8 @@
     "i": "Tourette syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi lääkkeellä ei ole voimassa olevaa myyntilupaa Suomessa”",
+    "r": 4,
+    "rs": "Zonegran-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2216,8 +2216,8 @@
     "i": "Ei-syndrooma ruokatorven epämuodostuma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Eladynos-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2227,8 +2227,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Peruutetun myyntiluvan syyn ja uudelleenhakemisen mahdollisuuden selvittäminen”",
+    "r": 5,
+    "rs": "Valdoxan-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2238,8 +2238,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa”",
+    "r": 3,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2249,8 +2249,8 @@
     "i": "Pseudo-von Willebrandin tauti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Idelvion-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2260,8 +2260,8 @@
     "i": "fibromatosis, gingival",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Alecensa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2271,8 +2271,8 @@
     "i": "adult polyglucosan body disease",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Myozyme-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2282,8 +2282,8 @@
     "i": "ichthyosis, X-linked, without steroid sulfatase deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Praluent-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2293,8 +2293,8 @@
     "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Rasilez-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2315,8 +2315,8 @@
     "i": "Ekstrakutaaninen mastosytooma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Kineret-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2326,8 +2326,8 @@
     "i": "Glanzmannin trombasteenia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ondexxya-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2337,8 +2337,8 @@
     "i": "Nefrogeeninen antidiureesin epäasianmukaisen erityksen oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„Valmisteen markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „Myyntiluvat ja niiden tila ovat…",
+    "r": 3,
+    "rs": "Emend-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2348,8 +2348,8 @@
     "i": "johon voi liittyä silmän ulkopuolisia poikkeavuuksia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ei ole voimassa olevaa myyntilupaa, ja l”",
+    "r": 4,
+    "rs": "Sycrest-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2359,8 +2359,8 @@
     "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syyn ja valmisteen saatavuuden selvitys Suomessa”",
+    "r": 5,
+    "rs": "Strensiq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2370,8 +2370,8 @@
     "i": "Munuaistiehyeiden asidoosi",
     "lt": 1,
     "lv": 1,
-    "r": 5,
-    "rs": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+    "r": 6,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2381,8 +2381,8 @@
     "i": "Kohdun ligamentin adenokarsinooma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Tecentriq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2392,8 +2392,8 @@
     "i": "Migreeni",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ryjunea-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2403,8 +2403,8 @@
     "i": "Aksiaalinen spondylometafyysinen dysplasia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ayvakyt-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2414,8 +2414,8 @@
     "i": "marcothrombocytopenia with mitral valve insufficiency",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Myyntiluvan peruuntumisen syyn selvittämistä sekä sen vaikutusta lääkkeen saatavuuteen Suomessa”",
+    "r": 4,
+    "rs": "Doptelet-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2436,8 +2436,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Jayempi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2458,8 +2458,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Olumiant-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2469,8 +2469,8 @@
     "i": "Vulvovaginaalinen kandidoosi",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Sirturo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2480,8 +2480,8 @@
     "i": "Primaarinen verihiutaleiden vapautumishäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys peruutetun myyntiluvan syistä ja nykyisestä saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Benlysta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2491,8 +2491,8 @@
     "i": "Immuunivälitteisestä tuhoutumisesta johtuva trombosytopenia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Fasenra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2502,8 +2502,8 @@
     "i": "Primaarinen ihon B-solulymfooma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Targretin-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2524,8 +2524,8 @@
     "i": "Ikenen fibromatoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”almisteen myyntilupa Suomessa on peruutettu, ja v”",
+    "r": 4,
+    "rs": "Alunbrig-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2546,8 +2546,8 @@
     "i": "Suolistomatotauti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Kyntheum-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2557,8 +2557,8 @@
     "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Beovu-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2568,8 +2568,8 @@
     "i": "Krooninen atrofinen akrodermatiitti",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Exparel liposomal-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2579,8 +2579,8 @@
     "i": "Maksainfarkti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ilaris-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2590,8 +2590,8 @@
     "i": "Verihiutaleiden primaarinen vapautumishäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Myyntiluvan tilan selvitys: Suomessa on vain peruutettu lupa, mikä tulee täsmentää alueellisen…",
+    "r": 4,
+    "rs": "Cablivi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2601,8 +2601,8 @@
     "i": "CMM7",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska voimassa olevia myyntilupia ei ole”",
+    "r": 5,
+    "rs": "Kyprolis-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2612,8 +2612,8 @@
     "i": "Gastriinin erityksen poikkeavuus",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lääkkeellä ei ole voimassa olevaa myyntilupaa Suomessa, ja v”",
+    "r": 4,
+    "rs": "Cancidas (previously Caspofungin MSD)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet…",
     "x": 0
    },
    {
@@ -2623,8 +2623,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "NovoThirteen-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2634,8 +2634,8 @@
     "i": "severe nonproliferative diabetic retinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupa on lisäksi peruutettu”",
+    "r": 5,
+    "rs": "Korjuny-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2656,8 +2656,8 @@
     "i": "Sappirakon adenoskvamoosi karsinooma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Libtayo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2667,8 +2667,8 @@
     "i": "Ikenen fibromatoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi seritinibin myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Zykadia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2678,8 +2678,8 @@
     "i": "Scheie syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa on vain yksi peruutettu myyntilupa, ja t”",
+    "r": 4,
+    "rs": "Brineura-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2689,8 +2689,8 @@
     "i": "Häntäluun liikahypermobiliteetti",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„, jonka paikallisissa lupatiedoissa on yksi lupa.“ → „; sen myyntiluvat ja niiden tila ovat markkinatietojen…",
+    "r": 3,
+    "rs": "Cimzia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2700,8 +2700,8 @@
     "i": "hypertrichosis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja valmisteen myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Cetrotide-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2711,8 +2711,8 @@
     "i": "Lapsuusiän keuhkoputken adenoomat/karsinoidit",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Erbitux-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2722,8 +2722,8 @@
     "i": "Homotsygoottinen familiaalinen hyperkolesterolemia",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau)-valmisteen suomenkielisen…",
     "x": 0
    },
    {
@@ -2733,8 +2733,8 @@
     "i": "amyotrophic lateral sclerosis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Cotellic-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2744,8 +2744,8 @@
     "i": "gastroduodenitis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa valmisteen ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Elonva-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2755,8 +2755,8 @@
     "i": "Ientten fibromatoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomen myyntilupa on mitätöity”",
+    "r": 4,
+    "rs": "Xalkori-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2766,8 +2766,8 @@
     "i": "Infektion jälkeinen vaskuliitti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Xydalba-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2777,8 +2777,8 @@
     "i": "johon liittyy käden osallisuus",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Agilus-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2788,8 +2788,8 @@
     "i": "Homotsygoottinen familiaalinen hyperkolesterolemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Nubeqa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2810,8 +2810,8 @@
     "i": "Pseudo-von Willebrandin tauti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Defitelio-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2821,8 +2821,8 @@
     "i": "Allerginen nokkosihottuma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Deltyba-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2832,8 +2832,8 @@
     "i": "Nefrogeeninen sopimaton antidiureesi -oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Dexdor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -2843,8 +2843,8 @@
     "i": "Sklerosoiva kolangiitti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Savene-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -2854,8 +2854,8 @@
     "i": "esotropia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntiluvat on peruutettu ja r”",
+    "r": 4,
+    "rs": "Inductos-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2865,8 +2865,8 @@
     "i": "Hunter-Thompsonin tyyppi",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Attrogy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2876,8 +2876,8 @@
     "i": "diabetic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja valmisteen ainoa Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Vumerity-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2887,8 +2887,8 @@
     "i": "Bronkiitti",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Dupixent-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2898,8 +2898,8 @@
     "i": "Kohdunsiteen adenokarsinooma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Imfinzi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2909,8 +2909,8 @@
     "i": "esotropia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa”",
+    "r": 4,
+    "rs": "Vaniqa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2920,8 +2920,8 @@
     "i": "Pseudo-von Willebrandin tauti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Elocta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2931,8 +2931,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi valmisteen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Alprolix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2942,8 +2942,8 @@
     "i": "Amenorrea",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Iqirvo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2953,8 +2953,8 @@
     "i": "HIV-infektio",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„Eltrombopagin markkinatilanne Suomessa on tietojen mukaan \"markkinoilla\".“ → „(poistettu)“",
+    "r": 3,
+    "rs": "Revolade-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2964,8 +2964,8 @@
     "i": "Pseudo-von Willebrandin tauti",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Hemlibra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2975,8 +2975,8 @@
     "i": "Lepra",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Padcev-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2986,8 +2986,8 @@
     "i": "thrombophilia due to protein C deficiency, autosomal recessive",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Inhixa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -2997,8 +2997,8 @@
     "i": "obstructive lung disease",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ainoa myyntilupa on peruutettu, joten valmistetta ei tällä hetkellä ole markkinoilla”",
+    "r": 4,
+    "rs": "Eurneffy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3008,8 +3008,8 @@
     "i": "Nivelreuma",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Eptifibatide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3019,8 +3019,8 @@
     "i": "Keuhkoverenpainetauti",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Ainoa tieto Suomen myyntiluvasta on peruutettu, ja v”",
+    "r": 4,
+    "rs": "Balversa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3030,8 +3030,8 @@
     "i": "agoraphobia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu, ja t”",
+    "r": 4,
+    "rs": "Spravato-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3041,8 +3041,8 @@
     "i": "Duodenaalinen tukos",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Nexium Control-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3063,8 +3063,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Intelence-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3074,8 +3074,8 @@
     "i": "Hemofilian oireinen muoto naispuolisilla kantajilla",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Repatha-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3085,8 +3085,8 @@
     "i": "proximal 16p11.2 microdeletion syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syyn ja nykyisen saatavuuden selvittäminen Suomessa”",
+    "r": 5,
+    "rs": "Fintepla-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3096,8 +3096,8 @@
     "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi lupa on tilassa \"peruutettu\", mikä rajoittaa käytännön saatavuutta”",
+    "r": 3,
+    "rs": "Feraccru-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3107,8 +3107,8 @@
     "i": "Stafylokokin aiheuttama kuoriutuva ihosyndrooma",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Dificlir-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3118,8 +3118,8 @@
     "i": "Nefrogeeninen sopimattoman antidiureesin oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ivemend-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3129,8 +3129,8 @@
     "i": "autosomal thrombocytopenia with normal platelets",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syyn ja nykyisen saatavuuden selvittäminen”",
+    "r": 5,
+    "rs": "Tavlesse-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3140,8 +3140,8 @@
     "i": "Autosomaalinen trombosytopenia normaaleilla verihiutaleilla",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Tavlesse-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -3151,8 +3151,8 @@
     "i": "atrofoderma vermiculata",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ajovy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3162,8 +3162,8 @@
     "i": "n puutos",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Emgality-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3173,8 +3173,8 @@
     "i": "Ientenfibromatoosi",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntiluvan peruuttamisen syistä ja nykyisestä saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Iressa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3184,8 +3184,8 @@
     "i": "Bulbaarinen polio",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Xospata-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3206,8 +3206,8 @@
     "i": "Hepatoportaaliskleroosi",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Givlaari-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3239,8 +3239,8 @@
     "i": "Diabeettinen kaihi",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Voraxaze-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3250,8 +3250,8 @@
     "i": "Postmenopausaalinen osteoporoosi",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+    "r": 3,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3261,8 +3261,8 @@
     "i": "Nenäontelon sairaus",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
+    "r": 5,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3272,8 +3272,8 @@
     "i": "Manian kaksisuuntainen mielialahäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Sancuso-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3283,8 +3283,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+    "r": 5,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3294,8 +3294,8 @@
     "i": "Ruokatorven suonikohjut ilman verenvuotoa",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Cyanokit-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3305,8 +3305,8 @@
     "i": "Hemoglobinopatia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Vazkepa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3316,8 +3316,8 @@
     "i": "Maksaporfyria",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”ä siitä, miksi myyntilupa on peruutettu, sek”",
+    "r": 5,
+    "rs": "Raxone-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3327,8 +3327,8 @@
     "i": "Päänahan yksinkertainen hypotrikoosi",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Ventavis-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3338,8 +3338,8 @@
     "i": "Hurler syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Myös Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Cerezyme-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3360,8 +3360,8 @@
     "i": "Kaliumin puutostila",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Seuraavat vaiheet: myyntilupa ei ole peruttu (Leqvio EMEA/H/C/005333 voimassa)",
+    "r": 4,
+    "rs": "Leqvio-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3371,8 +3371,8 @@
     "i": "Akuutti ajoittainen porfyria",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Tegsedi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -3382,8 +3382,8 @@
     "i": "autoimmune oophoritis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”ja Suomessa myyntilupa on vain peruutettu”",
+    "r": 5,
+    "rs": "Levemir-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3393,8 +3393,8 @@
     "i": "thiamine-responsive dysfunction syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 5,
-    "rs": "Poistettu: ”ja myyntiluvan peruutuksen syystä”",
+    "r": 6,
+    "rs": "Apidra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3404,8 +3404,8 @@
     "i": "Harvinaissoluleukemia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”(nykyinen lupa on peruutettu)”",
+    "r": 5,
+    "rs": "Betaferon-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3415,8 +3415,8 @@
     "i": "choroideremia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Yervoy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3426,8 +3426,8 @@
     "i": "Bulbaarinen polio",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”(nykyinen lupa on peruutettu)”",
+    "r": 5,
+    "rs": "Tibsovo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3459,8 +3459,8 @@
     "i": "johon liittyy toksinen serpiinien polymeroituminen",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Takhzyro-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3470,8 +3470,8 @@
     "i": "dermatofibrosarcoma protuberans",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”kun valmiste ei ole markkinoilla Suomessa”",
+    "r": 5,
+    "rs": "Tyverb-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3481,8 +3481,8 @@
     "i": "Sanfilippo syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Valmisteen myyntilupa Suomessa on lisäksi peruutettu”",
+    "r": 4,
+    "rs": "Aldurazyme-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3492,8 +3492,8 @@
     "i": "Multippeli endokriininen neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Vitrakvi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3503,8 +3503,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä (peruutuksen syy ja mahdollinen uusi hakeminen)”",
+    "r": 5,
+    "rs": "Rayvow-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3514,8 +3514,8 @@
     "i": "leishmaniasis, diffuse cutaneous",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lääkkeellä on Suomessa vain peruutettu myyntilupa”",
+    "r": 4,
+    "rs": "Xenleta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3525,8 +3525,8 @@
     "i": "vulvovaginal candidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Prevymis-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3536,8 +3536,8 @@
     "i": "Pistemäinen epiteelin keratokonjunktiviitti",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 3,
+    "rs": "Quinsair-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3558,8 +3558,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Arvio markkinatilanteesta: nykyisen myyntiluvan peruutuksen syyt ja mahdolliset muut…",
+    "r": 4,
+    "rs": "Constella-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3569,8 +3569,8 @@
     "i": "Primaarinen verihiutaleiden vapautumishäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi valmisteen myyntilupa Suomessa on peruutettu, mikä heikentää käytännön toteutettavuutta”",
+    "r": 4,
+    "rs": "Lonquex-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3580,8 +3580,8 @@
     "i": "marcothrombocytopenia with mitral valve insufficiency",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska ainoa myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Lojuxta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3591,8 +3591,8 @@
     "i": "Lepra",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu ja y”",
+    "r": 4,
+    "rs": "Zokinvy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3602,8 +3602,8 @@
     "i": "pseudo-von Willebrand disease",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi valmisteen myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Afstyla-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3613,8 +3613,8 @@
     "i": "Ientiehytkasvainen fibromatoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Myyntilupa Suomessa on lisäksi peruutettu”",
+    "r": 4,
+    "rs": "Lorviqua-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3624,8 +3624,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”(peruutettu myyntilupa, mahdolliset muut valmisteet tai erityislupamenettely)”",
+    "r": 5,
+    "rs": "Adasuve-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3646,8 +3646,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi lääkkeellä ei ole voimassa olevaa myyntilupaa Suomessa”",
+    "r": 4,
+    "rs": "Latuda-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3657,8 +3657,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Ainoa Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Bronchitol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3668,8 +3668,8 @@
     "i": "Monirauhasneoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Celsentri-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3679,8 +3679,8 @@
     "i": "monosomy X",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Increlex-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3690,8 +3690,8 @@
     "i": "female breast carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitystä melfalaanivalmisteen saatavuudesta Suomessa myyntiluvan peruutuksen jälkeen”",
+    "r": 5,
+    "rs": "Phelinun-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3701,8 +3701,8 @@
     "i": "Immuunituhoon liittyvä trombosytopenia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittäminen (peruutuksen syy ja mahdollinen uusi lupa)”",
+    "r": 5,
+    "rs": "Nucala-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3723,8 +3723,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "„Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).“ → „Taulukon valmiste…",
+    "r": 2,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3734,8 +3734,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Markkinatilanteen selvittämistä, koska voimassa olevaa myyntilupaa ei ole”",
+    "r": 5,
+    "rs": "Mircera-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3756,8 +3756,8 @@
     "i": "familial generalized lentiginosis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys peruutetun myyntiluvan syistä ja lääkkeen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Myalepta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3767,8 +3767,8 @@
     "i": "Hypertrikoosi",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Namuscla-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -3778,8 +3778,8 @@
     "i": "prostatic urethra urothelial carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys peruutetun myyntiluvan syystä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Poteligeo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3800,8 +3800,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja ainoa Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "ReFacto AF-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3811,8 +3811,8 @@
     "i": "relapsing-remitting multiple sclerosis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa on vain peruutettu myyntilupa ja y”",
+    "r": 4,
+    "rs": "Atriance-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3822,8 +3822,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi valmiste on Suomessa peruutettu ja”",
+    "r": 4,
+    "rs": "Viramune-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3833,8 +3833,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
+    "r": 5,
+    "rs": "INOmax-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3855,8 +3855,8 @@
     "i": "HER2 positive breast carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Ocrevus-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3866,8 +3866,8 @@
     "i": "vulvar inverted follicular keratosis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Oczyesa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3877,8 +3877,8 @@
     "i": "Ruusufinnin sidekalvotulehdus",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvitys, sillä ainoa tunnettu myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Opatanol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3888,8 +3888,8 @@
     "i": "Bacteroidaceae infectious disease",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa”",
+    "r": 4,
+    "rs": "Tenkasi (previously Orbactiv)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -3910,8 +3910,8 @@
     "i": "Levottomien jalkojen oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Kentera (previously Oxybutynin Nicobrand)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1…",
     "x": 0
    },
    {
@@ -3921,8 +3921,8 @@
     "i": "retinal dystrophy with or without extraocular anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen tarkistus (aineiston mukaan vain peruutettu lupa, mikä tulee varmistaa)”",
+    "r": 5,
+    "rs": "Invega-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3932,8 +3932,8 @@
     "i": "Hyvänlaatuinen kielen kasvain",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Synagis-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3943,8 +3943,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa”",
+    "r": 4,
+    "rs": "Vectibix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3954,8 +3954,8 @@
     "i": "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Oncaspar-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3965,8 +3965,8 @@
     "i": "diabetic retinopathy",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Selvitys myyntiluvan peruuntumisen syistä”",
+    "r": 4,
+    "rs": "Palynziq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3976,8 +3976,8 @@
     "i": "Ientenfibromatoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa on vain peruutettu myyntilupa”",
+    "r": 4,
+    "rs": "Keytruda-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3987,8 +3987,8 @@
     "i": "Monirauhasten neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittäminen (peruutuksen syy ja saatavuus Suomessa)”",
+    "r": 5,
+    "rs": "Pemazyre-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -3998,8 +3998,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Elmiron-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4009,8 +4009,8 @@
     "i": "beta-ketothiolase deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”koska Fycompa-lupa on peruutettu”",
+    "r": 4,
+    "rs": "Fycompa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4020,8 +4020,8 @@
     "i": "sclerosing cholangitis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi ainoa Suomen myyntilupa on peruutettu”",
+    "r": 3,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4031,8 +4031,8 @@
     "i": "HER2 positive breast carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syiden ja nykyisen saatavuuden selvittämistä”",
+    "r": 5,
+    "rs": "Polivy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4042,8 +4042,8 @@
     "i": "Ienkasvun fibromatoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi lääke ei ole tällä hetkellä markkinoilla Suomessa (ainoa myyntilupa peruutettu), ja…",
+    "r": 4,
+    "rs": "Iclusig-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4053,8 +4053,8 @@
     "i": "n puutos",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi valmisteen myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Intrarosa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4064,8 +4064,8 @@
     "i": "Keuhkoverenpainetauti",
     "lt": 1,
     "lv": 1,
-    "r": 5,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 6,
+    "rs": "Efient-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4075,8 +4075,8 @@
     "i": "candidiasis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lääkkeellä ei myöskään ole voimassa olevaa myyntilupaa Suomessa”",
+    "r": 4,
+    "rs": "Dovprela (previously Pretomanid FGK)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet…",
     "x": 0
    },
    {
@@ -4097,8 +4097,8 @@
     "i": "distal myopathy, Tateyama type",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ainoa myyntilupa on peruutettu, ja vasta-aihesignaalit koskevat myös lihassairauksia”",
+    "r": 4,
+    "rs": "Hemangiol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4108,8 +4108,8 @@
     "i": "hypoalphalipoproteinemia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi lääkkeen myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Resolor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4130,8 +4130,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruuntumisen syyn selvittäminen ja saatavuuden arviointi Suomessa”",
+    "r": 5,
+    "rs": "Isentress-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4141,8 +4141,8 @@
     "i": "Kohdun ligamentin adenokarsinooma",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ramusirumabin myyntilupa Suomessa on mitätöity”",
+    "r": 4,
+    "rs": "Cyramza-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4152,8 +4152,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Ranexa (previously Latixa)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty…",
     "x": 0
    },
    {
@@ -4163,8 +4163,8 @@
     "i": "Munuaisperäinen hypourikemia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Fasturtec-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4174,8 +4174,8 @@
     "i": "autosomal recessive severe congenital neutropenia due to G6PC3 deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa lääkkeen ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Ultomiris-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4185,8 +4185,8 @@
     "i": "anaphylaxis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Rapiscan-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4207,8 +4207,8 @@
     "i": "multiple endocrine neoplasia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Veklury-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4218,8 +4218,8 @@
     "i": "insomnia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Lisäksi lääkkeellä on vain peruutettu myyntilupa uomessa, s”",
+    "r": 5,
+    "rs": "Byfavo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4229,8 +4229,8 @@
     "i": "Immuunituhoon liittyvä trombosytopenia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Cinqaero-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4240,8 +4240,8 @@
     "i": "myeloinen leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Kisqali-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -4251,8 +4251,8 @@
     "i": "atrophoderma vermiculata",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruuttamisen syyn ja nykyisen markkinatilanteen selvittämistä”",
+    "r": 5,
+    "rs": "Vydura-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4262,8 +4262,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruuntumisen syyn ja nykyisen saatavuuden selvittäminen Suomessa”",
+    "r": 5,
+    "rs": "Evrysdi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4273,8 +4273,8 @@
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi risperidonilla ei ole Suomessa voimassa olevaa myyntilupaa”",
+    "r": 4,
+    "rs": "Okedi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4284,8 +4284,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruutuksen syyn ja nykyisen saatavuuden selvittämistä Suomessa”",
+    "r": 5,
+    "rs": "Nplate-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4295,8 +4295,8 @@
     "i": "Laubry-Pezzi syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittämistä, sillä valmisteella ei ole voimassa olevaa myyntilupaa Suomessa”",
+    "r": 5,
+    "rs": "Besremi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4306,8 +4306,8 @@
     "i": "Tarkkaavaisuus- ja ylivilkkaushäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”sekä myyntiluvan peruuttamisen syyt”",
+    "r": 5,
+    "rs": "Neupro-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4317,8 +4317,8 @@
     "i": "Kuivasilmäisyys",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa valmisteen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Evrenzo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4328,8 +4328,8 @@
     "i": "perioral myoclonia with absences",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys myyntiluvan peruuntumisen syystä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Inovelon-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4339,8 +4339,8 @@
     "i": "Lääkkeen aiheuttama osteoporoosi",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Trodelvy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4350,8 +4350,8 @@
     "i": "Rasmussenin subakuutti enkefaliitti",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitystä peruutetun myyntiluvan syystä ja valmisteen saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Xadago-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4372,8 +4372,8 @@
     "i": "Scheien oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Kanuma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4383,8 +4383,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja Suomessa ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Nexpovio-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4394,8 +4394,8 @@
     "i": "Keuhkoverenpainetauti",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Retsevmo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4405,8 +4405,8 @@
     "i": "familial generalized lentiginosis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”(peruutetun luvan syy)”",
+    "r": 5,
+    "rs": "Koselugo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4416,8 +4416,8 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 6,
-    "rs": "note: Seriini on aminohappo, jonka Maapliv-val",
+    "r": 7,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4427,8 +4427,8 @@
     "i": "Ekstrakutaaninen mastosytooma",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska voimassa olevaa myyntilupaa ei ole”",
+    "r": 5,
+    "rs": "Sylvant-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4449,8 +4449,8 @@
     "i": "Liposarkooma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "",
+    "r": 2,
+    "rs": "Nexavar-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4471,8 +4471,8 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska voimassa olevia myyntilupia ei ole”",
+    "r": 5,
+    "rs": "Qaialdo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4482,8 +4482,8 @@
     "i": "Primaarinen verihiutaleiden vapautumishäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Obizur-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4493,8 +4493,8 @@
     "i": "esotropia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi lääkkeen myyntilupa uomessa on peruutettu ja s”",
+    "r": 4,
+    "rs": "Elzonris-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4504,8 +4504,8 @@
     "i": "Glottisen levyepiteelisyöpä",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta",
+    "r": 2,
+    "rs": "Imlygic-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4515,8 +4515,8 @@
     "i": "bilateral parasagittal parieto-occipital polymicrogyria",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Peruutetun myyntiluvan syyn selvittämistä sekä lääkemuoto- ja antoreittitietojen täydentämistä”",
+    "r": 5,
+    "rs": "Hetlioz-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4526,8 +4526,8 @@
     "i": "prostatic urethra urothelial carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska myyntilupa on peruutettu”",
+    "r": 5,
+    "rs": "Beromun-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4537,8 +4537,8 @@
     "i": "Ohrainen",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys Suomen myyntiluvan peruuttamisen syystä ja nykyisestä saatavuudesta”",
+    "r": 5,
+    "rs": "Tecovirimat SIGA-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4559,8 +4559,8 @@
     "i": "Nenänielun teratoomaa",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitystä temoporfiinin nykyisestä saatavuudesta Suomessa myyntiluvan peruutuksen jälkeen”",
+    "r": 5,
+    "rs": "Foscan-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4570,8 +4570,8 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”(nykyinen lupa peruttu)”",
+    "r": 3,
+    "rs": "Torisel-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4581,8 +4581,8 @@
     "i": "congenital coronary artery anomaly",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Tarkennus myyntiluvan tilasta Suomessa (peruutuksen syy ja mahdolliset muut…",
+    "r": 5,
+    "rs": "Metalyse-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4592,8 +4592,8 @@
     "i": "monosomy X",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi lääkkeen myyntilupa Suomessa on peruutettu”",
+    "r": 4,
+    "rs": "Tepezza-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4603,8 +4603,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”ja ainoa myyntilupa on peruutettu”",
+    "r": 3,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4614,8 +4614,8 @@
     "i": "Migreenihäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Thyrogen-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4625,8 +4625,8 @@
     "i": "Kallonsisäinen valtimokovettumatauti",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”almisteen myyntilupa Suomessa on peruutettu, ja v”",
+    "r": 4,
+    "rs": "Brilique-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4636,8 +4636,8 @@
     "i": "Vaikea ei-proliferatiivinen diabeettinen retinopatia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Myyntilupakin on Suomessa peruutettu”",
+    "r": 4,
+    "rs": "Ilumetri-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4658,8 +4658,8 @@
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Lisäksi valmiste on peruutettu uomessa ja s”",
+    "r": 5,
+    "rs": "Aptivus-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4669,8 +4669,8 @@
     "i": "endocervical carcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys valmisteen saatavuudesta Suomessa myyntiluvan peruutuksen jälkeen”",
+    "r": 5,
+    "rs": "Fotivda-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4680,8 +4680,8 @@
     "i": "Amenorrea",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska nykyinen lupa on peruutettu”",
+    "r": 5,
+    "rs": "Vedrop-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4691,8 +4691,8 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”ja tolkaponin maksaturvallisuushuoli sekä myyntilupien peruuntuminen Suomessa heikentävät asemaa…",
+    "r": 3,
+    "rs": "Tasmar-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4702,8 +4702,8 @@
     "i": "HIV-infektio",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa ja”",
+    "r": 4,
+    "rs": "Fareston-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4713,8 +4713,8 @@
     "i": "choroideremia",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa trametinibin ainoa myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Mekinist-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4724,8 +4724,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntiluvan peruuntumisen syyn ja nykyisen saatavuuden selvittäminen”",
+    "r": 5,
+    "rs": "Enhertu-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4735,8 +4735,8 @@
     "i": "diabetic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi ainoa Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Trecondi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4746,8 +4746,8 @@
     "i": "pulmonary arteriovenous malformation (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”koska ainoa lupa on peruutettu”",
+    "r": 5,
+    "rs": "Trepulmix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4757,8 +4757,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "NovoEight-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4768,8 +4768,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Lisäksi valmisteella ei ole voimassa olevaa myyntilupaa Suomessa”",
+    "r": 5,
+    "rs": "Esperoct-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4779,8 +4779,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”Lisäksi ainoa Suomessa tunnettu myyntilupa on peruutettu”",
+    "r": 3,
+    "rs": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4790,8 +4790,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Myyntilupatilanteen selvittäminen (peruutettu myyntilupa Suomessa)”",
+    "r": 5,
+    "rs": "Rinvoq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4801,8 +4801,8 @@
     "i": "Migreeni",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Valmisteen myyntilupa Suomessa on peruutettu, ja t”",
+    "r": 4,
+    "rs": "Champix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4812,8 +4812,8 @@
     "i": "Hodgkins lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Poistettu: ”Suomen myyntiluvan tilan selvitys: nykyinen myyntilupa on peruutettu, joten saatavuus ja…",
+    "r": 3,
+    "rs": "Venclyxto-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4823,8 +4823,8 @@
     "i": "Aivohalvaussairaus",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”ja ainoa Suomen myyntilupa on peruutettu”",
+    "r": 4,
+    "rs": "Brinavess-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4834,8 +4834,8 @@
     "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Lisäksi Suomessa on vain peruutettu myyntilupa ja y”",
+    "r": 4,
+    "rs": "Visudyne-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4845,8 +4845,8 @@
     "i": "Scheien oireyhtymä",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "„Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
+    "r": 4,
+    "rs": "Mepsevii-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4856,8 +4856,8 @@
     "i": "medulloblastoma with extensive nodularity",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Poistettu: ”Suomessa vismodegibin myyntiluvat on peruutettu, ja t”",
+    "r": 4,
+    "rs": "Erivedge-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4867,8 +4867,8 @@
     "i": "megaloblastic anemia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta",
+    "r": 2,
+    "rs": "Waylivra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": null
    },
    {
@@ -4878,8 +4878,8 @@
     "i": "Primaarinen verihiutaleiden vapautumishäiriö",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "„Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on…",
+    "r": 3,
+    "rs": "Veyvondi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4889,8 +4889,8 @@
     "i": "neurotic disorder",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Peruutetun myyntiluvan tilan ja syyn selvitys sekä nykyisen markkinasaatavuuden vahvistus”",
+    "r": 5,
+    "rs": "Brintellix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4911,8 +4911,8 @@
     "i": "pyelonephritis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Arviota siitä, onko valmiste ylipäätään saatavilla Suomessa myyntiluvan peruutuksen jälkeen”",
+    "r": 5,
+    "rs": "Dectova-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {
@@ -4922,8 +4922,8 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Poistettu: ”Selvitys Brukinsan myyntiluvan peruutuksen syistä ja nykyisestä saatavuudesta Suomessa”",
+    "r": 5,
+    "rs": "Brukinsa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
     "x": 0
    },
    {

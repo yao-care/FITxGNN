@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 466
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VENETOCLAX"
 predicted_indications: ["Hodgkins lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Ewing sarcoma", "follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma"]
 description: "Venetoclax: ennustettu uusi käyttöaihe Hodgkins lymphoma (näytön taso L5). Alkuperäinen käyttöaihe: Leukemia, Lymphocytic, Chronic, B-Cell"
@@ -138,6 +138,21 @@ Valmisteyhteenvedon varoitukset ja varotoimet on tarkistettava. Kirjallisuudessa
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-venetoclax-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Venclyxto-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004106), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Venclyxto on tarkoitettu käytettäväksi kroonisen lymfaattisen leukemian (KLL) hoitoon aikuispotilailla, jotka eivät ole saaneet aiempaa hoitoa:
+> • yhdessä akalabrutinibin kanssa joko yhdistettynä obinututsumabiin tai ilman obinututsumabia
+> • yhdessä obinututsumabin kanssa (ks. kohta 5.1)
+> • yhdessä ibrutinibin kanssa.
+
+Lähde: [Venclyxto — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/venclyxto-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004106; valmistetiedot päivitetty 10/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-venetoclax-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeinteraktiot**: Yhteisvaikutuskyselyssä löytyi 100 yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat mm. aprepitantti, deksametasoni, klaritromysiini, eliglustaatti, rolapitantti, fidaksomisiini, kobisistaatti, deferipaperoni ja samarium (153Sm) leksidronaami. Kohtalaisia (Moderate) ovat mm. alvimopaani, loperamidi, simetidiini, mikonatsoli, rifaksimiini ja klotrimatsoli.
@@ -178,6 +193,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Suomen myyntiluvan tilan selvitys: nykyinen myyntilupa on peruutettu, joten saatavuus ja hyväksytyt käyttöaiheet on varmistettava” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-25 | Venclyxto-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Venclyxto — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/venclyxto-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

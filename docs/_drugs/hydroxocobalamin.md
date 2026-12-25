@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "HYDROXOCOBALAMIN"
 predicted_indications: ["esophageal varices without bleeding", "esophageal varices with bleeding"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Hydroxocobalamin: ennustettu uusi käyttöaihe Ruokatorven suonikohjut ilman verenvuotoa (esophageal varices without bleeding) (näytön taso L5). Alkuperäinen käyttöaihe: Poisoning"
 ---
 
@@ -80,6 +80,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-hydroxocobalamin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Cyanokit-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000806), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tiedetyn tai epäillyn syanidimyrkytyksen hoito kaikenikäisillä.
+> Cyanokit on annettava yhdessä asianomaisten dekontaminaatio- ja tukitoimenpiteiden kanssa (ks.
+
+Lähde: [Cyanokit — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cyanokit-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000806; valmistetiedot päivitetty 16/12/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-hydroxocobalamin-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeaineyhteisvaikutukset:** Yhteisvaikutuksia on kirjattu yhteensä 32. Keskivaikeiksi luokiteltuja ovat arseenitrioksidi, kloramfenikoli sekä radioaktiiviset jodit (I-131 ja I-123). Useimpien muiden kirjattujen yhteisvaikutusten (mm. omepratsoli, lansopratsoli, simvastatiini, loperamidi, prednisolooni, asetyylisalisyylihappo, foolihappo, valsartaani ja ramipriili) vakavuusluokka on tuntematon.
@@ -104,11 +117,12 @@ Valmisteyhteenvedon varoitukset ja vasta-aiheet puuttuvat koostetusta aineistost
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
+| 2026-12-25 | Cyanokit-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Cyanokit — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cyanokit-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

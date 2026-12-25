@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Cyclosporine"
 predicted_indications: ["granulomatous disease, chronic, autosomal recessive", "brain aneurysm", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital ichthyosiform erythroderma", "fetal erythroblastosis", "brachydactyly-syndactyly syndrome", "prolapse of lacrimal gland"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cyclosporine: ennustettu uusi käyttöaihe Krooninen granulomatoottinen tauti, autosomaalinen resessiivinen (granulomatous disease, chronic, autosomal recessive) (näytön taso L5). Alkuperäinen käyttöai…"
 ---
 
@@ -86,6 +86,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-cyclosporine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Verkazia-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004411), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Vaikean vernaalisen keratokonjunktiviitin (VKC:n) hoitoon vähintään 4-vuotiaille lapsille ja nuorille.
+
+Lähde: [Verkazia — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/verkazia-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004411; valmistetiedot päivitetty 15/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-cyclosporine-1 -->
+
 ## Turvallisuushuomioita
 
 Tämän raportin tietojen perusteella lääkkeen yhteisvaikutuskyselyssä löytyi 7 farmakologista kohdetta, muun muassa kuljettajaproteiinit ABCG2, OATP1B1 ja OATP1B3 sekä peptidyyliprolyyli-isomeraasit PPIA ja PPID. Nämä viittaavat mahdollisiin yhteisvaikutuksiin kuljettajaproteiinien kautta.
@@ -109,11 +121,12 @@ Ennuste perustuu pelkästään laskennalliseen malliin. Kliinisiä tutkimuksia e
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-25 | Verkazia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Verkazia — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/verkazia-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

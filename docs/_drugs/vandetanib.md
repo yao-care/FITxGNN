@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 463
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VANDETANIB"
 predicted_indications: ["renal cell carcinoma (disease)", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "unclassified renal cell carcinoma", "renal pelvis carcinoma", "clear cell renal carcinoma", "childhood kidney cell carcinoma", "renal carcinoma", "angiolipoma", "familial spontaneous pneumothorax"]
 description: "Vandetanib: ennustettu uusi käyttöaihe Renal cell carcinoma (disease) (näytön taso L3). Alkuperäinen käyttöaihe: Thyroid Neoplasms"
@@ -95,6 +95,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- review:end fi-lic-20261201s-vandetanib-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-vandetanib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Caprelsa-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002315), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Caprelsa on tarkoitettu aggressiivista ja oireista RET-mutaation (Rearranged during Transfection) omaavaa medullaarista kilpirauhaskarsinoomaa sairastaville potilaille, joiden paikallisesti edennyttä tai metastaattista sairautta ei voi hoitaa leikkauksella.
+> Caprelsa on tarkoitettu aikuisille ja vähintään 5-vuotiaille lapsille ja nuorille.
+
+Lähde: [Caprelsa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/caprelsa-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002315; valmistetiedot päivitetty 05/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-vandetanib-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -135,6 +148,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Taulukko: Caprelsa (EMEA/H/C/002315) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Caprelsa (vandetanib) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03) |
 | 2026-12-01 | „&#124; Tilanne Suomessa &#124; Markkinoilla &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Caprelsa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Caprelsa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/caprelsa-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

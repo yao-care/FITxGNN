@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB08439
 monitor_inn: "Parecoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "pulmonary hypertension"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Parecoxib Sodium: ennustettu uusi käyttöaihe Migreeni (migraine disorder) (näytön taso L3). Alkuperäinen käyttöaihe: Pain, Postoperative"
 ---
 
@@ -85,6 +85,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-parecoxib_sodium-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Dynastat-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000381), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Leikkauksen jälkeisen kivun lyhytaikaiseen hoitoon aikuisille.
+> Selektiivisen syklo-oksigenaasi-2 (COX-2) -estäjän määräämisen tulee perustua arvioon kyseisen potilaan kokonaisriskeistä (ks. kohdat 4.3 ja 4.4).
+
+Lähde: [Dynastat — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dynastat-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000381; valmistetiedot päivitetty 05/03/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-parecoxib_sodium-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta. Tässä raportissa käytetyissä tiedoissa ei ole yhteisvaikutustietoja. COX-2:n estäjiin liittyvät sydän- ja verisuoni- sekä tromboosiriskit edellyttävät turvallisuusarviota ennen jatkokehitystä.
@@ -107,11 +120,12 @@ Mekanismi on uskottava ja yksi vertaileva kliininen tutkimus tukee suuntaa, mutt
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-12-21 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL1206690 (parecoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690) |
+| 2026-12-25 | Dynastat-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Dynastat — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dynastat-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

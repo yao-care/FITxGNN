@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 153
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Efavirenz: ennustettu uusi käyttöaihe Apinoiden immuunikatovirusinfektio (simian immunodeficiency virus inf… (näytön taso L4). Alkuperäinen käyttöaihe: HIV-infektio"
 monitor_inn: "EFAVIRENZ"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -116,6 +116,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-efavirenz-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Efavirenz Teva-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002352), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Efavirentsia käytetään antiviraaliseen yhdistelmähoitoon aikuisilla, nuorilla ja yli 3-vuotiailla lapsilla, joilla on ihmisen immuunikatovirus 1 (HIV-1-infektio).
+> Efavirentsia ei ole tutkittu riittävästi potilailla, joilla on pitkälle edennyt HIV-infektio eli joiden CD4- arvo on &lt; 50 solua/mm3, tai proteaasinestäjähoidon epäonnistuttua. Vaikka ristiresistenssiä efavirentsin ja proteaasinestäjien kesken ei ole dokumentoitu, tällä hetkellä ei ole riittävästi tietoa proteaasinestäjään perustuvan yhdistelmähoidon tehosta efavirentsia sisältävän hoidon epäonnistuttua.
+
+Lähde: [Efavirenz Teva — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/efavirenz-teva-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002352; valmistetiedot päivitetty 03/03/2023; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-efavirenz-1 -->
+
 ## Turvallisuushuomiot
 
 - **Tietokannan (TxGNN-tietograafi) mukaiset vasta-aiheisiin liittyvät sairaudet** (eivät perustu valmisteyhteenvetoon): maksan vajaatoiminta ja maksasairaus, epilepsia, ahdistuneisuushäiriö, dystymia, munuaissairaus, krooninen hepatiitti B- ja C-infektio, hypertriglyseridemia, lihavuus, rasvamaksa ja ei-alkoholiperäinen steatohepatiitti, maitohappoasidoosi, Fanconin oireyhtymä, harhaluuloisuushäiriö ja paranoidinen skitsofrenia sekä hypofosfatemia, osteomalasia ja riisitauti.
@@ -156,6 +169,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kaikki viisi myyntilupaa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
+| 2026-12-25 | Efavirenz Teva-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Efavirenz Teva — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/efavirenz-teva-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

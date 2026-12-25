@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00633
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Dexmedetomidine Hydrochloride: ennustettu uusi käyttöaihe Nefrogeeninen sopimaton antidiureesi -oireyhtymä (nephrogenic syndrome of inappropriate antidiuresis) (näytön taso L5)."
 ---
 
@@ -81,6 +81,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-dexmedetomidine_hydrochloride-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Dexdor-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002268), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Sedaatio aikuisilla tehohoitopotilailla, jotka eivät tarvitse syvempää sedaatiota kuin tasoa, jossa potilas on heräteltävissä puhuttelemalla (vastaa Richmond Agitation-Sedation Scale eli RASS-asteikolla pisteitä 0 – −3).
+> Sedaatio aikuisilla intuboimattomilla potilailla ennen sellaisia diagnostisia tai kirurgisia toimenpiteitä ja/tai sellaisten toimenpiteiden aikana, jotka vaativat sedaatiota (toimenpidesedaatio / sedaatio potilaan ollessa hereillä).
+
+Lähde: [Dexdor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dexdor-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002268; valmistetiedot päivitetty 28/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-dexmedetomidine_hydrochloride-1 -->
+
 ## Turvallisuushuomioita
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta. Lääkkeiden yhteisvaikutuksia ei löytynyt tämän raportin aineistosta.
@@ -102,11 +115,12 @@ Ennuste perustuu vain laskennalliseen malliin, eikä sille ole kliinistä tai ki
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-12-21 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Igalmi (dexmedetomidine) prescribing information, BioXcel Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99476e8c-2527-4cb0-9d67-9f9cd91343c6) |
+| 2026-12-25 | Dexdor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Dexdor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dexdor-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

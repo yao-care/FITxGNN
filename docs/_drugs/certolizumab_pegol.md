@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "CERTOLIZUMAB PEGOL"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Certolizumab Pegol: ennustettu uusi käyttöaihe Häntäluun liikahypermobiliteetti (hypermobility of coccyx) (näytön taso L5). Alkuperäinen käyttöaihe: Arthritis, Rheumatoid"
 ---
 
@@ -86,6 +86,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-certolizumab_pegol-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Cimzia-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001037), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Nivelreuma
+> Cimzia yhdessä metotreksaatin kanssa on tarkoitettu
+
+Lähde: [Cimzia — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cimzia-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001037; valmistetiedot päivitetty 19/05/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-certolizumab_pegol-1 -->
+
 ## Turvallisuushuomiot
 
 Pakkausselosteen varoitus- ja vasta-aihetietoja ei ole tämän raportin tiedoissa. Katso turvallisuustiedot valmisteyhteenvedosta.
@@ -119,6 +132,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cimzia (certolizumab pegol) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d) |
 | 2026-12-01 | „, jonka paikallisissa lupatiedoissa on yksi lupa.“ → „; sen myyntiluvat ja niiden tila ovat markkinatietojen taulukossa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Cimzia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Cimzia — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cimzia-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

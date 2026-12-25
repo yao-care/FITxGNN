@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ADALIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Adalimumab: ennustettu uusi käyttöaihe Häntäluun hypermobiliteetti (hypermobility of coccyx) (näytön taso L5). Alkuperäinen käyttöaihe: Arthritis, Rheumatoid"
 ---
 
@@ -90,6 +90,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-adalimumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Amgevita-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004212), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Nivelreuma
+> Amgevitan ja metotreksaatin yhdistelmä on tarkoitettu:
+> • keskivaikeaa tai vaikeaa, aktiivista nivelreumaa sairastavien aikuispotilaiden hoitoon silloin, kun varsinaisilla taudin kulkuun vaikuttavilla reumalääkkeillä (DMARD = disease-modifying anti- rheumatic drugs), kuten metotreksaatilla, ei ole saatu riittävää vastetta.
+> • vaikean, aktiivisen ja progressiivisen nivelreuman hoitoon aikuisilla, jotka eivät ole aiemmin saaneet metotreksaattihoitoa.
+
+Lähde: [Amgevita — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/amgevita-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004212; valmistetiedot päivitetty 18/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-adalimumab-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkeyhteisvaikutukset** (tähän raporttiin koottujen tietojen mukaan yhteensä 100 kirjattua yhteisvaikutusta; keskeisimmät):
@@ -120,11 +135,12 @@ Ennuste perustuu vain laskennalliseen malliin, eikä tukena ole kliinisiä tutki
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
+| 2026-12-25 | Amgevita-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Amgevita — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/amgevita-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 299
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nepafenac: ennustettu uusi käyttöaihe Silmäsairaus (eye disease) (näytön taso L1). Alkuperäinen käyttöaihe: Leikkauksen jälkeinen kipu"
 monitor_inn: "NEPAFENAC"
 predicted_indications: ["eye disease", "optic papillitis", "hypotrichosis simplex of the scalp", "seborrheic keratosis", "von Hippel anomaly", "congenital hypotrichosis milia", "mcpherson robertson cammarano syndrome", "lagophthalmos", "vulvar inverted follicular keratosis", "vitreous detachment"]
@@ -128,6 +128,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-nepafenac-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Nevanac-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000818), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> NEVANAC 1 mg/ml on tarkoitettu käytettäväksi aikuisilla
+> - kaihikirurgiaan liittyvän postoperatiivisen kivun ja tulehduksen ehkäisyyn ja hoitoon
+
+Lähde: [Nevanac — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nevanac-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000818; valmistetiedot päivitetty 23/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-nepafenac-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietämyskuvaajaan perustuvat vasta-aiheet:** TxGNN-tietämyskuvaajan (PrimeKG) mukaan lääkkeeseen liittyy mahdollisia vasta-aihe-yhteyksiä seuraavissa tiloissa: nivelreuma, diabetes, diabeettinen ketoasidoosi, veren hyytymishäiriöt, keratiitti, keratokonjunktiviitti, kuivasilmäisyys, kserooftalmia ja sarveiskalvon haava. Nämä eivät perustu valmisteyhteenvetoon, vaan ne on varmennettava erikseen.
@@ -173,6 +186,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Ainoa myyntilupa (Novartis Europharm Limited) on peruutettu, joten tuotteen saatavuus on tarkistettava” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Saatavuuden varmistaminen, koska Suomen myyntilupa on peruutettu (mahdolliset muut valmisteet, esim. 0,3 % vahvuus)” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Nevanac (EMEA/H/C/000818) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Nevanac-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Nevanac — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nevanac-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

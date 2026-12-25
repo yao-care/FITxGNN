@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CEMIPLIMAB"
 predicted_indications: ["gallbladder adenosquamous carcinoma", "rectal cloacogenic carcinoma", "adenosquamous prostate carcinoma", "urethral verrucous carcinoma", "pancreatic adenosquamous carcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cemiplimab: ennustettu uusi käyttöaihe Sappirakon adenoskvamoosi karsinooma (gallbladder adenosquamous carcinoma) (näytön taso L5). Alkuperäinen käyttöaihe: Carcinoma, Squamous Cell"
 ---
 
@@ -78,6 +78,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-cemiplimab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Libtayo-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004844), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Ihon okasolusyöpä
+> LIBTAYO on tarkoitettu monoterapiana ihon metastasoituneen tai paikallisesti edenneen okasolusyövän hoitoon aikuisille potilaille, kun potilas ei sovellu saamaan parantavaa leikkaushoitoa tai parantavaa sädehoitoa.
+
+Lähde: [Libtayo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/libtayo-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004844; valmistetiedot päivitetty 24/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-cemiplimab-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -111,11 +124,12 @@ Ennuste perustuu pelkkään laskennalliseen malliin (L5), eikä sappirakon adeno
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Libtayo (cemiplimab-rwlc) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a) |
+| 2026-12-25 | Libtayo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Libtayo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/libtayo-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

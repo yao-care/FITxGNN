@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 128
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Darunavir: ennustettu uusi käyttöaihe Apinoiden immuunikatovirusinfektio (SIV) (näytön taso L4). Alkuperäinen käyttöaihe: HIV-infektio"
 monitor_inn: "DARUNAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
@@ -108,6 +108,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-darunavir-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Darunavir Krka-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004273), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Darunavir Krka -valmisteen ja pieniannoksisen ritonaviirin yhdistelmä on tarkoitettu käytettäväksi yhdessä muiden antiretroviruslääkevalmisteiden kanssa ihmisen immuunikatovirusinfektiopotilaiden (HIV-1) hoitoon.
+> Darunavir Krka 400 mg ja 800 mg -tabletteja voidaan käyttää sopivan annoksen muodostamiseen HIV-1-infektion hoitoon aikuisille ja vähintään 3-vuotiaille ja vähintään 40 kg:n painoisille pediatrisille potilaille:
+> - jotka eivät ole aiemmin saaneet antiretroviruslääkitystä (ks. kohta 4.2)
+> - jotka ovat saaneet aiemmin antiretroviruslääkitystä ja joilla ei ole darunaviiriresistenssiin liittyviä mutaatioita (DRV-RAMeja) ja plasman HIV-1 RNA -määrä on &lt; 100 000 kopiota/ml ja CD4+-solumäärä on ≥ 100 solua x 106/l. Kun tällaiselle antiretroviruslääkitystä saaneelle potilaalle harkitaan darunaviirihoidon aloittamista, genotyyppitestauksen on ohjattava darunaviirin käyttöä (ks. kohdat 4.2, 4.3, 4.4 ja 5.1).
+
+Lähde: [Darunavir Krka — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/darunavir-krka-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004273; valmistetiedot päivitetty 28/01/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-darunavir-1 -->
+
 ## Turvallisuushuomiot
 
 Tietograafissa (PrimeKG) darunaviiriin liittyy vasta-aiheita seuraavissa tiloissa (ei valmisteyhteenvedon tekstiä): maksan vajaatoiminta, maksasairaus, sappirakon sairaus, hyperglykemia, maksakirroosi, diabetes, diabeettinen ketoasidoosi, krooninen hepatiitti C- ja B-infektio, hypertriglyseridemia sekä hemofilia.
@@ -154,6 +169,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kaikki viisi myyntilupaa on merkitty peruutetuiksi” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Prezista (darunavir) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814301f9-c990-46a5-b481-2879a521a16f) |
+| 2026-12-25 | Darunavir Krka-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Darunavir Krka — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/darunavir-krka-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

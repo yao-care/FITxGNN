@@ -6,7 +6,7 @@ nav_order: 89
 drugbank_id: DB00921
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Buprenorphine: ennustettu uusi käyttöaihe Akuutti ajoittainen porfyria (näytön taso L4). Alkuperäinen käyttöaihe: Opioidiriippuvuus (opioidien käyttöön liittyvät häiriöt)"
 monitor_inn: "BUPRENORPHINE"
 predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "continuous spikes and waves during sleep", "extrapyramidal and movement disease", "benign shuddering attacks"]
@@ -98,6 +98,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-buprenorphine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Buprenorphine Neuraxpharm-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006188), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Opioidiriippuvuuden korvaushoito lääketieteellisen, sosiaalisen ja psykologisen hoidon osana.
+> Hoito on tarkoitettu aikuisille ja yli 15-vuotiaille nuorille, jotka ovat suostuneet saamaan hoitoa riippuvuuteensa.
+
+Lähde: [Buprenorphine Neuraxpharm — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/buprenorphine-neuraxpharm-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006188; valmistetiedot päivitetty 16/05/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-buprenorphine-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut tämän raportin aineistossa saatavilla. Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -143,6 +156,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki neljä suomalaista myyntilupaa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 3 myyntilupaa (Buvidal (EMEA/H/C/004651), Buprenorphine Neuraxpharm (EMEA/H/C/006188), Zubsolv (EMEA/H/C/004407)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
+| 2026-12-25 | Buprenorphine Neuraxpharm-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Buprenorphine Neuraxpharm — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/buprenorphine-neuraxpharm-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

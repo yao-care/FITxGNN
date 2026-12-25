@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 296
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MYCOPHENOLATE MOFETIL"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "bone Paget disease", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "multiple sclerosis", "hemosiderosis", "Heiner syndrome", "African iron overload", "neonatal hemochromatosis"]
 description: "Mycophenolate Mofetil: ennustettu uusi käyttöaihe HIV-infektio (HIV infectious disease) (näytön taso L2). Alkuperäinen käyttöaihe: Graft Rejection"
@@ -109,6 +109,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti CellCept-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000082), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> CellCept on indisoitu akuutin hylkimisreaktion estoon aikuisille ja pediatrisille (1–18-vuotiaille) potilaille, joille on suoritettu allogeeninen munuaisen-, sydämen- tai maksansiirto. CellCeptiä tulee antaa yhdessä siklosporiinin ja kortikosteroidien kanssa.
+
+Lähde: [CellCept — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cellcept-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000082; valmistetiedot päivitetty 11/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
 ## Turvallisuushuomiot
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ole saatavilla tässä aineistossa, joten ne tulee tarkistaa valmisteyhteenvedosta.
@@ -150,6 +162,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruttu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-25 | CellCept-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [CellCept — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cellcept-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

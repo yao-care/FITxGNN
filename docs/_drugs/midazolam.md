@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 291
 evidence_level: L2
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Midazolam: ennustettu uusi käyttöaihe Unettomuus (insomnia) (näytön taso L2). Alkuperäinen käyttöaihe: Epilepsia"
 monitor_inn: "MIDAZOLAM"
 predicted_indications: ["insomnia (disease)"]
@@ -102,6 +102,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-midazolam-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Buccolam-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002267), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Pitkittyneiden, akuuttien kouristuskohtausten hoito 3 kuukauden ikäisistä lapsista aikuisiin.
+> BUCCOLAMIA saavat antaa vain vanhemmat/huoltajat kun potilaan epilepsia on diagnosoitu.
+
+Lähde: [Buccolam — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/buccolam-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002267; valmistetiedot päivitetty 13/11/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-midazolam-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tunnetut vasta-aiheet (tietämysgraafista, ei valmisteyhteenvedosta):** krooninen keuhkoahtaumatauti (COPD), maksakirroosi, ahdaskulmaglaukooma, krooninen munuaisten vajaatoiminta ja loppuvaiheen munuaisten vajaatoiminta.
@@ -142,6 +155,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Suomessa ainoa myyntilupa on peruutettu, joten valmistetta ei ole saatavilla, ja turvallisuustietojen keskeinen aukko estää etenemisen turva” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Buccolam (EMEA/H/C/002267) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-25 | Buccolam-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Buccolam — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/buccolam-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

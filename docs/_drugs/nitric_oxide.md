@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 307
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NITRIC OXIDE"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "pulmonary arterial hypertension associated with connective tissue disease", "pulmonary arterial hypertension associated with chronic hemolytic anemia"]
 description: "Nitric Oxide: ennustettu uusi käyttöaihe Malformation syndrome with odontal and/or periodontal component (näytön taso L5). Alkuperäinen käyttöaihe: Hypertension, Pulmonary"
@@ -131,6 +131,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-nitric_oxide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti INOmax-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000337), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> INOmax-kaasuseosta käytetään yhdessä ventilaattorin ja muiden vaikuttavien aineiden kanssa
+> ▪ hoitamaan sikiöiältään - 34-viikkoisia vastasyntyneitä, joilla on hypoksinen hengityksen vajaatoiminta ja siihen liittyviä kliinisiä tai ekokardiografisia todisteita pulmonaalihypertensiosta. INOmax parantaa hapetusta ja vähentää veren kehonulkoisen membraanihapetuksen (ECMO) tarvetta.
+
+Lähde: [INOmax — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/inomax-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000337; valmistetiedot päivitetty 29/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-nitric_oxide-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoituksia ja vasta-aiheita ei ollut saatavilla tätä raporttia varten, joten ne on tarkistettava valmisteyhteenvedosta.
@@ -171,6 +184,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja myyntilupakin on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Inomax (nitric oxide) prescribing information, INO Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a) |
 | 2026-12-01 | „&#124; Tilanne Suomessa &#124; Vain peruutettuja myyntilupia &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | INOmax-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [INOmax — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/inomax-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

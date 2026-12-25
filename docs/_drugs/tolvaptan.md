@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 445
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOLVAPTAN"
 predicted_indications: ["renal-hepatic-pancreatic dysplasia", "karyomegalic interstitial nephritis", "thoracic malformation", "Joubert syndrome with renal defect", "adult familial nephronophthisis-spastic quadriparesia syndrome", "Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
 description: "Tolvaptan: ennustettu uusi käyttöaihe Renal-hepatic-pancreatic dysplasia (näytön taso L5). Alkuperäinen käyttöaihe: Inappropriate ADH Syndrome"
@@ -107,6 +107,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-tolvaptan-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Jinarc-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002788), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Jinarc on tarkoitettu hidastamaan vallitsevasti periytyvän autosomaalisen munuaisten monirakkulataudin (ADPKD) aiheuttamaa kystien muodostumisen ja munuaisten vajaatoiminnan etenemistä aikuisilla, joilla on krooninen munuaistauti (CKD). Hoito aloitetaan kroonisen munuaistaudin vaiheessa 1–4 sellaisille potilaille, joilla on näyttöä taudin nopeasta etenemisestä (ks. kohta 5.1).
+
+Lähde: [Jinarc — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/jinarc-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002788; valmistetiedot päivitetty 19/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-tolvaptan-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietämyskaavioon perustuvat vasta-aiheet** (TxGNN-tietämyskaavio, ei valmisteyhteenvedon teksti): maksan vajaatoiminta, maksakirroosi, päihteiden väärinkäyttö/riippuvuus, aktiivinen peptinen haavatauti ja demyelinoiva sairaus.
@@ -173,6 +185,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntiluvan peruutuksen syiden selvitys ja saatavuuden varmistaminen Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 3 myyntilupaa (Tolvaptan Accord (EMEA/H/C/005961), Samsca (EMEA/H/C/000980), Jinarc (EMEA/H/C/002788)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | "Tämän raportin yhteydessä koottu aineisto ei sisältänyt yksityiskohtaista vaikutusmekanismitietoa (MOA) lääketietokannasta. Edellä kuvattu mekanismi perustuu tunnettuun lääkeluokan farmakologiaan ja kirjallisuuteen" replaced with a sourced mechanism-of-action statement | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
+| 2026-12-25 | Jinarc-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Jinarc — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/jinarc-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

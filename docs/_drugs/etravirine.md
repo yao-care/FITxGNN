@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 181
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Etravirine: ennustettu uusi käyttöaihe Apinoiden immuunikatovirusinfektio (SIV) (näytön taso L5). Alkuperäinen käyttöaihe: HIV-infektio"
 monitor_inn: "ETRAVIRINE"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor", "obsolete familial combined hyperlipidemia"]
@@ -96,6 +96,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-etravirine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Intelence-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000900), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> INTELENCE, jota käytetään yhdistelmänä tehostetun proteaasin estäjän ja muiden antiretroviruslääkevalmisteiden kanssa, on tarkoitettu tyypin 1 immuunikatovirusinfektion (HIV-1) hoitoon aikuispotilaille, jotka ovat saaneet aiempaa antiretroviraalista hoitoa, ja vähintään 2-vuotiaille pediatrisille potilaille, jotka ovat saaneet aiempaa antiretroviraalista hoitoa (ks. kohdat 4.4, 4.5 ja 5.1).
+
+Lähde: [Intelence — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/intelence-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000900; valmistetiedot päivitetty 13/08/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-etravirine-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset:** Yhteisvaikutushaussa löytyi yhteensä 100 yhteisvaikutusta. Merkittävimpiä (keskivaikeita) ovat mm. omepratsoli, rabepratsoli, simetidiini, klaritromysiini, metronidatsoli, deksametasoni, hydrokortisoni, betametasoni, triamsinoloni, aprepitantti, pioglitatsoni, glimepiridi, klooripropamidi, saksagliptiini, linagliptiini, dronabinoli, eliglustaatti, naldemedini ja naloksegoli. Ranitidiinin yhteisvaikutus on lievä.
@@ -142,6 +154,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntilupa Suomessa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Intelence (EMEA/H/C/000900) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Intelence (etravirine) prescribing information, Janssen Products LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a9cbc29-9f15-4b24-8d86-206b82887f3d) |
+| 2026-12-25 | Intelence-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Intelence — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/intelence-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

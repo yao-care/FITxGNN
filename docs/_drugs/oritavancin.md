@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 318
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ORITAVANCIN"
 predicted_indications: ["Bacteroidaceae infectious disease", "ophthalmic herpes zoster", "Mycoplasma pneumoniae pneumonia"]
 description: "Oritavancin: ennustettu uusi käyttöaihe Bacteroidaceae infectious disease (näytön taso L5). Alkuperäinen käyttöaihe: Soft Tissue Infections"
@@ -96,6 +96,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-oritavancin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tenkasi (previously Orbactiv)-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003785), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tenkasi on tarkoitettu akuuttien bakteerin aiheuttamien iho- ja pehmytkudosinfektioiden hoitoon aikuisille ja vähintään 3 kuukauden ikäisille pediatrisille potilaille (ks. kohdat 4.2, 4.4 ja 5.1).
+> Viralliset ohjeet bakteerilääkkeiden asianmukaisesta käytöstä on huomioitava.
+
+Lähde: [Tenkasi (previously Orbactiv) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tenkasi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003785; valmistetiedot päivitetty 10/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-oritavancin-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Lääkeyhteisvaikutukset:** Tietokannasta löytyi yhteensä 38 yhteisvaikutusta. Merkittävin on:
@@ -137,6 +150,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Tenkasi (EMEA/H/C/003785) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Orbactiv (oritavancin) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff09a726-9f9b-4e30-b509-396781293220) |
+| 2026-12-25 | Tenkasi (previously Orbactiv)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tenkasi (previously Orbactiv) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tenkasi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

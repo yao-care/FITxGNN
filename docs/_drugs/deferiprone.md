@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "DEFERIPRONE"
 predicted_indications: ["hepatic porphyria", "idiopathic copper-associated cirrhosis", "hepatoportal sclerosis", "early-onset familial noncirrhotic portal hypertension", "hepatopulmonary syndrome", "primitive portal vein thrombosis", "pyruvate kinase deficiency of red cells", "pyropoikilocytosis, hereditary"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Deferiprone: ennustettu uusi käyttöaihe Maksaporfyria (hepatic porphyria) (näytön taso L5). Alkuperäinen käyttöaihe: beta-Thalassemia"
 ---
 
@@ -86,6 +86,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-deferiprone-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Deferiprone Lipomed-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004710), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Deferiprone Lipomed -monoterapia on tarkoitettu raudan liikavarastoitumisen hoitoon talassemia major -potilaille, kun kelatoiva hoito ei riitä tai on vasta-aiheinen.
+> Deferiprone Lipomed yhdessä muun rautaa kelatoivan aineen kanssa (ks. kohta 4.4) on tarkoitettu talassemia major -potilaille, kun monoterapia muulla rautaa kelatoivalla aineella ei ole riittävän tehokas, tai jos hengenvaarallisten seurausten (lähinnä sydämen ylikuormittuminen) ehkäiseminen tai hoito vaatii rautaylikuormituksen nopeaa tai tehokasta korjaamista (ks. kohta 4.2).
+
+Lähde: [Deferiprone Lipomed — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/deferiprone-lipomed-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004710; valmistetiedot päivitetty 14/07/2022; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-deferiprone-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Lääkeyhteisvaikutukset** (tälle raportille koottujen tietojen mukaan yhteensä 100 kirjattua yhteisvaikutusta; keskivaikeiksi luokiteltuja mm.):
@@ -113,11 +126,12 @@ Maksaporfyriaa koskevaa suoraa kliinistä tai julkaistua tutkimusnäyttöä ei o
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
+| 2026-12-25 | Deferiprone Lipomed-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Deferiprone Lipomed — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/deferiprone-lipomed-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

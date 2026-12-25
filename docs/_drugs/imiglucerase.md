@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 224
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMIGLUCERASE"
 predicted_indications: ["Hurler syndrome", "Scheie syndrome", "benign neoplasm of adrenal gland", "autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease"]
 description: "Imiglucerase: ennustettu uusi käyttöaihe Hurler syndrome (näytön taso L5). Alkuperäinen käyttöaihe: Gaucher Disease"
@@ -100,6 +100,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-imiglucerase-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Cerezyme-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000157), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Cerezyme-valmistetta (imigluseraasia) käytetään pitkäaikaiseen entsyymikorvaushoitoon potilaille, joilla on todettu ei-neuronopaattinen (tyypin 1) tai krooninen neuronopaattinen (tyypin 3) Gaucher’n tauti ja joilla on kliinisesti merkittäviä taudin ilmenemiä, jotka liittyvät muihin elinjärjestelmiin kuin hermostoon.
+> Gaucher’n taudin ilmenemiä, jotka liittyvät muihin elinjärjestelmiin kuin hermostoon, ovat seuraavat.
+
+Lähde: [Cerezyme — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cerezyme-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000157; valmistetiedot päivitetty 16/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-imiglucerase-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeyhteisvaikutukset:** Yksi kohtalaisen tason yhteisvaikutus on tunnistettu miglustaatin kanssa (lähde: DDInter).
@@ -136,6 +149,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Tämä myyntilupa on tilassa "peruutettu", eikä voimassa olevia myyntilupia ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Myös Suomen myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cerezyme (imiglucerase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df60f030-866b-4374-a31f-8ae3f6b45c38) |
+| 2026-12-25 | Cerezyme-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Cerezyme — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cerezyme-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

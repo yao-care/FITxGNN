@@ -8,7 +8,7 @@ evidence_level: L2
 indication_count: 8
 monitor_inn: "Doxorubicin"
 predicted_indications: ["Ewing sarcoma", "well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "rhabdomyosarcoma (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Doxorubicin: ennustettu uusi käyttöaihe Ewingin sarkooma (Ewing sarcoma) (näytön taso L2). Alkuperäinen käyttöaihe: Breast Neoplasms"
 ---
 
@@ -104,6 +104,22 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-doxorubicin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Caelyx pegylated liposomal-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000089), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Caelyx pegylated liposomal on tarkoitettu:
+> - Monoterapiana metastasoituneen rintasyövän hoitoon, kun tilaan liittyy lisääntynyt sydänkomplikaatioiden riski.
+> - Edenneen munasarjasyövän hoitoon naisille, joilla ensisijainen kemoterapiahoito platinavalmisteella ei tehonnut.
+> - Yhdessä bortetsomibin kanssa etenevän multippelin myelooman hoitoon potilaille, jotka ovat saaneet aiemmin vähintään yhtä hoitoa ja joille on jo tehty luuydinsiirto tai joille luuydinsiirto ei sovellu.
+> - AIDSiin liittyvän Kaposin sarkooman (KS) hoitoon potilaille, joilla on alhaiset määrät CD4- positiivisia lymfosyyttejä (&lt; 200 solua/mm3) sekä laaja-alainen mukokutaaninen tai viskeraalinen sairaus.
+
+Lähde: [Caelyx pegylated liposomal — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/caelyx-pegylated-liposomal-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000089; valmistetiedot päivitetty 24/04/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-doxorubicin-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -140,11 +156,12 @@ Aineistossa on lisäksi huomioitavia riskejä:
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
+| 2026-12-25 | Caelyx pegylated liposomal-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Caelyx pegylated liposomal — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/caelyx-pegylated-liposomal-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

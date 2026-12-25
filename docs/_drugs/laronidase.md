@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 247
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LARONIDASE"
 predicted_indications: ["Sanfilippo syndrome"]
 description: "Laronidase: ennustettu uusi käyttöaihe Sanfilippo syndrome (näytön taso L5). Alkuperäinen käyttöaihe: Mucopolysaccharidosis I"
@@ -98,6 +98,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-laronidase-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Aldurazyme-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000477), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aldurazyme on tarkoitettu pitkäaikaiseen entsyymin korvaushoitoon potilaille, joilla on diagnosoitu mukopolysakkaridoosi I (MPS I; α-L-iduronidaasin puutos), taudin muiden kuin neurologisten oireiden hoitoon (ks. kohta 5.1).
+
+Lähde: [Aldurazyme — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/aldurazyme-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000477; valmistetiedot päivitetty 06/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-laronidase-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeyhteisvaikutukset:** Tietokannassa on kaksi lievää (Minor) yhteisvaikutusta: klorokiini ja prokaiini.
@@ -144,6 +156,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Valmisteen myyntilupa Suomessa on lisäksi peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Aldurazyme (EMEA/H/C/000477) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Aldurazyme (laronidase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a80ac249-cae4-41f3-88bb-344088b20e60) |
+| 2026-12-25 | Aldurazyme-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Aldurazyme — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/aldurazyme-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

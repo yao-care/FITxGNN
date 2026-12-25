@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 246
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LAPATINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
 description: "Lapatinib: ennustettu uusi käyttöaihe Dermatofibrosarcoma protuberans (näytön taso L5). Alkuperäinen käyttöaihe: Breast Neoplasms"
@@ -86,6 +86,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-lapatinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tyverb-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000795), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tyverb on tarkoitettu rintasyövän hoitoon aikuisille potilaille, joilla on HER2 (ErbB2):ta yli-ilmentävä kasvain:
+> • kapesitabiiniin yhdistettynä edenneen tai metastasoineen rintasyövän hoitoon. Taudin tulee olla etenevässä vaiheessa aiemman antrasykliinia, taksaania ja trastutsumabia sisältävän hoidon jälkeen. Trastutsumabihoito tulee olla annettu metastaattisen taudin hoidoksi.(ks. kohta 5.1).
+> • trastutsumabiin yhdistettynä potilailla, joilla on hormonireseptorinegatiivinen metastasoitunut tauti, joka on edennyt aikaisemmassa/aikaisemmissa solunsalpaajaan yhdistetyissä trastutsumabihoidossa/hoidoissa (Ks. Kohta 5.1).
+> • aromataasi-inhibiittoriin yhdistettynä postmenopausaalisilla naisilla, joilla on hormonireseptoripositiivinen metastasoitunut tauti ja joille ei suunnitella solunsalpaajahoitoa.
+
+Lähde: [Tyverb — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tyverb-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000795; valmistetiedot päivitetty 06/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-lapatinib-1 -->
+
 ## Sytotoksisuus
 
 | Kohde | Sisältö |
@@ -143,6 +158,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomen myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”kun valmiste ei ole markkinoilla Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-25 | Tyverb-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tyverb — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tyverb-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

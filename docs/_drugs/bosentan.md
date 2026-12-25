@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "BOSENTAN"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bosentan: ennustettu uusi käyttöaihe Nivelreuma (rheumatoid arthritis) (näytön taso L5). Alkuperäinen käyttöaihe: Scleroderma, Systemic"
 ---
 
@@ -91,6 +91,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-bosentan-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Stayveer-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002644), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> WHO:n toimintakykyluokkaan III kuuluvien potilaiden keuhkovaltimoiden verenpainetaudin (pulmonary arterial hypertension, PAH) hoitoon fyysisen suorituskyvyn parantamiseksi ja oireiden lievittämiseksi. Teho on osoitettu:
+> - primaarissa (idiopaattisessa ja perinnöllisessä) keuhkovaltimoiden verenpainetaudissa
+> - sklerodermasta aiheutuneessa sekundaarisessa keuhkovaltimoiden verenpainetaudissa, johon ei liity merkitsevää interstitiaalista keuhkosairautta
+> - synnynnäiseen systeemisestä verenkierrosta keuhkoverenkiertoon tapahtuvaan oikovirtaukseen ja Eisenmengerin oireyhtymään liittyvän keuhkovaltimoiden verenpainetaudin hoidossa.
+
+Lähde: [Stayveer — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/stayveer-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002644; valmistetiedot päivitetty 24/10/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-bosentan-1 -->
+
 ## Turvallisuushuomiot
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut käytettävissä tätä raporttia varten. Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -109,6 +124,19 @@ Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut käytettävissä tä
 - Mekanismitietojen (MOA) täydentäminen.
 - Valmisteyhteenvedon varoitusten ja vasta-aiheiden läpikäynti, erityisesti maksan toiminta ja alkio-sikiötoksisuus, ennen kuin hoitoa arvioidaan nivelreumapotilailla.
 - Yhteisvaikutusten arviointi, sillä nivelreumapotilaat käyttävät usein kortikosteroideja.
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Stayveer-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Stayveer — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/stayveer-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

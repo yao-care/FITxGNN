@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "COBICISTAT"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cobicistat: ennustettu uusi käyttöaihe Simiaaninen immuunikatovirusinfektio (simian immunodeficiency virus infection) (näytön taso L5). Alkuperäinen käyttöaihe: HIV Infections"
 ---
 
@@ -83,6 +83,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-cobicistat-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tybost-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002572), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tybost on tarkoitettu käytettäväksi antiretroviraalisen yhdistelmähoidon osana käytettävän atatsanaviirin (300 mg kerran päivässä) tai darunaviirin (800 mg kerran päivässä) farmakokinetiikan tehostajana ihmisen immuunikatovirus 1 (HIV-1) -infektiota sairastavilla aikuisilla ja vähintään 12- vuotiailla nuorilla, jotka
+> • painavat vähintään 35 kg (jos samanaikaisesti annetaan atatsanaviiria) tai
+
+Lähde: [Tybost — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tybost-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002572; valmistetiedot päivitetty 14/02/2023; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-cobicistat-1 -->
+
 ## Turvallisuushuomioita
 
 - **Yhteisvaikutukset**: Aineistossa on 100 kirjattua yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat mm. loperamidi, triamsinoloni, sisapridi ja budesonidi. Kohtalaisia (Moderate) ovat mm. hydrokortisoni, aprepitantti, betametasoni, deksametasoni, klaritromysiini, metoklopramidi ja repaglinidi. Lievä (Minor) on prukalopridi.
@@ -106,11 +119,12 @@ Muilta osin turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Tybost (cobicistat) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3784c35c-e87f-410c-900b-8fd6313c6010) |
+| 2026-12-25 | Tybost-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tybost — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tybost-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 81
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Brentuximab Vedotin: ennustettu uusi käyttöaihe Follikulaarinen lymfooma (näytön taso L2). Alkuperäinen käyttöaihe: Non-Hodgkin-lymfooma"
 monitor_inn: "BRENTUXIMAB VEDOTIN"
 predicted_indications: ["follicular lymphoma", "myeloid leukemia", "acute lymphoblastic/lymphocytic leukemia", "B-cell neoplasm", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "Richter syndrome", "mantle cell lymphoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction"]
@@ -113,6 +113,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-brentuximab_vedotin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Adcetris-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002455), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Hodgkinin lymfooma
+> ADCETRIS on tarkoitettu aiemmin hoitamatonta, CD30-positiivista levinneisyysasteen III tai IV Hodgkinin lymfoomaa sairastavien aikuispotilaiden hoitoon yhdessä doksorubisiinin, vinblastiinin ja dakarbatsiinin (AVD) kanssa (ks. kohdat 4.2 ja 5.1).
+
+Lähde: [Adcetris — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/adcetris-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002455; valmistetiedot päivitetty 20/03/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-brentuximab_vedotin-1 -->
+
 ## Sytotoksisuus
 
 Brentuksimabivedotiini on syöpälääke (vasta-aine–lääkekonjugaatti, jonka toksiinikomponentti MMAE on sytotoksinen).
@@ -173,6 +186,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi suomalainen myyntilupa on peruutettu ja v” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Adcetris (EMEA/H/C/002455) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Adcetris (brentuximab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f) |
+| 2026-12-25 | Adcetris-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Adcetris — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/adcetris-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

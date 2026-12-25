@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB11730
 monitor_inn: "Ribociclib"
 predicted_indications: ["myeloid leukemia", "thrombocytopenia", "marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ribociclib Succinate: ennustettu uusi käyttöaihe myeloinen leukemia (myeloid leukemia) (näytön taso L5). Alkuperäinen käyttöaihe: Breast Neoplasms"
 ---
 
@@ -87,6 +87,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-ribociclib_succinate-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Kisqali-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004213), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Varhaisvaiheen rintasyöpä
+> Kisqali on tarkoitettu käytettäväksi yhdessä aromataasinestäjän kanssa adjuvanttihoitona potilaille, joilla on suuren uusiutumisriskin hormonireseptoripositiivinen, HER2-negatiivinen varhaisvaiheen rintasyöpä (soveltuvuuskriteerit, ks. kohta 5.1).
+
+Lähde: [Kisqali — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kisqali-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004213; valmistetiedot päivitetty 19/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ribociclib_succinate-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -121,11 +134,12 @@ Ennuste perustuu laskennalliseen pistemäärään ja yhteen epäsuoraan prekliin
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-12-21 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
+| 2026-12-25 | Kisqali-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Kisqali — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kisqali-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

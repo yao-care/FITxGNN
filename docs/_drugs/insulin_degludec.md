@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 230
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "INSULIN DEGLUDEC"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome"]
 description: "Insulin Degludec: ennustettu uusi käyttöaihe Autoimmune oophoritis (näytön taso L5). Alkuperäinen käyttöaihe: Diabetes Mellitus"
@@ -120,6 +120,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-insulin_degludec-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tresiba-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002498), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aikuisten, nuorten ja 1-vuotiaiden ja sitä vanhempien lasten diabetes mellituksen hoito.
+
+Lähde: [Tresiba — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tresiba-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002498; valmistetiedot päivitetty 27/06/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-insulin_degludec-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkkeiden yhteisvaikutukset:** Yhteisvaikutuksia löytyi yhteensä 100. Esimerkkejä keskivaikeista yhteisvaikutuksista: beetasalpaajat (asebutololi), sympatomimeetit (fenyylefriini, pseudoefedriini, adrenaliini, salbutamoli, formoteroli), metformiini, pioglitatsoni, alogliptiini, albiglutidi, alpelisibi, hydrokortisoni, hydroklooritiatsidi, estradioli, levonorgestreeli, noretisteroni, doksisykliini ja etanoli. Lieviä yhteisvaikutuksia on mm. paikallisesti käytettävillä kortikosteroideilla (hydrokortisoni, alklometasoni). Yhteisvaikutukset liittyvät pääosin verensokeriin vaikuttaviin lääkkeisiin ja hypoglykemian riskiin tai oireiden peittymiseen.
@@ -172,6 +184,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Selvitys valmisteen nykyisestä saatavuudesta ja myyntiluvan tilasta Suomessa (peruutettujen lupien syy ja mahdolliset korvaavat valmisteet)” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 3 myyntilupaa (Tresiba (EMEA/H/C/002498), Ryzodeg (EMEA/H/C/002499), Xultophy (EMEA/H/C/002647)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
+| 2026-12-25 | Tresiba-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tresiba — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tresiba-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

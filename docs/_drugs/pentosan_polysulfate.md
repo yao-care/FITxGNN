@@ -6,7 +6,7 @@ nav_order: 340
 drugbank_id: DB00686
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pentosan Polysulfate: ennustettu uusi käyttöaihe Primaarinen verihiutaleiden vapautumishäiriö (primary release disorde… (näytön taso L5). Alkuperäinen käyttöaihe: Interstitiaalinen kystiitti"
 monitor_inn: "Pentosan polysulfate"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
@@ -101,6 +101,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-pentosan_polysulfate-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Elmiron-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004246), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> elmironilla hoidetaan virtsarakon kipuoireyhtymää, johon liittyy aikuisilla pistemäistä verenvuotoa tai Hunnerin leesioita, kohtalaista tai kovaa kipua sekä äkillistä voimakasta virtsaamisentarvetta (virtsaamispakkoa) ja tiheävirtsaisuutta (ks. kohta 4.4).
+
+Lähde: [Elmiron — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/elmiron-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004246; valmistetiedot päivitetty 04/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-pentosan_polysulfate-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmistekohtaisia varoituksia ja vasta-aiheita ei ollut saatavilla, joten niiden osalta on tutustuttava valmisteyhteenvetoon.
@@ -146,6 +158,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja Suomessa ainoa myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Elmiron (EMEA/H/C/004246) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Elmiron (pentosan polysulfate sodium) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ba651e-3d8a-11df-8fbe-119855d89593) |
+| 2026-12-25 | Elmiron-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Elmiron — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/elmiron-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

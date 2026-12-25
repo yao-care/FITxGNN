@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 469
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VESTRONIDASE ALFA"
 predicted_indications: ["Scheie syndrome", "Hurler syndrome", "Sanfilippo syndrome", "camptodactyly, myopia, and fibrosis of the medial rectus muscle of eye", "ptosis-vocal cord paralysis syndrome", "ptosis-strabismus-ectopic pupils syndrome", "ptosis-upper ocular movement limitation-absence of lacrimal punctum syndrome", "congenital Horner syndrome (disease)"]
 description: "Vestronidase Alfa: ennustettu uusi käyttöaihe Scheien oireyhtymä (Scheie syndrome) (näytön taso L5). Alkuperäinen käyttöaihe: Mucopolysaccharidosis VII"
@@ -102,6 +102,18 @@ Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-vestronidase_alfa-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Mepsevii-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004438), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Mepsevii on tarkoitettu mukopolysakkaridoosi VII:n (MPS VII; Slyn oireyhtymä) ei-neurologisten oireiden hoitoon.
+
+Lähde: [Mepsevii — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mepsevii-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004438; valmistetiedot päivitetty 08/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-vestronidase_alfa-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot, katso valmisteyhteenveto.
@@ -132,6 +144,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Taulukko: Mepsevii (EMEA/H/C/004438) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Mepsevii (vestronidase alfa) prescribing information, Ultragenyx Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=925d4e21-fd98-474d-a34d-a0b3558ed750) |
 | 2026-12-01 | „Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Mepsevii-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Mepsevii — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mepsevii-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

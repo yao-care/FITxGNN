@@ -3,7 +3,7 @@ layout: default
 title: Trastuzumab Emtansine
 parent: Vain tunnetut käytöt (ei uusia ennusteita)
 nav_order: 452
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Trastuzumab Emtansine: tunnetut käyttöaiheet ja markkinatilanne Suomessa; tällä hetkellä ei uutta ehdokasindikaatiota"
 predicted_indications: []
 indication_count: 0
@@ -80,6 +80,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Kadcyla-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002389), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Varhaisvaiheen rintasyöpä
+> Kadcyla on tarkoitettu käytettäväksi ainoana lääkeaineena aikuisten potilaiden varhaisvaiheen HER2- positiivisen rintasyövän adjuvanttihoitoon, kun potilaalla on invasiivinen jäännöstauti rinnassa ja/tai imusolmukkeissa, potilaan saatua taksaanipohjaista ja HER2-kohdennettua neoadjuvanttihoitoa.
+
+Lähde: [Kadcyla — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kadcyla-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002389; valmistetiedot päivitetty 16/06/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Lääkeaineyhteisvaikutukset:** Yhteisvaikutushaussa löytyi yhteensä 100 yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat muun muassa:
@@ -92,6 +105,18 @@ Kohtalaisia (Moderate) yhteisvaikutuksia on mm. klaritromysiinin, metronidatsoli
 Muilta osin turvallisuustiedot, kuten varoitukset ja vasta-aiheet, on katsottava valmisteyhteenvedosta.
 
 ---
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Kadcyla-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Kadcyla — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kadcyla-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
 
 ## Vastuuvapauslauseke
 

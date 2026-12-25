@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 468
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VERTEPORFIN"
 predicted_indications: ["mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies"]
 description: "Verteporfin: ennustettu uusi käyttöaihe Mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies (näytön taso L5). Alkuperäinen käyttöaihe: Myopia, Degenerative"
@@ -92,6 +92,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-verteporfin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Visudyne-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000305), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Visudyne on tarkoitettu sellaisten aikuisten hoitoon,
+> - joilla on ikään liittyvä verkkokalvon keskeisen osan (makulan) nesteinen (kostea) rappeuma (age-related macular degeneration, AMD), jossa on pääasiallisesti klassista foveanalaista suonikalvon uudissuonittumista, tai
+
+Lähde: [Visudyne — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/visudyne-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000305; valmistetiedot päivitetty 08/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-verteporfin-1 -->
+
 ## Turvallisuushuomioita
 
 - **Tietämysgraafiin perustuvat vasta-aiheet** (TxGNN/PrimeKG, ei valmisteyhteenvedon teksti): perinnöllinen porfyria, porfyriinien aineenvaihduntasairaus, porfyria, maksasairaus ja sappirakon sairaus.
@@ -138,6 +151,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa on vain peruutettu myyntilupa ja y” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Visudyne (EMEA/H/C/000305) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL5314346 (verteporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314346) |
+| 2026-12-25 | Visudyne-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Visudyne — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/visudyne-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

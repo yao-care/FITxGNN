@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 259
 evidence_level: L3
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lenvatinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax", "endocrine-cerebro-osteodysplasia syndrome"]
 description: "Lenvatinib: ennustettu uusi käyttöaihe Liposarkooma (liposarcoma) (näytön taso L3). Alkuperäinen käyttöaihe: Thyroid Neoplasms"
@@ -102,6 +102,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 | Seurantakohteet | Katso valmisteyhteenveto |
 | Käsittelysuojaus | Katso valmisteyhteenveto |
 
+<!-- review:begin fi-lsmpc-20261225-lenvatinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Kisplyx-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004224), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Kisplyx-valmiste on tarkoitettu aikuispotilaiden pitkälle edenneen munuaissyövän (RCC) hoitoon:
+> - yhdistelmänä pembrolitsumabin kanssa ensilinjan hoitona (ks. kohta 5.1)
+> - yhdistelmänä everolimuusin kanssa yhden aikaisemman endoteelikasvutekijään (VEGF) kohdistuvan täsmähoidon (VEGF-täsmähoidon) jälkeen (ks. kohta 5.1).
+
+Lähde: [Kisplyx — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kisplyx-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004224; valmistetiedot päivitetty 26/03/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-lenvatinib-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Yhteisvaikutukset:** Tähän raporttiin koottujen tietojen mukaan yhteisvaikutuksia on kirjattu yhteensä 260. Merkittävimpiä:
@@ -136,6 +150,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Lenvima (EMEA/H/C/003727), Kisplyx (EMEA/H/C/004224)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
 | 2026-12-01 | „&#124; Tilanne Suomessa &#124; Markkinoilla &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Kisplyx-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Kisplyx — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kisplyx-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

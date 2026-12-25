@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "AMBRISENTAN"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "malformation syndrome with odontal and/or periodontal component", "hypotrichosis simplex of the scalp", "hypertrichosis (disease)", "syndrome with a Dandy-Walker malformation as major feature"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ambrisentan: ennustettu uusi käyttöaihe Keuhkojen valtimolaskimomuodostuma (pulmonary arteriovenous malformation) (näytön taso L5). Alkuperäinen käyttöaihe: Hypertension, Pulmonary"
 ---
 
@@ -83,6 +83,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-ambrisentan-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Ambrisentan Viatris (previously Ambrisentan Mylan)-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004985), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Ambrisentan Viatris on tarkoitettu WHO:n toimintakykyluokkiin II ja III kuuluvien aikuispotilaiden pulmonaalihypertension hoitoon, mukaan lukien käyttö yhdistelmähoitona (ks. kohta 5.1). Teho on osoitettu idiopaattisessa ja sidekudossairauteen liittyvässä pulmonaalihypertensiossa.
+
+Lähde: [Ambrisentan Viatris (previously Ambrisentan Mylan) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ambrisentan-viatris-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004985; valmistetiedot päivitetty 03/09/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ambrisentan-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Yhteisvaikutukset**: Yhteisvaikutustietoja löytyi yhteensä 100. Keskivaikeiksi luokiteltuja ovat mm. kanagliflotsiini, dapagliflotsiini, empagliflotsiini, ertugliflotsiini, eliglustaatti ja naltreksoni. Lieviksi luokiteltuja ovat mm. klaritromysiini, mikonatsoli ja omepratsoli.
@@ -107,11 +119,12 @@ Ei ole kliinisiä tutkimuksia, eikä ainoa julkaisu (tapausselostus keuhkovaltim
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Letairis (ambrisentan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725d4e73-6c83-477a-adc6-0ae4a133a844) |
+| 2026-12-25 | Ambrisentan Viatris (previously Ambrisentan Mylan)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Ambrisentan Viatris (previously Ambrisentan Mylan) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ambrisentan-viatris-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

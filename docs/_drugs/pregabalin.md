@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 356
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PREGABALIN"
 predicted_indications: ["tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
 description: "Pregabalin: ennustettu uusi käyttöaihe Tendinitis (näytön taso L5). Alkuperäinen käyttöaihe: Anxiety Disorders"
@@ -110,6 +110,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-pregabalin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Lyrica-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000546), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Neuropaattinen kipu
+> Lyrica on tarkoitettu perifeerisen ja sentraalisen neuropaattisen kivun hoitoon aikuisilla.
+
+Lähde: [Lyrica — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/lyrica-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000546; valmistetiedot päivitetty 13/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-pregabalin-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Vasta-aiheet (tietämyskaaviosta, ei valmisteyhteenvedosta):** TxGNN-tietämyskaavio (PrimeKG) liittää pregabaliiniin seuraavat vasta-aiheisiin tai varoitusta vaativiin tiloihin liittyvät yhteydet:
@@ -171,6 +184,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”koska keskitetyt myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 5 myyntilupaa (Lyrica (EMEA/H/C/000546), Pregabalin Zentiva (EMEA/H/C/003900), Pregabalin Viatris Pharma (EMEA/H/C/003880), Pregabalin Viatris (EMEA/H/C/004078), Pregabalin Sandoz (EMEA/H/C/004010)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Lyrica-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Lyrica — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/lyrica-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

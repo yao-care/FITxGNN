@@ -6,7 +6,7 @@ nav_order: 377
 drugbank_id: DB08864
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RILPIVIRINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Rilpivirine: ennustettu uusi käyttöaihe Feline acquired immunodeficiency syndrome (näytön taso L5). Alkuperäinen käyttöaihe: HIV Infections"
@@ -124,6 +124,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-rilpivirine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Edurant-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002264), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> EDURANT, yhdistelmänä muiden antiretroviruslääkkeiden kanssa, on tarkoitettu ihmisen tyypin 1 immuunikatovirusinfektion (HIV-1-infektion) hoitoon aikuisille ja vähintään 25 kg:n painoisille pediatrisille potilaille, joilla ei tiedetä olevan mutaatioita, jotka liittyvät resistenssiin ei- nukleosidirakenteisten käänteiskopioijaentsyymin estäjien luokkaan kuuluville lääkkeille (NNRTI- lääkkeille), ja joiden viruskuorma on ≤ 100 000 HIV-1 RNA -kopiota/ml (ks. kohdat 4.4 ja 5.1).
+> Genotyyppisen resistenssimäärityksen tulisi ohjata EDURANTin käyttöä (ks. kohdat 4.4 ja 5.1).
+
+Lähde: [Edurant — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/edurant-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002264; valmistetiedot päivitetty 11/04/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-rilpivirine-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoituksia ja vasta-aiheita ei ollut tämän raportin aineistossa saatavilla, joten niihin tulee perehtyä valmisteyhteenvedosta.
@@ -162,6 +175,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Rilpiviriinin myyntiluvat Suomessa on lisäksi peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 5 myyntilupaa (Edurant (EMEA/H/C/002264), Rekambys (EMEA/H/C/005060), Juluca (EMEA/H/C/004427), Emtricitabine / Rilpivirine / Tenofovir Alafenamide Viatris (EMEA/H/C/006491), Odefsey (EMEA/H/C/004156)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-25 | Edurant-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Edurant — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/edurant-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 370
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Regadenoson: ennustettu uusi käyttöaihe Anafylaksia (näytön taso L5). Alkuperäinen käyttöaihe: Sydänlihaksen perfuusiokuvantaminen"
 monitor_inn: "REGADENOSON"
 predicted_indications: ["anaphylaxis", "food-dependent exercise-induced anaphylaxis", "esotropia", "pseudoallergy"]
@@ -100,6 +100,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-regadenoson-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Rapiscan-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001176), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tämä lääkevalmiste on tarkoitettu vain diagnostiseen käyttöön.
+> Rapiscan on aikuisille tarkoitettu selektiivinen sepelvaltimoita laajentava lääke, jolla saadaan farmakologisesti aikaan rasitustila
+
+Lähde: [Rapiscan — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rapiscan-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001176; valmistetiedot päivitetty 17/12/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-regadenoson-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkkeiden yhteisvaikutukset** (10 kirjausta): Kohtalaisen vakavia yhteisvaikutuksia on raportoitu seuraavien kanssa: kofeiini, dipyridamoli, dyfylliini, teofylliini, aminofylliini ja oksitrifylliini. Näiden adenosiinireseptoreihin vaikuttavien aineiden voidaan odottaa muuttavan regadenosonin vaikutusta. Lisäksi farmakologiatiedot vahvistavat sitoutumisen adenosiinireseptoreihin A1, A2A, A2B ja A3.
@@ -145,6 +158,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Tämä myyntilupa on tilassa "peruutettu". Voimassa olevia myyntilupia ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Suomessa ainoa myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Lexiscan (regadenoson) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=057289f4-2e18-4c1e-bed4-6c1858e2ef16) |
+| 2026-12-25 | Rapiscan-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Rapiscan — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rapiscan-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 166
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-25
 description: "Entacapone: ennustettu uusi käyttöaihe PLA2G6-assosioitunut neurodegeneraatio (näytön taso L5). Alkuperäinen käyttöaihe: Parkinsonin tauti"
 monitor_inn: "ENTACAPONE"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
@@ -106,6 +106,18 @@ Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-entacapone-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Comtan-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000171), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Entakaponia käytetään yhdessä tavanomaisten levodopa/benseratsidi- tai levodopa/karbidopa- valmisteiden kanssa Parkinsonin tautia sairastavilla aikuispotilailla, joiden annosvaikutuksen lopussa esiintyviä motorisia tilanvaihteluita ei ole saatu vakautettua näillä yhdistelmillä.
+
+Lähde: [Comtan — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/comtan-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000171; valmistetiedot päivitetty 07/05/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-entacapone-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietokaaviosta johdetut vasta-aiheet** (TxGNN-tietämyskaavio, ei valmisteyhteenvedon teksti): mm. multippeliatrofia, ortostaattinen hypotensio, lääkkeen aiheuttama dyskinesia, epilepsia, maksasairaus, munuaissairaus, psykoottiset häiriöt, sydäninfarkti, sydämen johtumishäiriöt, ahdaskulmaglaukooma ja melanooma. Lista on pidempi, ja se on tarkistettava valmisteyhteenvedosta.
@@ -158,6 +170,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu, ja v” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”koska kaikki myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
+| 2026-12-25 | Comtan-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Comtan — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/comtan-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

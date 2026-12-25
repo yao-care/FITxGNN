@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 112
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "CHOLIC ACID"
 predicted_indications: ["HIV infectious disease", "obsolete familial combined hyperlipidemia", "homozygous familial hypercholesterolemia", "biotin metabolic disease", "vitamin deficiency disorder", "hereditary hemochromatosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hemosiderosis", "disorder of phenylalanine metabolism", "bone Paget disease"]
 description: "Cholic Acid: ennustettu uusi käyttöaihe HIV-infektio (HIV infectious disease) (näytön taso L4). Alkuperäinen käyttöaihe: Digestive System Diseases"
@@ -99,6 +99,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-cholic_acid-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Orphacol-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001250), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Orphacol on tarkoitettu yhden kuukauden – 18 vuoden ikäisten vauvojen, lasten ja nuorten sekä aikuisten synnynnäisen 3β-hydroksi-Δ5-C27-steroidi-oksidoreduktaasin tai Δ4-3-okso-steroidi-5β-reduktaasin puutoksesta aiheutuvien primaaristen sappihappojen synteesin häiriöiden hoitoon.
+
+Lähde: [Orphacol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/orphacol-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001250; valmistetiedot päivitetty 19/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-cholic_acid-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietämysgraafin vasta-aiheet** (ei valmisteyhteenvedon teksti): maksasairaus, sappirakon sairaus, ripulisairaudet, kolestaasi, hyvänlaatuinen toistuva intrahepaattinen kolestaasi, familiaalinen intrahepaattinen kolestaasi, umpilisäketulehdus, sklerosoiva kolangiitti, primaarinen biliaarinen kolangiitti ja Reynoldsin oireyhtymä.
@@ -138,6 +150,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Orphacol (EMEA/H/C/001250) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cholbam (cholic acid) prescribing information, Mirum Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c6e4c9d-b85e-493f-9420-ab2fd0ff3723) |
+| 2026-12-25 | Orphacol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Orphacol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/orphacol-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

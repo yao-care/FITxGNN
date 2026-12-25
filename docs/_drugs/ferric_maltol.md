@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "FERRIC MALTOL"
 predicted_indications: ["vitamin B12- and folate-independent constitutional megaloblastic anemia", "IRIDA syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ferric Maltol: ennustettu uusi käyttöaihe Vitamin B12- and folate-independent constitutional megaloblastic anemia (näytön taso L5). Alkuperäinen käyttöaihe: Anemia, Iron-Deficiency"
 ---
 
@@ -86,6 +86,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-ferric_maltol-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Feraccru-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002733), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Feraccru on tarkoitettu raudanpuutteen hoitoon aikuisille ja vähintään 12-vuotiaille nuorille.
+
+Lähde: [Feraccru — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/feraccru-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002733; valmistetiedot päivitetty 25/06/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ferric_maltol-1 -->
+
 ## Turvallisuushuomiot
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -113,6 +125,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-06 | Poistettu: ”Lisäksi lupa on tilassa "peruutettu", mikä rajoittaa käytännön saatavuutta” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Accrufer (ferric maltol) prescribing information, Shield TX (UK) Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=367ac157-2d25-4f34-99ce-b126e0f03851) |
+| 2026-12-25 | Feraccru-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Feraccru — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/feraccru-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

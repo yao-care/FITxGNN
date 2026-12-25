@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 289
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "METRELEPTIN"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "Moynahan syndrome", "rhabdoid tumor", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "acromelanosis", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "benign neoplasm of adrenal gland", "peripheral nerve schwannoma"]
 description: "Metreleptin: ennustettu uusi käyttöaihe Familial generalized lentiginosis (näytön taso L5). Alkuperäinen käyttöaihe: Lipodystrophy, Familial Partial"
@@ -93,6 +93,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-metreleptin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Myalepta-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004218), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Myalepta on tarkoitettu käytettäväksi lipodystrofiapotilaille korvaushoitona ruokavaliohoidon lisänä leptiinin puutoksen komplikaatioiden hoitoon:
+> • aikuisilla ja 2 vuotta täyttäneillä lapsilla, joilla on vahvistettu synnynnäinen yleistynyt lipodystrofia (Berardinelli–Seipin oireyhtymä) tai hankinnainen yleistynyt lipodystrofia (Lawrencen oireyhtymä)
+> • aikuisilla ja 12 vuotta täyttäneillä lapsilla, joilla on vahvistettu familiaalinen partiaalinen lipodystrofia tai hankinnainen partiaalinen lipodystrofia (Barraquer–Simonsin oireyhtymä), kun tavanomaisilla hoidoilla ei ole saavutettu asianmukaista metabolista tasapainoa.
+
+Lähde: [Myalepta — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/myalepta-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004218; valmistetiedot päivitetty 12/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-metreleptin-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeaineyhteisvaikutukset**: Tietokannasta löytyi yhteensä 100 yhteisvaikutusta. Useimmat niistä ovat luokaltaan kohtalaisia (Moderate), ja yksi on lievä (Minor). Esimerkkejä kohtalaisista yhteisvaikutuksista: abemasiklibi, fentanyyli, akalabrutinibi, etinyyliestradioli, alfentaniili, alpelisibi, noretisteroni, desogestreeli, avapritinibi, bikegraviiri, brigatinibi, buspironi, kabotsantinibi, kapmatinibi, kariprpatsiini, keritinibi ja klooripropamidi. Lievä yhteisvaikutus on bortetsomibin kanssa.
@@ -138,6 +152,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Selvitys peruutetun myyntiluvan syistä ja lääkkeen saatavuudesta Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Myalepta (EMEA/H/C/004218) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Myalept (metreleptin) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d3b50bbd-140b-425c-b5ec-d4682aad62bc) |
+| 2026-12-25 | Myalepta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Myalepta — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/myalepta-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

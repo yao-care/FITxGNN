@@ -6,7 +6,7 @@ nav_order: 428
 drugbank_id: DB09299
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TENOFOVIR ALAFENAMIDE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Tenofovir Alafenamide: ennustettu uusi käyttöaihe Feline acquired immunodeficiency syndrome (näytön taso L5). Alkuperäinen käyttöaihe: Hepatitis B"
@@ -129,6 +129,18 @@ Lisäksi taulukossa ovat Genvoya, Symtuza ja Biktarvy (HIV-infektio); niiden aja
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-tenofovir_alafenamide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Vemlidy-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004169), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Vemlidy on tarkoitettu aikuisten ja vähintään 6 vuoden ikäisten ja vähintään 25 kg:n painoisten pediatristen potilaiden kroonisen hepatiitti B:n hoitoon (ks. kohta 5.1).
+
+Lähde: [Vemlidy — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vemlidy-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004169; valmistetiedot päivitetty 14/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-tenofovir_alafenamide-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustietoja varten tutustu valmisteyhteenvetoon. Tähän raporttiin koottu aineisto ei sisältänyt varoituksia tai vasta-aiheita.
@@ -169,6 +181,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Selvitetään, miksi kaikki Suomen myyntiluvat on merkitty peruutetuiksi, ja t” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-12-01 | „Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat Genvoya, Symtuza ja Biktarvy (HIV-infektio); niiden ajantasainen t…“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Vemlidy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Vemlidy — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vemlidy-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

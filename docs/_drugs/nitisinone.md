@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 306
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Nitisinone: ennustettu uusi käyttöaihe Munuaisten tubulusasidoosi (renal tubular acidosis) (näytön taso L5). Alkuperäinen käyttöaihe: Tyrosinemiat"
 monitor_inn: "NITISINONE"
 predicted_indications: ["renal tubular acidosis", "galactosemia", "serpinopathy with toxic serpin polymerization", "C1 inhibitor deficiency", "glycogen storage disease", "adult polyglucosan body disease", "glycogen storage disease due to glucose-6-phosphatase deficiency", "Griscelli syndrome", "granulomatous disease, chronic, X-linked", "ermine phenotype"]
@@ -109,6 +109,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-nitisinone-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Nityr-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004582), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Perinnöllisen tyypin 1 tyrosinemia (HT-1)
+> Nityr on tarkoitettu diagnosoidun perinnöllisen tyypin 1 tyrosinemian (HT-1) hoitoon aikuisilla ja pediatrisilla potilailla, yhdessä tyrosiinin ja fenyylialaniinin ruokavaliorajoituksen kanssa.
+
+Lähde: [Nityr — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nityr-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004582; valmistetiedot päivitetty 05/06/2023; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-nitisinone-1 -->
+
 ## Turvallisuushuomioita
 
 - **Lääkeaineyhteisvaikutukset:** Tietokannasta löytyi yhteensä 100 yhteisvaikutusta, joista pääosa on luokiteltu keskivaikeiksi (Moderate). Esimerkkejä: abirateroni, isotretinoiini, nifedipiini, ibuprofeeni, aldesleukiini, pioglitatsoni, amiodaroni, amlodipiini, deksametasoni, bikalutamidi. Armodafiniili on luokiteltu lieväksi (Minor).
@@ -156,6 +169,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”koska kaikki myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Nityr (EMEA/H/C/004582), Orfadin (EMEA/H/C/000555)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Nityr (nitisinone) prescribing information, Cycle Pharmaceuticals Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00fd1905-27e4-420e-8dc5-a69e4ddc1526) |
+| 2026-12-25 | Nityr-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Nityr — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nityr-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

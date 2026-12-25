@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 450
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TRASTUZUMAB"
 predicted_indications: ["malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "kidney pelvis sarcomatoid transitional cell carcinoma", "prostatic urethra urothelial carcinoma"]
 description: "Trastuzumab: ennustettu uusi käyttöaihe Malignant cutaneous granular cell skin tumor (näytön taso L5). Alkuperäinen käyttöaihe: Stomach Neoplasms"
@@ -136,6 +136,20 @@ Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-trastuzumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Dazublys-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006219), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Rintasyöpä
+> Metastasoitunut rintasyöpä
+> Dazublys on tarkoitettu HER2-positiivisen metastasoituneen rintasyövän hoitoon aikuisille
+
+Lähde: [Dazublys — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dazublys-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006219; valmistetiedot päivitetty 29/06/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-trastuzumab-1 -->
+
 ## Sytotoksisuus
 
 Trastutsumabi on kohdennettu syöpälääke (monoklonaalinen vasta-aine), ei perinteinen sytotoksinen solunsalpaaja.
@@ -198,6 +212,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kaikki 11 myyntilupaa on peruutettu, eikä voimassa olevia valmisteita ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Suomessa kaikki myyntiluvat on peruutettu, joten saatavuus on selvitettävä” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | Dazublys-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Dazublys — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dazublys-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

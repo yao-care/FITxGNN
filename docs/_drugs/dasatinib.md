@@ -6,7 +6,7 @@ nav_order: 129
 drugbank_id: DB01254
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dasatinib: ennustettu uusi käyttöaihe Ewingin sarkoomaa (Ewing sarcoma) (näytön taso L2). Alkuperäinen käyttöaihe: Prekursorisolu-lymfoblastileukemia/lymfooma"
 monitor_inn: "DASATINIB"
 predicted_indications: ["Ewing sarcoma", "liposarcoma", "fibromatosis, gingival", "dermatofibrosarcoma protuberans", "ovarian myxoid liposarcoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung"]
@@ -108,6 +108,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-dasatinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Dasatinib Accord Healthcare-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006251), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Dasatinib Accord Healthcare on tarkoitettu aikuisille potilaille:
+> ▪ vastadiagnosoidun Philadelphia-kromosomipositiivisen (Ph+) kroonisessa vaiheessa olevan kroonisen myelooisen leukemian hoitoon.
+
+Lähde: [Dasatinib Accord Healthcare — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dasatinib-accord-healthcare-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006251; valmistetiedot päivitetty 05/02/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-dasatinib-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -167,6 +180,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Selvitys myyntilupien peruuttamisen syistä ja valmisteen saatavuudesta Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Sprycel (EMEA/H/C/000709), Dasatinib Accord Healthcare (EMEA/H/C/006251)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
+| 2026-12-25 | Dasatinib Accord Healthcare-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Dasatinib Accord Healthcare — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dasatinib-accord-healthcare-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

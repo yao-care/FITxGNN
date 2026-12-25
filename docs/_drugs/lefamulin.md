@@ -6,7 +6,7 @@ nav_order: 255
 drugbank_id: DB12825
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Lefamulin"
 predicted_indications: ["leishmaniasis, diffuse cutaneous", "polyclonal hyperviscosity syndrome", "hyperamylasemia"]
 description: "Lefamulin: ennustettu uusi käyttöaihe Leishmaniasis, diffuse cutaneous (näytön taso L5). Alkuperäinen käyttöaihe: Pneumonia, Bacterial"
@@ -95,6 +95,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-lefamulin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Xenleta-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005048), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Xenleta on tarkoitettu aikuispotilaiden sairaalan ulkopuolella hankitun keuhkokuumeen hoitoon, kun alkuvaiheen hoidoksi yleensä suositeltavien bakteerilääkkeiden käyttämistä pidetään epätarkoituksenmukaisena tai kun ne eivät ole tehonneet (ks. kohta 5.1).
+> Käytössä on syytä ottaa huomioon bakteerilääkkeiden asianmukaisesta käytöstä annetut viralliset ohjeet.
+
+Lähde: [Xenleta — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/xenleta-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005048; valmistetiedot päivitetty 27/05/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-lefamulin-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkkeiden yhteisvaikutukset:** Yhteisvaikutushaku tuotti yhteensä 100 yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat:
@@ -142,6 +155,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lääkkeellä on Suomessa vain peruutettu myyntilupa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Xenleta (EMEA/H/C/005048) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
+| 2026-12-25 | Xenleta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Xenleta — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/xenleta-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

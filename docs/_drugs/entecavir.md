@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ENTECAVIR"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "hepatitis C virus infection", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hepatitis, viral, animal", "hepatitis E virus infection", "hepatitis A virus infection"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Entecavir: ennustettu uusi käyttöaihe Krooninen hepatiitti C -virusinfektio (chronic hepatitis C virus infection) (näytön taso L5). Alkuperäinen käyttöaihe: Hepatitis B"
 ---
 
@@ -97,6 +97,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-entecavir-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Baraclude-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000623), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Baraclude on tarkoitettu hepatiitti B -viruksen (HBV) aiheuttaman kroonisen infektion hoitoon (ks.
+> kohta 5.1) aikuispotilailla, joilla on
+
+Lähde: [Baraclude — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/baraclude-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000623; valmistetiedot päivitetty 03/12/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-entecavir-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Vasta-aiheet ja riskit (lääkeaineen tunnetut yhteydet):** Käytettävissä olevien tietojen mukaan varovaisuutta vaativia tiloja ovat munuaisten vajaatoiminta, rasvamaksa, ei-alkoholiperäinen steatohepatiitti ja maitohappoasidoosi. Nämä eivät ole valmisteyhteenvedon tekstiä.
@@ -126,11 +139,12 @@ Muut turvallisuustiedot: katso valmisteyhteenveto.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
+| 2026-12-25 | Baraclude-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Baraclude — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/baraclude-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

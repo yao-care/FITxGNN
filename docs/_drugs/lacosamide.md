@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 243
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LACOSAMIDE"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "insomnia (disease)", "migraine with brainstem aura", "myofascial pain syndrome", "obsessive-compulsive disorder", "papillary conjunctivitis"]
 description: "Lacosamide: ennustettu uusi käyttöaihe Manic bipolar affective disorder (näytön taso L5). Alkuperäinen käyttöaihe: Epilepsies, Partial"
@@ -109,6 +109,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-lacosamide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Lacosamide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004443), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Lacosamide Accord on tarkoitettu ainoaksi lääkkeeksi paikallisalkuisten toissijaisesti yleistyvien tai yleistymättömien kohtausten hoitoon epilepsiaa sairastaville aikuisille, nuorille ja vähintään 2- vuotiaille lapsille.
+> Lacosamide Accord on tarkoitettu liitännäishoidoksi
+
+Lähde: [Lacosamide Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/lacosamide-accord-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004443; valmistetiedot päivitetty 06/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-lacosamide-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset:** Yhteensä 25 yhteisvaikutusta, joista tässä esitetyistä vakavia (Major) ovat dolasetroni, ketsitinibi eli ceritinibi ja siponimodi. Merkittäviä keskivaikeita (Moderate) ovat mm. klaritromysiini, etanoli, kobisistaatti, klorokiini, hydroksiklorokiini, meflokiini, lidokaiini, ketokonatsoli, pasireotidi, alektinibi, brigatinibi, krisotinibi, fingolimodi, idelalisibi, imatinibi, tsanimodi (ozanimodi) ja sunitinibi. Monet näistä liittyvät sydämen rytmi- ja johtumishäiriöiden riskiin.
@@ -168,6 +181,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Suomessa kaikki lakosamidin myyntiluvat on peruutettu, mikä vaikuttaa käytännön toteutettavuuteen” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 4 myyntilupaa (Vimpat (EMEA/H/C/000863), Lacosamide UCB (EMEA/H/C/005243), Lacosamide Accord (EMEA/H/C/004443), Lacosamide Adroiq (EMEA/H/C/006047)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
+| 2026-12-25 | Lacosamide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Lacosamide Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/lacosamide-accord-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

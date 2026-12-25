@@ -6,7 +6,7 @@ nav_order: 316
 drugbank_id: DB00768
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Olopatadine: ennustettu uusi käyttöaihe Ruusufinnin sidekalvotulehdus (rosacea conjunctivitis) (näytön taso L5). Alkuperäinen käyttöaihe: Allerginen sidekalvotulehdus"
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
@@ -93,6 +93,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-olopatadine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Opatanol-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000407), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Silmäoireiden hoitoon kausiluonteisessa allergisessa sidekalvotulehduksessa.
+
+Lähde: [Opatanol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/opatanol-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000407; valmistetiedot päivitetty 22/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-olopatadine-1 -->
+
 ## Turvallisuushuomiot
 
 - **Tietämysverkostoon perustuvat vasta-aiheet** (TxGNN/PrimeKG-verkosto, ei valmisteyhteenvedon teksti): alahengitystiesairaus, nenän sivuonteloiden sairaus, nenäontelon sairaus ja ylähengitystiesairaus.
@@ -139,6 +151,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntilupatilanteen selvitys, sillä ainoa tunnettu myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Opatanol (EMEA/H/C/000407) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+| 2026-12-25 | Opatanol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Opatanol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/opatanol-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

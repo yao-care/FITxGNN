@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 442
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOCILIZUMAB"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease"]
 description: "Tocilizumab: ennustettu uusi käyttöaihe Selkärankareuma (ankylosing spondylitis) (näytön taso L2). Alkuperäinen käyttöaihe: Arthritis, Rheumatoid"
@@ -115,6 +115,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-tocilizumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Avtozma-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006196), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Nivelreuma
+> Avtozma on tarkoitettu yhdessä metotreksaatin (MTX) kanssa:
+> • vaikean, aktiivisen ja etenevän nivelreuman hoitoon aikuisille, joita ei aiemmin ole hoidettu MTX:lla
+> • aikuispotilaiden kohtalaisen tai vaikean aktiivisen nivelreuman hoitoon, kun aikaisempi hoito yhdellä tai useammalla tautiprosessia hidastavalla reumalääkkeellä (disease modifying anti- rheumatic drugs, DMARD) tai tuumorinekroositekijän (TNF) estäjällä ei ole tuottanut riittävää hoitovastetta tai potilas ei siedä niitä.
+
+Lähde: [Avtozma — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/avtozma-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006196; valmistetiedot päivitetty 18/09/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-tocilizumab-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Lääkeinteraktiot:** Tietoja on yhteensä 100 interaktiosta. Esimerkkejä:
@@ -176,6 +191,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevia myyntilupia” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 4 myyntilupaa (RoActemra (EMEA/H/C/000955), Avtozma (EMEA/H/C/006196), Tyenne (EMEA/H/C/005781), Tocilizumab STADA (EMEA/H/C/005984)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-25 | Avtozma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Avtozma — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/avtozma-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

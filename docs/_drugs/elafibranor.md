@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ELAFIBRANOR"
 predicted_indications: ["amenorrhea (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Elafibranor: ennustettu uusi käyttöaihe Amenorrea (amenorrhea (disease)) (näytön taso L5). Alkuperäinen käyttöaihe: Liver Cirrhosis, Biliary"
 ---
 
@@ -80,6 +80,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-elafibranor-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Iqirvo-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006231), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Iqirvo on tarkoitettu primaarisen biliaarisen kolangiitin hoitoon yhdessä ursodeoksikoolihapon kanssa aikuisille, jotka eivät ole saaneet riittävää vastetta ursodeoksikoolihapolle, tai monoterapiana potilaille, joille ursodeoksikoolihappo ei sovi.
+
+Lähde: [Iqirvo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/iqirvo-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006231; valmistetiedot päivitetty 05/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-elafibranor-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Vuorovaikutustietoja ei ole kirjattu lääkeaineiden välisinä yhteisvaikutuksina, vaan farmakologisina kohdetietoina: elafibranori vaikuttaa PPARα- ja PPARβ/δ-reseptoreihin.
@@ -104,11 +116,12 @@ Muuten turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Iqirvo (elafibranor) prescribing information, Ipsen Biopharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d78aa14f-6ec1-4b1d-a4ae-e48658137a25) |
+| 2026-12-25 | Iqirvo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Iqirvo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/iqirvo-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

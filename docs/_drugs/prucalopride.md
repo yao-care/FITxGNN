@@ -6,7 +6,7 @@ nav_order: 360
 drugbank_id: DB06480
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Prucalopride"
 predicted_indications: ["hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "duodenal ulcer (disease)", "oral candidiasis", "obsolete familial combined hyperlipidemia", "amyloidosis (disease)", "strongyloidiasis", "HIV infectious disease", "primary amyloidosis", "acquired amyloid peripheral neuropathy"]
 description: "Prucalopride: ennustettu uusi käyttöaihe Hypoalphalipoproteinemia (näytön taso L5). Alkuperäinen käyttöaihe: Constipation"
@@ -97,6 +97,18 @@ Valmistaja: Takeda Pharmaceuticals International AG Ireland.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-prucalopride-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Resolor-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001012), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Resolor on tarkoitettu kroonisen ummetuksen oireenmukaiseen hoitoon aikuisille, joilla laksatiivihoidosta ei ole ollut riittävää apua.
+
+Lähde: [Resolor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/resolor-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001012; valmistetiedot päivitetty 12/09/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-prucalopride-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Tähän raporttiin koottu tieto sisältää lääketietokannan tietämysgraafiin perustuvia vasta-aiheita (ei valmisteyhteenvedon tekstiä). Niiden mukaan prukalopridi liittyy seuraaviin sairauksiin:
@@ -141,6 +153,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi lääkkeen myyntilupa Suomessa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Resolor (EMEA/H/C/001012) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b) |
+| 2026-12-25 | Resolor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Resolor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/resolor-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

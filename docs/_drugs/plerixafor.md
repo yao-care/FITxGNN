@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 349
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PLERIXAFOR"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "bronchitis", "vulvar melanoma (disease)", "myeloid leukemia"]
 description: "Plerixafor: ennustettu uusi käyttöaihe CMM7 (näytön taso L5). Alkuperäinen käyttöaihe: Multiple Myeloma"
@@ -152,6 +152,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-plerixafor-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Mozobil-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001030), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aikuispotilaat
+> Mozobil on tarkoitettu annettavaksi yhdessä granulosyyttikasvutekijän (G-CSF) kanssa hematopoieettisten kantasolujen mobilisoimiseksi ääreisverenkiertoon verenottoa ja sen jälkeistä autologista kantasolujensiirtoa varten aikuispotilaille, joilla on lymfooma tai multippeli myelooma ja joiden kantasolut mobilisoituvat huonosti (ks. kohta 4.2).
+
+Lähde: [Mozobil — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mozobil-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001030; valmistetiedot päivitetty 31/07/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-plerixafor-1 -->
+
 ## Sytotoksisuus
 
 Pleriksafori ei ole varsinainen solunsalpaaja, vaan CXCR4-salpaaja ja kantasolujen mobilisoija, joten tämä osio jätetään pois. Kun lääkettä käytetään yhdistelmänä solunsalpaajien kanssa (esim. AML:ssa), on noudatettava kyseisten solunsalpaajien käsittely- ja seurantaohjeita.
@@ -211,6 +224,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Selvitys myyntilupien peruutuksen syistä ja valmisteen saatavuudesta Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Mozobil (plerixafor) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ed08d2b-5051-46b2-aa37-1d6275bf9003) |
+| 2026-12-25 | Mozobil-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Mozobil — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mozobil-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

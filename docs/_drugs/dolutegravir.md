@@ -6,7 +6,7 @@ nav_order: 144
 drugbank_id: DB08930
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dolutegravir: ennustettu uusi käyttöaihe Apinoiden immuunikatovirusinfektio (simian immunodeficiency virus inf… (näytön taso L4). Alkuperäinen käyttöaihe: HIV-infektio"
 monitor_inn: "DOLUTEGRAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -104,6 +104,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-dolutegravir-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tivicay-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002753), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tivicay on tarkoitettu käytettäväksi yhdessä muiden retroviruslääkkeiden kanssa ihmisen immuunikatoviruksen (HIV) aiheuttaman infektion hoitoon aikuisille, nuorille ja 6 vuotta täyttäneille, vähintään 14 kg painaville lapsille.
+
+Lähde: [Tivicay — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tivicay-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002753; valmistetiedot päivitetty 17/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-dolutegravir-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Yhteisvaikutukset:** Yhteisvaikutuksia on kirjattu yhteensä 62. Merkittäviksi (Major) luokiteltuja ovat erityisesti kationeja sisältävät valmisteet, jotka voivat heikentää dolutegraviirin imeytymistä:
@@ -156,6 +168,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa kaikki dolutegraviirin myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Selvitys dolutegraviirin myyntilupien peruuntumisen syistä Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
+| 2026-12-25 | Tivicay-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tivicay — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tivicay-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

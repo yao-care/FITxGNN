@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 7
 monitor_inn: "ABATACEPT"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Abatacept: ennustettu uusi käyttöaihe Selkärankareuma (ankylosing spondylitis) (näytön taso L3). Alkuperäinen käyttöaihe: Arthritis, Psoriatic"
 ---
 
@@ -103,6 +103,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- review:end fi-lic-20261201s-abatacept-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-abatacept-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Orencia-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000701), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Nivelreuma
+> ORENCIA on tarkoitettu metotreksaattiin yhdistettynä:
+> - aikuispotilaiden kohtalaisen tai vaikean aktiivisen nivelreuman hoitoon, kun vaste aikaisempiin hoitoihin yhdellä tai useammalla tautiprosessia hidastavalla reumalääkkeellä (DMARD), joihin on kuulunut metotreksaatti (MTX) tai tuumorinekroositekijä-alfan (TNF-alfa) estäjä, on ollut riittämätön.
+> - erittäin aktiivisen ja progressiivisen nivelreuman hoitoon aikuispotilailla, joita ei ole aiemmin hoidettu metotreksaatilla.
+
+Lähde: [Orencia — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/orencia-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000701; valmistetiedot päivitetty 15/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-abatacept-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkkeiden yhteisvaikutukset:** Tietoihin sisältyy yhteensä 73 yhteisvaikutusta. Merkittävimmät:
@@ -138,6 +153,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-12-01 | „Markkinatilanne: markkinoilla.“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Orencia-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Orencia — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/orencia-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "ARSENIC TRIOXIDE"
 predicted_indications: ["unclassified myelodysplastic syndrome", "refractory cytopenia of childhood", "severe congenital hypochromic anemia with ringed sideroblasts", "aregenerative anemia", "partial deletion of the long arm of chromosome 5", "myelodysplastic syndrome", "Ewing sarcoma", "dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Arsenic Trioxide: ennustettu uusi käyttöaihe Myelodysplastinen oireyhtymä, luokittelematon (unclassified myelodysplastic syndrome) (näytön taso L5). Alkuperäinen käyttöaihe: Leukemia, Promyelocytic, …"
 ---
 
@@ -80,6 +80,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-arsenic_trioxide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Arsenic trioxide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005175), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Arseenitrioksidi on tarkoitettu remission induktioon ja konsolidaatioon aikuispotilailla, joilla on
+> • hiljattain diagnosoitu matalan tai keskisuuren riskin akuutti promyelosyyttinen leukemia (APL) (valkosolujen lukumäärä ≤10 x 103/µl) yhdessä ”all-trans” -retinoiinihapon (ATRA) kanssa
+
+Lähde: [Arsenic trioxide Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/arsenic-trioxide-accord-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005175; valmistetiedot päivitetty 02/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-arsenic_trioxide-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -130,11 +143,12 @@ Ennusteen pistemäärä on erittäin korkea, mutta juuri tälle luokittelemattom
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Trisenox (arsenic trioxide) prescribing information, Cephalon, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=101fc347-d0ad-4aee-8b06-9feb187fd741) |
+| 2026-12-25 | Arsenic trioxide Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Arsenic trioxide Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/arsenic-trioxide-accord-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

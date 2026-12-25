@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "ALISKIREN"
 predicted_indications: ["pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "Braddock syndrome", "chronic pulmonary heart disease", "cerebrovascular disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aliskiren: ennustettu uusi käyttöaihe Keuhkosairaudesta ja/tai hypoksiasta johtuva keuhkoverenpainetauti (pulmonary hypertension owing to lung disease and/or… (näytön taso L5). Alkuperäinen käyttöaih…"
 ---
 
@@ -85,6 +85,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-aliskiren-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Rasilez-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000780), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aikuisten essentiaalisen hypertension hoito.
+
+Lähde: [Rasilez — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rasilez-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000780; valmistetiedot päivitetty 02/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-aliskiren-1 -->
+
 ## Turvallisuushuomiot
 
 Turvallisuustietoja on syytä tarkastella pakkausselosteesta ja valmisteyhteenvedosta. Tässä aineistossa ei ole saatavilla myyntiluvan varoitus- tai vasta-aihetekstejä.
@@ -112,11 +124,12 @@ Turvallisuustietoja on syytä tarkastella pakkausselosteesta ja valmisteyhteenve
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: aliskiren prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f3fd2503-25ef-4660-a29a-f62c491e28fb) |
+| 2026-12-25 | Rasilez-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Rasilez — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rasilez-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

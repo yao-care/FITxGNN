@@ -3,7 +3,7 @@ layout: default
 title: Erenumab
 parent: Vain tunnetut käytöt (ei uusia ennusteita)
 nav_order: 173
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Erenumab: tunnetut käyttöaiheet ja markkinatilanne Suomessa; tällä hetkellä ei uutta ehdokasindikaatiota"
 predicted_indications: []
 indication_count: 0
@@ -80,6 +80,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-erenumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Aimovig-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004447), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Aimovig on tarkoitettu migreenin estohoitoon aikuisilla, joilla on vähintään 4 migreenipäivää kuukaudessa.
+
+Lähde: [Aimovig — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/aimovig-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004447; valmistetiedot päivitetty 05/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-erenumab-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeyhteisvaikutukset**: Kokoamassamme aineistossa ei ole tavanomaisia lääke–lääke-yhteisvaikutuksia. Ainoa kirjattu kohta on erenumabin farmakologinen kohde, CGRP-reseptori.
@@ -88,6 +100,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 Lisäksi valmisteyhteenvedon varoitukset ja vasta-aiheet puuttuvat aineistosta, joten ne on tarkistettava valmisteyhteenvedosta.
 
 ---
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Aimovig-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Aimovig — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/aimovig-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
 
 ## Vastuuvapauslauseke
 

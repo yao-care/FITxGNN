@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "GRANISETRON"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "acute contagious conjunctivitis", "angioedema", "allergic urticaria", "nephrogenic syndrome of inappropriate antidiuresis", "trichotillomania", "bronchitis", "cold urticaria", "conjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Granisetron: ennustettu uusi käyttöaihe Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder) (näytön taso L5). Alkuperäinen käyttöaihe: Vomiting"
 ---
 
@@ -78,6 +78,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-granisetron-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Sancuso-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002296), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> SANCUSO-depotlaastari on tarkoitettu aikuisille kohtalaisesti tai hyvin voimakkaasti pahoinvointia aiheuttavan solunsalpaajahoidon yhteydessä esiintyvän pahoinvoinnin ja oksentelun ehkäisyyn.
+> Depotlaastari on suunniteltu käytettäväksi 3 – 5 perättäisen vuorokauden ajan silloin kun suun kautta annettavan oksentelua hillitsevän lääkeaineen käyttö on komplisoitunut syistä, jotka vaikeuttavat nielemistä (ks. kohta 5.1).
+
+Lähde: [Sancuso — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sancuso-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002296; valmistetiedot päivitetty 02/12/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-granisetron-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset:** Aineiston mukaan yhteisvaikutuksia on kirjattu yhteensä 100. Merkittäviksi (Major) luokiteltuja ovat muun muassa fentanyyli, dekstrometorfaani, tramadoli, alfentaniili, almotriptaani, sumatriptaani, amiodaroni, amisulpridi, amitriptyliini ja anagrelidi. Kohtalaisia (Moderate) ovat muun muassa abirateroni, famotidiini, formoteroli, adenosiini, salbutamoli, alfutsosiini ja propofoli. Useat merkittävät yhteisvaikutukset liittyvät serotonergisiin vaikutuksiin tai QT-ajan pidentymiseen.
@@ -100,11 +113,12 @@ Ennuste perustuu vain mallin korkeaan pistemäärään (0,9962). Aiheesta ei ole
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Sustol (granisetron) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7c7ffdd-8270-4030-bc1e-a1cb28a6de56) |
+| 2026-12-25 | Sancuso-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Sancuso — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sancuso-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

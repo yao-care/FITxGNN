@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 119
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Corifollitropin Alfa: ennustettu uusi käyttöaihe Gastroduodeniitti (näytön taso L5). Alkuperäinen käyttöaihe: Avustetut lisääntymistekniikat"
 monitor_inn: "CORIFOLLITROPIN ALFA"
 predicted_indications: ["gastroduodenitis", "migraine disorder", "peptic ulcer disease", "migraine with brainstem aura", "Raynaud disease", "pulmonary hypertension", "kyphoscoliotic heart disease"]
@@ -92,6 +92,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-corifollitropin_alfa-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Elonva-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001106), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Elonva on tarkoitettu hallittuun munasarjojen stimulaatioon yhdessä gonadotropiinia vapauttavan hormonin (GnRH) antagonistin kanssa useiden munarakkuloiden kypsyttämiseksi naisille, jotka osallistuvat hedelmöityshoito-ohjelmaan.
+> Elonva on tarkoitettu yhdistelmähoitona istukkagonadotropiinin (hCG) kanssa nuorille (vähintään 14- vuotiaille) pojille hypogonadotrooppisen hypogonadismin hoitoon.
+
+Lähde: [Elonva — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/elonva-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001106; valmistetiedot päivitetty 04/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-corifollitropin_alfa-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustietoja (varoitukset, vasta-aiheet, yhteisvaikutukset) ei ole tässä aineistossa saatavilla. Katso turvallisuustiedot valmisteyhteenvedosta.
@@ -128,6 +141,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja Suomessa valmisteen ainoa myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Elonva (EMEA/H/C/001106) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL2108185 (corifollitropin alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108185) |
+| 2026-12-25 | Elonva-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Elonva — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/elonva-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

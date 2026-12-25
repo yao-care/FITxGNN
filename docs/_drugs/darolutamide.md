@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "DAROLUTAMIDE"
 predicted_indications: ["homozygous familial hypercholesterolemia", "multiple endocrine neoplasia", "HIV infectious disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Darolutamide: ennustettu uusi käyttöaihe Homotsygoottinen familiaalinen hyperkolesterolemia (homozygous familial hypercholesterolemia) (näytön taso L5). Alkuperäinen käyttöaihe: Prostatic Neoplasms, …"
 ---
 
@@ -88,6 +88,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 | Seurattavat parametrit | Katso valmisteyhteenvedon varoitukset ja varotoimet |
 | Käsittelyn suojaus | Katso valmisteyhteenvedon varoitukset ja varotoimet |
 
+<!-- review:begin fi-lsmpc-20261225-darolutamide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Nubeqa-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004790), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> NUBEQA on tarkoitettu aikuisille miehille
+> - etäpesäkkeettömän kastraatioresistentin eturauhassyövän hoitoon, kun potilaalla on korkea etäpesäkkeisen taudin kehittymisen riski (ks. kohta 5.1).
+
+Lähde: [Nubeqa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nubeqa-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004790; valmistetiedot päivitetty 15/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-darolutamide-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoituksia ja vasta-aiheita ei ole saatavilla tämän raportin tiedoissa; niiden osalta tulee tutustua valmisteyhteenvetoon.
@@ -118,11 +131,12 @@ Ennuste perustuu pelkästään TxGNN-mallin pisteeseen (0,9911), eikä sitä tue
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Nubeqa (darolutamide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e) |
+| 2026-12-25 | Nubeqa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Nubeqa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nubeqa-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

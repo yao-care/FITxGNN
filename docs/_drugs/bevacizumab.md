@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BEVACIZUMAB"
 predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tumor of testis and paratestis", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "cystic neoplasm", "nasal cavity inverting papilloma", "mesenchymoma", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bevacizumab: ennustettu uusi käyttöaihe Epiglottiksen kasvain (epiglottis neoplasm) (näytön taso L5). Alkuperäinen käyttöaihe: Colorectal Neoplasms"
 ---
 
@@ -87,6 +87,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-bevacizumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Abevmy-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005327), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Abevmy on tarkoitettu metastasoitunutta paksu- tai peräsuolisyöpää sairastavien aikuisten potilaiden hoitoon yhdessä fluoropyrimidiinipohjaisen solunsalpaajahoidon kanssa.
+> Abevmy on tarkoitettu metastasoitunutta rintasyöpää sairastavien aikuisten potilaiden ensilinjan hoitoon yhdessä paklitakselin kanssa. Lisätietoa ihmisen epidermaalisen kasvutekijän reseptori 2:sta (HER2) on annettu kohdassa 5.1.
+
+Lähde: [Abevmy — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/abevmy-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005327; valmistetiedot päivitetty 07/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-bevacizumab-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -127,11 +140,12 @@ Varoituksista ja vasta-aiheista katso valmisteyhteenveto.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-25 | Abevmy-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Abevmy — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/abevmy-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

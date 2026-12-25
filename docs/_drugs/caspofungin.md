@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 100
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Caspofungin: ennustettu uusi käyttöaihe Gastriinin erityksen poikkeavuus (gastrin secretion abnormality) (näytön taso L5). Alkuperäinen käyttöaihe: Kandidiaasi"
 monitor_inn: "CASPOFUNGIN"
 predicted_indications: ["gastrin secretion abnormality"]
@@ -96,6 +96,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-caspofungin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Cancidas (previously Caspofungin MSD)-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000379), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> • Invasiivisen kandidiaasin hoito aikuis- tai lapsipotilailla.
+> • Invasiivisen aspergilloosin hoito aikuis- tai lapsipotilailla silloin, kun amfoterisiini B:llä, amfoterisiini B:n lipidimuodoilla ja/tai itrakonatsolilla ei saada hoitovastetta, tai kun potilas ei siedä näitä lääkkeitä. Hoitovasteen puuttumisen määritelmänä on infektion eteneminen tai se, ettei paranemista ole nähtävissä, kun aiemman tehokkaan sienilääkehoidon hoitoannoksia on annettu vähintään seitsemän päivän ajan.
+
+Lähde: [Cancidas (previously Caspofungin MSD) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cancidas-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000379; valmistetiedot päivitetty 08/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-caspofungin-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietämysgraafiin perustuvat vasta-aiheet** (eivät perustu valmisteyhteenvetoon): maksasairaus, sappirakon sairaus ja kaliumin puutostila.
@@ -140,6 +153,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Tämä myyntilupa on tilassa "peruutettu". Voimassa olevia myyntilupia ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Lääkkeellä ei ole voimassa olevaa myyntilupaa Suomessa, ja v” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Cancidas (caspofungin acetate) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bad23a6-09a6-4194-9182-093ed61bc71c) |
+| 2026-12-25 | Cancidas (previously Caspofungin MSD)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Cancidas (previously Caspofungin MSD) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/cancidas-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

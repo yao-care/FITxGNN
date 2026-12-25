@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Enoxaparin: ennustettu uusi käyttöaihe Proteiini C:n puutteesta johtuva trombofilia, autosomaalinen resessiivinen (thrombophilia due to protein C deficiency… (näytön taso L5). Alkuperäinen käyttöaihe…"
 ---
 
@@ -81,6 +81,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-enoxaparin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Inhixa-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004264), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Inhixa on tarkoitettu aikuisille:
+> Laskimoperäisen tromboembolisen sairauden profylaksiaan kohtalaisen tai suuren riskin omaaville leikkauspotilaille, erityisesti potilaille, joille tehdään ortopedisia tai yleiskirurgisia toimenpiteitä, kuten syöpäleikkaus.
+
+Lähde: [Inhixa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/inhixa-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004264; valmistetiedot päivitetty 16/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-enoxaparin-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ole tässä aineistossa saatavilla, joten turvallisuustiedot tulee tarkistaa valmisteyhteenvedosta.
@@ -105,11 +118,12 @@ Ennuste perustuu ainoastaan TxGNN-mallin pistemäärään (0,9958), eikä tukevi
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
+| 2026-12-25 | Inhixa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Inhixa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/inhixa-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 414
 drugbank_id: DB00864
 evidence_level: L1
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TACROLIMUS"
 predicted_indications: ["seborrheic dermatitis", "parapsoriasis"]
 description: "Tacrolimus: ennustettu uusi käyttöaihe Seborrheic dermatitis (näytön taso L1). Alkuperäinen käyttöaihe: Liver Transplantation"
@@ -105,6 +105,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-tacrolimus-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Advagraf-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000712), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Siirteen hyljinnän ehkäisy allogeenisen munuais- tai maksasiirteen saaneilla aikuisilla.
+> Muille immunosuppressiivisille lääkevalmisteille vastustuskykyisen siirteen hyljinnän hoito aikuisilla.
+
+Lähde: [Advagraf — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/advagraf-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000712; valmistetiedot päivitetty 10/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-tacrolimus-1 -->
+
 ## Turvallisuushuomiot
 
 - **Tietokannan vasta-aiheet (tietämysgraafi, ei valmisteyhteenvedon teksti):** Tietämysgraafi liittää takrolimuusiin mm. seuraavia sairauksia: kohonnut verenpaine, pitkä QT-oireyhtymä ja kääntyvien kärkien takykardia, maksan vajaatoiminta, munuaissairaus, epilepsia, hyperglykemia ja diabetes (mukaan lukien ketoasidoosi), infektiot (mm. herpes simplex, vyöruusu, Epstein–Barr-virusinfektiot), syöpä ja lymfooma (mm. primaarinen keskushermoston lymfooma), progressiivinen multifokaalinen leukoenkefalopatia, posteriorinen leukoenkefalopatiaoireyhtymä sekä aplastiset anemiat. Nämä ovat pääosin systeemiseen käyttöön liittyviä huomioita, eikä niitä ole vahvistettu valmisteyhteenvedosta.
@@ -150,6 +163,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja Suomessa ei ole voimassa olevaa myyntilupaa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Suomen myyntilupatilanteen selvittämistä, koska kaikki lupatiedot ovat peruutettuja, sekä paikallisen lääkemuodon saatavuuden varmistamista” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
+| 2026-12-25 | Advagraf-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Advagraf — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/advagraf-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

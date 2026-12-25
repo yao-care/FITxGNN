@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 163
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Emtricitabine: ennustettu uusi käyttöaihe Kissan hankinnainen immuunipuutosoireyhtymä (FIV) (näytön taso L5). Alkuperäinen käyttöaihe: HIV-infektiot"
 monitor_inn: "EMTRICITABINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -125,6 +125,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-emtricitabine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Emtriva-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000533), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Emtriva on tarkoitettu yhdistelmähoitoon muiden antiretroviraalisten lääkevalmisteiden kanssa ihmisen immuunikatovirus 1 (HIV-1) -tartunnan saaneille aikuisille ja vähintään 4 kuukauden ikäisille lapsille.
+> Tämä käyttöaihe perustuu aiemmin hoitamattomilla potilailla ja virologisesti tasapainossa olevilla aiemmin hoidetuilla potilailla tehtyihin tutkimuksiin. Emtriva-valmisteen käytöstä ei ole kokemuksia potilailla, joilla nykyhoito ei tehoa tai useampi hoito on epäonnistunut (ks. kohta 5.1).
+
+Lähde: [Emtriva — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/emtriva-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000533; valmistetiedot päivitetty 18/04/2023; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-emtricitabine-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkkeiden yhteisvaikutukset** (20 löydöstä, tärkeimmät):
@@ -175,6 +188,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kaikki Suomen myyntiluvat on peruutettu, ja v” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Markkinatilanteen selvittämistä, koska voimassa olevia myyntilupia ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Emtriva (emtricitabine) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d6599395-3944-44f9-97f2-e0424c6b6a1f) |
+| 2026-12-25 | Emtriva-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Emtriva — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/emtriva-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

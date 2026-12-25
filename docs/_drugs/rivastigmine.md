@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 385
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rivastigmine: ennustettu uusi käyttöaihe Glaukooma (näytön taso L5). Alkuperäinen käyttöaihe: Dementia, Alzheimerin tauti, Parkinsonin tauti"
 monitor_inn: "RIVASTIGMINE"
 predicted_indications: ["glaucoma"]
@@ -97,6 +97,19 @@ Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.
 
 <!-- review:end fi-lic-20261106-rivastigmine-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-rivastigmine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Exelon-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000169), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Lievän ja kohtalaisen vaikean Alzheimerin taudin oireenmukainen hoito.
+> Lievän ja kohtalaisen vaikean dementian oireenmukainen hoito potilailla, joilla on idiopaattinen Parkinsonin tauti.
+
+Lähde: [Exelon — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/exelon-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000169; valmistetiedot päivitetty 18/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-rivastigmine-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Mahdolliset vasta-aiheet (tietämysgraafista, ei valmisteyhteenvedosta):** epilepsia, astma, keuhkoahtaumatauti (COPD), sairas sinus -oireyhtymä, eteis-kammiokatkos, sydämen johtumishäiriöt, äkillinen sydänpysähdys, aktiivinen mahahaava, virtsateiden tukos, ripulitaudit, anoreksia nervosa, tyvitumakkeiden sairaudet, blefarospasmi, fokaalinen käden dystonia sekä parkinsonismi ja Parkinsonin tauti.
@@ -134,6 +147,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kaikki kuusi myyntilupaa on peruutettu, joten voimassa olevia valmisteita ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Myyntiluvat on peruutettu, ja s” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: rivastigmine tartrate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52781229-ee82-43f9-a113-4419a611978d) |
+| 2026-12-25 | Exelon-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Exelon — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/exelon-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

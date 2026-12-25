@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 336
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PEGVALIASE"
 predicted_indications: ["diabetic retinopathy", "severe nonproliferative diabetic retinopathy", "diabetic cataract"]
 description: "Pegvaliase: ennustettu uusi käyttöaihe Diabetic retinopathy (näytön taso L5). Alkuperäinen käyttöaihe: Phenylketonurias"
@@ -98,6 +98,18 @@ Valmistaja: BioMarin International Limited.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-pegvaliase-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Palynziq-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004744), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Palynziq on tarkoitettu vähintään 12-vuotiaiden fenyyliketonuriaa (PKU) sairastavien potilaiden hoitoon, kun potilaalla on riittämätön veren fenyylialaniininhallinta (veren fenyylialaniinitasot ovat yli 600 mikromol/l) huolimatta aiemmasta hoidosta saatavana olevilla hoitovaihtoehdoilla.
+
+Lähde: [Palynziq — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/palynziq-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004744; valmistetiedot päivitetty 25/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-pegvaliase-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkeyhteisvaikutukset:** Tietokannasta löytyi 16 kohtalaisen tason yhteisvaikutusta, pääosin muiden PEGyloitujen valmisteiden kanssa. Keskeisiä:
@@ -148,6 +160,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”ja Suomessa ainoa myyntilupa on peruttu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Selvitys myyntiluvan peruuntumisen syistä” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c) |
+| 2026-12-25 | Palynziq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Palynziq — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/palynziq-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

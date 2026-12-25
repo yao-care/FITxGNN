@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "ERIBULIN"
 predicted_indications: ["autosomal recessive familial Mediterranean fever", "dermatofibrosarcoma protuberans", "pleural mesothelioma", "malignant peritoneal mesothelioma", "pleural adenomatoid tumor", "pleural biphasic mesothelioma", "fibroblastic neoplasm", "pleural epithelioid mesothelioma", "heart fibrosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eribulin: ennustettu uusi käyttöaihe Autosomaalinen resessiivinen familiaalinen Välimeren kuume (autosomal recessive familial Mediterranean fever) (näytön taso L5). Alkuperäinen käyttöaihe: Breast Ne…"
 ---
 
@@ -81,6 +81,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-eribulin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Eribulin Baxter-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006191), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Eribulin Baxter on tarkoitettu niiden aikuispotilaiden hoitoon, jotka sairastavat paikallisesti levinnyttä tai metastasoitunutta rintasyöpää ja joiden sairaus on edennyt sen jälkeen, kun he ovat saaneet vähintään yhden pitkälle edenneen sairauden vuoksi annetun kemoterapiahoitojakson (ks. kohta 5.1).
+> Edeltävään hoitoon on pitänyt kuulua antrasykliini- ja taksaanihoito joko adjuvanttihoitona tai metastaattisessa tilanteessa, paitsi silloin kun nämä hoidot eivät potilaalle sovi.
+
+Lähde: [Eribulin Baxter — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/eribulin-baxter-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006191; valmistetiedot päivitetty 24/02/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-eribulin-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -115,11 +128,12 @@ Tarkemmat turvallisuustiedot ovat valmisteyhteenvedossa.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Halaven (eribulin mesylate) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31ce4750-ded5-4a0b-95e9-f229fa6bc822) |
+| 2026-12-25 | Eribulin Baxter-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Eribulin Baxter — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/eribulin-baxter-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

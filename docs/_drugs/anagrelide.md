@@ -6,7 +6,7 @@ nav_order: 32
 drugbank_id: DB00261
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Anagrelide: ennustettu uusi käyttöaihe Reaktiivinen trombosytoosi (näytön taso L4). Alkuperäinen käyttöaihe: Essentiaalinen trombosytemia"
 monitor_inn: "ANAGRELIDE"
 predicted_indications: ["reactive thrombocytosis", "inverse Klippel-Trenaunay syndrome"]
@@ -91,6 +91,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-anagrelide-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Anagrelide Viatris (previously Anagrelide Mylan)-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004585), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Anagrelidi on tarkoitettu alentamaan kohonnutta trombosyyttitasoa riskinalaisilla essentiaalista trombosytemiaa (ET) sairastavilla potilailla, jotka eivät siedä heidän nykyistä lääkitystänsä tai joiden nykyinen lääkitys ei ole alentanut kohonnutta trombosyyttitasoa hyväksyttävälle tasolle.
+> Riskinalainen potilas
+
+Lähde: [Anagrelide Viatris (previously Anagrelide Mylan) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/anagrelide-viatris-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004585; valmistetiedot päivitetty 14/11/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-anagrelide-1 -->
+
 ## Sytotoksisuus
 
 Anagrelidia ei luokitella perinteiseksi solunsalpaajaksi, vaan se on verihiutaleiden muodostusta estävä lääke. Tämän vuoksi sytotoksisten lääkkeiden luokittelua ei sovelleta.
@@ -145,6 +158,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Poistettu: ”peruutettujen myyntilupien syistä” | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Xagrid (EMEA/H/C/000480), Anagrelide Viatris, aiemmin Anagrelide Mylan (EMEA/H/C/004585)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+| 2026-12-25 | Anagrelide Viatris (previously Anagrelide Mylan)-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Anagrelide Viatris (previously Anagrelide Mylan) — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/anagrelide-viatris-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

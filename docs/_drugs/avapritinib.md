@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "AVAPRITINIB"
 predicted_indications: ["axial spondylometaphyseal dysplasia", "bilateral parasagittal parieto-occipital polymicrogyria", "amyotrophic lateral sclerosis", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "amyotrohpic lateral sclerosis type 22", "lower motor neuron syndrome with late-adult onset", "lethal arthrogryposis-anterior horn cell disease syndrome", "monomelic amyotrophy", "Mills syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Avapritinib: ennustettu uusi käyttöaihe Aksiaalinen spondylometafyysinen dysplasia (axial spondylometaphyseal dysplasia) (näytön taso L5). Alkuperäinen käyttöaihe: Gastrointestinal Stromal Tumors"
 ---
 
@@ -80,6 +80,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-avapritinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Ayvakyt-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005208), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Leikkaushoitoon soveltumaton tai etäpesäkkeinen gastrointestinaalinen stroomakasvain (GIST- kasvain) AYVAKYT on tarkoitettu monoterapiana sellaisten aikuispotilaiden hoitoon, joilla on leikkaushoitoon soveltumattomia tai etäpesäkkeisiä gastrointestinaalisia stroomakasvaimia (GIST-kasvaimia), joissa on verihiutaleperäisen kasvutekijän alfa-reseptorin (PDGFRA) D842V-mutaatio.
+> Edennyt systeeminen mastosytoosi (AdvSM)
+
+Lähde: [Ayvakyt — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ayvakyt-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005208; valmistetiedot päivitetty 15/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-avapritinib-1 -->
+
 ## Turvallisuushuomioita
 
 Avapritinibille on kirjattu 100 lääkeyhteisvaikutusta. Alla on esimerkkejä vakavimmista (Major-taso):
@@ -106,11 +119,12 @@ Ennuste perustuu yksinomaan mallin laskemaan pistemäärään. Kliinisiä tutkim
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Ayvakit (avapritinib) prescribing information, Blueprint Medicines Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9) |
+| 2026-12-25 | Ayvakyt-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Ayvakyt — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ayvakyt-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

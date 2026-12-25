@@ -6,7 +6,7 @@ nav_order: 346
 drugbank_id: DB01132
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pioglitazone: ennustettu uusi käyttöaihe Opsismodysplasia (näytön taso L5). Alkuperäinen käyttöaihe: Tyypin 2 diabetes"
 monitor_inn: "PIOGLITAZONE"
 predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
@@ -126,6 +126,20 @@ Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-pioglitazone-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Actos-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000285), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Pioglitatsonin käyttöaihe on tyypin 2 diabetes mellituksen toisen tai kolmannen linjan hoito alla kuvatun mukaisesti:
+> Monoterapiana
+> - kun aikuispotilaan (etenkin ylipainoisen) diabetestasapainoa ei saada hallintaan ruokavaliohoidon ja liikunnan avulla eikä metformiinia voida käyttää vasta-aiheiden tai haittavaikutusten vuoksi.
+
+Lähde: [Actos — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/actos-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000285; valmistetiedot päivitetty 28/08/2023; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-pioglitazone-1 -->
+
 ## Turvallisuushuomioita
 
 Lääkevalmisteyhteenvedon varoituksia ja vasta-aiheita ei ole saatavilla tässä aineistossa. Tarkista turvallisuustiedot valmisteyhteenvedosta.
@@ -178,6 +192,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Incresync (EMEA/H/C/002178): voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 5 myyntilupaa (Actos (EMEA/H/C/000285), Pioglitazone Accord (EMEA/H/C/002277), Pioglitazone Actavis (EMEA/H/C/002324), Tandemact (EMEA/H/C/000680), Competact (EMEA/H/C/000655)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
+| 2026-12-25 | Actos-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Actos — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/actos-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

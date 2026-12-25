@@ -3,7 +3,7 @@ layout: default
 title: Neratinib
 parent: Vain tunnetut käytöt (ei uusia ennusteita)
 nav_order: 300
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Neratinib: tunnetut käyttöaiheet ja markkinatilanne Suomessa; tällä hetkellä ei uutta ehdokasindikaatiota"
 predicted_indications: []
 indication_count: 0
@@ -80,6 +80,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-neratinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Nerlynx-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004030), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Nerlynx on tarkoitettu jatkettuun liitännäishoitoon varhaisvaiheen hormonireseptoripositiivista rintasyöpää sairastaville aikuispotilaille, joiden kasvaimet yli-ilmentävät HER2:ta tai joiden kasvaimissa on HER2-geenin monistuma, kun trastutsumabiin perustuvan liitännäishoidon loppuun saattamisesta on alle vuosi.
+
+Lähde: [Nerlynx — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nerlynx-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004030; valmistetiedot päivitetty 23/05/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-neratinib-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -102,6 +114,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
   Kohtalaisia (Moderate) ovat mm. loperamidi, magnesiumoksidi, alumiinihydroksidi, kalsiumkarbonaatti, empagliflotsiini ja naldemediini. Lievä (Minor) on mm. naloksegoli ja fidaksomisiini. Loperamidin yhteisvaikutus on käytännössä merkityksellinen, koska sitä käytetään neratinibin aiheuttaman ripulin ehkäisyyn.
 
 Varoituksista ja vasta-aiheista katso valmisteyhteenveto.
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Nerlynx-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Nerlynx — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/nerlynx-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
 
 ## Vastuuvapauslauseke
 

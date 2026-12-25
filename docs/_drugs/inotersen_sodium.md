@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB14713
 monitor_inn: "Inotersen"
 predicted_indications: ["acute intermittent porphyria", "appendicitis", "IgG4-related pachymeningitis", "IgG4-related retroperitoneal fibrosis", "non-infectious meningitis", "peritonitis", "infectious meningitis", "IgG4-related aortitis", "IgG4-related mesenteritis", "eosinophilic angiocentric fibrosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Inotersen Sodium: ennustettu uusi käyttöaihe Akuutti ajoittainen porfyria (acute intermittent porphyria) (näytön taso L5). Alkuperäinen käyttöaihe: Amyloidosis"
 ---
 
@@ -83,6 +83,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-inotersen_sodium-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tegsedi-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004782), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tegsedi on tarkoitettu vaiheen 1 tai vaiheen 2 polyneuropatian hoitoon aikuispotilaille, joilla on perinnöllinen transtyretiinivälitteinen amyloidoosi (hATTR).
+
+Lähde: [Tegsedi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tegsedi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004782; valmistetiedot päivitetty 04/06/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-inotersen_sodium-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Tästä raportista varten koottu aineisto ei sisällä varoituksia, vasta-aiheita tai yhteisvaikutustietoja. Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -106,11 +118,12 @@ Ennusteeseen liittyvä huomio: inotersiinin tiedetään aiheuttavan trombosytope
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-12-21 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537) |
+| 2026-12-25 | Tegsedi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tegsedi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tegsedi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

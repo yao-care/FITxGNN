@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NIRAPARIB"
 predicted_indications: ["epiglottis neoplasm", "cystic neoplasm", "benign neoplasm of hypopharynx", "benign neoplasm of tongue", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "tumor of testis and paratestis", "inner ear neoplasm", "pre-malignant neoplasm", "schwannoma of jugular foramen"]
 description: "Niraparib: ennustettu uusi käyttöaihe Epiglottis neoplasm (näytön taso L5). Alkuperäinen käyttöaihe: Fallopian Tube Neoplasms"
@@ -112,6 +112,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-niraparib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Zejula-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004249), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Zejula on tarkoitettu käytettäväksi:
+> • monoterapiana edennyttä epiteelistä (FIGO-asteet III ja IV) korkean pahanlaatuisuusasteen (high grade) munasarja-, munanjohdin- tai primaaria peritoneaalista syöpää sairastavien aikuispotilaiden ylläpitohoitoon, kun päättyneellä platinapohjaisella ensilinjan solunsalpaajahoidolla on saavutettu edelleen jatkuva (täydellinen tai osittainen) hoitovaste.
+> • monoterapiana uusiutunutta platinaherkkää korkean pahanlaatuisuusasteen (high grade) seroosia epiteelistä munasarja-, munanjohdin- tai primaaria peritoneaalista syöpää sairastavien aikuispotilaiden ylläpitohoitoon, kun platinapohjaisella solunsalpaajahoidolla on saavutettu (täydellinen tai osittainen) hoitovaste.
+
+Lähde: [Zejula — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/zejula-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004249; valmistetiedot päivitetty 10/06/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-niraparib-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -173,6 +187,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Suomessa kummatkin myyntiluvat on peruttu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Selvitys myyntilupien peruuntumisen syistä ja nykyisestä saatavuudesta Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Zejula (niraparib) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d) |
+| 2026-12-25 | Zejula-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Zejula — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/zejula-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

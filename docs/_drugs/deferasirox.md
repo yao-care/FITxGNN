@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 132
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DEFERASIROX"
 predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "dermatofibrosarcoma protuberans"]
 description: "Deferasirox: ennustettu uusi käyttöaihe HIV-infektio (HIV infectious disease) (näytön taso L4). Alkuperäinen käyttöaihe: Iron Overload"
@@ -97,6 +97,22 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-deferasirox-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Deferasirox Accord-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005156), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Deferasirox Accord on tarkoitettu käytettäväksi tiheistä verensiirroista johtuvan raudan liikavarastoitumisen (- 7 ml/kg punasoluja kuukaudessa) hoitoon 6-vuotiaille tai sitä vanhemmille potilaille, joilla on beeta-talassemia major.
+> Deferasirox Accord on tarkoitettu käytettäväksi verensiirroista johtuvan raudan liikavarastoitumisen hoitoon myös silloin kun deferoksamiinihoito on kontraindikoitu tai riittämätön seuraavissa potilasryhmissä:
+> - 2–5-vuotiaat pediatriset potilaat, joilla on beeta-talassemia major ja usein annettavista verensiirroista johtuvaa raudan liikavarastoitumista (- 7 ml/kg punasoluja kuukaudessa),
+> - yli 2-vuotiaat pediatriset ja aikuiset potilaat, joilla on beeta-talassemia major ja harvoin annettavista verensiirroista johtuvaa raudan liikavarastoitumista (&lt; 7 ml/kg punasoluja kuukaudessa),
+> - yli 2-vuotiaat pediatriset ja aikuiset potilaat, joilla on jokin muu anemia.
+
+Lähde: [Deferasirox Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/deferasirox-accord-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005156; valmistetiedot päivitetty 20/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-deferasirox-1 -->
+
 ## Turvallisuushuomioita
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut saatavilla tätä raporttia varten, joten ne tulee tarkistaa valmisteyhteenvedosta.
@@ -149,6 +165,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”koska kaikki myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 3 myyntilupaa (Deferasirox Mylan (EMEA/H/C/005014), Deferasirox Accord (EMEA/H/C/005156), Exjade (EMEA/H/C/000670)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
+| 2026-12-25 | Deferasirox Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Deferasirox Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/deferasirox-accord-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

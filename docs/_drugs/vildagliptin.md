@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 471
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VILDAGLIPTIN"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Vildagliptin: ennustettu uusi käyttöaihe Classic stiff person syndrome (näytön taso L5). Alkuperäinen käyttöaihe: Diabetes Mellitus, Type 2"
@@ -112,6 +112,20 @@ Lisäksi luettelossa on muita metformiinin kanssa yhdistettyjä valmisteita, kut
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-vildagliptin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Galvus-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000771), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Vildagliptiini on tarkoitettu käytettäväksi ruokavaliohoidon ja liikunnan lisänä parantamaan sokeritasapainoa aikuisilla, joilla on tyypin 2 diabetes mellitus:
+> • monoterapiana potilaille, jotka eivät siedä metformiinia tai joille metformiini on vasta-aiheinen.
+> • yhdessä muiden diabeteksen hoitoon käytettävien lääkevalmisteiden kanssa, mukaan lukien insuliini, silloin kun näitä valmisteita käyttämällä ei saavuteta riittävää sokeritasapainoa (ks.
+
+Lähde: [Galvus — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/galvus-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000771; valmistetiedot päivitetty 19/02/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-vildagliptin-1 -->
+
 ## Turvallisuushuomioita
 
 Aineistossa ei ole luotettavia tietoja varoituksista tai vasta-aiheista. Tarkista ne valmisteyhteenvedosta.
@@ -180,6 +194,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Icandra ja Vildagliptin / Metformin hydrochloride Accord: voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
 | 2026-12-01 | „Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi luettelossa on muita metformiinin kanssa yhdistettyjä valmisteita, kuten Icandra j…“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Galvus-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Galvus — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/galvus-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

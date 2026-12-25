@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Dalbavancin"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "otitis externa", "ophthalmic herpes zoster", "infectious mononucleosis", "orbital cellulitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dalbavancin: ennustettu uusi käyttöaihe Infektion jälkeinen vaskuliitti (postinfectious vasculitis) (näytön taso L5). Alkuperäinen käyttöaihe: Soft Tissue Infections"
 ---
 
@@ -91,6 +91,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-dalbavancin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Xydalba-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002840), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Xydalba on tarkoitettu ihon ja ihorakenteiden akuuttien bakteeri-infektioiden (ABSSSI) hoitoon aikuisille ja pediatrisille potilaille heti syntymästä lähtien (ks. kohdat 4.4 ja 5.1).
+> Viralliset ohjeet koskien bakteerilääkkeiden tarkoituksenmukaista käyttöä on otettava huomioon.
+
+Lähde: [Xydalba — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/xydalba-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002840; valmistetiedot päivitetty 20/11/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-dalbavancin-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkeyhteisvaikutukset** (kolme kohtalaista yhteisvaikutusta):
@@ -119,11 +132,12 @@ Muuta turvallisuustietoa saa valmisteyhteenvedosta.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Dalvance (dalbavancin) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b4674d8-4d1e-4728-8465-d42ada33fa5c) |
+| 2026-12-25 | Xydalba-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Xydalba — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/xydalba-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

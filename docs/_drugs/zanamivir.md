@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 476
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ZANAMIVIR"
 predicted_indications: ["pyelonephritis", "disorder of tyrosine metabolism"]
 description: "Zanamivir: ennustettu uusi käyttöaihe Pyelonephritis (näytön taso L5). Alkuperäinen käyttöaihe: Influenza, Human"
@@ -88,6 +88,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-zanamivir-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Dectova-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004102), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Dectova on tarkoitettu komplisoituneen ja potentiaalisesti henkeä uhkaavan influenssa A- tai influenssa B -virusinfektion hoitoon aikuisilla ja lapsilla (6 kuukautta täyttäneillä), kun:
+> • Potilaan influenssaviruksen tiedetään tai epäillään olevan resistentti muille influenssalääkkeille kuin tsanamiviirille ja/tai
+> • Muut influenssan hoitoon käytettävät viruslääkkeet, mukaan lukien inhaloitava tsanamiviiri, eivät sovellu kyseiselle potilaalle.
+
+Lähde: [Dectova — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dectova-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004102; valmistetiedot päivitetty 10/11/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-zanamivir-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeyhteisvaikutukset:** Tietokannasta löytyi 8 mahdollista yhteisvaikutusta. Ainoa luokiteltu on kohtalainen: inhaloitava nopeavaikutteinen ihmisinsuliini. Vakavuusluokaltaan tuntemattomia ovat klaritromysiini, loratadiini, montelukasti, ketotifeeni, feksofenadiini, ibuprofeeni ja diklofenaakki.
@@ -132,6 +146,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Arviota siitä, onko valmiste ylipäätään saatavilla Suomessa myyntiluvan peruutuksen jälkeen” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Dectova (EMEA/H/C/004102) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Relenza (zanamivir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4e68930-4e6d-4d27-b1f0-abf60d12e28d) |
+| 2026-12-25 | Dectova-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Dectova — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/dectova-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

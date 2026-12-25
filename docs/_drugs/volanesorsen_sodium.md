@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB15067
 monitor_inn: "Volanesorsen"
 predicted_indications: ["megaloblastic anemia (disease)", "sclerosing cholangitis", "sickle cell disease and related diseases", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-hemoglobin c disease syndrome", "sickle cell-hemoglobin d disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "sickle cell-hemoglobin E disease syndrome", "meningococcal infection", "paroxysmal nocturnal hemoglobinuria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Volanesorsen Sodium: ennustettu uusi käyttöaihe Megaloblastic anemia (disease) (näytön taso L5). Alkuperäinen käyttöaihe: Hyperlipoproteinemia Type I"
 ---
 
@@ -79,6 +79,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-volanesorsen_sodium-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Waylivra-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004538), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Waylivra on tarkoitettu lisähoidoksi ruokavalion rinnalle aikuispotilaille, joilla on geneettisesti vahvistettu familiaalinen kylomikronemia ja suuri haimatulehduksen riski ja jotka eivät ole saaneet riittävää vastetta ruokavalioon ja triglyseridejä alentavaan hoitoon.
+
+Lähde: [Waylivra — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/waylivra-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004538; valmistetiedot päivitetty 23/03/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-volanesorsen_sodium-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta. Tässä raportissa käytetyssä aineistossa ei ole saatavilla varoituksia, vasta-aiheita eikä lääkeyhteisvaikutustietoja.
@@ -100,11 +112,12 @@ Ennuste perustuu pelkästään laskennalliseen malliin. Mekanistista yhteyttä e
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-12-21 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3544989 (volanesorsen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3544989) |
+| 2026-12-25 | Waylivra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Waylivra — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/waylivra-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

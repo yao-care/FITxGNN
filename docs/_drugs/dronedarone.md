@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 147
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DRONEDARONE"
 predicted_indications: ["stroke disorder", "ABri amyloidosis", "cerebrovascular disorder", "brain stem infarction", "sick sinus syndrome 2, autosomal dominant", "duodenal obstruction", "cerebral artery occlusion", "sarcoglycanopathy", "Wildervanck syndrome"]
 description: "Dronedarone: ennustettu uusi käyttöaihe Aivohalvaus (stroke disorder) (näytön taso L4). Alkuperäinen käyttöaihe: Atrial Fibrillation"
@@ -91,6 +91,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-dronedarone-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Multaq-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001043), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> MULTAQ on tarkoitettu sinusrytmin ylläpitämiseen rytmin onnistuneen kääntymisen jälkeen aikuisille, kliinisesti vakaille potilaille, joilla ilmenee kohtauksittaista tai jatkuvaa eteisvärinää.
+> Turvallisuusprofiilin vuoksi (ks. kohdat 4.3 ja 4.4) MULTAQ-valmistetta tulee määrätä vasta, kun muita hoitovaihtoehtoja on harkittu.
+
+Lähde: [Multaq — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/multaq-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001043; valmistetiedot päivitetty 31/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-dronedarone-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Lääkeyhteisvaikutukset:** Yhteisvaikutustietokannassa on yhteensä 100 yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat muun muassa:
@@ -129,6 +142,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-12 | Taulukko: Multaq (EMEA/H/C/001043) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Multaq (dronedarone) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3bd4006a-8bad-4909-ac6d-b6d84390155c) |
+| 2026-12-25 | Multaq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Multaq — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/multaq-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

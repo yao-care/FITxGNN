@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB14723
 monitor_inn: "Larotrectinib"
 predicted_indications: ["multiple endocrine neoplasia", "HER2 positive breast carcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Larotrectinib Sulfate: ennustettu uusi käyttöaihe Multippeli endokriininen neoplasia (multiple endocrine neoplasia) (näytön taso L5). Alkuperäinen käyttöaihe: Abdominal Neoplasms"
 ---
 
@@ -84,6 +84,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-larotrectinib_sulfate-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Vitrakvi-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004919), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> VITRAKVI on tarkoitettu monoterapiana aikuisten ja lasten kiinteiden kasvaimien hoitoon potilaille, joiden kasvaimessa on neurotrofinen tyrosiinireseptorikinaasi (NTRK) fuusiogeeni, kun
+> - sairaus on paikallisesti edennyt, metastasoitunut tai kun leikkaus todennäköisesti johtaa vakaviin haittoihin ja
+
+Lähde: [Vitrakvi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vitrakvi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004919; valmistetiedot päivitetty 04/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-larotrectinib_sulfate-1 -->
+
 ## Turvallisuushuomioita
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -105,11 +118,12 @@ Mikään esitetty tutkimus ei tutki larotrektinibia suoraan multippelissa endokr
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Vitrakvi (larotrectinib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd) |
+| 2026-12-25 | Vitrakvi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Vitrakvi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vitrakvi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

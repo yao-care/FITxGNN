@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 329
 evidence_level: L2
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "panobinostat"
 predicted_indications: ["myeloid leukemia"]
 description: "Panobinostat: ennustettu uusi käyttöaihe Myeloinen leukemia (myeloid leukemia) (näytön taso L2). Alkuperäinen käyttöaihe: Multiple Myeloma"
@@ -114,6 +114,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 | Seurattavat parametrit | Verenkuva, maksa- ja munuaisarvot, elektrolyytit |
 | Käsittelyn suojaus | Noudatettava sytotoksisten lääkkeiden käsittelyohjeita |
 
+<!-- review:begin fi-lsmpc-20261225-panobinostat-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Farydak-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003725), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Farydak on tarkoitettu käytettäväksi yhdessä bortetsomibin ja deksametasonin kanssa uusiutunutta ja/tai refraktorista multippelia myeloomaa sairastaville aikuispotilaille, jotka ovat saaneet ainakin kahta edeltävää hoitoa mukaan lukien bortetsomibi ja immunomodulaattori.
+
+Lähde: [Farydak — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/farydak-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003725; valmistetiedot päivitetty 01/10/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-panobinostat-1 -->
+
 ## Turvallisuushuomioita
 
 Varoituksista ja vasta-aiheista ei ole koottuja tietoja, joten niiden osalta on tutustuttava valmisteyhteenvetoon.
@@ -155,6 +167,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-12 | Taulukko: Farydak (EMEA/H/C/003725) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
+| 2026-12-25 | Farydak-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Farydak — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/farydak-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

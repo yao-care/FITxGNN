@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 328
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Panitumumab: ennustettu uusi käyttöaihe Lääkkeen aiheuttama osteoporoosi (näytön taso L5). Alkuperäinen käyttöaihe: Paksu- ja peräsuolen kasvaimet (kolorektaalikasvaimet)"
 monitor_inn: "PANITUMUMAB"
 predicted_indications: ["drug-induced osteoporosis", "severe nonproliferative diabetic retinopathy"]
@@ -92,6 +92,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-panitumumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Vectibix-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000741), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Vectibix on tarkoitettu aikuisille potilaille villin tyypin RAS-geeniä ilmentävän metastasoituneen kolorektaalisyövän hoitoon:
+> • ensilinjan hoitona yhdessä FOLFOX- tai FOLFIRI-yhdistelmän kanssa
+> • toisen linjan hoitona yhdessä FOLFIRI-yhdistelmän kanssa potilaille, jotka ovat saaneet ensilinjan hoitona fluoropyrimidiinipohjaista solunsalpaajahoitoa (ilman irinotekaania)
+> • ainoana lääkkeenä, kun fluoropyrimidiiniä, oksaliplatiinia ja irinotekaania sisältävä solunsalpaajahoito on osoittautunut tehottomaksi.
+
+Lähde: [Vectibix — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vectibix-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000741; valmistetiedot päivitetty 07/05/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-panitumumab-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -152,6 +167,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Vectibix (EMEA/H/C/000741) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Vectibix (panitumumab) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0fa4bca-f245-4d92-ae29-b0c630a315c2) |
+| 2026-12-25 | Vectibix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Vectibix — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vectibix-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

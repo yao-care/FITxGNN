@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 227
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "INCLISIRAN"
 predicted_indications: ["potassium deficiency disease", "esophageal disease", "atypical coarctation of aorta", "migraine disorder", "non-syndromic esophageal malformation", "migraine with brainstem aura", "aortic malformation", "esophageal ulcer", "Raynaud disease"]
 description: "Inclisiran: ennustettu uusi käyttöaihe Kaliumin puutostila (potassium deficiency disease) (näytön taso L5). Alkuperäinen käyttöaihe: Hypercholesterolemia"
@@ -105,6 +105,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-inclisiran-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Leqvio-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005333), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Leqvio on tarkoitettu käytettäväksi ruokavaliohoidon lisänä aikuisille, joilla on primaarinen hyperkolesterolemia (heterotsygoottinen familiaalinen tai ei-familiaalinen) tai sekamuotoinen dyslipidemia, sekä 12-vuotiaille ja sitä vanhemmille pediatrisille potilaille, joilla on heterotsygoottinen familiaarinen hyperkolesterolemia (HeFH):
+> • yhdessä statiinin tai statiinin ja muiden lipidipitoisuuksia laskevien hoitojen kanssa, jos potilaan LDL-kolesteroliarvotavoitetta ei saavuteta suurimmalla siedetyllä statiiniannoksella, tai
+> • ainoana lääkkeenä tai yhdessä muiden lipidipitoisuuksia laskevien hoitojen kanssa, jos potilas ei siedä statiineja tai statiinit ovat vasta-aiheisia.
+
+Lähde: [Leqvio — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/leqvio-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005333; valmistetiedot päivitetty 18/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-inclisiran-1 -->
+
 ## Turvallisuushuomiot
 
 Tämän raportin tietojen perusteella ei ole saatavilla vahvistettuja varoituksia, vasta-aiheita tai yhteisvaikutustietoja. Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -141,6 +155,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Huomaa: tämä myyntilupa on tilaltaan peruutettu, eikä voimassa olevia myyntilupia ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
 | 2026-11-24 | Seuraavat vaiheet: myyntilupa ei ole peruttu (Leqvio EMEA/H/C/005333 voimassa) | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Leqvio-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Leqvio — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/leqvio-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

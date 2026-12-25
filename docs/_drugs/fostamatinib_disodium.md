@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB12010
 monitor_inn: "Fostamatinib"
 predicted_indications: ["autosomal thrombocytopenia with normal platelets", "non-syndromic esophageal malformation"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Fostamatinib Disodium: ennustettu uusi käyttöaihe Autosomaalinen trombosytopenia normaaleilla verihiutaleilla (autosomal thrombocytopenia with normal platelets) (näytön taso L5)."
 ---
 
@@ -81,6 +81,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-fostamatinib_disodium-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tavlesse-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005012), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> TAVLESSE on tarkoitettu aikuisten potilaiden kroonisen immunotrombosytopenian (ITP:n) hoitoon, kun muut hoidot eivät tehoa (ks. kohta 5.1).
+
+Lähde: [Tavlesse — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tavlesse-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005012; valmistetiedot päivitetty 02/12/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-fostamatinib_disodium-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot, kuten varoitukset ja vasta-aiheet, on tarkistettava valmisteyhteenvedosta. Lääkeyhteisvaikutuksia ei löytynyt kootusta aineistosta.
@@ -99,6 +111,19 @@ Ennusteelle ei ole kliinistä eikä kirjallisuusnäyttöä (taso L5). Ennustettu
 - Vaikutusmekanismin tietojen täydentämistä (DrugBank)
 - Alkuperäisen käyttöaiheen tietueen tarkistamista
 - Ennustetun taudin määritelmän selventämistä ja prekliinistä tai kliinistä näyttöä
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Tavlesse-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tavlesse — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tavlesse-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

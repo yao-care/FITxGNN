@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 460
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "UPADACITINIB"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
 description: "Upadacitinib: ennustettu uusi käyttöaihe Colobomatous microphthalmia-rhizomelic dysplasia syndrome (näytön taso L5). Alkuperäinen käyttöaihe: Arthritis, Rheumatoid"
@@ -88,6 +88,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-upadacitinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Rinvoq-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004760), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Nivelreuma
+> RINVOQ on tarkoitettu keskivaikean tai vaikean aktiivisen nivelreuman hoitoon aikuispotilaille, joilla vähintään yksi tautiprosessiin vaikuttava reumalääke on tuottanut riittämättömän vasteen tai ollut huonosti siedetty. RINVOQ-valmistetta voidaan käyttää ainoana lääkkeenä tai yhdessä metotreksaatin kanssa.
+
+Lähde: [Rinvoq — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rinvoq-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004760; valmistetiedot päivitetty 03/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-upadacitinib-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Varoituksista ja vasta-aiheista ei ole saatavilla tietoa tässä aineistossa. Tarkista turvallisuustiedot valmisteyhteenvedosta.
@@ -137,6 +150,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa on vain peruutettu myyntilupa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Myyntilupatilanteen selvittäminen (peruutettu myyntilupa Suomessa)” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
+| 2026-12-25 | Rinvoq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Rinvoq — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rinvoq-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

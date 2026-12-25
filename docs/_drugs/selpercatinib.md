@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 398
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SELPERCATINIB"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine with brainstem aura"]
 description: "Selpercatinib: ennustettu uusi käyttöaihe Keuhkoverenpainetauti (pulmonary hypertension) (näytön taso L5). Alkuperäinen käyttöaihe: Carcinoma, Non-Small-Cell Lung"
@@ -96,6 +96,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 | Seurantaparametrit | Katso valmisteyhteenvedon varoitukset ja huomautukset |
 | Käsittelysuojaus | Katso valmisteyhteenvedon varoitukset ja huomautukset |
 
+<!-- review:begin fi-lsmpc-20261225-selpercatinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Retsevmo-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005375), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Retsevmo on tarkoitettu monoterapiaksi aikuispotilaille, joilla on
+> – pitkälle edennyt RET-fuusiopositiivinen ei-pienisoluinen keuhkosyöpä, jota ei ole hoidettu aikaisemmin RET-estäjällä. Biomarkkereihin perustuva potilasvalinta, katso kohta 4.2.
+
+Lähde: [Retsevmo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/retsevmo-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005375; valmistetiedot päivitetty 14/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-selpercatinib-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Lääkeaineyhteisvaikutukset:** Yhteisvaikutustietoja löytyi yhteensä 100 kappaletta. Keskeisiä esimerkkejä:
@@ -143,6 +156,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”koska myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Retsevmo (EMEA/H/C/005375) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Retevmo (selpercatinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828) |
+| 2026-12-25 | Retsevmo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Retsevmo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/retsevmo-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 335
 evidence_level: L1
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PEGINTERFERON ALFA-2A"
 predicted_indications: ["hepatitis E virus infection", "hepatitis A virus infection", "hepatitis, viral, animal", "Omsk hemorrhagic fever", "Kyasanur forest disease", "heart conduction disease", "heart neoplasm", "heart valve disease", "congenital anomaly of ventricular septum"]
 description: "Peginterferon Alfa-2A: ennustettu uusi käyttöaihe Hepatitis E virus infection (näytön taso L1). Alkuperäinen käyttöaihe: Hepatitis C, Chronic"
@@ -128,6 +128,19 @@ Valmisteen saatavuus Suomessa on siksi selvitettävä erikseen.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Pegasys-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000395), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Polysytemia vera
+> Pegasys on tarkoitettu monoterapiana polysytemia veran hoitoon aikuisille.
+
+Lähde: [Pegasys — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/pegasys-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000395; valmistetiedot päivitetty 22/09/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
 ## Sytotoksisuus
 
 Peginterferoni alfa-2a ei ole perinteinen sytotoksinen solunsalpaaja, mutta se on käyttöaiheidensa (aito punasolutauti, essentiaalinen trombosytemia) vuoksi myös myeloproliferatiivisissa kasvaimissa käytettävä lääke. Tähän lääkkeeseen ei ole saatavilla yksityiskohtaisia sytotoksisuustietoja. Katso valmisteyhteenvedon varoitukset ja varotoimet. Interferoniluokan lääkkeille tyypillisiä haittoja ovat sytopenia, masennus ja kilpirauhasen toimintahäiriöt, joten verenkuvan, maksa-arvojen ja kilpirauhasarvojen seuranta on tarpeen.
@@ -194,6 +207,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntilupa on tilassa "peruutettu", eikä voimassa olevia myyntilupia ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Valmisteen myyntilupa on kuitenkin Suomessa peruutettu, joten saatavuus on rajoite” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Pegasys (peginterferon alfa-2a) prescribing information, pharmaand GmbH](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916) |
+| 2026-12-25 | Pegasys-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Pegasys — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/pegasys-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "GLUCARPIDASE"
 predicted_indications: ["diabetic cataract", "diabetic retinopathy", "craniostenosis cataract", "tetanic cataract", "diabetes mellitus type 2 associated cataract", "immature cataract", "mature cataract", "nuclear senile cataract", "cortical cataract", "senile cataract"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Glucarpidase: ennustettu uusi käyttöaihe Diabeettinen kaihi (diabetic cataract) (näytön taso L5). Alkuperäinen käyttöaihe: Metabolic Side Effects of Drugs and Substances"
 ---
 
@@ -80,6 +80,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-glucarpidase-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Voraxaze-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005467), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Voraxazen käyttöaihe on toksisen plasman metotreksaattipitoisuuden pienentäminen aikuisilla ja lapsilla (vähintään 28 päivän ikäisillä), joilla metotreksaatin eliminaatio on hidastunut tai joilla on metotreksaattitoksisuuden riski.
+
+Lähde: [Voraxaze — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/voraxaze-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005467; valmistetiedot päivitetty 07/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-glucarpidase-1 -->
+
 ## Turvallisuusnäkökohdat
 
 **Yhteisvaikutukset:** Tietoja on kerätty 8 kohtalaisen tason yhteisvaikutuksesta. Vuorovaikutuksia on seuraavien lääkeaineiden kanssa:
@@ -112,11 +124,12 @@ Ennusteelle ei ole kliinistä eikä kirjallisuusnäyttöä, eikä lääkkeen vai
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Voraxaze (glucarpidase) prescribing information, BTG International Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acaef5a6-b740-40e3-8ffe-74a75c74745c) |
+| 2026-12-25 | Voraxaze-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Voraxaze — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/voraxaze-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

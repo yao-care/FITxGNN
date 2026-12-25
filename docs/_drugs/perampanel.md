@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 341
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PERAMPANEL"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Perampanel: ennustettu uusi käyttöaihe Beta-ketothiolase deficiency (näytön taso L5). Alkuperäinen käyttöaihe: Epilepsies, Partial"
@@ -109,6 +109,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-perampanel-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Fycompa-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002434), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Fycompa (perampaneeli) on tarkoitettu seuraavien häiriöiden liitännäishoitoon:
+> - vähintään 4-vuotiaiden potilaiden paikallisalkuiset (toissijaisesti yleistyneet tai yleistymättömät) kohtaukset
+> - vähintään 7-vuotiaiden, idiopaattista yleistynyttä epilepsiaa sairastavien potilaiden primaaristi yleistyneet toonis-klooniset kohtaukset.
+
+Lähde: [Fycompa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/fycompa-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002434; valmistetiedot päivitetty 10/07/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-perampanel-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Lääkeinteraktiot:** Tietokannasta löytyi yhteensä 56 interaktiota. Esimerkkejä kohtalaisen tason interaktioista: morfiini, deksametasoni, kodeiini, hydrokodoni, metoklopramidi, prometatsiini, etanoli, dronabinoli, nabiloni, klorokiini ja hydroksiklorokiini. Klaritromysiini on lievä interaktio. Useat näistä liittyvät keskushermostoa lamaavaan vaikutukseen.
@@ -155,6 +169,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lupa on peruutettu, joten voimassa olevia myyntilupia ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”koska Fycompa-lupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
+| 2026-12-25 | Fycompa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Fycompa — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/fycompa-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

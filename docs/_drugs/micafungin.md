@@ -5,7 +5,7 @@ parent: Kohtalainen näyttö (L3-L4)
 nav_order: 290
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Micafungin: ennustettu uusi käyttöaihe Virtsatieinfektio (näytön taso L3). Alkuperäinen käyttöaihe: Kandidiaasi"
 monitor_inn: "MICAFUNGIN"
 predicted_indications: ["urinary tract infection (disease)"]
@@ -91,6 +91,22 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-micafungin-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Mycamine-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000734), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Mycamine on tarkoitettu seuraaviin käyttöaiheisiin:
+> Aikuiset, ≥ 16-vuotiaat nuoret sekä iäkkäät potilaat:
+> - Invasiivisen kandidiaasin hoito.
+> - Ruokatorven kandidiaasin hoito potilailla, joilla laskimonsisäinen hoito on tarkoituksenmukaista.
+> - Candida-infektion estohoito allogeenista hematopoieettista kantasolusiirtohoitoa saavilla potilailla tai potilailla, joilla odotetaan olevan neutropeniaa (absoluuttinen neutrofiilien määrä &lt; 500 solua / µl) vähintään 10 vuorokauden ajan.
+
+Lähde: [Mycamine — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mycamine-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000734; valmistetiedot päivitetty 13/10/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-micafungin-1 -->
+
 ## Turvallisuushuomiot
 
 **Lääkeyhteisvaikutukset** (5 kohtalaista yhteisvaikutusta):
@@ -143,6 +159,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”koska voimassa olevaa myyntilupaa ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Mycamine (EMEA/H/C/000734 (peruutettu)) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
+| 2026-12-25 | Mycamine-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Mycamine — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/mycamine-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

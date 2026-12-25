@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "OFATUMUMAB"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ofatumumab: ennustettu uusi käyttöaihe Follikulaarinen lymfooma (näytön taso L2). Alkuperäinen käyttöaihe: Relapsoiva-remittoiva multippeliskleroosi"
 ---
 
@@ -112,6 +112,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 Kesimpta-valmisteen myyntilupa kattaa vain MS-taudin. Follikulaarinen lymfooma ei kuulu hyväksyttyihin käyttöaiheisiin.
 
+<!-- review:begin fi-lsmpc-20261225-ofatumumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Kesimpta-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005410), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Kesimpta on tarkoitettu relapsoivan MS-taudin (RMS) hoitoon aikuispotilailla, joilla tauti on aktiivinen kliinisten tai kuvantamisella havaittujen piirteiden perusteella (ks. kohta 5.1).
+
+Lähde: [Kesimpta — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kesimpta-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005410; valmistetiedot päivitetty 10/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ofatumumab-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Valmisteyhteenvedon varoituksia ja vasta-aiheita ei ole tässä aineistossa. Lisätietoja saa valmisteyhteenvedosta.
@@ -152,6 +164,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
 | 2026-12-01 | „&#124; Lupien määrä &#124; 1 keskitetty myyntilupa (EMEA/H/C) &#124;“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Kesimpta-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Kesimpta — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/kesimpta-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "FOSAPREPITANT"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "pneumocystosis", "leprosy", "Cryptococcal meningitis", "multiple endocrine neoplasia", "intracranial abscess", "retinitis", "Plasmodium falciparum malaria", "echinococcus granulosus infectious disease", "hyperargininemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fosaprepitant: ennustettu uusi käyttöaihe Nefrogeeninen sopimattoman antidiureesin oireyhtymä (nephrogenic syndrome of inappropriate antidiuresis) (näytön taso L5). Alkuperäinen käyttöaihe: Vomiting"
 ---
 
@@ -80,6 +80,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-fosaprepitant-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Ivemend-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000743), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Pahoinvoinnin ja oksentelun ehkäisyyn voimakkaasti ja kohtalaisesti pahoinvointia aiheuttavan syöpäsairauksien solunsalpaajalääkityksen yhteydessä aikuisille ja vähintään 6 kuukauden ikäisille pediatrisille potilaille.
+> IVEMEND 150 mg annetaan yhdistelmähoidon osana (ks. kohta 4.2).
+
+Lähde: [Ivemend — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ivemend-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000743; valmistetiedot päivitetty 01/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-fosaprepitant-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeaineyhteisvaikutukset**: Yhteisvaikutustietokannasta löytyi yhteensä 100 yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat muun muassa eliglustaatti ja naloksegoli. Keskivaikeiksi (Moderate) luokiteltuja ovat muun muassa deksametasoni, hydrokortisoni, betametasoni, budesonidi, triamsinoloni, klaritromysiini, simetidiini, pioglitatsoni, glimepiridi, nateglinidi, saksagliptiini, rabepratsoli, lansopratsoli, mikonatsoli, dronabinoli, alosetroni ja naldemediini.
@@ -102,11 +115,12 @@ Muuten turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Navitrux (fosaprepitant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a41b7c3a-1376-43a7-b5b9-6ba2eba1e169) |
+| 2026-12-25 | Ivemend-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Ivemend — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/ivemend-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

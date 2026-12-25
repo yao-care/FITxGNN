@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 182
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Everolimus: ennustettu uusi käyttöaihe Liposarkooma (näytön taso L2). Alkuperäinen käyttöaihe: Tuberoosiskleroosi"
 monitor_inn: "EVEROLIMUS"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "prostate embryonal rhabdomyosarcoma"]
@@ -104,6 +104,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-everolimus-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Afinitor-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001038), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Hormonireseptoripositiivinen edennyt rintasyöpä
+> Afinitor on tarkoitettu hormonireseptoripositiivisen, HER-2/neu-negatiivisen, edenneen rintasyövän hoitoon yhdessä eksemestaanin kanssa postmenopausaalisilla naisilla, joilla ei ole oireista viskeraalista sairautta ja joiden tauti uusiutuu tai etenee, kun heitä on hoidettu ei-steroidaalisella aromataasin estäjällä.
+
+Lähde: [Afinitor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/afinitor-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001038; valmistetiedot päivitetty 01/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-everolimus-1 -->
+
 ## Sytotoksisuus
 
 Everolimuusi on syöpälääke (mTOR-estäjä, kohdennettu hoito). Tarkempia toksisuustietoja ei ole tässä aineistossa, joten viitataan valmisteyhteenvedon varoituksiin ja varotoimiin.
@@ -174,6 +187,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa ei ole voimassa olevia myyntilupia, ja t” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Selvitys myyntilupien peruutuksen syistä ja valmisteen saatavuudesta Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-25 | Afinitor-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Afinitor — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/afinitor-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

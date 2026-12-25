@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 403
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Simoctocog Alfa: ennustettu uusi käyttöaihe Pseudo-von Willebrandin tauti (näytön taso L5). Alkuperäinen käyttöaihe: Hemofilia A"
 monitor_inn: "SIMOCTOCOG ALFA"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "fetal and neonatal alloimmune thrombocytopenia", "thrombotic thrombocytopenic purpura"]
@@ -119,6 +119,18 @@ Myyntiluvan haltija on Octapharma AB.
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-simoctocog_alfa-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Vihuma-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004459), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> A-hemofiliaa (synnynnäinen hyytymistekijä VIII:n puutos) sairastavien potilaiden verenvuotojen hoito ja ennaltaehkäisy. Vihuma-valmistetta voidaan käyttää kaikille ikäryhmille.
+
+Lähde: [Vihuma — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vihuma-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004459; valmistetiedot päivitetty 21/03/2023; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-simoctocog_alfa-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Tarkempia turvallisuustietoja (varoitukset, vasta-aiheet, yhteisvaikutukset) ei ollut saatavilla. Katso turvallisuustiedot valmisteyhteenvedosta.
@@ -165,6 +177,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntiluvan peruutuksen syiden ja valmisteen saatavuuden selvittäminen Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Vihuma (EMEA/H/C/004459), Nuwiq (EMEA/H/C/002813)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL2108319 (simoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108319) |
+| 2026-12-25 | Vihuma-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Vihuma — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/vihuma-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

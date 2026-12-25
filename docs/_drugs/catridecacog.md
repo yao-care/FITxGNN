@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 101
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Catridecacog: ennustettu uusi käyttöaihe Primaarinen verihiutaleiden vapautumishäiriö (näytön taso L5). Alkuperäinen käyttöaihe: Perinnölliset hyytymishäiriöt"
 monitor_inn: "CATRIDECACOG"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia"]
@@ -88,6 +88,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-catridecacog-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti NovoThirteen-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002284), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Pitkäaikainen verenvuotojen ehkäisy potilaille, joilla on synnynnäinen hyytymistekijä XIII A-alayksikön puutos.
+> Läpivuotojen hoito säännöllisen estohoidon aikana.
+
+Lähde: [NovoThirteen — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/novothirteen-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002284; valmistetiedot päivitetty 21/03/2022; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-catridecacog-1 -->
+
 ## Turvallisuushuomioita
 
 Turvallisuustietoja varten tutustu valmisteyhteenvetoon. Raporttia varten koottu aineisto ei sisältänyt varoituksia, vasta-aiheita eikä tunnistettuja yhteisvaikutuksia.
@@ -130,6 +143,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Kliinisiä tutkimuksia tai julkaisuja ei ole, mekanistinen yhteys on heikko ja välillinen, eikä valmisteella ole voimassa olevaa myyntilupaa ” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”koska myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella ChEMBL-tietokannasta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [ChEMBL CHEMBL2108282 (catridecacog): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108282) |
+| 2026-12-25 | NovoThirteen-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [NovoThirteen — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/novothirteen-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

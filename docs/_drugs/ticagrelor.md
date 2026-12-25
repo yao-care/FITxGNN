@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 436
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ticagrelor: ennustettu uusi käyttöaihe Kallonsisäinen valtimokovettumatauti (intracranial arteriosclerosis) (näytön taso L5). Alkuperäinen käyttöaihe: Perifeeriset verisuonisairaudet"
 monitor_inn: "TICAGRELOR"
 predicted_indications: ["intracranial arteriosclerosis", "Monckeberg arteriosclerosis", "priapism", "ischemic disease", "May-Thurner syndrome", "livedo reticularis", "vascular ectasia", "angiodysplasia", "venous thromboembolism"]
@@ -102,6 +102,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-ticagrelor-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Brilique-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001241), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Brilique on tarkoitettu käytettäväksi samanaikaisesti asetyylisalisyylihapon (ASA) kanssa aterotromboottisten tapahtumien ehkäisyyn aikuisilla potilailla, joilla on
+> - akuutti koronaarioireyhtymä (ACS) tai
+
+Lähde: [Brilique — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/brilique-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001241; valmistetiedot päivitetty 18/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ticagrelor-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietämysgraafin mukaiset vasta-aiheet** (ei valmisteyhteenvedon tekstiä): maksan vajaatoiminta, maksasairaus, sappirakon sairaus, kallonsisäinen verenvuoto. Kallonsisäisen verenvuodon vasta-aihe on erityisen merkityksellinen, koska CAPTIVA-tutkimuksessa aivoverenvuoto on yksi päätetapahtumista.
@@ -156,6 +169,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Tämä myyntilupa on tilassa "peruutettu", eikä voimassa olevia lupia ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”almisteen myyntilupa Suomessa on peruutettu, ja v” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Brilinta (ticagrelor) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8) |
+| 2026-12-25 | Brilique-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Brilique — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/brilique-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

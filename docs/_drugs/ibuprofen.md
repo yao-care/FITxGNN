@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "IBUPROFEN"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ibuprofen: ennustettu uusi käyttöaihe Akromesomelinen dysplasia, Hunter-Thompsonin tyyppi (acromesomelic dysplasia, Hunter-Thompson type) (näytön taso L5). Alkuperäinen käyttöaihe: Ductus Arteriosus,…"
 ---
 
@@ -81,6 +81,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-ibuprofen-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Pedea-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000549), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Hemodynaamisesti merkittävän avoimen valtimotiehyen (patent ductus arteriosus) hoitoon ennenaikaisesti vastasyntyneille vauvoille, jotka ovat syntyneet ennen 34. raskausviikkoa.
+
+Lähde: [Pedea — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/pedea-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000549; valmistetiedot päivitetty 25/11/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ibuprofen-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset**: Aineistossa on 100 yhteisvaikutusta, joista tässä esitetään valikoima. Merkittävä (Major) yhteisvaikutus on asetyylisalisyylihapon kanssa. Kohtalaisia (Moderate) yhteisvaikutuksia on mm. kortikosteroidien (beetametasoni, budesonidi, deksametasoni, hydrokortisoni), sulfonyyliureoiden (asetoheksamidi, klooripropamidi, glimepiridi, glipitsidi, glyburidi), eksenatidin, aprepitantin, balsalatsidin, kanamysiinin, levofloksasiinin sekä fenfluramiinin ja deksfenfluramiinin kanssa. Vähäisiä (Minor) ovat famotidiini, ranitidiini ja simetidiini.
@@ -105,11 +117,12 @@ Ennusteen tueksi ei ole kliinisiä tutkimuksia eikä julkaisuja, eikä uskottava
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-20 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
+| 2026-12-25 | Pedea-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Pedea — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/pedea-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

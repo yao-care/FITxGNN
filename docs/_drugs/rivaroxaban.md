@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 384
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RIVAROXABAN"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
 description: "Rivaroxaban: ennustettu uusi käyttöaihe Nivelreuma (rheumatoid arthritis) (näytön taso L5). Alkuperäinen käyttöaihe: Venous Thromboembolism"
@@ -108,6 +108,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-rivaroxaban-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Rivaroxaban Accord-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005279), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Samanaikaisesti pelkän asetyylisalisyylihapon (ASA) tai asetyylisalisyylihapon ja joko klopidogreelin tai tiklopidiinin yhdistelmän kanssa aterotromboottisten tapahtumien ehkäisyyn aikuisille potilaille akuutin sepelvaltimotautikohtauksen jälkeen sydämen biomarkkerien ollessa koholla (ks. kohdat 4.3, 4.4 ja 5.1).
+> Samanaikaisesti asetyylisalisyylihapon (ASA) kanssa aterotromboottisten tapahtumien ehkäisyyn sepelvaltimotautia tai oireista ääreisvaltimotautia sairastaville aikuisille potilaille, joilla on suuri iskeemisen tapahtuman riski.
+
+Lähde: [Rivaroxaban Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rivaroxaban-accord-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005279; valmistetiedot päivitetty 28/08/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-rivaroxaban-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Tietograafin mukaiset vasta-aiheet** (tietämysgraafista johdettu, ei valmisteyhteenvedon tekstiä): maksan vajaatoiminta, munuaissairaus, ureterin märkäinen tulehdus (pyoureter), maksasairaus, sappirakon sairaus ja veren hyytymishäiriö.
@@ -165,6 +178,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi kaikki Suomen myyntiluvat on peruutettu, ja t” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-06 | Poistettu: ”Markkinatilanteen selvittäminen, koska voimassa olevia myyntilupia ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
+| 2026-12-25 | Rivaroxaban Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Rivaroxaban Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/rivaroxaban-accord-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

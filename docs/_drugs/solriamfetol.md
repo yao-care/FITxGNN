@@ -6,7 +6,7 @@ nav_order: 408
 drugbank_id: DB14754
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Solriamfetol"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "insomnia (disease)", "attention deficit hyperactivity disorder, inattentive type", "chondromyxoid fibroma", "specific developmental disorder", "variably protease-sensitive prionopathy", "multiple system atrophy", "postural orthostatic tachycardia syndrome", "disorder of peroxisomal alpha-, beta- and omega-oxidation"]
 description: "Solriamfetol: ennustettu uusi käyttöaihe Tarkkaavuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder) (näytön taso L2). Alkuperäinen käyttöaihe: Narcolepsy"
@@ -106,6 +106,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-solriamfetol-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Sunosi-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004893), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Sunosi on tarkoitettu narkolepsiaa (johon voi liittyä katapleksiaa) sairastavien aikuispotilaiden valvetilan edistämiseen ja liiallisen päiväaikaisen uneliaisuuden vähentämiseen.
+> Sunosi on tarkoitettu valvetilan edistämiseen ja liiallisen päiväaikaisen uneliaisuuden vähentämiseen sellaisille obstruktiivista uniapneaa sairastaville aikuispotilaille, joiden liiallinen päiväaikainen uneliaisuus ei ole parantunut riittävästi obstruktiivisen uniapnean ensisijaisella hoidolla, kuten jatkuvalla positiivisella hengitystiepaineella (CPAP).
+
+Lähde: [Sunosi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sunosi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004893; valmistetiedot päivitetty 27/05/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-solriamfetol-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -137,6 +150,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-12 | Taulukko: Sunosi (EMEA/H/C/004893) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Sunosi (solriamfetol) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab) |
+| 2026-12-25 | Sunosi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Sunosi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sunosi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

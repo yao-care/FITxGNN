@@ -6,7 +6,7 @@ nav_order: 186
 drugbank_id: DB00574
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fenfluramine: ennustettu uusi käyttöaihe Proksimaalinen 16p11.2-mikrodeleetiosyndrooma (näytön taso L5). Alkuperäinen käyttöaihe: Myokloniset epilepsiat"
 monitor_inn: "Fenfluramine"
 predicted_indications: ["proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "obsolete hypertelorism (disease)", "frontorhiny"]
@@ -82,6 +82,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-fenfluramine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Fintepla-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003933), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Fintepla on tarkoitettu Dravet'n oireyhtymään ja Lennox-Gastaut'n oireyhtymään liittyvien kohtausten hoitoon muiden epilepsialääkkeiden lisänä vähintään 2-vuotiailla potilailla.
+
+Lähde: [Fintepla — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/fintepla-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003933; valmistetiedot päivitetty 18/11/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-fenfluramine-1 -->
+
 ## Turvallisuushuomiot
 
 - **Tietämysgraafiin perustuvat vasta-aiheet** (TxGNN/PrimeKG-graafin lääke–tauti-vasta-aihereunat, ei valmisteyhteenvedon teksti): verenpainetauti (hypertensio), päihteiden väärinkäyttö/riippuvuus, tyypin 2 diabetes, tyypin 1 diabetes, diabeettinen ketoasidoosi, glaukooma ja keuhkoverenpainetauti.
@@ -127,6 +139,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntiluvan peruutuksen syyn ja nykyisen saatavuuden selvittäminen Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Fintepla (EMEA/H/C/003933) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Fintepla (fenfluramine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d) |
+| 2026-12-25 | Fintepla-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Fintepla — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/fintepla-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

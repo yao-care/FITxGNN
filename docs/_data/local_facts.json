@@ -21,13 +21,14 @@
   "items_current": 978
  },
  "reviews": {
-  "records": 1375,
-  "pages": 518,
-  "public_pages_with_records": 443,
+  "records": 1769,
+  "pages": 532,
+  "public_pages_with_records": 457,
   "by_action": {
    "annotate": 2,
    "correct": 839,
-   "mechanism": 534
+   "mechanism": 534,
+   "section": 394
   }
  },
  "fhir": {
@@ -50,7 +51,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 4,
+   "r": 5,
    "i": "feline acquired immunodeficiency syndrome"
   },
   {
@@ -59,7 +60,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 16,
-   "r": 1,
+   "r": 2,
    "i": "johon liittyy aivorunkoaura"
   },
   {
@@ -68,7 +69,7 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 4,
+   "r": 5,
    "i": "esotropia"
   },
   {
@@ -77,7 +78,7 @@
    "l": "L4",
    "lt": 14,
    "lv": 14,
-   "r": 4,
+   "r": 5,
    "i": "Apinoiden immuunikatovirusinfektio"
   },
   {
@@ -86,7 +87,7 @@
    "l": "L5",
    "lt": 13,
    "lv": 13,
-   "r": 4,
+   "r": 5,
    "i": "severe nonproliferative diabetic retinopathy"
   },
   {
@@ -95,7 +96,7 @@
    "l": "L2",
    "lt": 13,
    "lv": 12,
-   "r": 3,
+   "r": 4,
    "i": "dermatitis"
   },
   {
@@ -104,7 +105,7 @@
    "l": "L5",
    "lt": 11,
    "lv": 11,
-   "r": 1,
+   "r": 2,
    "i": "Häntäluun hypermobiliteetti"
   }
  ],
@@ -172,7 +173,7 @@
    "l": "L5",
    "lt": 6,
    "lv": 6,
-   "r": 6,
+   "r": 7,
    "i": "opsismodysplasia"
   },
   {
@@ -181,7 +182,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 6,
+   "r": 7,
    "i": "familial visceral myopathy"
   },
   {
@@ -190,7 +191,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 2,
-   "r": 5,
+   "r": 6,
    "i": "Keuhkoverenpainetauti"
   },
   {
@@ -199,7 +200,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "Munuaistiehyeiden asidoosi"
   },
   {
@@ -208,7 +209,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 2,
-   "r": 5,
+   "r": 6,
    "i": "primary hereditary glaucoma"
   },
   {
@@ -217,7 +218,7 @@
    "l": "L2",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "mantle cell lymphoma"
   }
  ],
@@ -227,70 +228,156 @@
   "l": "L1",
   "lt": 5,
   "lv": 5,
-  "r": 4,
+  "r": 5,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Alkuperäinen käyttöaihe (vaahterasiirapp",
-   "d": "2026-12-01"
+   "t": "Zonisamide",
+   "u": "/drugs/zonisamide/",
+   "s": "Zonegran-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "note: Seriini on aminohappo, jonka Maapliv-val",
-   "d": "2026-12-01"
+   "t": "Ziconotide",
+   "u": "/drugs/ziconotide/",
+   "s": "Prialt-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
-   "d": "2026-12-01"
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "Brukinsa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
-   "d": "2026-12-01"
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "Dectova-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aspartic Acid",
-   "u": "/drugs/aspartic-acid/",
-   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
-   "d": "2026-12-01"
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "Brintellix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
    "t": "Vonicog Alfa",
    "u": "/drugs/vonicog-alfa/",
-   "s": "„Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on…",
-   "d": "2026-12-01"
+   "s": "Veyvondi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Volanesorsen Sodium",
+   "u": "/drugs/volanesorsen-sodium/",
+   "s": "Waylivra-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Erivedge-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
    "t": "Vildagliptin",
    "u": "/drugs/vildagliptin/",
-   "s": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi…",
-   "d": "2026-12-01"
+   "s": "Galvus-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
    "t": "Vestronidase Alfa",
    "u": "/drugs/vestronidase-alfa/",
-   "s": "„Lupa on voimassa; valmistaja on Ultragenyx Germany GmbH.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa…",
-   "d": "2026-12-01"
+   "s": "Mepsevii-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "Visudyne-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vernakalant",
+   "u": "/drugs/vernakalant/",
+   "s": "Brinavess-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Venclyxto-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Champix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
   {
    "t": "Vandetanib",
    "u": "/drugs/vandetanib/",
-   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
-   "d": "2026-12-01"
+   "s": "Caprelsa-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
   },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Fymskina-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "Rinvoq-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "Esperoct-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "NovoEight-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "Maapliv-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treprostinil",
+   "u": "/drugs/treprostinil/",
+   "s": "Trepulmix-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "Trecondi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "Izba-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
   {
    "t": "Tipiracil",
    "u": "/drugs/tipiracil/",
@@ -298,69 +385,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Tenofovir Alafenamide",
-   "u": "/drugs/tenofovir-alafenamide/",
-   "s": "„Lisäksi peruutettuina ovat Genvoya, Symtuza ja Biktarvy (kaikki HIV-infektio).“ → „Lisäksi taulukossa ovat…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sirolimus",
-   "u": "/drugs/sirolimus/",
-   "s": "„ Tilanne Suomessa  Markkinoilla “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ruxolitinib",
-   "u": "/drugs/ruxolitinib/",
-   "s": "„ Lupien määrä  2 (molemmat peruutettu) “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ritonavir",
-   "u": "/drugs/ritonavir/",
-   "s": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Riluzole",
-   "u": "/drugs/riluzole/",
-   "s": "„Molemmat myyntiluvat ovat voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Reteplase",
    "u": "/drugs/reteplase/",
    "s": "„Ainoa valmiste on peruutettu markkinoilta Suomessa.“ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Orlistat",
-   "u": "/drugs/orlistat/",
-   "s": "„- Myyntilupatilanteen selvittämistä, koska valmisteet eivät ole tällä hetkellä markkinoill…“ → „-…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ofatumumab",
-   "u": "/drugs/ofatumumab/",
-   "s": "„ Lupien määrä  1 keskitetty myyntilupa (EMEA/H/C) “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Nitric Oxide",
-   "u": "/drugs/nitric-oxide/",
-   "s": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methotrexate",
-   "u": "/drugs/methotrexate/",
-   "s": "„ Tilanne Suomessa  Vain peruutettuja myyntilupia “ → „(poistettu)“",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "„Myyntilupien määrä: 1 (keskitetty EU-myyntilupa, yksiaineinen valmiste, voimassa).“ → „Taulukon valmiste…",
    "d": "2026-12-01"
   },
   {
@@ -374,56 +401,30 @@
    "u": "/drugs/lidocaine/",
    "s": "„ Tilanne Suomessa  Markkinoilla   Lupien määrä  1 myyntilupa (keskitetty EMA-lupa) “ → „(poistettu)“",
    "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
+  },
   {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Alkuperäinen käyttöaihe (vaahterasiirapp",
+   "t": "Imipenem",
+   "u": "/drugs/imipenem/",
+   "s": "„Paikallisten tietojen mukaan voimassa on yksi myyntilupa, ja valmiste on markkinoilla.“ → „Taulukon…",
    "d": "2026-12-01"
   },
   {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "note: Seriini on aminohappo, jonka Maapliv-val",
+   "t": "Amlodipine",
+   "u": "/drugs/amlodipine/",
+   "s": "„Kaikki 8 myyntilupaa 8:sta on voimassa, ja valmiste on markkinoilla.“ → „Myyntiluvat ja niiden tila ovat…",
    "d": "2026-12-01"
   },
   {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "description: «Vaahterasiirappitauti (Maple Syrup Urine» → «Ei kirjattu paikallisiin tietoihin»",
+   "t": "Acetylsalicylic Acid",
+   "u": "/drugs/acetylsalicylic-acid/",
+   "s": "„Seuraavat valmisteet ovat voimassa olevia myyntilupia.“ → „Myyntiluvat ja niiden tila ovat alla olevassa…",
    "d": "2026-12-01"
   },
   {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aspartic Acid",
-   "u": "/drugs/aspartic-acid/",
-   "s": "description: «Maple Syrup Urine Disease» → «Ei kirjattu paikallisiin tietoihin»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vonicog Alfa",
-   "u": "/drugs/vonicog-alfa/",
-   "s": "„Myyntilupa on keskitetty EU-lupa (valmistaja Baxalta Innovations GmbH), ja se on voimassa.“ → „Myyntilupa on…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "s": "„Lisäksi luettelossa on kaksi muuta voimassa olevaa metformiinin kanssa yhdistettyä valmist…“ → „Lisäksi…",
-   "d": "2026-12-01"
+   "t": "Sodium Oxybate",
+   "u": "/drugs/sodium-oxybate/",
+   "s": "Poistettu: ”Lisäksi Suomessa ei ole voimassa olevaa myyntilupaa, ja valmisteen väärinkäyttöriski…",
+   "d": "2026-11-30"
   }
  ],
  "files": {

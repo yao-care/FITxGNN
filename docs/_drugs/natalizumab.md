@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 297
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Natalizumab: ennustettu uusi käyttöaihe Keuhkoputkentulehdus (bronchitis) (näytön taso L5). Alkuperäinen käyttöaihe: Aaltoileva multippeliskleroosi (relapsoiva-remittoiva MS) ja multippe…"
 monitor_inn: "NATALIZUMAB"
 predicted_indications: ["bronchitis", "parapsoriasis", "psoriasis", "severe nonproliferative diabetic retinopathy", "acute lichenoid pityriasis"]
@@ -93,6 +93,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-natalizumab-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Tyruko-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005752), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Tyruko-valmistetta käytetään yksinään taudinkulkua muuntavana lääkityksenä aikuisten erittäin aktiivisen relapsoivan-remittoivan multippeliskleroosin (RRMS) hoitoon seuraavissa potilasryhmissä:
+> • Potilaat, joiden tauti on erittäin aktiivinen huolimatta asianmukaisesti toteutetusta hoitojaksosta vähintään yhdellä taudinkulkua muuntavalla lääkehoidolla (poikkeukset ja tiedot lääkkeettömistä jaksoista \[”washout”-jaksoista\], ks. kohdat 4.4 ja 5.1).
+
+Lähde: [Tyruko — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tyruko-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005752; valmistetiedot päivitetty 25/09/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-natalizumab-1 -->
+
 ## Turvallisuushuomioita
 
 - **Tietoverkon vasta-aiheet:** Tietämysverkon (PrimeKG) mukaan natalitsumabiin liittyy vasta-aihemerkintä **progressiiviselle multifokaaliselle leukoenkefalopatialle (PML)**. Tämä ei perustu valmisteyhteenvedon tekstiin.
@@ -137,6 +150,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Lisäksi Suomessa kaikki myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Tyruko (EMEA/H/C/005752), Tysabri (EMEA/H/C/000603)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Tysabri (natalizumab) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c5fdde91-1989-4dd2-9129-4f3323ea2962) |
+| 2026-12-25 | Tyruko-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Tyruko — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/tyruko-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

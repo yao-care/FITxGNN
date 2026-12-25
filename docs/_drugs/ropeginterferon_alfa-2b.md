@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 387
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ropeginterferon Alfa-2B: ennustettu uusi käyttöaihe Laubry-Pezzin oireyhtymä (näytön taso L5). Alkuperäinen käyttöaihe: Polycythaemia vera"
 monitor_inn: "ROPEGINTERFERON ALFA-2B"
 predicted_indications: ["Laubry-Pezzi syndrome", "interventricular septum aneurysm", "genetic syndromic Pierre Robin syndrome", "Pierre Robin syndrome associated with a chromosomal anomaly", "partial deletion of the long arm of chromosome 7", "disorder of fucoglycosan synthesis", "Jeune syndrome situs inversus", "partial deletion of the long arm of chromosome 22", "orofacial clefting syndrome", "pulmonary valve disease"]
@@ -113,6 +113,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-ropeginterferon_alfa-2b-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Besremi-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/004128), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Besremi on tarkoitettu monoterapiaksi aikuisten itsenäisen polysytemian (polysytemia vera) hoitoon, kun sairauteen ei liity oireilevaa suurentunutta pernaa.
+
+Lähde: [Besremi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/besremi-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/004128; valmistetiedot päivitetty 07/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-ropeginterferon_alfa-2b-1 -->
+
 ## Sytotoksisuus
 
 Ropeginterferoni alfa-2b on interferonipohjainen immunomodulatorinen ja antiproliferatiivinen biologinen lääke, jota käytetään myeloproliferatiivisen neoplasian hoitoon. Perinteinen sytotoksinen solunsalpaaja se ei ole. Tarkempia sytotoksisuustietoja (myelosuppressio, pahoinvointiriski, käsittelysuojaus) ei ole saatavilla. Katso valmisteyhteenvedon varoitukset ja varotoimet.
@@ -162,6 +174,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntilupatilanteen selvittämistä, sillä valmisteella ei ole voimassa olevaa myyntilupaa Suomessa” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Besremi (EMEA/H/C/004128) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Besremi (ropeginterferon alfa-2b) prescribing information, PharmaEssentia USA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9583405d-53a0-49dc-88eb-5e6384ebabcb) |
+| 2026-12-25 | Besremi-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Besremi — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/besremi-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

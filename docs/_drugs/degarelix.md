@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB06699
 monitor_inn: "DEGARELIX"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "malformation syndrome with odontal and/or periodontal component", "isolated genetic hair shaft abnormality", "allergic urticaria", "cold urticaria", "familial male-limited precocious puberty", "centra precocious puberty 1", "familial isolated trichomegaly"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Degarelix: ennustettu uusi käyttöaihe Hypertrikoosi (hypertrichosis (disease)) (näytön taso L5). Alkuperäinen käyttöaihe: Prostatic Neoplasms"
 ---
 
@@ -80,6 +80,21 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-degarelix-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Degarelix Accord-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/006048), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Degarelix Accord on gonadotropiinien vapauttajahormonin eli GnRH:n estäjä, joka on tarkoitettu:
+> - pitkälle edennyttä hormoniriippuvaista eturauhassyöpää sairastavien aikuisten miespotilaiden hoitoon.
+> - korkean riskin paikallisen ja paikallisesti edenneen hormoniriippuvaisen eturauhassyövän hoitoon yhdessä sädehoidon kanssa.
+> - korkean riskin paikallisen tai paikallisesti edenneen hormoniriippuvaisen eturauhassyövän esiliitännäishoitoon ennen sädehoitoa.
+
+Lähde: [Degarelix Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/degarelix-accord-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/006048; valmistetiedot päivitetty 20/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-degarelix-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -111,11 +126,12 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Firmagon (degarelix) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b) |
+| 2026-12-25 | Degarelix Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Degarelix Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/degarelix-accord-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

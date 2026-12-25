@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 221
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IDELALISIB"
 predicted_indications: ["mantle cell lymphoma", "Hodgkins lymphoma", "myeloid leukemia", "chronic myelogenous leukemia, BCR-ABL1 positive", "small intestinal Burkitt lymphoma", "colon adenocarcinoma"]
 description: "Idelalisib: ennustettu uusi käyttöaihe Mantle cell lymphoma (näytön taso L2). Alkuperäinen käyttöaihe: Lymphoma, Non-Hodgkin"
@@ -119,6 +119,20 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-idelalisib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Zydelig-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/003843), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Zydelig on tarkoitettu yhdistelmänä rituksimabin kanssa sellaisten kroonista lymfaattista leukemiaa (KLL) sairastavien aikuispotilaiden hoitoon:
+> • jotka ovat saaneet aiemmin vähintään yhtä hoitoa (ks. kohta 4.4), tai
+> • ensilinjan hoitona potilaille, joilla on 17p-deleetio tai TP53-mutaatio ja joille mikään muu hoito ei tule kyseeseen (ks. kohta 4.4).
+
+Lähde: [Zydelig — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/zydelig-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/003843; valmistetiedot päivitetty 21/10/2024; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-idelalisib-1 -->
+
 ## Sytotoksisuus
 
 | Kohde | Sisältö |
@@ -186,6 +200,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Myyntilupa on peruutettu, tunnetut vakavat haitat (maksatoksisuus, koliitti, infektiot) ovat merkittäviä, ja uudemmat BTK- ja BCL2-estäjät o” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Zydelig (EMEA/H/C/003843) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
+| 2026-12-25 | Zydelig-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Zydelig — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/zydelig-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

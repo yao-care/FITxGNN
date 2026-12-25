@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 417
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TALIMOGENE LAHERPAREPVEC"
 predicted_indications: ["glottis squamous cell carcinoma", "lung occult squamous cell carcinoma", "rectal cloacogenic carcinoma", "gallbladder adenosquamous carcinoma"]
 description: "Talimogene Laherparepvec: ennustettu uusi käyttöaihe Glottisen levyepiteelisyöpä (glottis squamous cell carcinoma) (näytön taso L5). Alkuperäinen käyttöaihe: Melanoma"
@@ -78,6 +78,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-talimogene_laherparepvec-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Imlygic-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002771), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Imlygic on tarkoitettu aikuisille leikkaushoitoon soveltumattoman paikallisesti tai systeemisesti, mutta ei luustoon, aivoihin, keuhkoihin eikä muihin sisäelimiin, levinneen (levinneisyysasteen IIIB, IIIC tai IVM1a) melanooman hoitoon (ks. kohdat 4.4 ja 5.1).
+
+Lähde: [Imlygic — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/imlygic-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002771; valmistetiedot päivitetty 06/01/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-talimogene_laherparepvec-1 -->
+
 ## Turvallisuushuomioita
 
 Lääkkeiden yhteisvaikutuksia on aineistossa kirjattu yhteensä 100. Merkittäviksi (Major) luokiteltuja ovat muun muassa:
@@ -110,11 +122,12 @@ Ennuste perustuu ainoastaan mallin pistemäärään, eikä glottisen levyepiteel
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Imlygic (talimogene laherparepvec) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64ffb680-ea8c-42fc-9649-9e8c0eb77ddb) |
+| 2026-12-25 | Imlygic-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Imlygic — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/imlygic-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Vahva näyttö (L1-L2)
 nav_order: 412
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Sunitinib: ennustettu uusi käyttöaihe Liposarkooma (näytön taso L2). Alkuperäinen käyttöaihe: Maha-suolikanavan stroomakasvaimet (GIST), munuaissolusyöpä…"
 monitor_inn: "SUNITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "angiolipoma", "heart fibrosarcoma"]
@@ -105,6 +105,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-sunitinib-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Sunitinib Accord-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/005419), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Gastrointestinaalinen stroomakasvain (GIST)
+> Sunitinib Accord on tarkoitettu inoperaabelin ja/tai metastasoituneen pahanlaatuisen gastrointestinaalisen stroomakasvaimen (GIST) hoitoon aikuisille, silloin kun imatinibihoito on resistenssin tai intoleranssin vuoksi epäonnistunut.
+
+Lähde: [Sunitinib Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sunitinib-accord-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/005419; valmistetiedot päivitetty 12/10/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-sunitinib-1 -->
+
 ## Sytotoksisuus
 
 | Kohta | Sisältö |
@@ -170,6 +183,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”koska myyntiluvat on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: 2 myyntilupaa (Sunitinib Accord (EMEA/H/C/005419), Sutent (EMEA/H/C/000687)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | "Yksityiskohtaista vaikutusmekanismitietoa ei ole tähän raporttiin koottu lääketietokannasta. Edellä kuvattu mekanismi perustuu ennustetta tukevaan tausta-analyysiin" replaced with a sourced mechanism-of-action statement | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-25 | Sunitinib Accord-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Sunitinib Accord — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sunitinib-accord-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

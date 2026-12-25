@@ -5,7 +5,7 @@ parent: Pelkkä mallin ennuste (L5)
 nav_order: 276
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Mannitol: ennustettu uusi käyttöaihe Nefrogeeninen antidiureesin epäasianmukainen oireyhtymä (NSIAD) (näytön taso L5). Alkuperäinen käyttöaihe: Kystinen fibroosi"
 monitor_inn: "MANNITOL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "acute pulmonary heart disease", "exercise-induced malignant hyperthermia", "familial periodic paralysis", "hypokalemic periodic paralysis", "congenital multicore myopathy with external ophthalmoplegia", "moderate multiminicore disease with hand involvement", "nephrogenic diabetes insipidus", "central core myopathy"]
@@ -92,6 +92,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 ---
 
+<!-- review:begin fi-lsmpc-20261225-mannitol-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Bronchitol-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001252), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Bronchitol on tarkoitettu vähintään 18-vuotiaiden aikuisten kystisen fibroosin hoitoon parhaan vakiohoidon liitännäishoitona.
+
+Lähde: [Bronchitol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/bronchitol-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001252; valmistetiedot päivitetty 17/02/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-mannitol-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Tietämyskuvaajan (PrimeKG) mukaan mannitoliin liittyy vasta-aihemerkintöjä muun muassa seuraavissa tiloissa (ei valmisteyhteenvedon tekstiä): maksan vajaatoiminta ja maksasairaus, munuaisten vajaatoiminta ja anuria, keuhkoödeema, kallonsisäinen verenvuoto, maksakooma ja -enkefalopatia, porfyriat, trombosytopenia, neutropenia ja agranulosytoosi, anemia, uniapnea, sappirakkosairaudet sekä ahdistuneisuus- ja päihdehäiriöt.
@@ -134,6 +146,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”Ainoa Suomen myyntilupa on peruutettu” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-12 | Taulukko: Bronchitol (EMEA/H/C/001252) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
+| 2026-12-25 | Bronchitol-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Bronchitol — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/bronchitol-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

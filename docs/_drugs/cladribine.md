@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "CLADRIBINE"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "prostate embryonal rhabdomyosarcoma", "extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "liver sarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cladribine: ennustettu uusi käyttöaihe Parameningeaalinen alkioperäinen rabdomyosarkooma (parameningeal embryonal rhabdomyosarcoma) (näytön taso L5). Alkuperäinen käyttöaihe: Leukemia, Hairy Cell"
 ---
 
@@ -93,6 +93,18 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 | Seurattavat parametrit | Verenkuva (erittelylaskennalla), maksa- ja munuaisarvot |
 | Käsittelyn suojaus | Noudatettava solunsalpaajien käsittelyohjeita |
 
+<!-- review:begin fi-lsmpc-20261225-cladribine-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Litak-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000504), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> LITAK on tarkoitettu karvasoluleukemian hoitoon.
+
+Lähde: [Litak — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/litak-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000504; valmistetiedot päivitetty 03/04/2025; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-cladribine-1 -->
+
 ## Turvallisuushuomiot
 
 - **Lääkeyhteisvaikutukset**: Yhteisvaikutustietokannasta löytyi yhteensä 100 yhteisvaikutusta. Merkittäviksi (Major) luokiteltuja ovat muun muassa kortikosteroidit (hydrokortisoni, triamsinoloni, deksametasoni, betametasoni, budesonidi, prednisolooni, prednisoni), deferipronii sekä radioaktiiviset valmisteet (ibritumomabitiuksetaani, jobenguaani I-131, tositumomabi, samarium-153-leksidronaami, strontium-89-kloridi). Kohtalaisia (Moderate) ovat muun muassa palifermiini, dipyridamoli, silostatsoli ja eltrombopagi.
@@ -111,6 +123,19 @@ Ennuste perustuu pelkästään TxGNN-mallin pisteeseen (0,9977), eikä sen tueks
 - Systemaattinen kirjallisuushaku aiheesta
 - Mekanismitietojen (MOA) täydentäminen
 - Valmisteyhteenvedon varoitusten ja vasta-aiheiden kokoaminen ennen turvallisuusarviota
+
+<!-- review:begin log -->
+
+## Tarkistusloki
+
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen.
+
+| Tarkistuspäivä | Kohta | Toimenpide | Lähde |
+|------|------|------|------|
+| 2026-12-25 | Litak-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Litak — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/litak-epar-product-information_fi.pdf) |
+
+<!-- review:end log -->
+
 ## Vastuuvapauslauseke
 
 Tämä sisältö on tarkoitettu ainoastaan tutkimuskäyttöön eikä se ole lääketieteellistä neuvontaa.

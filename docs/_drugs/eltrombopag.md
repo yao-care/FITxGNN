@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ELTROMBOPAG"
 predicted_indications: ["HIV infectious disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eltrombopag: ennustettu uusi käyttöaihe HIV-infektio (HIV infectious disease) (näytön taso L5). Alkuperäinen käyttöaihe: Purpura, Thrombocytopenic, Idiopathic"
 ---
 
@@ -103,6 +103,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- review:end fi-lic-20261201s-eltrombopag-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-eltrombopag-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Revolade-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/001110), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Revolade on tarkoitettu primaarisen immunologisen trombosytopenian (ITP) hoitoon aikuispotilaille, kun muut hoidot (esim. kortikosteroidit, immunoglobuliinit) eivät tehoa (ks. kohdat 4.2 ja 5.1).
+> Revolade on tarkoitettu primaarisen immunologisen trombosytopenian (ITP) hoitoon vähintään 1-vuotiaille pediatrisille potilaille, kun diagnoosista on kulunut vähintään 6 kuukautta ja muut hoidot (esim. kortikosteroidit, immunoglobuliinit) eivät tehoa (ks. kohdat 4.2 ja 5.1).
+
+Lähde: [Revolade — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/revolade-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/001110; valmistetiedot päivitetty 03/12/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-eltrombopag-1 -->
+
 ## Turvallisuusnäkökohdat
 
 - **Keskeiset varoitukset ja vasta-aiheet:** Tähän raporttiin kerätyssä aineistossa ei ole valmisteyhteenvedon varoituksia tai vasta-aiheita. Katso ne valmisteyhteenvedosta.
@@ -136,6 +149,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-20 | "Lääkkeen alkuperäistä vaikutusmekanismia koskevaa tietoa ei ole tähän raporttiin kerätyssä aineistossa. Tässä arviossa mekanismi perustuu TPO-reseptoriagonistien tunnettuun lääkeryhmävaikutukseen" replaced with a sourced mechanism-of-action statement | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella (päivitetty 2026-11-20; aiempi versio tallessa lokissa) | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
 | 2026-12-01 | „Eltrombopagin markkinatilanne Suomessa on tietojen mukaan "markkinoilla".“ → „(poistettu)“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Revolade-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Revolade — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/revolade-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

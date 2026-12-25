@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Bedaquiline"
 predicted_indications: ["vulvovaginal candidiasis", "fascioliasis", "urea cycle disorder", "esophageal candidiasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bedaquiline: ennustettu uusi käyttöaihe Vulvovaginaalinen kandidoosi (vulvovaginal candidiasis) (näytön taso L5). Alkuperäinen käyttöaihe: Tuberculosis, Multidrug-Resistant"
 ---
 
@@ -79,6 +79,19 @@ Lähde: EMA – Medicines output (keskitetysti myyntiluvan saaneet ihmisille tar
 
 <!-- licenses:end -->
 
+<!-- review:begin fi-lsmpc-20261225-bedaquiline-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Sirturo-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/002614), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> SIRTURO on tarkoitettu aikuisille ja pediatrisille (iältään 2-vuotiaista alle 18-vuotiaisiin, joiden paino on vähintään 7 kg) potilaille osaksi keuhkotuberkuloosin (TB) tarkoituksenmukaista yhdistelmähoitoa, kun keuhkotuberkuloosin aiheuttaja on ainakin rifampisiinille ja isoniatsidille resistentti Mycobacterium tuberculosis.
+> Hoidossa on huomioitava bakteerilääkkeiden asianmukaista käyttöä koskevat viralliset ohjeet.
+
+Lähde: [Sirturo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sirturo-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/002614; valmistetiedot päivitetty 03/06/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-bedaquiline-1 -->
+
 ## Turvallisuushuomioita
 
 Lääkkeiden yhteisvaikutuksia on tunnistettu yhteensä 100. Keskeisiä **merkittäviksi (Major)** luokiteltuja yhteisvaikutuksia ovat:
@@ -111,11 +124,12 @@ Ennusteelle ei ole kliinistä eikä kirjallisuusnäyttöä, eikä bedakiliinilla
 
 ## Tarkistusloki
 
-Alla on tämän sivun tarkistusloki. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera); mallin ennusteita, näytön tasoja ja johtopäätöksiä ei kirjoitettu uudelleen.
+Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisista myyntilupatiedoista (EMA:n keskitetysti myönnetyt myyntiluvat). Korjaukset koskevat vain perustietoja; mallin ennusteita, näytön tasoja ja johtopäätöksiä ei ole kirjoitettu uudelleen. Lause, jonka mukaan vaikutusmekanismitietoja ei ollut saatavilla, korvattiin otteella mainitusta virallisesta valmistetiedosta tai tietokannasta (epävirallisen käännöksen kera).
 
 | Tarkistuspäivä | Kohta | Toimenpide | Lähde |
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e) |
+| 2026-12-25 | Sirturo-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Sirturo — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sirturo-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "ICATIBANT"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "Glanzmann thrombasthenia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Icatibant: ennustettu uusi käyttöaihe Toksiseen serpiinin polymerisaatioon liittyvä serpinopatia (serpinopathy with toxic serpin polymerization) (näytön taso L5)."
 ---
 
@@ -88,6 +88,18 @@ Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.
 
 <!-- review:end fi-lic-20261201s-icatibant-1 -->
 
+<!-- review:begin fi-lsmpc-20261225-icatibant-1 -->
+
+## Hyväksytyt käyttöaiheet (EMA, suomenkielinen valmisteyhteenveto)
+
+Seuraava teksti on lainattu sanatarkasti Firazyr-valmisteen suomenkielisen valmisteyhteenvedon kohdasta 4.1 Käyttöaiheet (EMA-tuotenumero EMEA/H/C/000899), sellaisena kuin European Medicines Agency (EPAR product information) on sen julkaissut. Kyse on tämän lääkkeen itsensä hyväksytystä käyttöaiheesta — ei tällä sivulla esitetystä ennusteesta. Muilla samaa vaikuttavaa ainetta sisältävillä valmisteilla voi olla eri hyväksytty käyttöaihe.
+
+> Firazyr on tarkoitettu perinnöllisen angioedeeman (HAE) akuuttien kohtausten oireenmukaiseen hoitoon aikuisille, nuorille ja vähintään 2-vuotiaille lapsille, joilla on C1-esteraasi-inhibiittorivaje.
+
+Lähde: [Firazyr — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/firazyr-epar-product-information_fi.pdf), kohta 4.1 Käyttöaiheet; EMA-tuotenumero EMEA/H/C/000899; valmistetiedot päivitetty 06/08/2026; haettu 2026-12-25.
+
+<!-- review:end fi-lsmpc-20261225-icatibant-1 -->
+
 ## Turvallisuusnäkökohdat
 
 Turvallisuustiedot on tarkistettava valmisteyhteenvedosta.
@@ -117,6 +129,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 |------|------|------|------|
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
 | 2026-12-01 | „Kummankin myyntiluvan tila on voimassa.“ → „Myyntiluvat ja niiden tila ovat yllä olevassa taulukossa.“ | Korjattu | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Firazyr-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Firazyr — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/firazyr-epar-product-information_fi.pdf) |
 
 <!-- review:end log -->
 

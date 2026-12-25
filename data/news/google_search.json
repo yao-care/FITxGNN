@@ -1,239 +1,109 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T09:31:56.160409+00:00",
-  "count": 13,
+  "fetched_at": "2026-12-25T15:57:02.242353+00:00",
+  "count": 3,
   "queries": [
-    "Kuivasilmäisyys",
-    "Kystinen neoplasia",
-    "LAL-puutos",
-    "Langerhansin solujen histiosytoosi",
-    "Lapsuusiän refraktaarinen sytopenia",
-    "Laubry-Pezzin oireyhtymä",
-    "Lepra",
-    "Lesch-Nyhanin oireyhtymä",
-    "Levottomien jalkojen oireyhtymä",
-    "Lewyn kappale -dementia",
-    "Lewyn kappale -tauti",
-    "Lewyn kappaleiden tauti",
-    "Liposarkooma",
-    "Luminaalinen A- tai B-rintakasvain",
-    "Luokittelematon munuaissolusyöpä",
-    "Lymen tauti",
-    "Lääkkeen aiheuttama osteoporoosi",
-    "MALS",
-    "MEN-oireyhtymä",
-    "MGUS",
-    "MS-tauti",
-    "Maksainfarkti",
-    "Maksaporfyria",
-    "Maligni hypertensiivinen munuaissairaus",
-    "Manian kaksisuuntainen mielialahäiriö",
-    "Matala HDL-kolesteroli",
-    "Matomainen ihoatrofia",
-    "May-Thurnerin oireyhtymä",
-    "Migreeni",
-    "Mitokondrion oksidatiivisen fosforylaation häiriö",
-    "Monirauhasneoplasia",
-    "Multippeli endokriininen neoplasia",
-    "Munuaisluustotauti",
-    "Munuaisperäinen hypourikemia",
-    "Munuaistiehyeiden asidoosi",
-    "Myelodysplastinen oireyhtymä",
-    "Mönckebergin skleroosi",
-    "Naisen rintasyöpä",
-    "Naispuolisen rintasyövän karsinooma",
-    "Nefrogeeninen antidiureesioireyhtymä",
-    "Nefrogeeninen sopimaton antidiureesi -oireyhtymä",
-    "Nefrogeeninen sopimaton antidiureesin oireyhtymä",
-    "Nenänielun teratoomaa",
-    "Nenäontelon sairaus",
-    "Neuroottinen häiriö",
-    "Nikamasairaus",
-    "Obstruktiivinen keuhkosairaus",
-    "Omskin verenvuotokuume",
-    "PCP-keuhkokuume",
-    "PLA2G6-liitännäinen neurodegeneraatio",
-    "POTS",
-    "PPHN",
-    "Pagetin tauti",
-    "Pancoastin kasvain",
-    "Parameningeaalinen alkioperäinen rabdomyosarkooma",
-    "Paratyfoidikuume",
-    "Phelan-McDermidin oireyhtymä",
-    "Pienisoluinen keuhkosyöpä",
-    "Pistemäinen epiteelin keratokonjunktiviitti",
-    "Pleuran adenomatoidikasvain"
+    "meningokokin aiheuttama aivokalvontulehdus",
+    "meningokokki",
+    "meningokokki-infektio",
+    "meningokokkisepsis",
+    "metakromaattinen leukodystrofia",
+    "metastaasi",
+    "migreenikohtaus",
+    "monoklonaalinen gammopatia",
+    "mononukleoosi",
+    "monosyyttileukemia",
+    "multippeli systeemiatrofia",
+    "multippeliskleroosi",
+    "munanjohdinraskaus",
+    "munuaisaltaan syöpä",
+    "munuaisaltaan tulehdus",
+    "munuaissyöpä",
+    "munuaistiehyiden asidoosi",
+    "munuaistulehdus",
+    "myeliitti",
+    "myeloinen leukemia",
+    "mykoplasma",
+    "mykoplasmakeuhkokuume",
+    "myofaskiaalinen kipuoireyhtymä",
+    "myosiitti",
+    "märkärupi",
+    "naudan tarttuva rinotrakeiitti",
+    "nefrogeeninen diabetes insipidus",
+    "nefroosi",
+    "nefroottinen oireyhtymä",
+    "neovaskulaarinen glaukooma",
+    "neuroblastooma",
+    "neuroosi",
+    "neurotrofinen keratopatia",
+    "nuha",
+    "näärännäppy",
+    "obsolete hypertelorism",
+    "obsolete hyperuricemia",
+    "obsolete neurogenic bladder",
+    "okasolusyöpä",
+    "pahanlaatuinen kasvain",
+    "pakko-oireinen häiriö",
+    "papillaarinen sidekalvotulehdus",
+    "paranasal sinus neoplasm",
+    "paranoidinen persoonallisuushäiriö",
+    "parapsoriaasi",
+    "paratyfus",
+    "paroksysmaalinen nokturnaalinen hemoglobinuria",
+    "peptinen haava",
+    "peptinen haavatauti",
+    "perinnöllinen angioödeema",
+    "perinnöllinen hemokromatoosi",
+    "perinnöllinen kaljuuntuminen",
+    "periodinen paralyysi",
+    "peritoniitti",
+    "pitkäaikainen masennus",
+    "pitkäaikainen poskiontelotulehdus",
+    "pneumokystiskeuhkokuume",
+    "pneumokystoosi",
+    "pohjukaissuolen haava",
+    "pohjukaissuolen tukos"
   ],
-  "failed": 4,
+  "failed": 0,
   "news": [
     {
-      "id": "cbbd86871cee",
-      "title": "Trump NBC Newsille: Kuuban kohtalosta päätetään lähiviikkoina - Ilkka-Pohjalainen",
-      "published": "2026-12-24T20:06:06+00:00",
-      "summary": "Trump NBC Newsille: Kuuban kohtalosta päätetään lähiviikkoina&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEYxTTdLcmFEN0dmTXVqNF9YWmZodmVTWVdyeHppa2xYTElyLVRfSlotNWFqQy0yNmNxN1lscDhLNl9jbml1S2xVbEVCMU4xWW52N1lVVExubVY3dW9KSGUxWDlRWmw0Z2ZsYVd1NHVLcUx6bUd3bW1CWE1Zc0xLZEVJX09qMktXMHF5VEhUVU80b2dlcUE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "64b5741dfc18",
-      "title": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon - Ilkka-Pohjalainen",
-      "published": "2026-12-24T09:04:26+00:00",
-      "summary": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3NUbnA1Z2NtODFqMDRNSUo4NjFibjhnTTlRdkFNc3FQQmNSZlNfVjd1X1hmLXZROFZqdXpsR0VhNTkwejJrYUM1NmNWa013NUx6UnZrUjRDNzg2b0k0QmZQbERSOGQ1WURmSnI1TWd4c2dERHppem9zYmNyR1RTNVZHTWpIc3M2Y2pOcHp3ZlIxOWhUbGc?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "9b2a44c6b583",
-      "title": "Mediat: Muusikko Sami Pitkämö on kuollut - Ilkka-Pohjalainen",
-      "published": "2026-12-23T10:53:00+00:00",
-      "summary": "Mediat: Muusikko Sami Pitkämö on kuollut&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUNCREZmSWZ5dVVwSG9RdTdkei1jYXhuTWZvMzIxUVVVUVp4c2NsNzY5RnBtZHlDLWI3cnVpckpxejVXcTR4R3lHVnA1TXI1UkFvUGZza2hKTUxxaDNuUEtsRGpkVl9Ic3g4dDdZX2tlM0ZHX2JKeFUyT1ZEcUpRV3NWWDdkTEE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "d6378a32d6db",
-      "title": "Tikanojan taidekodissa musisoidaan uutenavuotena - Ilkka-Pohjalainen",
-      "published": "2026-12-23T09:00:00+00:00",
-      "summary": "Tikanojan taidekodissa musisoidaan uutenavuotena&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONE95X0hLUHlLVmcydC10OHNhX1ROR3RFdUhXTUEtSnRpMUJVb3l6R3ZZWnlSZ2QtdG53RmZ1cUJrdHdhblBvN0J0dlJaYy1nRmo4WWFfRC00RnFYcGxxSENmWXQtWkNBN01OeW01bWtHa2tuQ3ROUDNCQ1FvbElTcGRLVEY3YUM3eWR1V2l6b2o0Q1k?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "fced38545298",
-      "title": "Laura Juutinen: MS-taudin aktiivisuus pysyi vakaana vuoden kestäneen vaihdevuosien hormonihoidon aikana - www.tuni.fi",
-      "published": "2026-12-22T11:49:12+00:00",
-      "summary": "Laura Juutinen: MS-taudin aktiivisuus pysyi vakaana vuoden kestäneen vaihdevuosien hormonihoidon aikana&nbsp;&nbsp;www.tuni.fi",
-      "sources": [
-        {
-          "name": "www.tuni.fi",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN18xWk5LVmZLbG12bGl3WDBQVUVwUkNGVnoxNk9OMzVFTkQzQ3JZQjJFdHFrQ293SWpzaWlCaW5QR1VQRW94eDhQU3VnMlRoU0JsR191b1J0a3BpWTFKbHRmRzBCRWIzS2Z4RlN4bGZKTm95OERtOGhibFB3dWRGSzBNLW5qRS1RS2tJN2NnTVd5Yy1xVHdsb19IYWxxVjZac1Zua1BST24?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "20b1c2902a2d",
-      "title": "Saksalaissijoittaja haalii lisää energiaprojekteja Pohjanmaalta – VEO toteuttaa neljä akkuvarastoa - Ilkka-Pohjalainen",
-      "published": "2026-12-21T09:00:26+00:00",
-      "summary": "Saksalaissijoittaja haalii lisää energiaprojekteja Pohjanmaalta – VEO toteuttaa neljä akkuvarastoa&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcS1YNnBkbGQyaFFKZENDN2lsUUplVExHOHdjTEo1SE5VWERWczF6bkxHeExEdkh3d2xvODA1YTVuVndoTWU4Z1FZVmpJV1lGcE1fOHp2X19EdDNUYmVQV1lOZ1pOQVFYYzBrcm9vdDVaaEJCMUk5UGw1SGJWV1dQMUZPd2hITHUwZElvdjZEZEJVbkViWkE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "ffcd618ce3c2",
-      "title": "Sarjakärki Arsenal juhli voittoa, Manchester United valahti jumbosijalle - Ilkka-Pohjalainen",
-      "published": "2026-12-20T19:02:32+00:00",
-      "summary": "Sarjakärki Arsenal juhli voittoa, Manchester United valahti jumbosijalle&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODhranZWcHBkdVpadjZET1RoRXM4dUU0ODRncTJSQVdKQ3J3Tk1fYWVPZlRnOElJSGIxSWlfc01nRXp0OFFTUnY5WWZWbUt0MDNxOWRDSXhfcEpZMzlnVFo2QTZfb0VIekZfb1FDb2RmN3NlVG1uN05ZY3FOcHNIM3hNMkIwZVNVTHgwR0lnNi1jalJhd3c?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "ed88f84f42a9",
-      "title": "Iltalehti: Stanley Cup -voittaja Antti Niemi on kuollut 43-vuotiaana - Ilkka-Pohjalainen",
-      "published": "2026-12-20T08:18:08+00:00",
-      "summary": "Iltalehti: Stanley Cup -voittaja Antti Niemi on kuollut 43-vuotiaana&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUW9LWE5VbmNLVm52blUwd1U3UzdjdEdJX3JEVldGZlFiR09YenhpYTlyOWs0d1ZyaGpQd01xVWdZejJyMk5HWjlXb1ZhYUNQMXlwLWp6TjZUTS1CVUpDSjZYWUt3NmRxb3JGSmR2R25qNmJlYnNiNFVnd2I5SVNfV0FZcTJzbU9wNjducnh3S09hYTNEc1E?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "8145ba14af8e",
-      "title": "Ilkka-Pohjalaisen tiedot: Poliisi tutkii vakavaa rikosta Kasperissa - Ilkka-Pohjalainen",
-      "published": "2026-12-19T10:23:14+00:00",
-      "summary": "Ilkka-Pohjalaisen tiedot: Poliisi tutkii vakavaa rikosta Kasperissa&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjhBZGNXUnFaZE9aVXRRRHlrVFU1SEdHZ1gxVzdtN2JRWkZaaVdMMzgwSXhBSHM0eE5QNFZ3bUFlaG9lbU40cjdzTnE5ZldOQWR2UWMwcWZFOEVHd1FIU04tQUc1TlBYeG82Ni1oYlhWQk9JMHpMV3BLdkNJT3RkSHZKQlkxSUpTSlQ0NHlMWjlfaTB5RlE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "29ae332d5b0c",
-      "title": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas” - Ilta-Sanomat",
-      "published": "2026-12-24T07:30:00+00:00",
-      "summary": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas”&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "e1893f49ae0c",
+      "title": "3-vuotiailta Helinältä ja Hertalta löytyi synnynnäinen sairaus – tällaista on raastava arki elinsiirtojonossa - Ilta-Sanomat",
+      "published": "2026-12-20T05:00:00+00:00",
+      "summary": "3-vuotiailta Helinältä ja Hertalta löytyi synnynnäinen sairaus – tällaista on raastava arki elinsiirtojonossa&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
           "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZFFXOTdRWmxoQXdSRlJkMG4ydnVpS2hWTzNpNDNGcEdFMm1DVzFDTzFlRVJYUmFRMWl4ZmNweXo4U2tWRlJUajJ2ZGFVbzNTVDlPQ2ZHektkcjA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OUW93RHJfMkt3b2U0ZFNVaUxxdjZqRTV3VkJpbG43QV9CT0pHLTRHMXVmRk54c183bzNoRjdvd1Z5MzV1LUJfUTRFTlhDZC01YmdCY1hidDJnVV81UFMtMGs4MFhqUQ?oc=5"
         }
       ],
-      "query": "Migreeni"
+      "query": "nefroosi"
     },
     {
-      "id": "d52a9109698c",
-      "title": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä - Ylä-Karjala",
-      "published": "2026-12-22T07:40:00+00:00",
-      "summary": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä&nbsp;&nbsp;Ylä-Karjala",
+      "id": "e75adc632fc0",
+      "title": "Ice Cage -ottelijan temppu oli \"viimeinen niitti\" – vaaditaan pihalle organisaatiosta - SporttiUutiset.fi",
+      "published": "2026-12-22T14:00:00+00:00",
+      "summary": "Ice Cage -ottelijan temppu oli \"viimeinen niitti\" – vaaditaan pihalle organisaatiosta&nbsp;&nbsp;SporttiUutiset.fi",
       "sources": [
         {
-          "name": "Ylä-Karjala",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5"
+          "name": "SporttiUutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdExWRENSY09fYXVRVlJKM1dwei1EYVRnOW9fczJxZnR5ZjFEaFNpN3hjOWZMa2ZwSW9WN0Q1WVZ2bm5zSzk4QXVJVjRBQnE2THFEMzBEdUZENktVZ2ZDNDMwbW5uWW12dVlBRk1UZUtfQTFSVGtQQzAxMjdfUWVma1FCNjhrTmJIS3hlNExpU1ZOV1RCTWdaOTFFRUtkdnkzZXgtd1dZUS1MdUkxNFRoLTFHUGxYU0haMENPZFFGYw?oc=5"
         }
       ],
-      "query": "Migreeni"
+      "query": "nuha"
     },
     {
-      "id": "456a0b9278ee",
-      "title": "Kiinan NMPA hyväksyi lunbotinibin edenneen RET-fuusiopositiivisen ei-pienisoluisen keuhkosyövän hoitoon - Securities.io",
-      "published": "2026-12-24T10:03:06+00:00",
-      "summary": "Kiinan NMPA hyväksyi lunbotinibin edenneen RET-fuusiopositiivisen ei-pienisoluisen keuhkosyövän hoitoon&nbsp;&nbsp;Securities.io",
+      "id": "3fc6f59c40a6",
+      "title": "Kim Nhalla on aivokasvain. - Vietnam.vn",
+      "published": "2026-12-22T08:08:06+00:00",
+      "summary": "Kim Nhalla on aivokasvain.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUQ5eVlWTUhEaXQ3M2ltTzJzRmV4UkZ3V3Q0MW04WjgtaWhiQ0hta243YVAtV19NVXRldGxGU2RKREVvUnprWDJmMHh0c2EtT1F3WW5sUTJkcER6TjhBUnFfYXNuU0MxZXlzZEJ3NnM1VnRQeE5odWdDazJ0TFJ5enZTa193Yk1UT0luNHdhTEhKUnJHbm9pNTBNejQ1YkE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QVTJQQko1bzljbzR6d2ZEbHR3OVpEeUFFRDM0dThMc1B2WHhkNGZKTktmeUpGSVdYdWFqWXBHQ3RTTHE3UDhKZllYOV9UZWE4bmVIMl9B?oc=5"
         }
       ],
-      "query": "Pienisoluinen keuhkosyöpä"
-    },
-    {
-      "id": "a98150da61d1",
-      "title": "CStone raportoi sugemalimabin korvattavuudesta kahdeksassa maassa - Securities.io",
-      "published": "2026-12-23T13:09:11+00:00",
-      "summary": "CStone raportoi sugemalimabin korvattavuudesta kahdeksassa maassa&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2lVeGxtR1ZxdEFWejczNTJWN1Z2Tkp3TmNhWWNQeWhiQUJreUdIcENTWEViNjA2WVBDb3M2Tzd6MHVSMl9BUlpMLWRQNmJwRzNBMXZHb3hBZlNDSTRZbGNIZm54eGhPQ0tQOC1VTWdxX202NnJSemZaZlBCeTd2eEFuX1dJaU1uYzZBTnA4MVdaUQ?oc=5"
-        }
-      ],
-      "query": "Pienisoluinen keuhkosyöpä"
+      "query": "pahanlaatuinen kasvain"
     }
   ]
 }

@@ -1,78 +1,46 @@
 {
-  "last_updated": "2026-12-26T09:07:26.944928+00:00",
-  "total_count": 66,
+  "last_updated": "2026-12-26T15:56:01.201355+00:00",
+  "total_count": 65,
   "matched_count": 56,
   "news": [
     {
-      "id": "4f8387b203ff",
-      "title": "Varoitus hengitysvaikeusoireyhtymästä ikääntyneillä kylmällä säällä.",
-      "published": "2026-12-25T17:50:19+00:00",
-      "summary": "Varoitus hengitysvaikeusoireyhtymästä ikääntyneillä kylmällä säällä.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e75adc632fc0",
+      "title": "Ice Cage -ottelijan temppu oli \"viimeinen niitti\" – vaaditaan pihalle organisaatiosta",
+      "published": "2026-12-22T14:00:00+00:00",
+      "summary": "Ice Cage -ottelijan temppu oli \"viimeinen niitti\" – vaaditaan pihalle organisaatiosta&nbsp;&nbsp;SporttiUutiset.fi",
+      "sources": [
+        {
+          "name": "SporttiUutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdExWRENSY09fYXVRVlJKM1dwei1EYVRnOW9fczJxZnR5ZjFEaFNpN3hjOWZMa2ZwSW9WN0Q1WVZ2bm5zSzk4QXVJVjRBQnE2THFEMzBEdUZENktVZ2ZDNDMwbW5uWW12dVlBRk1UZUtfQTFSVGtQQzAxMjdfUWVma1FCNjhrTmJIS3hlNExpU1ZOV1RCTWdaOTFFRUtkdnkzZXgtd1dZUS1MdUkxNFRoLTFHUGxYU0haMENPZFFGYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d9d09fc6710",
+      "title": "Pitäisikö kolesterolilääke ottaa aamulla vai illalla? - Hyvä Terveys",
+      "published": "2026-12-22T12:38:18+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hyvä Terveys",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeVExTE4tVHZNM0hwNlQyYVpoTGlhVWxLRzYtRHZmRGJaemYzeDI3TWE4RE0wWVhLNnB3UUQ1QktIZkMzbkZieHpkMXVwSEtFaWtjZ0xkcWhWdW1hVkIyZlllT3prZ3FRQUc0WUthWTJlb285LUxzdnZQVElGalhpUnNTc0t3cHNTaHFhYnR5Vi12aEl5R2NIMmJkTFp2UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8f95a3b47f89",
+      "title": "Onko magnesiumin päivittäinen nauttiminen todella hyväksi terveydelle?",
+      "published": "2026-12-22T02:13:49+00:00",
+      "summary": "Onko magnesiumin päivittäinen nauttiminen todella hyväksi terveydelle?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtZEQ4cXltUWltR1M5MW5WZ2FNNjRWV0lWZXpFNWNURUhtZXBoLVhQLUFqVThFWlZnY0ZHRzdfTU52b3JEenNDQ0lmSno0YlBfdU5La1pKb01mNXEyaW1yNXRtbkI4VHdfMWRaMktJeHlRODJsSHhQOUllcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZmdRb3VFTk5FLVd2dHVDZ0QtWUFWSlYtNEFjZFM0QXhCVHZyaG9kZlJQS1NsQWJMWFZiMTg1dzg4MVB0TWx6NVZmT21qenVRMzJrVk1LaldJNW9PaHlLS09ULVd6dXdaSjFUbTRkNm5XckJqZ0czT2RaSkliLU0?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "456a0b9278ee",
-      "title": "Kiinan NMPA hyväksyi lunbotinibin edenneen RET-fuusiopositiivisen ei-pienisoluisen keuhkosyövän hoitoon",
-      "published": "2026-12-24T10:03:06+00:00",
-      "summary": "Kiinan NMPA hyväksyi lunbotinibin edenneen RET-fuusiopositiivisen ei-pienisoluisen keuhkosyövän hoitoon&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUQ5eVlWTUhEaXQ3M2ltTzJzRmV4UkZ3V3Q0MW04WjgtaWhiQ0hta243YVAtV19NVXRldGxGU2RKREVvUnprWDJmMHh0c2EtT1F3WW5sUTJkcER6TjhBUnFfYXNuU0MxZXlzZEJ3NnM1VnRQeE5odWdDazJ0TFJ5enZTa193Yk1UT0luNHdhTEhKUnJHbm9pNTBNejQ1YkE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "29ae332d5b0c",
-      "title": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas”",
-      "published": "2026-12-24T07:30:00+00:00",
-      "summary": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas”&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZFFXOTdRWmxoQXdSRlJkMG4ydnVpS2hWTzNpNDNGcEdFMm1DVzFDTzFlRVJYUmFRMWl4ZmNweXo4U2tWRlJUajJ2ZGFVbzNTVDlPQ2ZHektkcjA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a98150da61d1",
-      "title": "CStone raportoi sugemalimabin korvattavuudesta kahdeksassa maassa",
-      "published": "2026-12-23T13:09:11+00:00",
-      "summary": "CStone raportoi sugemalimabin korvattavuudesta kahdeksassa maassa&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2lVeGxtR1ZxdEFWejczNTJWN1Z2Tkp3TmNhWWNQeWhiQUJreUdIcENTWEViNjA2WVBDb3M2Tzd6MHVSMl9BUlpMLWRQNmJwRzNBMXZHb3hBZlNDSTRZbGNIZm54eGhPQ0tQOC1VTWdxX202NnJSemZaZlBCeTd2eEFuX1dJaU1uYzZBTnA4MVdaUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d52a9109698c",
-      "title": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä",
-      "published": "2026-12-22T07:40:00+00:00",
-      "summary": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä&nbsp;&nbsp;Ylä-Karjala",
-      "sources": [
-        {
-          "name": "Ylä-Karjala",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migreeni"
-        }
-      ]
     },
     {
       "id": "88ace6fa9d2a",
@@ -151,6 +119,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "d52a9109698c",
+      "title": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä",
+      "published": "2026-12-22T07:40:00+00:00",
+      "summary": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä&nbsp;&nbsp;Ylä-Karjala",
+      "sources": [
+        {
+          "name": "Ylä-Karjala",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migreeni"
+        }
+      ]
     },
     {
       "id": "787c4c2f0992",

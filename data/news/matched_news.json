@@ -1,17 +1,121 @@
 {
-  "last_updated": "2026-12-26T15:56:01.201355+00:00",
-  "total_count": 65,
+  "last_updated": "2026-12-26T20:29:56.843640+00:00",
+  "total_count": 74,
   "matched_count": 56,
   "news": [
     {
-      "id": "e75adc632fc0",
-      "title": "Ice Cage -ottelijan temppu oli \"viimeinen niitti\" – vaaditaan pihalle organisaatiosta",
-      "published": "2026-12-22T14:00:00+00:00",
-      "summary": "Ice Cage -ottelijan temppu oli \"viimeinen niitti\" – vaaditaan pihalle organisaatiosta&nbsp;&nbsp;SporttiUutiset.fi",
+      "id": "7e3273559173",
+      "title": "IS:n kysely: Antti Häkkänen ja Elina Valtonen saivat ministereistä parhaat arvosanat",
+      "published": "2026-12-26T08:07:17+00:00",
+      "summary": "IS:n kysely: Antti Häkkänen ja Elina Valtonen saivat ministereistä parhaat arvosanat&nbsp;&nbsp;Ilkka-Pohjalainen",
       "sources": [
         {
-          "name": "SporttiUutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdExWRENSY09fYXVRVlJKM1dwei1EYVRnOW9fczJxZnR5ZjFEaFNpN3hjOWZMa2ZwSW9WN0Q1WVZ2bm5zSzk4QXVJVjRBQnE2THFEMzBEdUZENktVZ2ZDNDMwbW5uWW12dVlBRk1UZUtfQTFSVGtQQzAxMjdfUWVma1FCNjhrTmJIS3hlNExpU1ZOV1RCTWdaOTFFRUtkdnkzZXgtd1dZUS1MdUkxNFRoLTFHUGxYU0haMENPZFFGYw?oc=5"
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGl4ZHFHWmRGU2trWjJzcUNScGZpZ2J3dUZUZHJub01aaU1UVThVS2kxZDVTdWhlQVRYYS0xdWR5OWhPNXZ4dEhYemFDOEVUYVNjQldCVEZFcDNKQWtaWm43V2pTOU5LSlYwSEoycXpuV3lZalRxS3JGM3ozYzZucE1rYUVOdzZlamVYU2MtOWR3RmpheHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d8d0c99b4de6",
+      "title": "Poliisi tutkii Pyhäjärven ohjuksen tapausta epäiltynä törkeänä yleisvaaran tuottamuksena",
+      "published": "2026-12-25T13:17:36+00:00",
+      "summary": "Poliisi tutkii Pyhäjärven ohjuksen tapausta epäiltynä törkeänä yleisvaaran tuottamuksena&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOclgwajJkSWZpR2tCbW9IejMycVVnYW41dTBPUTdodktPUm9hTGlZTUdlZk83T28zLTNNVVRQVGZ3cFNCZEdjRldyNWx0ekN1aV90S084OUpCZmZnSzBhSGl3b2g4aVBaLTBPLUtmanQyY1RCVm9scFNLYkZQeGhsYWR0NzZtd2c1cXVSTTRCeDBLU3NBelE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2d35041fcd34",
+      "title": "Keskiviikkona Pyhäjärvellä ammuttiin alas erittäin todennäköisesti venäläinen risteilyohjus",
+      "published": "2026-12-25T10:59:20+00:00",
+      "summary": "Keskiviikkona Pyhäjärvellä ammuttiin alas erittäin todennäköisesti venäläinen risteilyohjus&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWJ0UHVvTUo4VmcxM0RoVWVRUk0ybURfN1hWX0pFNkYzYUJONnJfbERQcDNqZDBCdG95ZllzcEV0T1BqNVNUa2NVdnNtMUV2TVlYY3NSaTRKWEgtMTAzbWhaRVdVeEJqZ2pVM3J5WVVkQ3BMX212RGs1UVFwcnBkaEd1R2tJdlJmRm4zSkQtMWVFeTFyUUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "32963d9730d0",
+      "title": "Muistatko, mitä kilpakentillä tapahtui? – 26 kiperää kysymystä testaavat tietosi pohjalaisesta urheiluvuodesta 2026",
+      "published": "2026-12-25T10:00:00+00:00",
+      "summary": "Muistatko, mitä kilpakentillä tapahtui? – 26 kiperää kysymystä testaavat tietosi pohjalaisesta urheiluvuodesta 2026&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHAwYXhTNTNDM3o1a0MyT09nTEdSdEZWckUyUGF4akVzbzdBVlRfalhUUEtTWGt3OGdJSDV4MDY4RnpGY1hxb2lrUS1YTHNMWXkwTDlYUXFmbGdZVU1MTzE2aDJ4ejZzbVR6NUV4MHZ5aVMyNXVWSndUdHNkci03bHl0ZUtEZ195bjVDc0NRbWVwMGl6bmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "40e3cc05c11e",
+      "title": "Nopea syke jopa ilman liikuntaa: Lääkärit varoittavat suhtautumasta siihen kevyesti.",
+      "published": "2026-12-25T00:11:33+00:00",
+      "summary": "Nopea syke jopa ilman liikuntaa: Lääkärit varoittavat suhtautumasta siihen kevyesti.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQem85Y1QyR3VHQktlWEJ4Q09PSUtfbWxkSEFBLVF2Q1hjU2FSY3BsR1BYdU5IUzlURlZMeUZVZWpZenVhaDVrLWdWMzM2RUFtdXJZM3N4MkF4YjFtVVdrdVhKMzFVejNEWkZVNDNYQzF5TEFLMF9zUEs2N195RF9DVDVtM1V1ZndpbzJBM1VPQjhmc0JJN1VpWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cbbd86871cee",
+      "title": "Trump NBC Newsille: Kuuban kohtalosta päätetään lähiviikkoina",
+      "published": "2026-12-24T20:06:06+00:00",
+      "summary": "Trump NBC Newsille: Kuuban kohtalosta päätetään lähiviikkoina&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEYxTTdLcmFEN0dmTXVqNF9YWmZodmVTWVdyeHppa2xYTElyLVRfSlotNWFqQy0yNmNxN1lscDhLNl9jbml1S2xVbEVCMU4xWW52N1lVVExubVY3dW9KSGUxWDlRWmw0Z2ZsYVd1NHVLcUx6bUd3bW1CWE1Zc0xLZEVJX09qMktXMHF5VEhUVU80b2dlcUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "64b5741dfc18",
+      "title": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon",
+      "published": "2026-12-24T09:04:26+00:00",
+      "summary": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3NUbnA1Z2NtODFqMDRNSUo4NjFibjhnTTlRdkFNc3FQQmNSZlNfVjd1X1hmLXZROFZqdXpsR0VhNTkwejJrYUM1NmNWa013NUx6UnZrUjRDNzg2b0k0QmZQbERSOGQ1WURmSnI1TWd4c2dERHppem9zYmNyR1RTNVZHTWpIc3M2Y2pOcHp3ZlIxOWhUbGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "29ae332d5b0c",
+      "title": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas”",
+      "published": "2026-12-24T07:30:00+00:00",
+      "summary": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas”&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZFFXOTdRWmxoQXdSRlJkMG4ydnVpS2hWTzNpNDNGcEdFMm1DVzFDTzFlRVJYUmFRMWl4ZmNweXo4U2tWRlJUajJ2ZGFVbzNTVDlPQ2ZHektkcjA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e69bcbbec879",
+      "title": "Asuntojen hintojen alamäki jatkuu",
+      "published": "2026-12-23T07:16:48+00:00",
+      "summary": "Asuntojen hintojen alamäki jatkuu&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WUHlEb2dEY1FnVnRYRVJmR2FiU0lJTXJKZDVhRUJyd3dZcjhlUWFaczQxNS1jUnZtbzFsbGZUaGhpT20wXzBTSnJ0QU9TQTF6Rk83aU4xMDQ1UnN3Sjh6T3VOMl9pV0djYzh3TmxKWmktZElVb3ZzQlZZdEc2cE0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,14 +134,46 @@
       "matched_keywords": []
     },
     {
-      "id": "8f95a3b47f89",
-      "title": "Onko magnesiumin päivittäinen nauttiminen todella hyväksi terveydelle?",
-      "published": "2026-12-22T02:13:49+00:00",
-      "summary": "Onko magnesiumin päivittäinen nauttiminen todella hyväksi terveydelle?&nbsp;&nbsp;Vietnam.vn",
+      "id": "fced38545298",
+      "title": "Laura Juutinen: MS-taudin aktiivisuus pysyi vakaana vuoden kestäneen vaihdevuosien hormonihoidon aikana",
+      "published": "2026-12-22T11:49:12+00:00",
+      "summary": "Laura Juutinen: MS-taudin aktiivisuus pysyi vakaana vuoden kestäneen vaihdevuosien hormonihoidon aikana&nbsp;&nbsp;www.tuni.fi",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZmdRb3VFTk5FLVd2dHVDZ0QtWUFWSlYtNEFjZFM0QXhCVHZyaG9kZlJQS1NsQWJMWFZiMTg1dzg4MVB0TWx6NVZmT21qenVRMzJrVk1LaldJNW9PaHlLS09ULVd6dXdaSjFUbTRkNm5XckJqZ0czT2RaSkliLU0?oc=5"
+          "name": "www.tuni.fi",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN18xWk5LVmZLbG12bGl3WDBQVUVwUkNGVnoxNk9OMzVFTkQzQ3JZQjJFdHFrQ293SWpzaWlCaW5QR1VQRW94eDhQU3VnMlRoU0JsR191b1J0a3BpWTFKbHRmRzBCRWIzS2Z4RlN4bGZKTm95OERtOGhibFB3dWRGSzBNLW5qRS1RS2tJN2NnTVd5Yy1xVHdsb19IYWxxVjZac1Zua1BST24?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d52a9109698c",
+      "title": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä",
+      "published": "2026-12-22T07:40:00+00:00",
+      "summary": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä&nbsp;&nbsp;Ylä-Karjala",
+      "sources": [
+        {
+          "name": "Ylä-Karjala",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "Migreeni"
+        }
+      ]
+    },
+    {
+      "id": "ffcd618ce3c2",
+      "title": "Sarjakärki Arsenal juhli voittoa, Manchester United valahti jumbosijalle",
+      "published": "2026-12-20T19:02:32+00:00",
+      "summary": "Sarjakärki Arsenal juhli voittoa, Manchester United valahti jumbosijalle&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "sources": [
+        {
+          "name": "Ilkka-Pohjalainen",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODhranZWcHBkdVpadjZET1RoRXM4dUU0ODRncTJSQVdKQ3J3Tk1fYWVPZlRnOElJSGIxSWlfc01nRXp0OFFTUnY5WWZWbUt0MDNxOWRDSXhfcEpZMzlnVFo2QTZfb0VIekZfb1FDb2RmN3NlVG1uN05ZY3FOcHNIM3hNMkIwZVNVTHgwR0lnNi1jalJhd3c?oc=5"
         }
       ],
       "matched_keywords": []
@@ -119,25 +255,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "d52a9109698c",
-      "title": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä",
-      "published": "2026-12-22T07:40:00+00:00",
-      "summary": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä&nbsp;&nbsp;Ylä-Karjala",
-      "sources": [
-        {
-          "name": "Ylä-Karjala",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migreeni"
-        }
-      ]
     },
     {
       "id": "787c4c2f0992",

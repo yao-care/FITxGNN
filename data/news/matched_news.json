@@ -1,88 +1,92 @@
 {
-  "last_updated": "2026-12-25T22:13:15.809576+00:00",
-  "total_count": 68,
-  "matched_count": 55,
+  "last_updated": "2026-12-26T02:40:11.713142+00:00",
+  "total_count": 71,
+  "matched_count": 56,
   "news": [
     {
-      "id": "fd760760170e",
-      "title": "Ole varovainen autoimmuunisairauksien, kuten Raynaudin oireyhtymän, suhteen, joka voi aiheuttaa kuolion vakavassa kylmässä säässä.",
-      "published": "2026-12-25T08:11:47+00:00",
-      "summary": "Ole varovainen autoimmuunisairauksien, kuten Raynaudin oireyhtymän, suhteen, joka voi aiheuttaa kuolion vakavassa kylmässä säässä.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8ac11782b2a8",
+      "title": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua",
+      "published": "2026-12-25T09:32:00+00:00",
+      "summary": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVNzVGNrUnp2YmhJMDN2NlVXWC1ScmhvUVZCYldoODZIREMzV1M2dVNVRnRIcjRZQm9uMWJQV0NPV25aelhGSGgtbVhYQnVERlU2WE14WmlPOG1sZ1JrRzU3ckZBaWs0V0xUTE9PcXdNRkpxb1pYZmxEZVRDV1pHb2RHTFFoYURTT2doekhSckxWRnJVQ1QyX3VDcw?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFNFRWRuQi0wOXNjcGp0WEJtemNIa0xfX0tWbFZlN2NVOHRndjRJTHdYRGdyaDRBY0M0WW45TlU5TTY1MTU4NGU2Q0lyVWktMWxjR2Y4SE05b2tpaHo3Q0RrdUttTDB3R3lGR1hndXl0QVhvakZtNWtWczZja1QxTTdYU042a3R1Mk9FQXVQTmR0RENjaTlzXy14WGNWUzVxeXNSQm9NOVZIWU51anBB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "808cc76796ed",
-      "title": "Hai Phong pilotoi sairaalaa edeltäviä ensihoitopalveluita digitaalisella alustalla.",
-      "published": "2026-12-25T03:31:21+00:00",
-      "summary": "Hai Phong pilotoi sairaalaa edeltäviä ensihoitopalveluita digitaalisella alustalla.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUlZyT0FETnJzeTRWTlhmdU5HUzE3dEhOY21TYmUxYnhjOFd2WTZucEZFMmZfem9uNDEyYnduSFo2UG5lR2VkZkdMMzF1Q2RqTzFIUWNHWWFCUXFsT29XWW9LSGxmQkdLYTV6RUU3N2RhdDJDZDZyNHVBajdWamtTeEJtUU0zdTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "94904b8f91b1",
-      "title": "Suomalainen Pekka, 40, on maailman nopein",
-      "published": "2026-12-24T20:15:00+00:00",
-      "summary": "Suomalainen Pekka, 40, on maailman nopein&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "d898c85ebb99",
+      "title": "Tubettavat konemiehet Pe 25.12.2026 klo 22.55",
+      "published": "2026-12-24T17:49:08+00:00",
+      "summary": "Tubettavat konemiehet Pe 25.12.2026 klo 22.55&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
           "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rYXVGMDFpLUZkVkpkVmhMczI2U3FINHNCR3FPaDJNN2RzMTlkbS1CeGRCaWZYLWZCWkR3OUoybkpPbmRfVVZQLVJoLVF1ZnF3RjA3WVktUzZWVVRq?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xdjJGZmswek1XZUkzU1h2aGt1RzZQSklPTlBSUW9BM2s5WkpTd09ERTVWdWRDdXVkcnBtSGMzTEprWEhybEFwU2pHMjZCeWNxbWFoZUl1ZWlaeUxfZm9nYk1oSzJCaG1WUVZtc0NXZw?oc=5"
+        },
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sSzMtUnprYzhGQVV5c2J4SlZLWGItX3hya3NfUmp0bFdSWGtwUnVpUVdEQTVuQVd1allWdHA2THBwTGFfR2oxNnEtckl0SjBmNFNFOFN6cXVGQm9vWVZub29PaHdTdHJWY0xHb1F5SQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "000d3af38c8a",
-      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "fb717fd26365",
+      "title": "Turvamies esti poikaa lähestymästä Stubbia – Sitten tapahtui yllätyskäänne",
+      "published": "2026-12-24T13:33:33+00:00",
+      "summary": "Turvamies esti poikaa lähestymästä Stubbia – Sitten tapahtui yllätyskäänne&nbsp;&nbsp;Iltalehti",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81cGVKazVjXzVqa01TMndNMTc2eGEwTnA1bExJUWFRNG1WNmVmc0Z1U0ZJZFBRS0pNaEN0RFQ2bjNkZDBhblpvZC1jSTVoSGJLaVpHaFRTRnkzNHVzQ3hwdW5DbUJyRnRtdGpHTERFSk1KbmY1aW5fc3hIcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "787c4c2f0992",
+      "title": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.",
+      "published": "2026-12-24T10:53:53+00:00",
+      "summary": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "aivoinfarkti"
+          "name": "cancer",
+          "keyword": "syöpä"
         }
       ]
     },
     {
-      "id": "3d348414ec53",
-      "title": "Älä aliarvioi aivohalvauksen riskiä, ​​kun sää kylmenee.",
-      "published": "2026-12-23T02:44:33+00:00",
-      "summary": "Älä aliarvioi aivohalvauksen riskiä, ​​kun sää kylmenee.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8cff836ed014",
+      "title": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen",
+      "published": "2026-12-24T07:45:00+00:00",
+      "summary": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmlsR3Ixb1ZPLXo4bU1ULTdka1lGYmxodE1HcHo2VXlIQ1lFRGxucmdnc1ltSFpoTWtaQ0l4enpwSnBQV3JzWkl4Z1B4UHhSWXhuQllJbGVUcmVjck5iRWozZk9pUXJzdEJreW45SzdFOFpUVXJzSUMtN1pxWUlXc2xSRGY?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkh4RTVqZF9uRmJkd1puY2d3eDJpdHpCT01SWG5fTUJjcW5yZ0dJSUlqODY3bG9fQkhpa2o2NHJoQXNhWVRqZl9Fc1JXZldhb0I4R0F4cFJLSG9wWEtHRlM2SEozNE9JLTJ4VjY1ZUZWTy02Z29QWU5uemtlZ25ybzRXelJXWXpzSDVMR0UtZ2FENGtHTXBnWVhiSm12QQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a28205901827",
-      "title": "Itoophiyaa fi Ameerikaan tumsa yeroo dheeraa qaban damee fayyaatiinis cimsuuf kutannoo isaanii mirkaneessan - ENA English",
-      "published": "2026-12-22T13:58:36+00:00",
-      "summary": "Itoophiyaa fi Ameerikaan tumsa yeroo dheeraa qaban damee fayyaatiinis cimsuuf kutannoo isaanii mirkaneessan&nbsp;&nbsp;ENA English",
+      "id": "03badb815f9f",
+      "title": "Voimakas kylmä sää voi aiheuttaa raajojen akronekroosia ja anafylaktista shokkia autoimmuunisairauksia sairastavilla.",
+      "published": "2026-12-23T15:40:10+00:00",
+      "summary": "Voimakas kylmä sää voi aiheuttaa raajojen akronekroosia ja anafylaktista shokkia autoimmuunisairauksia sairastavilla.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "ENA English",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MZDh0U1JoNGRScFJwUUNOSUx4bnFmM1JYRFlpNmZyR3N2azVTaGtzZXc2MzVGRXU5SDBFTFQ1bU82VkNqSDJWM2w0eWMyaGxuQVp3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQME4zMjBPMVk5Y1B0dkR2WXhWeXMxZy1sZWoyRWt4SFNhaC1XRUhXUE9fTTg0QkdkMXNsSFJ1bWJvOUxINW5LRFJlWUZJWEo4S3U1NHlGSkRIMHc5R0NpMVFUSF9Wb2RyVGV0NVJZblNnMEpwZ1dOa1lmT3pQWlk4LUo5Nks0ZjVoaDEwLXhfWjNhY2JmVER6bmZKWXVCUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -101,14 +105,40 @@
       "matched_keywords": []
     },
     {
-      "id": "bc23d1e767f3",
-      "title": "Arvio | Juha Sallan salaviisas veijariromaani on rakkaudentunnustus Itä-Lapille ja sen sinnikoille asukkaille - Lapin Kansa",
-      "published": "2026-12-21T16:39:09+00:00",
-      "summary": "Arvio | Juha Sallan salaviisas veijariromaani on rakkaudentunnustus Itä-Lapille ja sen sinnikoille asukkaille&nbsp;&nbsp;Lapin Kansa",
+      "id": "a23c3b1802ff",
+      "title": "Varpaassa 10 vuotta kestänyt tumma läiskä diagnosoitiin polaariseksi melanoomaksi.",
+      "published": "2026-12-21T09:45:31+00:00",
+      "summary": "Varpaassa 10 vuotta kestänyt tumma läiskä diagnosoitiin polaariseksi melanoomaksi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Lapin Kansa",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkFXR3YyNWxKZ3NHVDB2QTBXN08tX3RGaEdrUmsyLTFfZzhtX1BMSk00bDlmZ0ZWRFF1Z0JtM2NkTmJET2thV2ttUEQ0UWtlWnI5OXFWaDdmZnpBbDFCZm8yNWxyTVBWVHpTYW5MWGRrTURSSlhadEtnM1BRQndKZ3ZGMDhpbTIwbmMxdXZn?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFVBZ0hxUjZxdW9WZlBKUEh6eUs5U2Q0VFpNMzlrVWZJckJKa3k4bTRLbFY3TzRHY2ZnYUVOVzVBQVpqUnRjZ1VjeUVjSFh3UVhGLW9EVlZxcjRuQl9ZZmE4ektvOGZ5VUM1MDNBWVNnNTJyRkJ6S2F4MGRNZ1puVGtqT0ZkTjl1VzBUZ0FyajBxSEpNNHMwU0lKbTJJZmR3b25xRUlYYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "58503cdab842",
+      "title": "Uusivuosi käyntiin etuajassa? Konsoleille saapuneessa uutuussimulaatiossa pamautellaan ilotulitteita",
+      "published": "2026-12-21T08:04:02+00:00",
+      "summary": "Uusivuosi käyntiin etuajassa? Konsoleille saapuneessa uutuussimulaatiossa pamautellaan ilotulitteita&nbsp;&nbsp;Pelaaja",
+      "sources": [
+        {
+          "name": "Pelaaja",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbldZTklKcVZsX2Y5OUloQ3pIQnlIcVpNQVg1el93OS1LQS1WZGpPQlpsR2xqNk5BOW4yOHJrRTE3bEE1ajR4RXBfYjh0Y0dZOFk2UDJXSktqUDZyQjJ5UWFLX0U1aURCUTRuZ2lTTUxDTHJacWI1Z0NRZDJRMDNENVNZcGJuMDhrQkNxTVJCYml4YTdLazM0UU1wVVZ5UlFUazhzdE5KS3NKbWtjWF9ZLU4zMGFVbkdFSHFtRlkzM2l2QmoxSkpNR0hEQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7c41850de818",
+      "title": "Tämä on vakava viesti elimistöltäsi – \"Asiaan pitäisi puuttua\"",
+      "published": "2026-12-19T16:48:19+00:00",
+      "summary": "Tämä on vakava viesti elimistöltäsi – \"Asiaan pitäisi puuttua\"&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0QxOWhwdHphUGNmVU1xaDJSMUh4LWlORGxHaGlyRGNqWVZ4QW5qMGhjNWJqMkM1UnNHZEIxY0xJdVZfVDJ5VTRGa2tReHM5LUZvVjdGVWk5WWRmbVRQbExuTTU1VXk2SGhBSGhseGp6cTlwWGVycE13ZlR5Z1R0RWFuS19lOFZxQmZUNzc4aGJyX2V2SVpkX2xmdTZmTi1QMEo4cg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -190,6 +220,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "000d3af38c8a",
+      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "aivoinfarkti"
+        }
+      ]
     },
     {
       "id": "d52a9109698c",

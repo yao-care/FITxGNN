@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Doxorubicin liittyvät terveysuutiset. 8 ennustettua käyttöaihetta."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Doxorubicin – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Doxorubicin on?">
-Lääkkeestä <strong>Doxorubicin</strong> on tällä hetkellä <strong>18 uutista</strong> ja 8 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Doxorubicin</strong> on tällä hetkellä <strong>19 uutista</strong> ja 8 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Tämä sivu yhdistää lääkkeen Doxorubicin tekoälyn ennustamat käyttöaihee
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (18)
+## Aiheeseen liittyvät uutiset (19)
+
+### [Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">syöpä</span>
+
+<span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”Ewingin sarkooma (Ewing sarcoma)” (L2)</span>
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5)
+
+---
 
 ### [Potilaat, joilla diagnosoidaan äkillisesti pitkälle edennyt syöpä.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcW1DajJMVUdIajRfRXo2SlBhVjNZel9mRWZwd3VzOW9mRUFCbWFzT3ZIQzM5MVdmckhWclhIaDdVcTZUNTVGRXprNjJzRE5xZTVIb09YaERfektYZnRoZGhydmprSl9oTzRTd3BCazZvNWZQMEdxb09zNkMxZEF3cFFETG9uRnZUdVpJ?oc=5)
 

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T14:01:00.737515+00:00",
-  "count": 59,
+  "generated": "2026-12-27T19:12:03.147644+00:00",
+  "count": 58,
   "news": [
     {
       "id": "787c4c2f0992",
@@ -3392,86 +3392,6 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9cba42a529bb",
-      "title": "Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa - Satakunnan Kansa",
-      "published": "2026-11-27T16:00:00+00:00",
-      "sources": [
-        {
-          "name": "Satakunnan Kansa",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migreeni",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            },
-            {
-              "slug": "ziconotide",
-              "name": "Ziconotide",
-              "url": "/drugs/ziconotide/"
             }
           ]
         }

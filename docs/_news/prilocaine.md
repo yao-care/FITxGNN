@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Prilocaine on?">
-Lääkkeestä <strong>Prilocaine</strong> on tällä hetkellä <strong>5 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Prilocaine</strong> on tällä hetkellä <strong>4 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Tämä sivu yhdistää lääkkeen Prilocaine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (5)
+## Aiheeseen liittyvät uutiset (4)
 
 ### [Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
 
@@ -81,16 +81,6 @@ Lähde: [365Scores](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs
 <span class="news-basis">Yhteys: “Migreeni” → ennustettu käyttöaihe ”Migreeni (migraine disorder)” (L5)</span>
 
 Lähde: [Järviseudun sanomat](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5)
-
----
-
-### [Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa - Satakunnan Kansa](https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Migreeni</span>
-
-<span class="news-basis">Yhteys: “Migreeni” → ennustettu käyttöaihe ”Migreeni (migraine disorder)” (L5)</span>
-
-Lähde: [Satakunnan Kansa](https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5)
 
 ---
 

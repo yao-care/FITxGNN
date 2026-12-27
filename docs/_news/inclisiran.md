@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Inclisiran liittyvät terveysuutiset. 9 ennustettua käyttöaihetta."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Inclisiran – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Inclisiran on?">
-Lääkkeestä <strong>Inclisiran</strong> on tällä hetkellä <strong>3 uutista</strong> ja 9 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Inclisiran</strong> on tällä hetkellä <strong>2 uutista</strong> ja 9 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Tämä sivu yhdistää lääkkeen Inclisiran tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (3)
+## Aiheeseen liittyvät uutiset (2)
 
 ### [Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
 
@@ -60,16 +60,6 @@ Lähde: [Ylä-Karjala](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBW
 <span class="news-basis">Yhteys: “Migreeni” → ennustettu käyttöaihe ”Migreeni (migraine disorder)” (L5)</span>
 
 Lähde: [Järviseudun sanomat](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5)
-
----
-
-### [Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa - Satakunnan Kansa](https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5)
-
-2026-11-27 <span class="news-indication-tag">Migreeni</span>
-
-<span class="news-basis">Yhteys: “Migreeni” → ennustettu käyttöaihe ”Migreeni (migraine disorder)” (L5)</span>
-
-Lähde: [Satakunnan Kansa](https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5)
 
 ---
 

@@ -1,27 +1,8 @@
 {
-  "last_updated": "2026-12-27T14:01:00.644115+00:00",
-  "total_count": 65,
-  "matched_count": 59,
+  "last_updated": "2026-12-27T19:12:03.035183+00:00",
+  "total_count": 64,
+  "matched_count": 58,
   "news": [
-    {
-      "id": "787c4c2f0992",
-      "title": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.",
-      "published": "2026-12-24T10:53:53+00:00",
-      "summary": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä"
-        }
-      ]
-    },
     {
       "id": "4d9d09fc6710",
       "title": "Pitäisikö kolesterolilääke ottaa aamulla vai illalla? - Hyvä Terveys",
@@ -99,6 +80,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "787c4c2f0992",
+      "title": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.",
+      "published": "2026-12-24T10:53:53+00:00",
+      "summary": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä"
+        }
+      ]
     },
     {
       "id": "2748393bd6ab",
@@ -1169,25 +1169,6 @@
           "type": "indication",
           "name": "restless legs syndrome",
           "keyword": "levottomat jalat"
-        }
-      ]
-    },
-    {
-      "id": "9cba42a529bb",
-      "title": "Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa - Satakunnan Kansa",
-      "published": "2026-11-27T16:00:00+00:00",
-      "summary": "Migreeni | Jopa 25 migreenipäivää kuussa – yksi harrastus oli ulvilalaiselle Mikaela Jankkarille liikaa&nbsp;&nbsp;Satakunnan Kansa",
-      "sources": [
-        {
-          "name": "Satakunnan Kansa",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5MTZMZ0ViTDg4YzNGVjRqMks3ejlwczZPU0duZkIwMzdGeGtWYm9kX29ZUm5ESUhGdW5CSFdhc0gwLVB2U0h1WlB6MWZEWjhkX3hEdGRXdU5qWHBfQjFZN3l4VXRBR2FCVkNFLW9IUFM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migreeni"
         }
       ]
     },

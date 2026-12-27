@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T06:26:38.446447+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-27T06:37:23.049822+00:00",
+  "count": 10,
   "queries": [
     "äkillinen glaukooma",
     "ärtyvä suoli",
@@ -153,19 +153,6 @@
         {
           "name": "Ilta-Sanomat",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8waG1uOU5haGZHMmx6ZEs3SmtFdjlHbE5oUGd6VnVIQWZnYlIxVGNYbmwtaGRkMWJlWEkxT1E4VTlESFpFQzZOLTZOck1lUDFoOXBUQUs3azMzRm4wNVI2Y0ZtTQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "c85054da9ec5",
-      "title": "Efter Nio på TV Finland imorgon 20:35 - TV.nu",
-      "published": "2026-12-21T11:56:18+00:00",
-      "summary": "Efter Nio på TV Finland imorgon 20:35&nbsp;&nbsp;TV.nu",
-      "sources": [
-        {
-          "name": "TV.nu",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94Vmh6a25aUmI5cUhfb3RGcDhOYjFncUZ4TWhPV2R1NDJuZW9FNEx5Ym5kSTdLUXVvTUYwUE8wenVZYU5rdV9zUEp3?oc=5"
         }
       ],
       "query": "ADHD"

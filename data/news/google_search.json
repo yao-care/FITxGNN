@@ -1,226 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T20:29:00.651052+00:00",
-  "count": 12,
+  "fetched_at": "2026-12-27T00:07:48.742750+00:00",
+  "count": 0,
   "queries": [
-    "Juveeli parkinsonismi",
-    "K-vitamiininpuutoksen aiheuttama verenvuoto",
-    "Kaliumin puutostila",
-    "Kallonsisäinen valtimokovettumatauti",
-    "Kaposi's sarcoma",
-    "Keuhkoputkentulehdus",
-    "Keuhkoputkisairaus",
-    "Keuhkoverenpainetauti",
-    "Kilpirauhasen liikatoiminta",
-    "Kissan hankinnainen immuunikatooireyhtymä",
-    "Kohdun PEComa",
-    "Kohdunsiteen adenokarsinooma",
-    "Kohonnut plasman sinkki",
-    "Kolesteryyliesterisiirtoproteiinin puutos",
-    "Korsakoffin oireyhtymä",
-    "Krabben tauti",
-    "Krooninen atrofinen akrodermatiitti",
-    "Krooninen hepatiitti C -virusinfektio",
-    "Kuivasilmäisyys",
-    "Kystinen neoplasia",
-    "LAL-puutos",
-    "Langerhansin solujen histiosytoosi",
-    "Lapsuusiän refraktaarinen sytopenia",
-    "Laubry-Pezzin oireyhtymä",
-    "Lepra",
-    "Lesch-Nyhanin oireyhtymä",
-    "Levottomien jalkojen oireyhtymä",
-    "Lewyn kappale -dementia",
-    "Lewyn kappale -tauti",
-    "Lewyn kappaleiden tauti",
-    "Liposarkooma",
-    "Luminaalinen A- tai B-rintakasvain",
-    "Luokittelematon munuaissolusyöpä",
-    "Lymen tauti",
-    "Lääkkeen aiheuttama osteoporoosi",
-    "MALS",
-    "MEN-oireyhtymä",
-    "MGUS",
-    "MS-tauti",
-    "Maksainfarkti",
-    "Maksaporfyria",
-    "Maligni hypertensiivinen munuaissairaus",
-    "Manian kaksisuuntainen mielialahäiriö",
-    "Matala HDL-kolesteroli",
-    "Matomainen ihoatrofia",
-    "May-Thurnerin oireyhtymä",
-    "Migreeni",
-    "Mitokondrion oksidatiivisen fosforylaation häiriö",
-    "Monirauhasneoplasia",
-    "Multippeli endokriininen neoplasia",
-    "Munuaisluustotauti",
-    "Munuaisperäinen hypourikemia",
-    "Munuaistiehyeiden asidoosi",
-    "Myelodysplastinen oireyhtymä",
-    "Mönckebergin skleroosi",
-    "Naisen rintasyöpä",
-    "Naispuolisen rintasyövän karsinooma",
-    "Nefrogeeninen antidiureesioireyhtymä",
-    "Nefrogeeninen sopimaton antidiureesi -oireyhtymä",
-    "Nefrogeeninen sopimaton antidiureesin oireyhtymä"
+    "hepatopulmonaalinen oireyhtymä",
+    "hermosärky",
+    "hiivasieni-infektio",
+    "histrionic personality disorder",
+    "hiustenlähtö",
+    "hydatidoosi",
+    "hydranencephaly",
+    "hypertyreoosi",
+    "hypertyroksinemia",
+    "hypokaleeminen jaksoittainen halvaus",
+    "hypokalemia",
+    "häntäluukipu",
+    "ihomelanooma",
+    "ihon B-solulymfooma",
+    "ihon T-solulymfooma",
+    "ihonuppu",
+    "ihotulehdus",
+    "ikäkaihi",
+    "ileus",
+    "inkluusiokappalemyopatia",
+    "inkluusiokappalemyosiitti",
+    "insomnia",
+    "invertoiva papillooma",
+    "iskeeminen sairaus",
+    "johtumishäiriö",
+    "julkisten paikkojen pelko",
+    "juoppohulluus",
+    "jännetulehdus",
+    "jäykän ihmisen oireyhtymä",
+    "kaliumin puutos",
+    "kalkkeutuva jännetulehdus",
+    "kalkkiolkapää",
+    "kalkkitendiniitti",
+    "kammioväliseinän aukko",
+    "kandidiaasi",
+    "karvasoluleukemia",
+    "kasvain",
+    "kasvukarsastus",
+    "kaulan keskilinjan kysta",
+    "keliakiarungon puristusoireyhtymä",
+    "keuhkoahtaumatauti",
+    "keuhkoblastooma",
+    "keuhkojen hamartooma",
+    "keuhkon hamartooma",
+    "keuhkopussin mesoteliooma",
+    "keuhkopussin syöpä",
+    "keuhkosydän",
+    "keuhkovaltimoläpän sairaus",
+    "keuhkoverenpaine",
+    "kielen hyvänlaatuinen kasvain",
+    "kielikipu",
+    "kihti",
+    "kihtiniveltulehdus",
+    "kihtitauti",
+    "kirkassoluinen munuaissyöpä",
+    "kissan aids",
+    "kiveskasvain",
+    "kivessyöpä",
+    "klebsiella-infektio",
+    "klebsiellainfektio"
   ],
-  "failed": 0,
-  "news": [
-    {
-      "id": "40e3cc05c11e",
-      "title": "Nopea syke jopa ilman liikuntaa: Lääkärit varoittavat suhtautumasta siihen kevyesti. - Vietnam.vn",
-      "published": "2026-12-25T00:11:33+00:00",
-      "summary": "Nopea syke jopa ilman liikuntaa: Lääkärit varoittavat suhtautumasta siihen kevyesti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQem85Y1QyR3VHQktlWEJ4Q09PSUtfbWxkSEFBLVF2Q1hjU2FSY3BsR1BYdU5IUzlURlZMeUZVZWpZenVhaDVrLWdWMzM2RUFtdXJZM3N4MkF4YjFtVVdrdVhKMzFVejNEWkZVNDNYQzF5TEFLMF9zUEs2N195RF9DVDVtM1V1ZndpbzJBM1VPQjhmc0JJN1VpWQ?oc=5"
-        }
-      ],
-      "query": "Kilpirauhasen liikatoiminta"
-    },
-    {
-      "id": "7e3273559173",
-      "title": "IS:n kysely: Antti Häkkänen ja Elina Valtonen saivat ministereistä parhaat arvosanat - Ilkka-Pohjalainen",
-      "published": "2026-12-26T08:07:17+00:00",
-      "summary": "IS:n kysely: Antti Häkkänen ja Elina Valtonen saivat ministereistä parhaat arvosanat&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGl4ZHFHWmRGU2trWjJzcUNScGZpZ2J3dUZUZHJub01aaU1UVThVS2kxZDVTdWhlQVRYYS0xdWR5OWhPNXZ4dEhYemFDOEVUYVNjQldCVEZFcDNKQWtaWm43V2pTOU5LSlYwSEoycXpuV3lZalRxS3JGM3ozYzZucE1rYUVOdzZlamVYU2MtOWR3RmpheHc?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "d8d0c99b4de6",
-      "title": "Poliisi tutkii Pyhäjärven ohjuksen tapausta epäiltynä törkeänä yleisvaaran tuottamuksena - Ilkka-Pohjalainen",
-      "published": "2026-12-25T13:17:36+00:00",
-      "summary": "Poliisi tutkii Pyhäjärven ohjuksen tapausta epäiltynä törkeänä yleisvaaran tuottamuksena&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOclgwajJkSWZpR2tCbW9IejMycVVnYW41dTBPUTdodktPUm9hTGlZTUdlZk83T28zLTNNVVRQVGZ3cFNCZEdjRldyNWx0ekN1aV90S084OUpCZmZnSzBhSGl3b2g4aVBaLTBPLUtmanQyY1RCVm9scFNLYkZQeGhsYWR0NzZtd2c1cXVSTTRCeDBLU3NBelE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "2d35041fcd34",
-      "title": "Keskiviikkona Pyhäjärvellä ammuttiin alas erittäin todennäköisesti venäläinen risteilyohjus - Ilkka-Pohjalainen",
-      "published": "2026-12-25T10:59:20+00:00",
-      "summary": "Keskiviikkona Pyhäjärvellä ammuttiin alas erittäin todennäköisesti venäläinen risteilyohjus&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWJ0UHVvTUo4VmcxM0RoVWVRUk0ybURfN1hWX0pFNkYzYUJONnJfbERQcDNqZDBCdG95ZllzcEV0T1BqNVNUa2NVdnNtMUV2TVlYY3NSaTRKWEgtMTAzbWhaRVdVeEJqZ2pVM3J5WVVkQ3BMX212RGs1UVFwcnBkaEd1R2tJdlJmRm4zSkQtMWVFeTFyUUE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "32963d9730d0",
-      "title": "Muistatko, mitä kilpakentillä tapahtui? – 26 kiperää kysymystä testaavat tietosi pohjalaisesta urheiluvuodesta 2026 - Ilkka-Pohjalainen",
-      "published": "2026-12-25T10:00:00+00:00",
-      "summary": "Muistatko, mitä kilpakentillä tapahtui? – 26 kiperää kysymystä testaavat tietosi pohjalaisesta urheiluvuodesta 2026&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHAwYXhTNTNDM3o1a0MyT09nTEdSdEZWckUyUGF4akVzbzdBVlRfalhUUEtTWGt3OGdJSDV4MDY4RnpGY1hxb2lrUS1YTHNMWXkwTDlYUXFmbGdZVU1MTzE2aDJ4ejZzbVR6NUV4MHZ5aVMyNXVWSndUdHNkci03bHl0ZUtEZ195bjVDc0NRbWVwMGl6bmc?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "cbbd86871cee",
-      "title": "Trump NBC Newsille: Kuuban kohtalosta päätetään lähiviikkoina - Ilkka-Pohjalainen",
-      "published": "2026-12-24T20:06:06+00:00",
-      "summary": "Trump NBC Newsille: Kuuban kohtalosta päätetään lähiviikkoina&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEYxTTdLcmFEN0dmTXVqNF9YWmZodmVTWVdyeHppa2xYTElyLVRfSlotNWFqQy0yNmNxN1lscDhLNl9jbml1S2xVbEVCMU4xWW52N1lVVExubVY3dW9KSGUxWDlRWmw0Z2ZsYVd1NHVLcUx6bUd3bW1CWE1Zc0xLZEVJX09qMktXMHF5VEhUVU80b2dlcUE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "64b5741dfc18",
-      "title": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon - Ilkka-Pohjalainen",
-      "published": "2026-12-24T09:04:26+00:00",
-      "summary": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3NUbnA1Z2NtODFqMDRNSUo4NjFibjhnTTlRdkFNc3FQQmNSZlNfVjd1X1hmLXZROFZqdXpsR0VhNTkwejJrYUM1NmNWa013NUx6UnZrUjRDNzg2b0k0QmZQbERSOGQ1WURmSnI1TWd4c2dERHppem9zYmNyR1RTNVZHTWpIc3M2Y2pOcHp3ZlIxOWhUbGc?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "e69bcbbec879",
-      "title": "Asuntojen hintojen alamäki jatkuu - Ilkka-Pohjalainen",
-      "published": "2026-12-23T07:16:48+00:00",
-      "summary": "Asuntojen hintojen alamäki jatkuu&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WUHlEb2dEY1FnVnRYRVJmR2FiU0lJTXJKZDVhRUJyd3dZcjhlUWFaczQxNS1jUnZtbzFsbGZUaGhpT20wXzBTSnJ0QU9TQTF6Rk83aU4xMDQ1UnN3Sjh6T3VOMl9pV0djYzh3TmxKWmktZElVb3ZzQlZZdEc2cE0?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "fced38545298",
-      "title": "Laura Juutinen: MS-taudin aktiivisuus pysyi vakaana vuoden kestäneen vaihdevuosien hormonihoidon aikana - www.tuni.fi",
-      "published": "2026-12-22T11:49:12+00:00",
-      "summary": "Laura Juutinen: MS-taudin aktiivisuus pysyi vakaana vuoden kestäneen vaihdevuosien hormonihoidon aikana&nbsp;&nbsp;www.tuni.fi",
-      "sources": [
-        {
-          "name": "www.tuni.fi",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN18xWk5LVmZLbG12bGl3WDBQVUVwUkNGVnoxNk9OMzVFTkQzQ3JZQjJFdHFrQ293SWpzaWlCaW5QR1VQRW94eDhQU3VnMlRoU0JsR191b1J0a3BpWTFKbHRmRzBCRWIzS2Z4RlN4bGZKTm95OERtOGhibFB3dWRGSzBNLW5qRS1RS2tJN2NnTVd5Yy1xVHdsb19IYWxxVjZac1Zua1BST24?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "ffcd618ce3c2",
-      "title": "Sarjakärki Arsenal juhli voittoa, Manchester United valahti jumbosijalle - Ilkka-Pohjalainen",
-      "published": "2026-12-20T19:02:32+00:00",
-      "summary": "Sarjakärki Arsenal juhli voittoa, Manchester United valahti jumbosijalle&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODhranZWcHBkdVpadjZET1RoRXM4dUU0ODRncTJSQVdKQ3J3Tk1fYWVPZlRnOElJSGIxSWlfc01nRXp0OFFTUnY5WWZWbUt0MDNxOWRDSXhfcEpZMzlnVFo2QTZfb0VIekZfb1FDb2RmN3NlVG1uN05ZY3FOcHNIM3hNMkIwZVNVTHgwR0lnNi1jalJhd3c?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "29ae332d5b0c",
-      "title": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas” - Ilta-Sanomat",
-      "published": "2026-12-24T07:30:00+00:00",
-      "summary": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas”&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZFFXOTdRWmxoQXdSRlJkMG4ydnVpS2hWTzNpNDNGcEdFMm1DVzFDTzFlRVJYUmFRMWl4ZmNweXo4U2tWRlJUajJ2ZGFVbzNTVDlPQ2ZHektkcjA?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    },
-    {
-      "id": "d52a9109698c",
-      "title": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä - Ylä-Karjala",
-      "published": "2026-12-22T07:40:00+00:00",
-      "summary": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä&nbsp;&nbsp;Ylä-Karjala",
-      "sources": [
-        {
-          "name": "Ylä-Karjala",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5"
-        }
-      ],
-      "query": "Migreeni"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }

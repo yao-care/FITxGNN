@@ -1,7 +1,107 @@
 {
-  "generated": "2026-12-27T13:55:12.531287+00:00",
+  "generated": "2026-12-27T14:01:00.737515+00:00",
   "count": 59,
   "news": [
+    {
+      "id": "787c4c2f0992",
+      "title": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.",
+      "published": "2026-12-24T10:53:53+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "syöpä",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2748393bd6ab",
       "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",
@@ -282,106 +382,6 @@
               "slug": "ziconotide",
               "name": "Ziconotide",
               "url": "/drugs/ziconotide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "787c4c2f0992",
-      "title": "Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.",
-      "published": "2026-12-24T10:53:53+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "syöpä",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "plerixafor",
-              "name": "Plerixafor",
-              "url": "/drugs/plerixafor/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
             }
           ]
         }

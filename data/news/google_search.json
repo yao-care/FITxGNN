@@ -1,69 +1,213 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T00:07:48.742750+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-27T06:26:38.446447+00:00",
+  "count": 11,
   "queries": [
-    "hepatopulmonaalinen oireyhtymä",
-    "hermosärky",
-    "hiivasieni-infektio",
-    "histrionic personality disorder",
-    "hiustenlähtö",
-    "hydatidoosi",
-    "hydranencephaly",
-    "hypertyreoosi",
-    "hypertyroksinemia",
-    "hypokaleeminen jaksoittainen halvaus",
-    "hypokalemia",
-    "häntäluukipu",
-    "ihomelanooma",
-    "ihon B-solulymfooma",
-    "ihon T-solulymfooma",
-    "ihonuppu",
-    "ihotulehdus",
-    "ikäkaihi",
-    "ileus",
-    "inkluusiokappalemyopatia",
-    "inkluusiokappalemyosiitti",
-    "insomnia",
-    "invertoiva papillooma",
-    "iskeeminen sairaus",
-    "johtumishäiriö",
-    "julkisten paikkojen pelko",
-    "juoppohulluus",
-    "jännetulehdus",
-    "jäykän ihmisen oireyhtymä",
-    "kaliumin puutos",
-    "kalkkeutuva jännetulehdus",
-    "kalkkiolkapää",
-    "kalkkitendiniitti",
-    "kammioväliseinän aukko",
-    "kandidiaasi",
-    "karvasoluleukemia",
-    "kasvain",
-    "kasvukarsastus",
-    "kaulan keskilinjan kysta",
-    "keliakiarungon puristusoireyhtymä",
-    "keuhkoahtaumatauti",
-    "keuhkoblastooma",
-    "keuhkojen hamartooma",
-    "keuhkon hamartooma",
-    "keuhkopussin mesoteliooma",
-    "keuhkopussin syöpä",
-    "keuhkosydän",
-    "keuhkovaltimoläpän sairaus",
-    "keuhkoverenpaine",
-    "kielen hyvänlaatuinen kasvain",
-    "kielikipu",
-    "kihti",
-    "kihtiniveltulehdus",
-    "kihtitauti",
-    "kirkassoluinen munuaissyöpä",
-    "kissan aids",
-    "kiveskasvain",
-    "kivessyöpä",
-    "klebsiella-infektio",
-    "klebsiellainfektio"
+    "äkillinen glaukooma",
+    "ärtyvä suoli",
+    "ärtyvän suolen oireyhtymä",
+    "äänihuulipolyyppi",
+    "16p11.2-mikrodeleetio",
+    "22q13-deleetio-oireyhtymä",
+    "A-hepatiitti",
+    "A-hepatiittivirus",
+    "ADA-puutos",
+    "ADHD",
+    "AL-amyloidoosi",
+    "ALCAPA",
+    "ALS-tauti",
+    "Aarskogin oireyhtymä",
+    "Agorafobia",
+    "Aikuisten polyglukosaanikappaletauti",
+    "Aivorunkoauraan liittyvä migreeni",
+    "Aivorunkoauraiseen migreeni",
+    "Aivorunkoinfarkti",
+    "Akne",
+    "Aksiaalinen spondylometafyysinen dysplasia",
+    "Akuutti ajoittainen porfyria",
+    "Allerginen nokkosihottuma",
+    "Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus",
+    "Amenorrea",
+    "Amyotrofinen lateraaliskleroosi",
+    "Anafylaksia",
+    "Apinoiden immuunikatovirusinfektio",
+    "Autoimmuuninen munasarjatulehdus",
+    "Autosomaalinen resessiivinen familiaalinen Välimeren kuume",
+    "Autosomaalinen resessiivinen perinnöllinen Välimeren kuume",
+    "Autosomaalinen resessiivinen vaikea synnynnäinen neutropenia",
+    "Autosomaalinen trombosytopenia normaaleilla verihiutaleilla",
+    "B-hepatiitti",
+    "B-hepatiittivirus",
+    "Bechterewin tauti",
+    "Blaun oireyhtymä",
+    "Brennerin kasvain",
+    "Bulbaarinen polio",
+    "C-hepatiitti",
+    "C-hepatiittivirus",
+    "C1-estäjän puutos",
+    "CETP-puutos",
+    "CMV-infektio",
+    "COPD",
+    "Cauda equina -oireyhtymä",
+    "Chagasin kardiomyopatia",
+    "D-vitamiinin puute",
+    "D-vitamiinin puutos",
+    "D-vitamiininpuute",
+    "D-vitamiinivaje",
+    "Dermatiitti",
+    "Diabeettinen kaihi",
+    "Diffuusi skleroderma",
+    "Duodenaalinen tukos",
+    "Duodenal ulcer",
+    "E-hepatiitti",
+    "E-hepatiittivirus",
+    "E. coli -infektio",
+    "EHEC"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 0,
+  "news": [
+    {
+      "id": "31e36b72da64",
+      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
+      "published": "2026-12-26T08:00:02+00:00",
+      "summary": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa&nbsp;&nbsp;Tieteen Kuvalehti",
+      "sources": [
+        {
+          "name": "Tieteen Kuvalehti",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "25e770a335da",
+      "title": "Alla mina bokstäver - teckenspråkstolkat | Telkku | Ohjelman aikataulut - Iltalehti",
+      "published": "2026-12-23T20:09:21+00:00",
+      "summary": "Alla mina bokstäver - teckenspråkstolkat | Telkku | Ohjelman aikataulut&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSnppeGlFZWgzR0VLelBDY3pHYTQzU0VtY2RlNjgxU05ya0M5NE0tNUZ2TnF6WnR1MTlpTkVtVHJzT2ZYSlRpS2xqZlp2VjN2aDc5Y3dkdUFwVnNoM3U0VnpKUU5DbjNoOUJUS1o3eDhoLS1POFpvSFdBX0Vfd0tCWkNlX01BS2x3elMw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "30d7f6a3d71f",
+      "title": "Helsingin Sanomien vaalipiirigallupit ennakoivat mojovaa vaalitappiota kokoomukselle - Länsi-Savo",
+      "published": "2026-12-23T08:11:47+00:00",
+      "summary": "Helsingin Sanomien vaalipiirigallupit ennakoivat mojovaa vaalitappiota kokoomukselle&nbsp;&nbsp;Länsi-Savo",
+      "sources": [
+        {
+          "name": "Länsi-Savo",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41QUFNRFZ6eGl2WkpReVFLRnl2N0lGYk12Wk94QWREZ29IRHlkNWxuWjZ4WXhvb3cxejI4X1pndzZpY1NnZjQwQldHODhnMXl1LXRqUXRCY0t3c2RIb1RxSQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "789a382d8149",
+      "title": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille - Lääkärilehti",
+      "published": "2026-12-23T06:38:57+00:00",
+      "summary": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille&nbsp;&nbsp;Lääkärilehti",
+      "sources": [
+        {
+          "name": "Lääkärilehti",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "0502ef70fbb3",
+      "title": "Asuntojen hintojen alamäki jatkuu – vuodessa 2,8 prosentin lasku - Länsi-Savo",
+      "published": "2026-12-23T06:23:43+00:00",
+      "summary": "Asuntojen hintojen alamäki jatkuu – vuodessa 2,8 prosentin lasku&nbsp;&nbsp;Länsi-Savo",
+      "sources": [
+        {
+          "name": "Länsi-Savo",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94c1FoUTU0d2FRbXB6aV92QkZyaWZDM0FqWWFhVnp1RkFKQVpTamp5YjhrclRpVGRpY1lDVkNvNzZXQWVnZGpjbjZZWFlTbXVhZTE4VjVpX1piNWdBZEotRA?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "494e882fef9a",
+      "title": "ADHD vai ei? La 09.01.2027 klo 00.30 - Ilta-Sanomat",
+      "published": "2026-12-23T03:21:58+00:00",
+      "summary": "ADHD vai ei? La 09.01.2027 klo 00.30&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4YmEzc0JMUnBYejFxQnd3VlpoQkZtMTYyWDVWeThNSlpXWmlJTDFINlFSVHBWMHJCaGxJQXEzREtoeWtJSTA1RlFFaFhhbEJCcTRITTNDbDgwS0V6M3hDRQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "86cb2a2f0053",
+      "title": "Diagnooseja Ma 25.01.2027 klo 11.21 - Ilta-Sanomat",
+      "published": "2026-12-22T16:47:50+00:00",
+      "summary": "Diagnooseja Ma 25.01.2027 klo 11.21&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8waG1uOU5haGZHMmx6ZEs3SmtFdjlHbE5oUGd6VnVIQWZnYlIxVGNYbmwtaGRkMWJlWEkxT1E4VTlESFpFQzZOLTZOck1lUDFoOXBUQUs3azMzRm4wNVI2Y0ZtTQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "c85054da9ec5",
+      "title": "Efter Nio på TV Finland imorgon 20:35 - TV.nu",
+      "published": "2026-12-21T11:56:18+00:00",
+      "summary": "Efter Nio på TV Finland imorgon 20:35&nbsp;&nbsp;TV.nu",
+      "sources": [
+        {
+          "name": "TV.nu",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94Vmh6a25aUmI5cUhfb3RGcDhOYjFncUZ4TWhPV2R1NDJuZW9FNEx5Ym5kSTdLUXVvTUYwUE8wenVZYU5rdV9zUEp3?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "97930a6170dd",
+      "title": "ADHD vai ei? Ma 21.12.2026 klo 00.45 - Ilta-Sanomat",
+      "published": "2026-12-20T22:45:00+00:00",
+      "summary": "ADHD vai ei? Ma 21.12.2026 klo 00.45&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOFVqdGhGYmRFZHZFaGEwczg0RmpMX1paQUVESXZVTXo2UjlzcHVDT1VpVU1iTElFQ0hCQ0VCVWZPTXJHRVBNRWVZMmk2Y3A5WXdtOGJrYUdudVdnTXA0UkFqbw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "894725fea5f2",
+      "title": "Sairauden diagnoosin jälkeen Sadun perheessä allkoi uusi arki.\n\n👉 https://www.mtvuutiset.fi/artikkeli/sadun-kolmivuotias-tytar-valitti-harmittomalta-tuntuvaa-oiretta-laakarikaynti-paljastikin-vakavan-sairauden/9435214 - Facebook",
+      "published": "2026-12-26T05:26:19+00:00",
+      "summary": "Sairauden diagnoosin jälkeen Sadun perheessä allkoi uusi arki. 👉 https://www.mtvuutiset.fi/artikkeli/sadun-kolmivuotias-tytar-valitti-harmittomalta-tuntuvaa-oiretta-laakarikaynti-paljastikin-vakavan-sairauden/9435214&nbsp;&nbsp;Facebook",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM3Q4bGdyRi1jcGZOTkFNZXFqTUN4VVd1M25Vb082NXAzT1hIRWZTdVJEX0dNcEpUbzlFMTFpMnM0U1V2MFNOT29oMFp6d2NKSXNtWlJ3eFRUaEdGUWpUSWtERmVBUU5FT2c5akNwV0FXdTJvdndiX0w5VUhBVzZma29obnpXZGozc0ZRelhMUmFYRVJHSC1FZmJ6ZTFEWmV5QVcwYXBjYVExVVZjaC1JS3l4LVdrRG1MazJWX0ZRRDB6VDBrWkZ5XzJlUQ?oc=5"
+        }
+      ],
+      "query": "D-vitamiinin puute"
+    },
+    {
+      "id": "19fbd29b80a2",
+      "title": "Vitamin D liên quan thế nào đến cơ hội sống của bệnh nhân ung thư? - Vietnam.vn",
+      "published": "2026-12-24T12:57:06+00:00",
+      "summary": "Vitamin D liên quan thế nào đến cơ hội sống của bệnh nhân ung thư?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdm53NHNtRkNMcDU2RG1nemNKMFlEM0VpVDJpQ1dvNjgydXlYUFlhU0k1MUNUR0ZucjBkZXREdEtwN2syZ1YyczVKalpSR3RUekRyNl9SckFRLXBkMTN6aUtMZ3ZPSUFsbUVMODVHZDVZdy10Um9EdnJzM21pZ0FJVlY2cEwzbWF4N2VEZHlwNExUZ2ZLVUE?oc=5"
+        }
+      ],
+      "query": "D-vitamiinin puutos"
+    }
+  ]
 }

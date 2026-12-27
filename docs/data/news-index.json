@@ -1,7 +1,167 @@
 {
-  "generated": "2026-12-27T00:15:19.317211+00:00",
-  "count": 56,
+  "generated": "2026-12-27T06:27:27.515491+00:00",
+  "count": 58,
   "news": [
+    {
+      "id": "31e36b72da64",
+      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
+      "published": "2026-12-26T08:00:02+00:00",
+      "sources": [
+        {
+          "name": "Tieteen Kuvalehti",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "789a382d8149",
+      "title": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille",
+      "published": "2026-12-23T06:38:57+00:00",
+      "sources": [
+        {
+          "name": "Lääkärilehti",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "494e882fef9a",
+      "title": "ADHD vai ei? La 09.01.2027 klo 00.30",
+      "published": "2026-12-23T03:21:58+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4YmEzc0JMUnBYejFxQnd3VlpoQkZtMTYyWDVWeThNSlpXWmlJTDFINlFSVHBWMHJCaGxJQXEzREtoeWtJSTA1RlFFaFhhbEJCcTRITTNDbDgwS0V6M3hDRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97930a6170dd",
+      "title": "ADHD vai ei? Ma 21.12.2026 klo 00.45",
+      "published": "2026-12-20T22:45:00+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOFVqdGhGYmRFZHZFaGEwczg0RmpMX1paQUVESXZVTXo2UjlzcHVDT1VpVU1iTElFQ0hCQ0VCVWZPTXJHRVBNRWVZMmk2Y3A5WXdtOGJrYUdudVdnTXA0UkFqbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d52a9109698c",
       "title": "Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä",
@@ -327,86 +487,6 @@
               "slug": "carfilzomib",
               "name": "Carfilzomib",
               "url": "/drugs/carfilzomib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "789a382d8149",
-      "title": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille",
-      "published": "2026-12-23T06:38:57+00:00",
-      "sources": [
-        {
-          "name": "Lääkärilehti",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "494e882fef9a",
-      "title": "ADHD vai ei? La 09.01.2027 klo 00.30",
-      "published": "2026-12-23T03:21:58+00:00",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4YmEzc0JMUnBYejFxQnd3VlpoQkZtMTYyWDVWeThNSlpXWmlJTDFINlFSVHBWMHJCaGxJQXEzREtoeWtJSTA1RlFFaFhhbEJCcTRITTNDbDgwS0V6M3hDRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Rotigotine liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Rotigotine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Rotigotine on?">
-Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>15 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>17 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Rotigotine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (15)
+## Aiheeseen liittyvät uutiset (17)
+
+### [Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5)
+
+---
 
 ### [Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5)
 
@@ -71,6 +81,16 @@ Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4
 <span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Lähde: [Länsi-Savo](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBINHhpM0p3Rmc3Rnh0eGlrWGkyb0FhNTFrMjlJWmZzeXFIdnV5N2syNG1PckxDbEtCVk5ZcjUtVzhKNmJWaHlPT2w4WHNpODV5ZXdlNm1uRkcyQQ?oc=5)
+
+---
+
+### [ADHD vai ei? Ma 21.12.2026 klo 00.45](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOFVqdGhGYmRFZHZFaGEwczg0RmpMX1paQUVESXZVTXo2UjlzcHVDT1VpVU1iTElFQ0hCQ0VCVWZPTXJHRVBNRWVZMmk2Y3A5WXdtOGJrYUdudVdnTXA0UkFqbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Lähde: [Ilta-Sanomat](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOFVqdGhGYmRFZHZFaGEwczg0RmpMX1paQUVESXZVTXo2UjlzcHVDT1VpVU1iTElFQ0hCQ0VCVWZPTXJHRVBNRWVZMmk2Y3A5WXdtOGJrYUdudVdnTXA0UkFqbw?oc=5)
 
 ---
 

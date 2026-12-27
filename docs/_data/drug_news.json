@@ -483,6 +483,18 @@
       "count": 19
     }
   ],
+  "/drugs/methotrexate/": [
+    {
+      "url": "/news/methotrexate/",
+      "title": "Methotrexate – uutiset",
+      "count": 1
+    },
+    {
+      "url": "/news/disease/",
+      "title": "insomnia (disease) – uutiset",
+      "count": 1
+    }
+  ],
   "/drugs/midazolam/": [
     {
       "url": "/news/midazolam/",
@@ -933,6 +945,11 @@
     {
       "url": "/news/vandetanib/",
       "title": "Vandetanib – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/disease/",
+      "title": "insomnia (disease) – uutiset",
       "count": 1
     },
     {

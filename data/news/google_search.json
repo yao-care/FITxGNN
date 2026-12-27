@@ -1,69 +1,226 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T19:11:07.426651+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-27T23:17:26.588654+00:00",
+  "count": 12,
   "queries": [
-    "Gaucherin tauti",
-    "Glanzmannin trombasteenia",
-    "Glaukooma",
-    "Glottisen levyepiteelisyöpä",
-    "Gonokokki-uretriitti",
-    "Griscellin oireyhtymä",
-    "HER2-positiivinen rintasyöpä",
-    "HIV-infektio",
-    "Hansenin tauti",
-    "Harvinaissoluleukemia",
-    "Hemoglobinopatia",
-    "Hengitystieepämuodostuma",
-    "Hepatiitti B -virusinfektio",
-    "Hepatoportaaliskleroosi",
-    "Hodgkinin lymfooma",
-    "Hodgkinin tauti",
-    "Homotsygoottinen familiaalinen hyperkolesterolemia",
-    "Hurlerin oireyhtymä",
-    "Hurlerin tauti",
-    "Hyperfosfatemia",
-    "Hypertrichosis",
-    "Hypertrikoosi",
-    "Hypervitaminoosi",
-    "Hyvänlaatuinen imeväisiän paroksysmaalinen kallistuskaula",
-    "Hyvänlaatuinen kielen kasvain",
-    "Häntäluun hypermobiliteetti",
-    "IBR-tauti",
-    "Ientenfibromatoosi",
-    "Ikenen fibromatoosi",
-    "Imeväisiän hyvänlaatuinen kohtauksittainen kierokaula",
-    "Immuunituhoon liittyvä trombosytopenia",
-    "Infektion jälkeinen vaskuliitti",
-    "Juveeli parkinsonismi",
-    "K-vitamiininpuutoksen aiheuttama verenvuoto",
-    "Kaliumin puutostila",
-    "Kallonsisäinen valtimokovettumatauti",
-    "Kaposi's sarcoma",
-    "Keuhkoputkentulehdus",
-    "Keuhkoputkisairaus",
-    "Keuhkoverenpainetauti",
-    "Kilpirauhasen liikatoiminta",
-    "Kissan hankinnainen immuunikatooireyhtymä",
-    "Kohdun PEComa",
-    "Kohdunsiteen adenokarsinooma",
-    "Kohonnut plasman sinkki",
-    "Kolesteryyliesterisiirtoproteiinin puutos",
-    "Korsakoffin oireyhtymä",
-    "Krabben tauti",
-    "Krooninen atrofinen akrodermatiitti",
-    "Krooninen hepatiitti C -virusinfektio",
-    "Kuivasilmäisyys",
-    "Kystinen neoplasia",
-    "LAL-puutos",
-    "Langerhansin solujen histiosytoosi",
-    "Lapsuusiän refraktaarinen sytopenia",
-    "Laubry-Pezzin oireyhtymä",
-    "Lepra",
-    "Lesch-Nyhanin oireyhtymä",
-    "Levottomien jalkojen oireyhtymä",
-    "Lewyn kappale -dementia"
+    "epiglottiitti",
+    "epäluuloinen persoonallisuushäiriö",
+    "erectile dysfunction",
+    "eristäytyvä persoonallisuushäiriö",
+    "esisyöpä",
+    "etäpesäke",
+    "etäpesäkkeet",
+    "exanthem",
+    "falciparum-malaria",
+    "familiaalinen välimerenkuume",
+    "familiaalinen yhdistynyt hyperlipidemia",
+    "faskioliaasi",
+    "fibroepiteliaalinen polyyppi",
+    "fototoksinen ihottuma",
+    "fototoksinen reaktio",
+    "galaktosemia",
+    "ganglioneuroblastoma",
+    "glykogeenikertymätauti",
+    "glykogenoosi",
+    "gonorrea",
+    "haiman vajaatoiminta",
+    "haimatulehdus",
+    "hemangioendoteliooma",
+    "hemofilia",
+    "hemofilian oireinen muoto naispuolisilla kantajilla",
+    "hemokromatoosi",
+    "hemosideroosi",
+    "henkitorven ahtauma",
+    "hepatiitti A",
+    "hepatiitti B",
+    "hepatiitti C",
+    "hepatiitti E",
+    "hepatopulmonaalinen oireyhtymä",
+    "hermosärky",
+    "hiivasieni-infektio",
+    "histrionic personality disorder",
+    "hiustenlähtö",
+    "hydatidoosi",
+    "hydranencephaly",
+    "hypertyreoosi",
+    "hypertyroksinemia",
+    "hypokaleeminen jaksoittainen halvaus",
+    "hypokalemia",
+    "häntäluukipu",
+    "ihomelanooma",
+    "ihon B-solulymfooma",
+    "ihon T-solulymfooma",
+    "ihonuppu",
+    "ihotulehdus",
+    "ikäkaihi",
+    "ileus",
+    "inkluusiokappalemyopatia",
+    "inkluusiokappalemyosiitti",
+    "insomnia",
+    "invertoiva papillooma",
+    "iskeeminen sairaus",
+    "johtumishäiriö",
+    "julkisten paikkojen pelko",
+    "juoppohulluus",
+    "jännetulehdus"
   ],
   "failed": 0,
-  "news": []
+  "news": [
+    {
+      "id": "9d63d027507f",
+      "title": "Alkoholin juomisen jälkeen iskee rasvaripuli – Se on hurja merkki - Iltalehti",
+      "published": "2026-12-25T08:01:00+00:00",
+      "summary": "Alkoholin juomisen jälkeen iskee rasvaripuli – Se on hurja merkki&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaGtiem1PcHRxS0hocXNPV01GamZGZmpOSlh3eWIwVUtRTGNqbXVrd2JZT015aElxdF9PYUpqV1g0N2NvTlhYNW9hblp1cl9fYTRLNkNLZHlxZ0VWN3RVUGVrOWNwSENoUGFsaGNrazdHYUFoYUlXMThLUUNCXy1pZXZYRm4?oc=5"
+        }
+      ],
+      "query": "haimatulehdus"
+    },
+    {
+      "id": "6fe3a59b9978",
+      "title": "Kansainvälinen epidemioiden torjuntapäivä: hankkeet auttavat Eurooppaa varautumaan tartuntatautien puhkeamiseen - eunewsletter.eu",
+      "published": "2026-12-22T23:00:00+00:00",
+      "summary": "Kansainvälinen epidemioiden torjuntapäivä: hankkeet auttavat Eurooppaa varautumaan tartuntatautien puhkeamiseen&nbsp;&nbsp;eunewsletter.eu",
+      "sources": [
+        {
+          "name": "eunewsletter.eu",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlRBcWNLaVBjN3ZNN1Y5b1FLbE1Jd3puWngwZTNaRHBDQVRZOVhpSlVmYlZWNjc1NXEweWlqdjRUaExncVMzX3hwb25HM09BS0tLQWdITWJUUllGLWtGb3lTRDljSVEwTHZLd0Q1d1N1V24tblBXb0g4Q29ObjFkN2t2N3NzdjNFVVQ2aVhseE9VZ0lvVXEyVEw0bzNhbEUzTmZqRUJncVdxMmZkdnAxeTVfRjhmNHdvS0gzQTRPV19TV3RHZWppY1RYMnhGX1VZQjk5VkFR?oc=5"
+        }
+      ],
+      "query": "hepatiitti A"
+    },
+    {
+      "id": "116d937d23d0",
+      "title": "Aamulehden toimittaja yritti selvittää, mitkä rokotukset hän on saanut – lopputulos yllätti - Aamulehti",
+      "published": "2026-12-22T03:30:00+00:00",
+      "summary": "Aamulehden toimittaja yritti selvittää, mitkä rokotukset hän on saanut – lopputulos yllätti&nbsp;&nbsp;Aamulehti",
+      "sources": [
+        {
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RaXhuYnBZb1R1NmJmbU13bDJNZENMUGZCSlJvaGRLSFVmNXliOGhrTlVvcGItaWJ2d2p1cll1Vl9KRU5ldzhQMjR3bGFQTDVDRDhDLTN6QXMtMXZRdmdWQUx5eS1Xdw?oc=5"
+        }
+      ],
+      "query": "hepatiitti A"
+    },
+    {
+      "id": "f127f3b61353",
+      "title": "Turvallisen, terveen ja kestävän yhteisön puolesta. - Vietnam.vn",
+      "published": "2026-12-26T12:04:53+00:00",
+      "summary": "Turvallisen, terveen ja kestävän yhteisön puolesta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlVSSFhxX2ViUWlKMFZTaVdrT1pKUVZrSnBBRU1UNk1EckpJQktwbXFuQWZzSHFKbUQzUVFiYjVZdWNnVGlFNHY5M2ltdDhFalk0RWwyajE0RXY0a2dBMmZYdVJwMWxBejlPbUlUX1ZzTFpWUE5qUHpIM1hQU2lKeXE2SFV2WFE?oc=5"
+        }
+      ],
+      "query": "hepatiitti B"
+    },
+    {
+      "id": "f1ae267e7c35",
+      "title": "Populaation laatu alkaa pienimmistä asioista. - Vietnam.vn",
+      "published": "2026-12-26T07:10:13+00:00",
+      "summary": "Populaation laatu alkaa pienimmistä asioista.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kSEdyTkJYNnFFUEJ6aDZfaEkzZ25VRktET2lreFZoQnY3OW9IQzd4TU1jVzlONWY5NnhBQi1peTJnT2pDU3dBdWJUVGp6WEdaVjg1NGtKNkQxWFl5cDZfcDhsZF9UQ1FCSkN3Zzh3UWlKVzlxMTczdlVQeHplS1E?oc=5"
+        }
+      ],
+      "query": "hepatiitti B"
+    },
+    {
+      "id": "bd9d6f020ed3",
+      "title": "Syövän ehkäisy elämäntapojen avulla - Vietnam.vn",
+      "published": "2026-12-25T12:15:35+00:00",
+      "summary": "Syövän ehkäisy elämäntapojen avulla&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UTWFRQnk4aXpBSTNEb1BaUTk5QVlqLTZPX0R5QVNVOG1NeDBGWGk4MkdJY1dwc25SdXZQTy1JQmJwb1hnUV9iMHM0X3c5TDhrSkdLQ1ZVcmotSXByOWQ0Wi1JQ2JtcGxyWHc?oc=5"
+        }
+      ],
+      "query": "hepatiitti B"
+    },
+    {
+      "id": "0bcfc33e97f7",
+      "title": "10 tieteellistä läpimurtoa vuonna 2026: Tekoälyvallankumouksesta matematiikassa syöpähoitoihin. - Vietnam.vn",
+      "published": "2026-12-24T02:19:00+00:00",
+      "summary": "10 tieteellistä läpimurtoa vuonna 2026: Tekoälyvallankumouksesta matematiikassa syöpähoitoihin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNenNsRlVGU2dlZS1aLVYtS3JIWGJFdnp2blh0TndvNlg3N214VDFpQWVLaFZwS2R4NHFEWTBHSXVFNndNMHZaeTlWYVNjRnZGMmotd0tRVk1JdjVlUUFvbWZnQWFqNXZtc3pkdnc4c0YzUnAtM1ZfTTRYWGctTzdBOUhoT2tBT2hxMXE5dVV4MDBmd2N2aTJ4M2lMSUJlSjhTRXRXMS0ybEIxS09RVzlWRzZEcVU?oc=5"
+        }
+      ],
+      "query": "hepatiitti B"
+    },
+    {
+      "id": "bd3e01466afc",
+      "title": "Potilaat tarvitsevat verivalmisteita joulun jälkeen – tapaninpäivänä verenluovutus 11 paikkakunnalla - Veripalvelu",
+      "published": "2026-12-22T08:07:46+00:00",
+      "summary": "Potilaat tarvitsevat verivalmisteita joulun jälkeen – tapaninpäivänä verenluovutus 11 paikkakunnalla&nbsp;&nbsp;Veripalvelu",
+      "sources": [
+        {
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUF4OVlmeDRrR3VYVWtpVHVjekJBR2twNzdhZUllYU1TZU84R2pCMWNXbGtoSnl2RmJtQkcxWmNOaXlrbm1uX0dRZzNwMWp4ejZxRVMwRmt2d2VIZDgxUUpsaHM2TWs5RGRQUUtDOFNrTlFIWVhvNmhRQ1NCZ1lVUnUtbU5sVnhpTGFjelZOOG1ZUHRsTG5hemc2RWZrRWhRNUtRaG9NVzBoMHJ2SEJIMS1HS0p3aFVMM3JqYjk5eEs0Z1hG?oc=5"
+        }
+      ],
+      "query": "hepatiitti E"
+    },
+    {
+      "id": "d900d46c9c54",
+      "title": "Jopa 93 prosenttia suomalaismiehistä pelkää samaa asiaa – Joka kolmas piilottelee sitä - Iltalehti",
+      "published": "2026-12-26T08:36:49+00:00",
+      "summary": "Jopa 93 prosenttia suomalaismiehistä pelkää samaa asiaa – Joka kolmas piilottelee sitä&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hTHU2ejc0X3h1aC1lNVgxX0VHaGpMWWVUN3QtaUY3YnpRRGhtd1VsSU80aXd1UDZRNW9MdWRqS3A4VWNpRldlWktoYkVOeU9DSjBpS1R3QUFMb2RGTUZiZjl5UWl4ZWJXaTJ4MUcyeEZlaWxYWVpfUGJ1UQ?oc=5"
+        }
+      ],
+      "query": "hiustenlähtö"
+    },
+    {
+      "id": "4391b3820fa3",
+      "title": "Läpimurto kaljuuntumisen hoidossa – ihmeseerumi voi palauttaa hiukset kolmessa viikossa - Ilta-Sanomat",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "Läpimurto kaljuuntumisen hoidossa – ihmeseerumi voi palauttaa hiukset kolmessa viikossa&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14cFZYZWszVFgwN2s5WDYyX2VSLVoxWWw1RnJic2hoaC1teFF2NmlKZnZnMDYwaldVRFliak1ZMDhKcl9peEVCVzlZVDNva2pQMklqcXB4amwwa1lz?oc=5"
+        }
+      ],
+      "query": "hiustenlähtö"
+    },
+    {
+      "id": "3ae707e38562",
+      "title": "Citius raportoi LYMPHIRin 9,2 miljoonan dollarin liikevaihdon tappion kasvaessa - Securities.io",
+      "published": "2026-12-23T22:44:02+00:00",
+      "summary": "Citius raportoi LYMPHIRin 9,2 miljoonan dollarin liikevaihdon tappion kasvaessa&nbsp;&nbsp;Securities.io",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelBFMWR2Tl8wN2hTS205N2d6aGlVZ2dheHYzMkZtanBWcVd1SmpqQjUxS3Y1Mk8wV2pJN3JRWTRFaXhRdldyVldVcXp4cmRpNEVtZVpnSWVKbjJIQV94SWpwMm83M1Y2dVFGWVlXWFplZXNScGlnaDJLclVOX004RWNub05EQ0RQcUlUOGtR?oc=5"
+        }
+      ],
+      "query": "ihon T-solulymfooma"
+    },
+    {
+      "id": "29c6cbeed32c",
+      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk - shattered.io",
+      "published": "2026-12-26T13:50:23+00:00",
+      "summary": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk&nbsp;&nbsp;shattered.io",
+      "sources": [
+        {
+          "name": "shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
+        }
+      ],
+      "query": "insomnia"
+    }
+  ]
 }

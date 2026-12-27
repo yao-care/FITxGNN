@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Vandetanib liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Vandetanib – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Vandetanib on?">
-Lääkkeestä <strong>Vandetanib</strong> on tällä hetkellä <strong>1 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Vandetanib</strong> on tällä hetkellä <strong>2 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Vandetanib tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (2)
+
+### [Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5)
+
+2026-12-26 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Yhteys: “insomnia” → ennustettu käyttöaihe ”renal cell carcinoma (disease)” (L3)</span>
+
+Lähde: [shattered.io](https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5)
+
+---
 
 ### [Kahden epätavallisen oireen perusteella tyttö meni tarkastukseen ja hänellä todettiin munuaissyöpä.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEpCTEJKbVNER0hFNE16bTI4RFh3eUF2dHpIYTQ1QlFRaFc5djAwSG1NMDlJSkJlMW1KZnM5NU9BNllORGkteWxWa3RWM0Z0bUdpdGlXUHlQaGswWHNRZWVpZkZ6NjhzQ0FFcXlDM051SXRrOUp5ZHV2OU00N0JMQ0JoVy1rRk1FUTdPNQ?oc=5)
 

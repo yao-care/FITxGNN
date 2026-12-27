@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Guanfacine liittyvät terveysuutiset. 7 ennustettua käyttöaihetta."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-27
 ---
 
 # Guanfacine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Guanfacine on?">
-Lääkkeestä <strong>Guanfacine</strong> on tällä hetkellä <strong>5 uutista</strong> ja 7 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Guanfacine</strong> on tällä hetkellä <strong>6 uutista</strong> ja 7 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Tämä sivu yhdistää lääkkeen Guanfacine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/guanfacine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (5)
+## Aiheeseen liittyvät uutiset (6)
+
+### [Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">mania</span>
+
+<span class="news-basis">Yhteys: “mania” → ennustettu käyttöaihe ”Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder)” (L5)</span>
+
+Lähde: [365Scores](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
+
+---
 
 ### [Levottomat jalat on yleinen vaiva, joka voi vaikeuttaa nukahtamista ja heikentää unen laatua. Asiantuntijan mukaan oireiden taustalla on usein aivojen raudanpuute.
 

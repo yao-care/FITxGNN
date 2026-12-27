@@ -1,7 +1,52 @@
 {
-  "generated": "2026-12-27T06:38:11.918135+00:00",
-  "count": 58,
+  "generated": "2026-12-27T13:55:12.531287+00:00",
+  "count": 59,
   "news": [
+    {
+      "id": "2748393bd6ab",
+      "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",
+      "published": "2026-12-27T08:29:53+00:00",
+      "sources": [
+        {
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "mania",
+          "related_drugs": [
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "31e36b72da64",
       "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",

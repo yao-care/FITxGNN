@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Prilocaine liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Prilocaine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Prilocaine on?">
-Lääkkeestä <strong>Prilocaine</strong> on tällä hetkellä <strong>4 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Prilocaine</strong> on tällä hetkellä <strong>5 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Tämä sivu yhdistää lääkkeen Prilocaine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (4)
+## Aiheeseen liittyvät uutiset (5)
+
+### [Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">mania</span>
+
+<span class="news-basis">Yhteys: “mania” → ennustettu käyttöaihe ”Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder)” (L5)</span>
+
+Lähde: [365Scores](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
+
+---
 
 ### [Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
 

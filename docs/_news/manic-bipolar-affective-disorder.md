@@ -3,9 +3,9 @@ layout: default
 title: "mania (manic bipolar affective disorder) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta mania (manic bipolar affective disorder). 1 uutista, 5 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta mania (manic bipolar affective disorder). 2 uutista, 5 liittyvää lääkettä."
 permalink: /news/manic-bipolar-affective-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # mania (manic bipolar affective disorder) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä mania (manic bipolar affective disorder) on?">
-Aiheesta <strong>mania (manic bipolar affective disorder)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 5 siihen liittyvää lääkettä.
+Aiheesta <strong>mania (manic bipolar affective disorder)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 5 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”mania” ja listaa erik
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (2)
+
+### [Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
+
+2026-12-27
+
+Lähde: [365Scores](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
+
+---
 
 ### [Azul Mania (W) 3 - 2 Londrina Vôlei (W): Otteluraportti, tilastot, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
 

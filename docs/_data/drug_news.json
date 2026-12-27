@@ -265,12 +265,12 @@
     {
       "url": "/news/granisetron/",
       "title": "Granisetron – uutiset",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/grazoprevir/": [
@@ -294,7 +294,7 @@
     {
       "url": "/news/guanfacine/",
       "title": "Guanfacine – uutiset",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -304,7 +304,7 @@
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/idelalisib/": [
@@ -359,7 +359,7 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide – uutiset",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
@@ -367,13 +367,13 @@
       "count": 3
     },
     {
-      "url": "/news/insomnia/",
-      "title": "unihäiriö (insomnia) – uutiset",
-      "count": 1
-    },
-    {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "unihäiriö (insomnia) – uutiset",
       "count": 1
     }
   ],
@@ -699,7 +699,7 @@
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine – uutiset",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
@@ -709,7 +709,7 @@
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/regorafenib/": [
@@ -1008,12 +1008,12 @@
     {
       "url": "/news/zonisamide/",
       "title": "Zonisamide – uutiset",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
-      "count": 1
+      "count": 2
     }
   ]
 }

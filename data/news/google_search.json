@@ -1,200 +1,174 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T06:37:23.049822+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-27T13:54:22.385636+00:00",
+  "count": 8,
   "queries": [
-    "äkillinen glaukooma",
-    "ärtyvä suoli",
-    "ärtyvän suolen oireyhtymä",
-    "äänihuulipolyyppi",
-    "16p11.2-mikrodeleetio",
-    "22q13-deleetio-oireyhtymä",
-    "A-hepatiitti",
-    "A-hepatiittivirus",
-    "ADA-puutos",
-    "ADHD",
-    "AL-amyloidoosi",
-    "ALCAPA",
-    "ALS-tauti",
-    "Aarskogin oireyhtymä",
-    "Agorafobia",
-    "Aikuisten polyglukosaanikappaletauti",
-    "Aivorunkoauraan liittyvä migreeni",
-    "Aivorunkoauraiseen migreeni",
-    "Aivorunkoinfarkti",
-    "Akne",
-    "Aksiaalinen spondylometafyysinen dysplasia",
-    "Akuutti ajoittainen porfyria",
-    "Allerginen nokkosihottuma",
-    "Ambras-tyypin yleistynyt synnynnäinen liikakarvoitus",
-    "Amenorrea",
-    "Amyotrofinen lateraaliskleroosi",
-    "Anafylaksia",
-    "Apinoiden immuunikatovirusinfektio",
-    "Autoimmuuninen munasarjatulehdus",
-    "Autosomaalinen resessiivinen familiaalinen Välimeren kuume",
-    "Autosomaalinen resessiivinen perinnöllinen Välimeren kuume",
-    "Autosomaalinen resessiivinen vaikea synnynnäinen neutropenia",
-    "Autosomaalinen trombosytopenia normaaleilla verihiutaleilla",
-    "B-hepatiitti",
-    "B-hepatiittivirus",
-    "Bechterewin tauti",
-    "Blaun oireyhtymä",
-    "Brennerin kasvain",
-    "Bulbaarinen polio",
-    "C-hepatiitti",
-    "C-hepatiittivirus",
-    "C1-estäjän puutos",
-    "CETP-puutos",
-    "CMV-infektio",
-    "COPD",
-    "Cauda equina -oireyhtymä",
-    "Chagasin kardiomyopatia",
-    "D-vitamiinin puute",
-    "D-vitamiinin puutos",
-    "D-vitamiininpuute",
-    "D-vitamiinivaje",
-    "Dermatiitti",
-    "Diabeettinen kaihi",
-    "Diffuusi skleroderma",
-    "Duodenaalinen tukos",
-    "Duodenal ulcer",
-    "E-hepatiitti",
-    "E-hepatiittivirus",
-    "E. coli -infektio",
-    "EHEC"
+    "krooninen B-hepatiitti",
+    "krooninen C-hepatiitti",
+    "krooninen hepatiitti B",
+    "krooninen hepatiitti C",
+    "krooninen myelooinen leukemia",
+    "krooninen poskiontelotulehdus",
+    "krooninen rinosinuiitti",
+    "krooninen tic-häiriö",
+    "kroonisen myelooisen leukemian blastikriisi",
+    "kryptokokkimeningiitti",
+    "ksantogranulomatoottinen pyelonefriitti",
+    "kuivasilmäoireyhtymä",
+    "kuivat silmät",
+    "kurkunkannen kasvain",
+    "kurkunkannen tulehdus",
+    "kurkunpää- ja henkitorvitulehdus",
+    "kurkunpään ahtauttava tulehdus",
+    "kurkunpääntulehdus",
+    "kuukautisten poisjäänti",
+    "kuukautisten puuttuminen",
+    "kylmänokkosihottuma",
+    "kylmäurtikaria",
+    "kystiitti",
+    "kystinoosi",
+    "lagoftalmus",
+    "lannerangan ahtauma",
+    "lannerangan spinaalistenoosi",
+    "lantion laskimolaajentumat",
+    "lantion suonikohjut",
+    "laryngiitti",
+    "laryngotrakeiitti",
+    "lasiaisen irtauma",
+    "lasiaisirtauma",
+    "laskimosairaus",
+    "laskimotauti",
+    "laskimotromboembolia",
+    "laskimotukokset",
+    "laskimotukos",
+    "lavantauti",
+    "levottomat jalat",
+    "levyepiteelisyöpä",
+    "lihastulehdus",
+    "liikakarvaisuus",
+    "liikehäiriösairaus",
+    "lisämunuaisen hyvänlaatuinen kasvain",
+    "luminaalinen rintasyöpä",
+    "luomirakkula",
+    "luun Pagetin tauti",
+    "lymfangiektasia",
+    "lymfangioleiomyomatoosi",
+    "lymfosarkooma",
+    "läppäsairaus",
+    "läppävika",
+    "mahahaava",
+    "mahalaukun halvaus",
+    "maksamato",
+    "maksan angiosarkooma",
+    "maksan sarkooma",
+    "maksan veno-okklusiivinen tauti",
+    "mania"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "31e36b72da64",
-      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
-      "published": "2026-12-26T08:00:02+00:00",
-      "summary": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa&nbsp;&nbsp;Tieteen Kuvalehti",
-      "sources": [
-        {
-          "name": "Tieteen Kuvalehti",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "25e770a335da",
-      "title": "Alla mina bokstäver - teckenspråkstolkat | Telkku | Ohjelman aikataulut - Iltalehti",
-      "published": "2026-12-23T20:09:21+00:00",
-      "summary": "Alla mina bokstäver - teckenspråkstolkat | Telkku | Ohjelman aikataulut&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSnppeGlFZWgzR0VLelBDY3pHYTQzU0VtY2RlNjgxU05ya0M5NE0tNUZ2TnF6WnR1MTlpTkVtVHJzT2ZYSlRpS2xqZlp2VjN2aDc5Y3dkdUFwVnNoM3U0VnpKUU5DbjNoOUJUS1o3eDhoLS1POFpvSFdBX0Vfd0tCWkNlX01BS2x3elMw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "30d7f6a3d71f",
-      "title": "Helsingin Sanomien vaalipiirigallupit ennakoivat mojovaa vaalitappiota kokoomukselle - Länsi-Savo",
-      "published": "2026-12-23T08:11:47+00:00",
-      "summary": "Helsingin Sanomien vaalipiirigallupit ennakoivat mojovaa vaalitappiota kokoomukselle&nbsp;&nbsp;Länsi-Savo",
-      "sources": [
-        {
-          "name": "Länsi-Savo",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41QUFNRFZ6eGl2WkpReVFLRnl2N0lGYk12Wk94QWREZ29IRHlkNWxuWjZ4WXhvb3cxejI4X1pndzZpY1NnZjQwQldHODhnMXl1LXRqUXRCY0t3c2RIb1RxSQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "789a382d8149",
-      "title": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille - Lääkärilehti",
-      "published": "2026-12-23T06:38:57+00:00",
-      "summary": "Yksittäisistä koulutyön mukautuksista ei apua ADHD-oireisille&nbsp;&nbsp;Lääkärilehti",
-      "sources": [
-        {
-          "name": "Lääkärilehti",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0xoUGlROGJuQU1fN1pfSzZfY0Rhbk9MRjZFcEVOMnYxbEhLdU16eHFHVHV2SFJ4dTFoWVl0UEIwbzRJX2FEbGdDSDl6NFcxLTdRWndNbWFjMFpyNEhlQ2VheGdWSWMyaFdRUjNsNEV3ZHVHVl9ULWdxSVI0SURGVjh4QTExQkZFLUlwQkJOb0RlTm1MUEVFQkFpSmNWTzhXYl9Uam9zSmN3YmlnVGR6d1FvWW5CVkNTcktUME5IaEgxUQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "0502ef70fbb3",
-      "title": "Asuntojen hintojen alamäki jatkuu – vuodessa 2,8 prosentin lasku - Länsi-Savo",
-      "published": "2026-12-23T06:23:43+00:00",
-      "summary": "Asuntojen hintojen alamäki jatkuu – vuodessa 2,8 prosentin lasku&nbsp;&nbsp;Länsi-Savo",
-      "sources": [
-        {
-          "name": "Länsi-Savo",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94c1FoUTU0d2FRbXB6aV92QkZyaWZDM0FqWWFhVnp1RkFKQVpTamp5YjhrclRpVGRpY1lDVkNvNzZXQWVnZGpjbjZZWFlTbXVhZTE4VjVpX1piNWdBZEotRA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "494e882fef9a",
-      "title": "ADHD vai ei? La 09.01.2027 klo 00.30 - Ilta-Sanomat",
-      "published": "2026-12-23T03:21:58+00:00",
-      "summary": "ADHD vai ei? La 09.01.2027 klo 00.30&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Teks4YmEzc0JMUnBYejFxQnd3VlpoQkZtMTYyWDVWeThNSlpXWmlJTDFINlFSVHBWMHJCaGxJQXEzREtoeWtJSTA1RlFFaFhhbEJCcTRITTNDbDgwS0V6M3hDRQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "86cb2a2f0053",
-      "title": "Diagnooseja Ma 25.01.2027 klo 11.21 - Ilta-Sanomat",
-      "published": "2026-12-22T16:47:50+00:00",
-      "summary": "Diagnooseja Ma 25.01.2027 klo 11.21&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8waG1uOU5haGZHMmx6ZEs3SmtFdjlHbE5oUGd6VnVIQWZnYlIxVGNYbmwtaGRkMWJlWEkxT1E4VTlESFpFQzZOLTZOck1lUDFoOXBUQUs3azMzRm4wNVI2Y0ZtTQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "97930a6170dd",
-      "title": "ADHD vai ei? Ma 21.12.2026 klo 00.45 - Ilta-Sanomat",
-      "published": "2026-12-20T22:45:00+00:00",
-      "summary": "ADHD vai ei? Ma 21.12.2026 klo 00.45&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TOFVqdGhGYmRFZHZFaGEwczg0RmpMX1paQUVESXZVTXo2UjlzcHVDT1VpVU1iTElFQ0hCQ0VCVWZPTXJHRVBNRWVZMmk2Y3A5WXdtOGJrYUdudVdnTXA0UkFqbw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "894725fea5f2",
-      "title": "Sairauden diagnoosin jälkeen Sadun perheessä allkoi uusi arki.\n\n👉 https://www.mtvuutiset.fi/artikkeli/sadun-kolmivuotias-tytar-valitti-harmittomalta-tuntuvaa-oiretta-laakarikaynti-paljastikin-vakavan-sairauden/9435214 - Facebook",
-      "published": "2026-12-26T05:26:19+00:00",
-      "summary": "Sairauden diagnoosin jälkeen Sadun perheessä allkoi uusi arki. 👉 https://www.mtvuutiset.fi/artikkeli/sadun-kolmivuotias-tytar-valitti-harmittomalta-tuntuvaa-oiretta-laakarikaynti-paljastikin-vakavan-sairauden/9435214&nbsp;&nbsp;Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM3Q4bGdyRi1jcGZOTkFNZXFqTUN4VVd1M25Vb082NXAzT1hIRWZTdVJEX0dNcEpUbzlFMTFpMnM0U1V2MFNOT29oMFp6d2NKSXNtWlJ3eFRUaEdGUWpUSWtERmVBUU5FT2c5akNwV0FXdTJvdndiX0w5VUhBVzZma29obnpXZGozc0ZRelhMUmFYRVJHSC1FZmJ6ZTFEWmV5QVcwYXBjYVExVVZjaC1JS3l4LVdrRG1MazJWX0ZRRDB6VDBrWkZ5XzJlUQ?oc=5"
-        }
-      ],
-      "query": "D-vitamiinin puute"
-    },
-    {
-      "id": "19fbd29b80a2",
-      "title": "Vitamin D liên quan thế nào đến cơ hội sống của bệnh nhân ung thư? - Vietnam.vn",
-      "published": "2026-12-24T12:57:06+00:00",
-      "summary": "Vitamin D liên quan thế nào đến cơ hội sống của bệnh nhân ung thư?&nbsp;&nbsp;Vietnam.vn",
+      "id": "beacd40cdcb6",
+      "title": "Perusteettomia spekulaatioita Hau Hoangin sairaudesta, Dan Thy - Vietnam.vn",
+      "published": "2026-12-26T14:27:05+00:00",
+      "summary": "Perusteettomia spekulaatioita Hau Hoangin sairaudesta, Dan Thy&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdm53NHNtRkNMcDU2RG1nemNKMFlEM0VpVDJpQ1dvNjgydXlYUFlhU0k1MUNUR0ZucjBkZXREdEtwN2syZ1YyczVKalpSR3RUekRyNl9SckFRLXBkMTN6aUtMZ3ZPSUFsbUVMODVHZDVZdy10Um9EdnJzM21pZ0FJVlY2cEwzbWF4N2VEZHlwNExUZ2ZLVUE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSHlpTWYzcmgtbHV4c2x3VDh5a092WW56ZGVXOHg1aWtWUVlYVHl1THhiR3FYMmp6dFRqc2daZDBKUW9WSmlxLUQydWtBYU5ITmFaWWNEaEpaUFp6QkY1akhPY1k4RDdNU0xWN0lodjlzV3RUXzNHQUFXQWY2QUozVElMX1Q?oc=5"
         }
       ],
-      "query": "D-vitamiinin puutos"
+      "query": "krooninen myelooinen leukemia"
+    },
+    {
+      "id": "0fac3e230f8d",
+      "title": "Hävitä aktiivisesti hyttysiä ja hyttysentoukkia jokaisessa kotitaloudessa. - Vietnam.vn",
+      "published": "2026-12-23T03:43:42+00:00",
+      "summary": "Hävitä aktiivisesti hyttysiä ja hyttysentoukkia jokaisessa kotitaloudessa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VeDFObjMwd09kU1lwQWxHNjdFWUZiUFBpbTZ0V0hlYklVb3dqWE8tbE5IU3hMUGtrRnJrclNpNFAzRWdTd3Q4Z0h6eG9lZ0xJSmJHM3pyRlBZUkNXbk1JQTljdlRCV0NKc3hWdUNGbkdXNUdVVFJvNVpoelZCZw?oc=5"
+        }
+      ],
+      "query": "krooninen rinosinuiitti"
+    },
+    {
+      "id": "8ac11782b2a8",
+      "title": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua - mtvuutiset.fi",
+      "published": "2026-12-25T09:32:00+00:00",
+      "summary": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFNFRWRuQi0wOXNjcGp0WEJtemNIa0xfX0tWbFZlN2NVOHRndjRJTHdYRGdyaDRBY0M0WW45TlU5TTY1MTU4NGU2Q0lyVWktMWxjR2Y4SE05b2tpaHo3Q0RrdUttTDB3R3lGR1hndXl0QVhvakZtNWtWczZja1QxTTdYU042a3R1Mk9FQXVQTmR0RENjaTlzXy14WGNWUzVxeXNSQm9NOVZIWU51anBB?oc=5"
+        }
+      ],
+      "query": "levottomat jalat"
+    },
+    {
+      "id": "8cff836ed014",
+      "title": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen - mtvuutiset.fi",
+      "published": "2026-12-24T07:45:00+00:00",
+      "summary": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen&nbsp;&nbsp;mtvuutiset.fi",
+      "sources": [
+        {
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkh4RTVqZF9uRmJkd1puY2d3eDJpdHpCT01SWG5fTUJjcW5yZ0dJSUlqODY3bG9fQkhpa2o2NHJoQXNhWVRqZl9Fc1JXZldhb0I4R0F4cFJLSG9wWEtHRlM2SEozNE9JLTJ4VjY1ZUZWTy02Z29QWU5uemtlZ25ybzRXelJXWXpzSDVMR0UtZ2FENGtHTXBnWVhiSm12QQ?oc=5"
+        }
+      ],
+      "query": "levottomat jalat"
+    },
+    {
+      "id": "2748393bd6ab",
+      "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H - 365Scores",
+      "published": "2026-12-27T08:29:53+00:00",
+      "summary": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
+      "sources": [
+        {
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5"
+        }
+      ],
+      "query": "mania"
+    },
+    {
+      "id": "d898c85ebb99",
+      "title": "Tubettavat konemiehet Pe 25.12.2026 klo 22.55 - Ilta-Sanomat",
+      "published": "2026-12-25T00:04:58+00:00",
+      "summary": "Tubettavat konemiehet Pe 25.12.2026 klo 22.55&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xdjJGZmswek1XZUkzU1h2aGt1RzZQSklPTlBSUW9BM2s5WkpTd09ERTVWdWRDdXVkcnBtSGMzTEprWEhybEFwU2pHMjZCeWNxbWFoZUl1ZWlaeUxfZm9nYk1oSzJCaG1WUVZtc0NXZw?oc=5"
+        }
+      ],
+      "query": "mania"
+    },
+    {
+      "id": "fb717fd26365",
+      "title": "Turvamies esti poikaa lähestymästä Stubbia – Sitten tapahtui yllätyskäänne - Iltalehti",
+      "published": "2026-12-24T13:33:33+00:00",
+      "summary": "Turvamies esti poikaa lähestymästä Stubbia – Sitten tapahtui yllätyskäänne&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81cGVKazVjXzVqa01TMndNMTc2eGEwTnA1bExJUWFRNG1WNmVmc0Z1U0ZJZFBRS0pNaEN0RFQ2bjNkZDBhblpvZC1jSTVoSGJLaVpHaFRTRnkzNHVzQ3hwdW5DbUJyRnRtdGpHTERFSk1KbmY1aW5fc3hIcw?oc=5"
+        }
+      ],
+      "query": "mania"
+    },
+    {
+      "id": "58503cdab842",
+      "title": "Uusivuosi käyntiin etuajassa? Konsoleille saapuneessa uutuussimulaatiossa pamautellaan ilotulitteita - Pelaaja",
+      "published": "2026-12-21T08:04:02+00:00",
+      "summary": "Uusivuosi käyntiin etuajassa? Konsoleille saapuneessa uutuussimulaatiossa pamautellaan ilotulitteita&nbsp;&nbsp;Pelaaja",
+      "sources": [
+        {
+          "name": "Pelaaja",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbldZTklKcVZsX2Y5OUloQ3pIQnlIcVpNQVg1el93OS1LQS1WZGpPQlpsR2xqNk5BOW4yOHJrRTE3bEE1ajR4RXBfYjh0Y0dZOFk2UDJXSktqUDZyQjJ5UWFLX0U1aURCUTRuZ2lTTUxDTHJacWI1Z0NRZDJRMDNENVNZcGJuMDhrQkNxTVJCYml4YTdLazM0UU1wVVZ5UlFUazhzdE5KS3NKbWtjWF9ZLU4zMGFVbkdFSHFtRlkzM2l2QmoxSkpNR0hEQQ?oc=5"
+        }
+      ],
+      "query": "mania"
     }
   ]
 }

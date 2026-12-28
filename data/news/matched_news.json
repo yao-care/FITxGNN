@@ -1,43 +1,30 @@
 {
-  "last_updated": "2026-12-28T03:21:51.144437+00:00",
-  "total_count": 68,
+  "last_updated": "2026-12-28T12:31:18.191829+00:00",
+  "total_count": 67,
   "matched_count": 59,
   "news": [
     {
-      "id": "485a939e64cb",
-      "title": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin",
-      "published": "2026-12-27T10:00:00+00:00",
-      "summary": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin&nbsp;&nbsp;Anna.fi",
+      "id": "c7bfde01d87c",
+      "title": "Kommentti: Kärsin kuukausia kummallisesta silmävaivasta – tekoälyn avulla tajusin, mikä lääkäreiltä oli jäänyt huomaamatta",
+      "published": "2026-12-27T18:00:00+00:00",
+      "summary": "Kommentti: Kärsin kuukausia kummallisesta silmävaivasta – tekoälyn avulla tajusin, mikä lääkäreiltä oli jäänyt huomaamatta&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qeDBGUlhENTdCTkItS21vemZlaXdPbGhkTGlseDFvbUctQUhEcUp5VWdBeDVNdmVfMUM4bnctQTNCZzVnUDlITkI2c2dwR0hJRm1sRzVPTTlUcWJqdUVqRDlKZkQ?oc=5"
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44Y0Z0OUI1SDFIckJyQ3FoZmkzRjRrRFBZRHVYUm1ZVFFBVTliZzVSTkZqcm1kdk1IbGN3WnJZbGtQYi1rVkVjZ3RfdUtJMWM1X25LZVMxWW9lZmJKbnc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "257eeedde44a",
-      "title": "Moni sydänoireista kärsivä lykkää jouluna hoitoon hakeutumista - Kankaanpään Seutu",
-      "published": "2026-12-25T07:00:00+00:00",
-      "summary": "Moni sydänoireista kärsivä lykkää jouluna hoitoon hakeutumista&nbsp;&nbsp;Kankaanpään Seutu",
+      "id": "beacd40cdcb6",
+      "title": "Perusteettomia spekulaatioita Hau Hoangin sairaudesta, Dan Thy",
+      "published": "2026-12-26T14:27:05+00:00",
+      "summary": "Perusteettomia spekulaatioita Hau Hoangin sairaudesta, Dan Thy&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Kankaanpään Seutu",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kZ01UV0ZWU2FSNGtSN1NGTDN1THhrSC1yZjl1Y1Z3X2ZQUnlQTE52eUpHVzliSHNxZ2RCaXE5bGloX2tBZ0Jjc3E0NlczNHhqSDUwRzUtbzQyWlg4Zm1LdmY2OGpmUE1sbFhNQWZoVTdvT1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2abe49afb3e2",
-      "title": "Klassisen jouluelokuvan tähden elämä päättyi järkyttävällä tavalla – Oma vaimo murhasi",
-      "published": "2026-12-24T15:59:23+00:00",
-      "summary": "Klassisen jouluelokuvan tähden elämä päättyi järkyttävällä tavalla – Oma vaimo murhasi&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjY1bXVkdXlIVnptd1NuYjRHa3VFT0NiN1FGR3JFcEVsTHlPa3VpZEdzRU5IeERzNm01Qk8wb3h1ODFsSVc4R0VSWkphY3BvQ2ZhVWlCY3FvRWpJajF4QkJlSDdwMXFxLWlnbXVtcjNITFZKRU5DdzZVZDFOanYzdHM3Yw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSHlpTWYzcmgtbHV4c2x3VDh5a092WW56ZGVXOHg1aWtWUVlYVHl1THhiR3FYMmp6dFRqc2daZDBKUW9WSmlxLUQydWtBYU5ITmFaWWNEaEpaUFp6QkY1akhPY1k4RDdNU0xWN0lodjlzV3RUXzNHQUFXQWY2QUozVElMX1Q?oc=5"
         }
       ],
       "matched_keywords": []

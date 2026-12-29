@@ -1,88 +1,134 @@
 {
-  "last_updated": "2026-12-28T23:01:21.187120+00:00",
-  "total_count": 76,
+  "last_updated": "2026-12-29T04:58:59.913723+00:00",
+  "total_count": 79,
   "matched_count": 59,
   "news": [
     {
-      "id": "0de432d3d1a1",
-      "title": "Joka yö 55-vuotias mies kärsi kivusta toisessa jalassa, mikä jätti hänet tyrmistyneeksi, kun lääkärit kertoivat hänelle sairastavansa vaarallista sairautta.",
-      "published": "2026-12-28T21:50:14+00:00",
-      "summary": "Joka yö 55-vuotias mies kärsi kivusta toisessa jalassa, mikä jätti hänet tyrmistyneeksi, kun lääkärit kertoivat hänelle sairastavansa vaarallista sairautta.&nbsp;&nbsp;Vietnam.vn",
+      "id": "64fb49ae5ed3",
+      "title": "Kolumni: Uusi lätkäsarja ei toteudu - Kainuun Sanomat",
+      "published": "2026-12-28T19:30:00+00:00",
+      "summary": "Kolumni: Uusi lätkäsarja ei toteudu&nbsp;&nbsp;Kainuun Sanomat",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXBGSWxNbHUtNFBzSm5aalVwZllNa2x1TFEtSENEd0gyUVV2WUxUeE1GM3ItMWc4MTBBc2xQaDloNENvbjBjY1IxLU56Znp1ZW5jU0pEOHFvX0I3TlJRZ1I1SGgzRWN0UnoyNmJPME03dzhGMmVHcUp6dEVGc0FSdEhJM05FZEMzVXpfQjhJTFVhaWlGOU9CWHhLRkgtQ0NzWURObVdyRFRYN2FIQUFDdTlsZ19sY3FsZG1SdTdydw?oc=5"
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51SjdVZHBRcUpjS21GRWF3Y1NZdEh6QmFxNm5UZjRfbVpHWDVGRk1acGlXcDBtUjY0Y2w0YUJrMW1YWTA1Y2JwNjU1ZThOZ0tmNDBBWXdxWjNoNzlCZ0VLS0tUa0IzQTIxRm1nT3JteGdyX1pYVi1lVXduNjE4dGs?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "29c6cbeed32c",
-      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
-      "published": "2026-12-26T13:50:23+00:00",
-      "summary": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk&nbsp;&nbsp;shattered.io",
+      "id": "aaf2c9def76b",
+      "title": "Stubb keskusteli Putinin kanssa Suomeen harhautuneesta ohjuksesta – Putin myönsi ohjuksen venäläiseksi - Kainuun Sanomat",
+      "published": "2026-12-28T16:05:57+00:00",
+      "summary": "Stubb keskusteli Putinin kanssa Suomeen harhautuneesta ohjuksesta – Putin myönsi ohjuksen venäläiseksi&nbsp;&nbsp;Kainuun Sanomat",
       "sources": [
         {
-          "name": "shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "insomnia"
-        }
-      ]
-    },
-    {
-      "id": "f127f3b61353",
-      "title": "Turvallisen, terveen ja kestävän yhteisön puolesta.",
-      "published": "2026-12-26T12:04:53+00:00",
-      "summary": "Turvallisen, terveen ja kestävän yhteisön puolesta.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlVSSFhxX2ViUWlKMFZTaVdrT1pKUVZrSnBBRU1UNk1EckpJQktwbXFuQWZzSHFKbUQzUVFiYjVZdWNnVGlFNHY5M2ltdDhFalk0RWwyajE0RXY0a2dBMmZYdVJwMWxBejlPbUlUX1ZzTFpWUE5qUHpIM1hQU2lKeXE2SFV2WFE?oc=5"
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjZTdGZ2a3dSNDJtR0FDUGc5M2YzdGVhRVNvY0daZ1JaeFdCV0I3dlhkQ24yQm04MnkxRGxobXQxQ3VGdWo4ZXZOeG1oUWZhdENjVlhObE9QcnVaYVcwcG1QRUtpN3Z4cDBnRWRMSlFpQWhaOGFSOHRXWUR1aWJEM3k1ZFhCQWZfWDU1eHN1LUI1Q1JyY0p5TTliRkw1eV9qb0VxUFR1RHBoZHpmcnR0T19qUF8taURSVjJQR1phSkFpdDg4YVA0UTd2YkhlMFgzdW9rNg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d900d46c9c54",
-      "title": "Jopa 93 prosenttia suomalaismiehistä pelkää samaa asiaa – Joka kolmas piilottelee sitä",
-      "published": "2026-12-26T08:36:49+00:00",
-      "summary": "Jopa 93 prosenttia suomalaismiehistä pelkää samaa asiaa – Joka kolmas piilottelee sitä&nbsp;&nbsp;Iltalehti",
+      "id": "1be5c930b0ce",
+      "title": "Peliasiantuntija valitsi vuoden parhaat videopelit – Kaksi kolmesta on kotimaisia: ”Ei voi kuin kateellisena katsoa” - Kainuun Sanomat",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "Peliasiantuntija valitsi vuoden parhaat videopelit – Kaksi kolmesta on kotimaisia: ”Ei voi kuin kateellisena katsoa”&nbsp;&nbsp;Kainuun Sanomat",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hTHU2ejc0X3h1aC1lNVgxX0VHaGpMWWVUN3QtaUY3YnpRRGhtd1VsSU80aXd1UDZRNW9MdWRqS3A4VWNpRldlWktoYkVOeU9DSjBpS1R3QUFMb2RGTUZiZjl5UWl4ZWJXaTJ4MUcyeEZlaWxYWVpfUGJ1UQ?oc=5"
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWGw4LWdieVZ2Vy1XalRIaVNaRTlyTnZFZ05kN0xDUjZNU1o4QmdSNm9nbTlzMjJ1a1JWWjhISzV1dnlENFY2a0tIR09ZMXUtQTNraDU2QUg3aUJOLUpsWGx1YU5qOGdHVWZ0bDNyeHJyNHFpX0dydGxKLUphUldJSXJaSm9CbnRZQ0FIdmNFbmdLaldkTTBLOVpLMExISHRpZmFaTWhWZTlrZFg5VkJhWjFSRnVvWlZ6aFE3MUZRVzFabzIyNzRLVEUxaFpmbzlGNlE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bd9d6f020ed3",
-      "title": "Syövän ehkäisy elämäntapojen avulla",
-      "published": "2026-12-25T12:15:35+00:00",
-      "summary": "Syövän ehkäisy elämäntapojen avulla&nbsp;&nbsp;Vietnam.vn",
+      "id": "451866ae43ec",
+      "title": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta",
+      "published": "2026-12-27T18:00:00+00:00",
+      "summary": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta&nbsp;&nbsp;Apu360",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UTWFRQnk4aXpBSTNEb1BaUTk5QVlqLTZPX0R5QVNVOG1NeDBGWGk4MkdJY1dwc25SdXZQTy1JQmJwb1hnUV9iMHM0X3c5TDhrSkdLQ1ZVcmotSXByOWQ0Wi1JQ2JtcGxyWHc?oc=5"
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1QtX3ppeGhXeUtmMmN0Q3VxTEI4VTNBdVM5Ym00ZThsd2dqSmlZWUxXbjNzbS1SUC1lanB1UmhSeHc1RWV6ZlBxRzU0SncyVTNPVFZOdmp3RzEyRHNYbGljZF9RRXJsZlVlLWtvLVJRTnZnX0ZBZlFPSXpJVTgwczJDc0VsSm11c19pOXNvUExNNU1SWTdFbUhTUllzeDNqNDVmd2E2RUQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3ae707e38562",
-      "title": "Citius raportoi LYMPHIRin 9,2 miljoonan dollarin liikevaihdon tappion kasvaessa",
-      "published": "2026-12-23T22:44:02+00:00",
-      "summary": "Citius raportoi LYMPHIRin 9,2 miljoonan dollarin liikevaihdon tappion kasvaessa&nbsp;&nbsp;Securities.io",
+      "id": "0ca45a0217bc",
+      "title": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen - Kainuun Sanomat",
+      "published": "2026-12-27T10:17:21+00:00",
+      "summary": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen&nbsp;&nbsp;Kainuun Sanomat",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelBFMWR2Tl8wN2hTS205N2d6aGlVZ2dheHYzMkZtanBWcVd1SmpqQjUxS3Y1Mk8wV2pJN3JRWTRFaXhRdldyVldVcXp4cmRpNEVtZVpnSWVKbjJIQV94SWpwMm83M1Y2dVFGWVlXWFplZXNScGlnaDJLclVOX004RWNub05EQ0RQcUlUOGtR?oc=5"
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWU9tYkVCcUxfcnh6OEpnLUl4aHNXOWt3UFBLVlQ2OUNjX1RJNndlczNsMXF2ZFFUSUw5OTR1TWc2R2puME9sNC16ZmZqVkd6bmZnVDItTmUzXy1VN19tV0RTcldVeTNBclI2TUZHcXNzeEZONnd3TXV1YXl3Z0p1U0l1S3J3b2JlS1dsandmNjktclhGelY3Yk96T2NjdEhjUTlhYl9GS3pyS2pFYXl1alJsQ3FvMndQaVVtaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "968f68c7bdb9",
+      "title": "Joulu sujui rauhallisesti poliisin näkökulmasta – Suomussalmella ulosajo alkoholin takia - Kainuun Sanomat",
+      "published": "2026-12-26T10:02:41+00:00",
+      "summary": "Joulu sujui rauhallisesti poliisin näkökulmasta – Suomussalmella ulosajo alkoholin takia&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU0l1TllvU2YxWFNaOUxEVXpqWTFJT0ZnUy1sRDVrVkxyQVdYWllDd0lZUEtlVUZKNUhjNG1ZS0ZnVU9wVjdfMjNyUjNIZHdodFh2dlRWMDlLZE9tdmRXdWQ2cWlJLTlHNjEta1lUbXZJbU5meE9pM3E3VEpXVzFZRXpTMHVkZ056MENfRnpZdXZpMDNLR0d5TEZWSDI3RUVFWHhHNWNuT0tOck51S091WVRkVUIzYTFvcldFcFBHN3lpbmRh?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "58e33858984c",
+      "title": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\" - Kainuun Sanomat",
+      "published": "2026-12-26T09:53:55+00:00",
+      "summary": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\"&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREZwTmFmbVE1SDhGckowZnNtek12bkxmLTZMQXJjcGFmTWlpVHNLUzZ0dVJ1U3lINF9kYzhNS0U3c2R6cjI4SXBYRVJvRmZRanZLa2Z4XzhaNTJxWm5yUTlXUWJ0V0swMEhsTmVsUVpMVkt0Sk1ZRmdKdEtPNzZrRk1pZXI3eHpoUG90RVRid3Yxd1BjZ3duVkpQM0VzQmNOal9EU05yemNXZ040eGVFd0d1RUhrWkJ4Z0xURUx5R2lGb0JEQkdKTUZMd21ONy1W?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7de4569a7e72",
+      "title": "Tässä ovat vuoden 2026 parhaat elokuvat ‒ Kriitikon lista on kansainvälinen - Kainuun Sanomat",
+      "published": "2026-12-26T09:00:00+00:00",
+      "summary": "Tässä ovat vuoden 2026 parhaat elokuvat ‒ Kriitikon lista on kansainvälinen&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQUY2VGdTdUd3TklkT01oOTNkOGJRNElkV2ZETEZoWUtfaHlNMTB2UUtaYmlqZ2ZTOXUtUkxpODlYS0dNWk1wLXluWXktaXNWWU5GdkJJS1BRMzJCaDlWTmRWVEVUcUlGak12YXhxamE1RUxxNEtndjJiV2xER1QxRS1wRFlsd2ZETUJGSXgtU0hoYkdJaEZ3WFhPMHhrdUlxTmNDUFJ6eTZ2S1o4T0RGU1JsSlZRLWowZ2FmUEp4UmQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b2bf7fff6e81",
+      "title": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen",
+      "published": "2026-12-25T14:00:00+00:00",
+      "summary": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEhPZEF5bklac3hRYkRKa19IS3FGaXRySnk3bzVYMEd4X1VQWW5BM3drXzhCRHpRN1JWNmhRT2VVS1gyZTdqX0Y4blU2ODZfV1pIa2ZxNjhGS2tFQkQ5N1BmdFdlRUZWV18tRDJaWXh2em5zdXBUSFpfbVQzamxkZGZHcFNYMXdRRTZGdFctVW1wa0cwV0F4d2ZyOExOVXNfdmVPM254dGhvS1EwRjRlM1FONlJSamxz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d3be00216e75",
+      "title": "Lukijan mielipide: Kuntayhtiöiden avoimuus on turvattava - Kainuun Sanomat",
+      "published": "2026-12-23T10:00:00+00:00",
+      "summary": "Lukijan mielipide: Kuntayhtiöiden avoimuus on turvattava&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb190MTVOQV92MWVpVDZ4N3FVQ2E2NzhGYWdYaG00N1NYV3NPODlZYnpjV1NLYzlxS1VieVk0dUphTlFZdlYzdmdKMWtHdE13MERPbUUwUkF5elRlRVBoRXN0ZlNacnpSTi0wTW9GRDlrRW0xT3V4VmpsQjhFNFRCSF9TYnRfcnU1NUZybGgwbk0yN1l6UlJZbFZ3Zw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -101,27 +147,27 @@
       "matched_keywords": []
     },
     {
-      "id": "6fe3a59b9978",
-      "title": "Kansainvälinen epidemioiden torjuntapäivä: hankkeet auttavat Eurooppaa varautumaan tartuntatautien puhkeamiseen",
-      "published": "2026-12-22T23:00:00+00:00",
-      "summary": "Kansainvälinen epidemioiden torjuntapäivä: hankkeet auttavat Eurooppaa varautumaan tartuntatautien puhkeamiseen&nbsp;&nbsp;eunewsletter.eu",
+      "id": "be203ae4be02",
+      "title": "Kainuu vielä Mersun musta aukko – lähin merkkihuolto Oulussa - Kainuun Sanomat",
+      "published": "2026-12-22T15:00:00+00:00",
+      "summary": "Kainuu vielä Mersun musta aukko – lähin merkkihuolto Oulussa&nbsp;&nbsp;Kainuun Sanomat",
       "sources": [
         {
-          "name": "eunewsletter.eu",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTlRBcWNLaVBjN3ZNN1Y5b1FLbE1Jd3puWngwZTNaRHBDQVRZOVhpSlVmYlZWNjc1NXEweWlqdjRUaExncVMzX3hwb25HM09BS0tLQWdITWJUUllGLWtGb3lTRDljSVEwTHZLd0Q1d1N1V24tblBXb0g4Q29ObjFkN2t2N3NzdjNFVVQ2aVhseE9VZ0lvVXEyVEw0bzNhbEUzTmZqRUJncVdxMmZkdnAxeTVfRjhmNHdvS0gzQTRPV19TV3RHZWppY1RYMnhGX1VZQjk5VkFR?oc=5"
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkRqVkNvaldDYXV6NUVaY1lSNlE4QkZxMGdpRzBEVVpXQU9NRzFoaXZudjQtc2xaNTJFN29SWTBxVnc5NHA3U1pVRmFjcEVsTnhFX25veU1mNFRESWFkc0dQVEFGTXNKZkMtWjJycDRWMlB0ZzFLYWNlNXYzRkV5Z2JkYm5zX0c0ZEVKOS0tUzVOMVkzRFRv?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4391b3820fa3",
-      "title": "Läpimurto kaljuuntumisen hoidossa – ihmeseerumi voi palauttaa hiukset kolmessa viikossa",
-      "published": "2026-12-22T16:00:00+00:00",
-      "summary": "Läpimurto kaljuuntumisen hoidossa – ihmeseerumi voi palauttaa hiukset kolmessa viikossa&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "7dae3150679b",
+      "title": "Uusia nimityksiä Terrafamen johtoon - Kainuun Sanomat",
+      "published": "2026-12-22T13:15:00+00:00",
+      "summary": "Uusia nimityksiä Terrafamen johtoon&nbsp;&nbsp;Kainuun Sanomat",
       "sources": [
         {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14cFZYZWszVFgwN2s5WDYyX2VSLVoxWWw1RnJic2hoaC1teFF2NmlKZnZnMDYwaldVRFliak1ZMDhKcl9peEVCVzlZVDNva2pQMklqcXB4amwwa1lz?oc=5"
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQXzFPZ3NBU1VmV2pDdXlNNi1sRHFXYzR3RDY5SmJqek9IWGxMdGJLX3JGZFlabm1rR3dZbW5FUVZUQVp6YnJRMWExNzF6aXVBaWFWRGxzZ1RYUG1YV0hJWGY3azJXWHR3M2M0X2hZcVFjS3N1RWJzV2wzbzczOEEtXw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -140,19 +186,6 @@
       "matched_keywords": []
     },
     {
-      "id": "bd3e01466afc",
-      "title": "Potilaat tarvitsevat verivalmisteita joulun jälkeen – tapaninpäivänä verenluovutus 11 paikkakunnalla",
-      "published": "2026-12-22T08:07:46+00:00",
-      "summary": "Potilaat tarvitsevat verivalmisteita joulun jälkeen – tapaninpäivänä verenluovutus 11 paikkakunnalla&nbsp;&nbsp;Veripalvelu",
-      "sources": [
-        {
-          "name": "Veripalvelu",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUF4OVlmeDRrR3VYVWtpVHVjekJBR2twNzdhZUllYU1TZU84R2pCMWNXbGtoSnl2RmJtQkcxWmNOaXlrbm1uX0dRZzNwMWp4ejZxRVMwRmt2d2VIZDgxUUpsaHM2TWs5RGRQUUtDOFNrTlFIWVhvNmhRQ1NCZ1lVUnUtbU5sVnhpTGFjelZOOG1ZUHRsTG5hemc2RWZrRWhRNUtRaG9NVzBoMHJ2SEJIMS1HS0p3aFVMM3JqYjk5eEs0Z1hG?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "fe5a096ef8a4",
       "title": "Heille influenssa on erityisen vaarallinen – Näistä oireista heti lääkäriin",
       "published": "2026-12-22T07:53:48+00:00",
@@ -161,19 +194,6 @@
         {
           "name": "Iltalehti",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOG1ud1FhcTQ3emk5cmFHME9QS3hsUHFoRV96eU42X0tNbkU5RGotZnpuTEp2Smkyc3BEeHdrZk8yRTBRUkJtTEZsaElOUUozQTl5MWl2bENNa0Q1ek1hSUJ0dG1hdUR6S0hWSVl4U1lDVVBsUk1wcS1tbzY1Q2txTHJXSWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "116d937d23d0",
-      "title": "Aamulehden toimittaja yritti selvittää, mitkä rokotukset hän on saanut – lopputulos yllätti",
-      "published": "2026-12-22T03:30:00+00:00",
-      "summary": "Aamulehden toimittaja yritti selvittää, mitkä rokotukset hän on saanut – lopputulos yllätti&nbsp;&nbsp;Aamulehti",
-      "sources": [
-        {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RaXhuYnBZb1R1NmJmbU13bDJNZENMUGZCSlJvaGRLSFVmNXliOGhrTlVvcGItaWJ2d2p1cll1Vl9KRU5ldzhQMjR3bGFQTDVDRDhDLTN6QXMtMXZRdmdWQUx5eS1Xdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -242,6 +262,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "29c6cbeed32c",
+      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
+      "published": "2026-12-26T13:50:23+00:00",
+      "summary": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk&nbsp;&nbsp;shattered.io",
+      "sources": [
+        {
+          "name": "shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "insomnia"
+        }
+      ]
     },
     {
       "id": "d52a9109698c",

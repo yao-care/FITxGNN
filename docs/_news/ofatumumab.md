@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Ofatumumab liittyvät terveysuutiset. 4 ennustettua käyttöaihetta."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Ofatumumab – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Ofatumumab on?">
-Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>21 uutista</strong> ja 4 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>20 uutista</strong> ja 4 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Tämä sivu yhdistää lääkkeen Ofatumumab tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (21)
+## Aiheeseen liittyvät uutiset (20)
 
 ### [Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5)
 
@@ -235,16 +235,6 @@ Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUn
 <span class="news-basis">Yhteys: “MS-tauti” → alkuperäinen käyttöaihe</span>
 
 Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzN2eGRWaFZWX3hZMnVZRlFzcm9uWFNjM2JrdmR0UE03dmNYUDdROWE5Y0NnbVVSajJhRGpqSVpJX1dJeXhpMDZXdUJIaWhMS0ZfR2dzQTdZSE00ZDM5WG93d2R5RmhxTm5KSFBlSTZ0MHQ4QTBESnZZSVhtZkFIWXZnZGRjQ2pMMVV1TW45a3NVUVk5WkNhYmJXNzhXM1J3b1FNSFJmZEV4ZTBhYUtwREZBQnlIY2UyR0Ezd1A1SDBDMDFQS2paV2tSc2ZQajNnbVBITDROb0RwMkk?oc=5)
-
----
-
-### [Siivousguru Auri Kanasen aivolisäkkeestä löytyi kasvain](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQm1ZUDJTVnhGaEduUUFQV093MnEtWi1URE01MXJDTkdaRG1GNjZlVE9rRWlUd3dpcU5kN1JESThvVW5OU1hVbkZfajNVMHpPZC12UHcxaGc3dE4wbUYwTlBlSVFQb3Y4eGpKUURFaml0R3pSMHJFSUlHbjJGRDRwYmRWOHJaX0RjQjM0?oc=5)
-
-2026-11-29 <span class="news-indication-tag">kasvain</span>
-
-<span class="news-basis">Yhteys: “kasvain” → ennustettu käyttöaihe ”Follikulaarinen lymfooma (follicular lymphoma)” (L2)</span>
-
-Lähde: [Voice.fi](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQm1ZUDJTVnhGaEduUUFQV093MnEtWi1URE01MXJDTkdaRG1GNjZlVE9rRWlUd3dpcU5kN1JESThvVW5OU1hVbkZfajNVMHpPZC12UHcxaGc3dE4wbUYwTlBlSVFQb3Y4eGpKUURFaml0R3pSMHJFSUlHbjJGRDRwYmRWOHJaX0RjQjM0?oc=5)
 
 ---
 

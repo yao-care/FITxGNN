@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Maraviroc liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/maraviroc/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Maraviroc – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Maraviroc on?">
-Lääkkeestä <strong>Maraviroc</strong> on tällä hetkellä <strong>19 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Maraviroc</strong> on tällä hetkellä <strong>18 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Tämä sivu yhdistää lääkkeen Maraviroc tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/maraviroc/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (19)
+## Aiheeseen liittyvät uutiset (18)
 
 ### [Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5)
 
@@ -221,16 +221,6 @@ Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jem
 <span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”HER2 positive breast carcinoma” (L4)</span>
 
 Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5)
-
----
-
-### [Siivousguru Auri Kanasen aivolisäkkeestä löytyi kasvain](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQm1ZUDJTVnhGaEduUUFQV093MnEtWi1URE01MXJDTkdaRG1GNjZlVE9rRWlUd3dpcU5kN1JESThvVW5OU1hVbkZfajNVMHpPZC12UHcxaGc3dE4wbUYwTlBlSVFQb3Y4eGpKUURFaml0R3pSMHJFSUlHbjJGRDRwYmRWOHJaX0RjQjM0?oc=5)
-
-2026-11-29 <span class="news-indication-tag">kasvain</span>
-
-<span class="news-basis">Yhteys: “kasvain” → ennustettu käyttöaihe ”HER2 positive breast carcinoma” (L4)</span>
-
-Lähde: [Voice.fi](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQm1ZUDJTVnhGaEduUUFQV093MnEtWi1URE01MXJDTkdaRG1GNjZlVE9rRWlUd3dpcU5kN1JESThvVW5OU1hVbkZfajNVMHpPZC12UHcxaGc3dE4wbUYwTlBlSVFQb3Y4eGpKUURFaml0R3pSMHJFSUlHbjJGRDRwYmRWOHJaX0RjQjM0?oc=5)
 
 ---
 

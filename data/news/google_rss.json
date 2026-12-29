@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T12:59:53.620404+00:00",
+  "fetched_at": "2026-12-29T13:59:47.420482+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -14,13 +14,13 @@
       }
     },
     {
-      "id": "df5e643ce892",
-      "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5",
-      "published": "2026-12-10T08:00:00+00:00",
+      "id": "ebac98bcc158",
+      "title": "Terveys ja hyvinvointi eivät ole luksustuotteita – miksi täyttynyt lääkekatto on syytä hyödyntää? - Puheenvuoro",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUFsMEU3Z3ZLYWZacm5qUVhFclQtcHlUVnhyeFkwemNYSm9jc3lLSGxKSzJJOE5YYnB0MVR2b3FPVFp2TmhIelk2Zzl2ZmI0OWxXcmV4M3JVM1ZtMHhjTndtS0cyc3hDT1FSUUJjVEc2RXpnbW1kRWJfR3VScXhKdkNselJHSjR4OV84Y01CTS03MVJFN3lBZmpsRjd4ZVJqV21COUdpd1c0aVk5UklFV1lGRkcyb0xJV2tfeVp3QXJZVFNRQjl4M3dmLVJZMjh0Qk50c2ZBQUU?oc=5",
+      "published": "2026-12-29T13:34:33+00:00",
       "source": {
-        "name": "Iltalehti",
-        "url": "https://www.iltalehti.fi"
+        "name": "Puheenvuoro",
+        "url": "https://puheenvuoro.iltalehti.fi"
       }
     },
     {
@@ -64,6 +64,16 @@
       }
     },
     {
+      "id": "df5e643ce892",
+      "title": "Testattu uutuuslääke sulatti neljänneksen painosta – Tuloksissa paljastui myös kääntöpuoli - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "source": {
+        "name": "Iltalehti",
+        "url": "https://www.iltalehti.fi"
+      }
+    },
+    {
       "id": "332c8f72586d",
       "title": "Uusi lääke herättää valtavaa toivoa – tappavan syövän kasvaimet jopa katosivat - Ilta-Sanomat",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jYUxxQkxUN0xSeUxWQ0p4MklTYTJFN2dnM3lmTGE5TTc3TWotV20zWGVkUmRUejBJbTM4UUdtYkFnX25iRFl2Wnloa0RWZGg0eFpKaC1IVVg5cDVv?oc=5",
@@ -81,16 +91,6 @@
       "source": {
         "name": "Satakunnan Kansa",
         "url": "https://www.satakunnankansa.fi"
-      }
-    },
-    {
-      "id": "76a9fdd67830",
-      "title": "Keski-iässä aloitettu lääke voi ehkäistä Alzheimerin taudin - Verkkouutiset",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSFdEWklEbkJDbHlfS1V6Xy1jQ28tU05SRTcxU2k2RjBTc0lUWUpZV0hQeUNTVFFMVHdEN3FtM2ZkQWVLeGVZSUFncmhRXzl1anRPREZwTVVyMVVlV090REN3TFNXczBmOV9uUjQ4RGVfMnNWaVBFd3YyZnFTUVNqQlVzLU83bVVQXzF6bWxYYnZNZmllcFE?oc=5",
-      "published": "2026-09-05T07:00:00+00:00",
-      "source": {
-        "name": "Verkkouutiset",
-        "url": "https://www.verkkouutiset.fi"
       }
     },
     {
@@ -114,16 +114,6 @@
       }
     },
     {
-      "id": "93c0b0140b74",
-      "title": "Tutut lääkkeet ruokakauppoihin: Nyt tuli yllättävä käänne - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJRb240WjVUN2dNVjlySjlsbDFpNkVTODgwRXVOdFpLOGhDSGtrck52QVRGSEFNU0NVTG84QVlMUHAyOGlYOW55NjVWcFNvdXVfNjdQOVA2Y2lQSFVBdHNNM1g4WmRrLTl1dnVMdXpMeEtKZkJZbmRVV3BwWFhNcWlhcEY?oc=5",
-      "published": "2026-12-14T08:00:00+00:00",
-      "source": {
-        "name": "Iltalehti",
-        "url": "https://www.iltalehti.fi"
-      }
-    },
-    {
       "id": "61af997fb1cb",
       "title": "Suomalaiset keksivät aivan uuden ratkaisun: merikontti, joka muuttuu minikokoiseksi lääketehtaaksi - Yle",
       "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9uQ29QVkJqYzdpNkdVNlkzX2k3RGhJTzdadnBfcTBMYWFrT3Z6WU5MdzlCUGUtUFRnUERydkNJR2dRZw?oc=5",
@@ -134,10 +124,10 @@
       }
     },
     {
-      "id": "bea8e5972f2b",
-      "title": "Pelättyyn syöpään löydettiin uusi lääke - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXpuZnFUbHNvYklTQkZtT01CUGRCbzIteEZ4a3dMeUtVNzNnY2lVQ2U0eVRiS1Y3dlJWSngyVFpFeFpIRnRJQlFzelltNzJQMGZ0ODY0Xy1ZazViYTJzdVZLZXhHMHB0RDB4dGZXYUJEQndxQmx5bUZheUlCTXNYc2VZb1g?oc=5",
-      "published": "2026-10-21T07:00:00+00:00",
+      "id": "93c0b0140b74",
+      "title": "Tutut lääkkeet ruokakauppoihin: Nyt tuli yllättävä käänne - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTnJRb240WjVUN2dNVjlySjlsbDFpNkVTODgwRXVOdFpLOGhDSGtrck52QVRGSEFNU0NVTG84QVlMUHAyOGlYOW55NjVWcFNvdXVfNjdQOVA2Y2lQSFVBdHNNM1g4WmRrLTl1dnVMdXpMeEtKZkJZbmRVV3BwWFhNcWlhcEY?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
@@ -154,10 +144,10 @@
       }
     },
     {
-      "id": "a190bc4042a1",
-      "title": "Tällainen on lääke, jota Trumpin väitetään saaneen - Iltalehti",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlLSUp3UHhfNWtlVFVLNW5ONTZxdjl6T3BDLXA0VGhleXh5ZXFtbXRiRFdKNjNybG1SZ01zQkZHX0Y0djhkd2Y4c0p5UFJkRHVrMVRqRkdqR1ZNSXJNQUlnTDJvRUoyNVgyejNlSjRvSDZra1l1RXNSZzJ3bTRyZV9kMVg?oc=5",
-      "published": "2026-06-26T07:00:00+00:00",
+      "id": "bea8e5972f2b",
+      "title": "Pelättyyn syöpään löydettiin uusi lääke - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXpuZnFUbHNvYklTQkZtT01CUGRCbzIteEZ4a3dMeUtVNzNnY2lVQ2U0eVRiS1Y3dlJWSngyVFpFeFpIRnRJQlFzelltNzJQMGZ0ODY0Xy1ZazViYTJzdVZLZXhHMHB0RDB4dGZXYUJEQndxQmx5bUZheUlCTXNYc2VZb1g?oc=5",
+      "published": "2026-10-21T07:00:00+00:00",
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
@@ -171,6 +161,16 @@
       "source": {
         "name": "Yle",
         "url": "https://yle.fi"
+      }
+    },
+    {
+      "id": "a190bc4042a1",
+      "title": "Tällainen on lääke, jota Trumpin väitetään saaneen - Iltalehti",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlLSUp3UHhfNWtlVFVLNW5ONTZxdjl6T3BDLXA0VGhleXh5ZXFtbXRiRFdKNjNybG1SZ01zQkZHX0Y0djhkd2Y4c0p5UFJkRHVrMVRqRkdqR1ZNSXJNQUlnTDJvRUoyNVgyejNlSjRvSDZra1l1RXNSZzJ3bTRyZV9kMVg?oc=5",
+      "published": "2026-06-26T07:00:00+00:00",
+      "source": {
+        "name": "Iltalehti",
+        "url": "https://www.iltalehti.fi"
       }
     },
     {
@@ -201,6 +201,16 @@
       "source": {
         "name": "Iltalehti",
         "url": "https://www.iltalehti.fi"
+      }
+    },
+    {
+      "id": "76a9fdd67830",
+      "title": "Keski-iässä aloitettu lääke voi ehkäistä Alzheimerin taudin - Verkkouutiset",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSFdEWklEbkJDbHlfS1V6Xy1jQ28tU05SRTcxU2k2RjBTc0lUWUpZV0hQeUNTVFFMVHdEN3FtM2ZkQWVLeGVZSUFncmhRXzl1anRPREZwTVVyMVVlV090REN3TFNXczBmOV9uUjQ4RGVfMnNWaVBFd3YyZnFTUVNqQlVzLU83bVVQXzF6bWxYYnZNZmllcFE?oc=5",
+      "published": "2026-09-05T07:00:00+00:00",
+      "source": {
+        "name": "Verkkouutiset",
+        "url": "https://www.verkkouutiset.fi"
       }
     },
     {
@@ -934,20 +944,20 @@
       }
     },
     {
-      "id": "d376852dcfa6",
-      "title": "Moni lapsi saa yhä aikuisten lääkkeitä - Yle",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95ZFhBNjU2c09CRGtFdFU1eDNKQ3pUMjZ6cXdzOHpMNjQxU0lLemVFSUpKcEZORFdjeVFTRTV5SQ?oc=5",
-      "published": "2013-07-25T07:00:00+00:00",
+      "id": "ca1193f9620d",
+      "title": "Skitsofrenian hoitoon käytetyn ”ihmelääkkeen” haittavaikutuksista uutta tietoa - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjUy0wT2p0SUtxOEVESG91SmVVZ3R5ZXlGUXJETXBobnNFaVpUTVZUUzduV0pBNDVrbnNjdkp4THl5QQ?oc=5",
+      "published": "2024-09-19T07:00:00+00:00",
       "source": {
         "name": "Yle",
         "url": "https://yle.fi"
       }
     },
     {
-      "id": "ca1193f9620d",
-      "title": "Skitsofrenian hoitoon käytetyn ”ihmelääkkeen” haittavaikutuksista uutta tietoa - Yle",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjUy0wT2p0SUtxOEVESG91SmVVZ3R5ZXlGUXJETXBobnNFaVpUTVZUUzduV0pBNDVrbnNjdkp4THl5QQ?oc=5",
-      "published": "2024-09-19T07:00:00+00:00",
+      "id": "d376852dcfa6",
+      "title": "Moni lapsi saa yhä aikuisten lääkkeitä - Yle",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE95ZFhBNjU2c09CRGtFdFU1eDNKQ3pUMjZ6cXdzOHpMNjQxU0lLemVFSUpKcEZORFdjeVFTRTV5SQ?oc=5",
+      "published": "2013-07-25T07:00:00+00:00",
       "source": {
         "name": "Yle",
         "url": "https://yle.fi"
@@ -991,16 +1001,6 @@
       "source": {
         "name": "Apu360",
         "url": "https://www.apu.fi"
-      }
-    },
-    {
-      "id": "78ee2e6dcabd",
-      "title": "Mistä lääkkeessäsi maksat? - Terve.fi",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kUGF4ZjlMeUE4NTNqQVZfc0xnRnlDVkNELWlxbi16ZFZvWHA0UHhGbHdycE85RUtwX0VqdF9QQnFFMjNmUi1mWWdNczAxaGtnaXZUbEdydDRxakpZSUlUT29VSkpVZ2cy?oc=5",
-      "published": "2017-03-13T07:00:00+00:00",
-      "source": {
-        "name": "Terve.fi",
-        "url": "https://www.terve.fi"
       }
     }
   ]

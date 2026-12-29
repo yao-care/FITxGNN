@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-29T14:00:39.739789+00:00",
+  "generated": "2026-12-29T21:31:10.824727+00:00",
   "count": 57,
   "news": [
+    {
+      "id": "000d3af38c8a",
+      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
+      "published": "2026-12-24T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "aivoinfarkti",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2748393bd6ab",
       "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",
@@ -412,31 +437,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "000d3af38c8a",
-      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
-      "published": "2026-12-24T06:00:00+00:00",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "aivoinfarkti",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }

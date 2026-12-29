@@ -1,109 +1,148 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T13:59:50.186473+00:00",
-  "count": 3,
+  "fetched_at": "2026-12-29T21:30:21.341250+00:00",
+  "count": 6,
   "queries": [
-    "maksan angiosarkooma",
-    "maksan sarkooma",
-    "maksan veno-okklusiivinen tauti",
-    "mania",
-    "manttelisolulymfooma",
-    "megaloblastic anemia",
-    "melanooma",
-    "melanoomat",
-    "meningokokin aiheuttama aivokalvontulehdus",
-    "meningokokki",
-    "meningokokki-infektio",
-    "meningokokkisepsis",
-    "metakromaattinen leukodystrofia",
-    "metastaasi",
-    "migreenikohtaus",
-    "monoklonaalinen gammopatia",
-    "mononukleoosi",
-    "monosyyttileukemia",
-    "multippeli systeemiatrofia",
-    "multippeliskleroosi",
-    "munanjohdinraskaus",
-    "munuaisaltaan syöpä",
-    "munuaisaltaan tulehdus",
-    "munuaissyöpä",
-    "munuaistiehyiden asidoosi",
-    "munuaistulehdus",
-    "myeliitti",
-    "myeloinen leukemia",
-    "mykoplasma",
-    "mykoplasmakeuhkokuume",
-    "myofaskiaalinen kipuoireyhtymä",
-    "myosiitti",
-    "märkärupi",
-    "naudan tarttuva rinotrakeiitti",
-    "nefrogeeninen diabetes insipidus",
-    "nefroosi",
-    "nefroottinen oireyhtymä",
-    "neovaskulaarinen glaukooma",
-    "neuroblastooma",
-    "neuroosi",
-    "neurotrofinen keratopatia",
-    "nuha",
-    "näärännäppy",
-    "obsolete hypertelorism",
-    "obsolete hyperuricemia",
-    "obsolete neurogenic bladder",
-    "okasolusyöpä",
-    "pahanlaatuinen kasvain",
-    "pakko-oireinen häiriö",
-    "papillaarinen sidekalvotulehdus",
-    "paranasal sinus neoplasm",
-    "paranoidinen persoonallisuushäiriö",
-    "parapsoriaasi",
-    "paratyfus",
-    "paroksysmaalinen nokturnaalinen hemoglobinuria",
-    "peptinen haava",
-    "peptinen haavatauti",
-    "perinnöllinen angioödeema",
-    "perinnöllinen hemokromatoosi",
-    "perinnöllinen kaljuuntuminen"
+    "aivoaneurysma",
+    "aivohalvaus",
+    "aivoinfarkti",
+    "aivoinfarktin",
+    "aivopaise",
+    "aivorunkoaurainen migreeni",
+    "aivorunkoinfarktin",
+    "aivovaltimon aneurysma",
+    "aivovaltimon pullistuma",
+    "aivovaltimotukos",
+    "aivoverenkiertohäiriö",
+    "aivoverisuonisairaus",
+    "akuutin naisen lantion peritoniitin",
+    "akuutti bronkiitti",
+    "akuutti lymfaattinen leukemia",
+    "akuutti lymfoblastileukemia",
+    "allerginen astma",
+    "alopekia",
+    "ammatti-ihottuma",
+    "amyloidosis",
+    "anafylaktinen reaktio",
+    "anafylaktinen sokki",
+    "analbuminemia",
+    "angioedeema",
+    "angiolipooma",
+    "angioödeema",
+    "antisyntetaasioireyhtymä",
+    "arginaasin puutos",
+    "artroosi",
+    "atooppinen sidekalvotulehdus",
+    "atrofoderma vermiculata",
+    "autoimmuunitrombosytopenia",
+    "avokulmaglaukooma",
+    "bakteeriartriitti",
+    "bakteerimeningiitti",
+    "bakteerin aiheuttama aivokalvontulehdus",
+    "bakteeriperäinen niveltulehdus",
+    "borrelia",
+    "borrelioosi",
+    "botulismi",
+    "bronchial neoplasm",
+    "bronkiitti",
+    "bulloosi impetigo",
+    "central core -myopatia",
+    "congenital Horner syndrome",
+    "cor pulmonale",
+    "delirium tremens",
+    "dermatofibrosarkooma",
+    "diabeettinen munuaistauti",
+    "diabeettinen nefropatia",
+    "diabeettinen retinopatia",
+    "diabeettiset silmänpohjamuutokset",
+    "dystymia",
+    "ekinokokkoosi",
+    "eksokriininen haiman vajaatoiminta",
+    "ekstrapyramidaalioireet",
+    "emätinsieni",
+    "emättimen hiivatulehdus",
+    "endogeeninen depressio",
+    "endogeeninen masennus"
   ],
   "failed": 5,
   "news": [
     {
-      "id": "2748393bd6ab",
-      "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H - 365Scores",
-      "published": "2026-12-27T08:29:53+00:00",
-      "summary": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
+      "id": "ee7832600992",
+      "title": "Älä missaa neurologisten ja aivohalvaustapausten hätätilanteiden kultaista ikkunaa, kun sää kylmenee. - Vietnam.vn",
+      "published": "2026-12-29T03:57:07+00:00",
+      "summary": "Älä missaa neurologisten ja aivohalvaustapausten hätätilanteiden kultaista ikkunaa, kun sää kylmenee.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "365Scores",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1hSQ09JZmJNZ25RTzVWcnp6UGlsbldPNkJ2dmV5eUtwaWhIbVBlTmw1bWhYQXVHcEdoWXFoYnp0cE4xVjRvYUkxSmkzS2dmUmZkNjdfTndrazdIc1J1eWI2YllJZTExVlNWdDBPT29hVUJMMFU5Y1g4dXpEUE10MUM1YjVyNG9FNHd6M3R0WFVpdkZubGZOSUxybUkyX1hJSmI2TG4xS2FTdUQzcmR3V0VOelI?oc=5"
         }
       ],
-      "query": "mania"
+      "query": "aivohalvaus"
     },
     {
-      "id": "d898c85ebb99",
-      "title": "Tubettavat konemiehet Pe 25.12.2026 klo 22.55 - Ilta-Sanomat",
-      "published": "2026-12-25T00:04:58+00:00",
-      "summary": "Tubettavat konemiehet Pe 25.12.2026 klo 22.55&nbsp;&nbsp;Ilta-Sanomat",
+      "id": "b77313bc8678",
+      "title": "Aivohalvauksen jälkeiset mielenterveyshäiriöt: Älä ymmärrä väärin! - Vietnam.vn",
+      "published": "2026-12-29T02:42:03+00:00",
+      "summary": "Aivohalvauksen jälkeiset mielenterveyshäiriöt: Älä ymmärrä väärin!&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uclVkbFVLZ2lBandEbWVoRG1TemZ2dXpyelVObUxIM1pTM0xPNndZS0t1SGtkanVCLVBZODFkbDh6OHlHaFVyV1FjTU12VGlkYXIxdXprTFRVQVpjODJiUjIwbXpHYlZZRWZMb0ZvaUtQSVBPakI4SmdB?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "9223eb8d54f1",
+      "title": "Brad Pittin salaisuus kuntonsa ylläpitämiseen 60-vuotiaana. - Vietnam.vn",
+      "published": "2026-12-26T20:32:36+00:00",
+      "summary": "Brad Pittin salaisuus kuntonsa ylläpitämiseen 60-vuotiaana.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFRxWU10YTRSblpGYjBTbE4ydy1TbmdqR0lMaUxoRE9YTi1UVGNmTEJWajk1bEV3UlFXaUstdldXcjBxZVA4ZHZBdF9WWEdHMEFJZF80OE9VRmh4WDZrVmN3MFd5RFhOOTd1eE1OcGxFeVJQWEVHSmE4ckFHblczUEZ5MHNwSVpQcGtF?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "739f6fe1006e",
+      "title": "Kylmä sää tuo mukanaan viisi vaarallista neurologista sairautta, jotka vaativat välitöntä ensiapua. - Vietnam.vn",
+      "published": "2026-12-26T08:09:28+00:00",
+      "summary": "Kylmä sää tuo mukanaan viisi vaarallista neurologista sairautta, jotka vaativat välitöntä ensiapua.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa1lrMHlRc0hEek1SQkhSRkxPRU5DRkFyc05DcFBNOWhnM0loeTBVNUR1Y2ZOOUF3VlpDTmttcUo1SlU0YTRGbmpYVmNWcXdMTzFjZkZjNGJtLVNER1B1TEhnOXpDQW9aOS0xRDF5Qkh2UThFSzBuVWtock5QRC1wcHdBWQ?oc=5"
+        }
+      ],
+      "query": "aivohalvaus"
+    },
+    {
+      "id": "000d3af38c8a",
+      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan - Ilta-Sanomat",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
           "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xdjJGZmswek1XZUkzU1h2aGt1RzZQSklPTlBSUW9BM2s5WkpTd09ERTVWdWRDdXVkcnBtSGMzTEprWEhybEFwU2pHMjZCeWNxbWFoZUl1ZWlaeUxfZm9nYk1oSzJCaG1WUVZtc0NXZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
         }
       ],
-      "query": "mania"
+      "query": "aivoinfarkti"
     },
     {
-      "id": "fb717fd26365",
-      "title": "Turvamies esti poikaa lähestymästä Stubbia – Sitten tapahtui yllätyskäänne - Iltalehti",
-      "published": "2026-12-24T13:33:33+00:00",
-      "summary": "Turvamies esti poikaa lähestymästä Stubbia – Sitten tapahtui yllätyskäänne&nbsp;&nbsp;Iltalehti",
+      "id": "105e0a9cbc86",
+      "title": "Aivohalvaustapausten lisääntyminen voimakkaan kylmyyden aikana. - Vietnam.vn",
+      "published": "2026-12-28T05:03:59+00:00",
+      "summary": "Aivohalvaustapausten lisääntyminen voimakkaan kylmyyden aikana.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81cGVKazVjXzVqa01TMndNMTc2eGEwTnA1bExJUWFRNG1WNmVmc0Z1U0ZJZFBRS0pNaEN0RFQ2bjNkZDBhblpvZC1jSTVoSGJLaVpHaFRTRnkzNHVzQ3hwdW5DbUJyRnRtdGpHTERFSk1KbmY1aW5fc3hIcw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2lJbFdqV3VUaVZsNnVhV0tySHVkd1BZWUlBZUFQaGRvY2dPZTlQcEMxMktOdDAxenh5YmY0WWl5bnFGeGpkU0dQdGc1TVN3akwtbWt6bTVXT3ZwZkRvWWthVV9HSHo2cExfRVZEbVBkTlZuSG9WQVFHNzRMbEJOUDVLbw?oc=5"
         }
       ],
-      "query": "mania"
+      "query": "aivoinfarktin"
     }
   ]
 }

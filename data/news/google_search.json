@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T21:30:21.341250+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-29T21:35:36.783703+00:00",
+  "count": 5,
   "queries": [
     "aivoaneurysma",
     "aivohalvaus",
@@ -64,7 +64,7 @@
     "endogeeninen depressio",
     "endogeeninen masennus"
   ],
-  "failed": 5,
+  "failed": 8,
   "news": [
     {
       "id": "ee7832600992",
@@ -101,19 +101,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFRxWU10YTRSblpGYjBTbE4ydy1TbmdqR0lMaUxoRE9YTi1UVGNmTEJWajk1bEV3UlFXaUstdldXcjBxZVA4ZHZBdF9WWEdHMEFJZF80OE9VRmh4WDZrVmN3MFd5RFhOOTd1eE1OcGxFeVJQWEVHSmE4ckFHblczUEZ5MHNwSVpQcGtF?oc=5"
-        }
-      ],
-      "query": "aivohalvaus"
-    },
-    {
-      "id": "739f6fe1006e",
-      "title": "Kylmä sää tuo mukanaan viisi vaarallista neurologista sairautta, jotka vaativat välitöntä ensiapua. - Vietnam.vn",
-      "published": "2026-12-26T08:09:28+00:00",
-      "summary": "Kylmä sää tuo mukanaan viisi vaarallista neurologista sairautta, jotka vaativat välitöntä ensiapua.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa1lrMHlRc0hEek1SQkhSRkxPRU5DRkFyc05DcFBNOWhnM0loeTBVNUR1Y2ZOOUF3VlpDTmttcUo1SlU0YTRGbmpYVmNWcXdMTzFjZkZjNGJtLVNER1B1TEhnOXpDQW9aOS0xRDF5Qkh2UThFSzBuVWtock5QRC1wcHdBWQ?oc=5"
         }
       ],
       "query": "aivohalvaus"

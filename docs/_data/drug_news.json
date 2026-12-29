@@ -3,12 +3,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/aprepitant/": [
@@ -111,12 +111,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Clopidogrel – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/cobimetinib/": [
@@ -335,12 +335,12 @@
     {
       "url": "/news/inclisiran/",
       "title": "Inclisiran – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/ipilimumab/": [
@@ -359,17 +359,17 @@
     {
       "url": "/news/lacosamide/",
       "title": "Lacosamide – uutiset",
-      "count": 5
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 1
     },
     {
       "url": "/news/insomnia/",
@@ -458,12 +458,12 @@
     {
       "url": "/news/memantine/",
       "title": "Memantine – uutiset",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/alzheimer-disease/",
@@ -576,12 +576,12 @@
     {
       "url": "/news/palonosetron/",
       "title": "Palonosetron – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/panobinostat/": [
@@ -670,12 +670,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "Prasugrel – uutiset",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/leprosy/",
@@ -687,12 +687,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Pregabalin – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/pretomanid/": [
@@ -711,17 +711,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Prilocaine – uutiset",
-      "count": 4
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
       "count": 2
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Migreeni (migraine disorder) – uutiset",
+      "count": 1
     }
   ],
   "/drugs/regorafenib/": [
@@ -781,12 +781,12 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Selpercatinib – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -962,12 +962,12 @@
     {
       "url": "/news/varenicline/",
       "title": "Varenicline – uutiset",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/alopecia/",
@@ -1013,12 +1013,12 @@
     {
       "url": "/news/ziconotide/",
       "title": "Ziconotide – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Migreeni (migraine disorder) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/zonisamide/": [

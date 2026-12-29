@@ -1,199 +1,30 @@
 {
-  "last_updated": "2026-12-29T04:58:59.913723+00:00",
-  "total_count": 79,
-  "matched_count": 59,
+  "last_updated": "2026-12-29T13:00:51.032640+00:00",
+  "total_count": 65,
+  "matched_count": 58,
   "news": [
     {
-      "id": "64fb49ae5ed3",
-      "title": "Kolumni: Uusi lätkäsarja ei toteudu - Kainuun Sanomat",
-      "published": "2026-12-28T19:30:00+00:00",
-      "summary": "Kolumni: Uusi lätkäsarja ei toteudu&nbsp;&nbsp;Kainuun Sanomat",
+      "id": "8ac11782b2a8",
+      "title": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua",
+      "published": "2026-12-25T09:32:00+00:00",
+      "summary": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51SjdVZHBRcUpjS21GRWF3Y1NZdEh6QmFxNm5UZjRfbVpHWDVGRk1acGlXcDBtUjY0Y2w0YUJrMW1YWTA1Y2JwNjU1ZThOZ0tmNDBBWXdxWjNoNzlCZ0VLS0tUa0IzQTIxRm1nT3JteGdyX1pYVi1lVXduNjE4dGs?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFNFRWRuQi0wOXNjcGp0WEJtemNIa0xfX0tWbFZlN2NVOHRndjRJTHdYRGdyaDRBY0M0WW45TlU5TTY1MTU4NGU2Q0lyVWktMWxjR2Y4SE05b2tpaHo3Q0RrdUttTDB3R3lGR1hndXl0QVhvakZtNWtWczZja1QxTTdYU042a3R1Mk9FQXVQTmR0RENjaTlzXy14WGNWUzVxeXNSQm9NOVZIWU51anBB?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "aaf2c9def76b",
-      "title": "Stubb keskusteli Putinin kanssa Suomeen harhautuneesta ohjuksesta – Putin myönsi ohjuksen venäläiseksi - Kainuun Sanomat",
-      "published": "2026-12-28T16:05:57+00:00",
-      "summary": "Stubb keskusteli Putinin kanssa Suomeen harhautuneesta ohjuksesta – Putin myönsi ohjuksen venäläiseksi&nbsp;&nbsp;Kainuun Sanomat",
+      "id": "8cff836ed014",
+      "title": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen",
+      "published": "2026-12-24T07:45:00+00:00",
+      "summary": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjZTdGZ2a3dSNDJtR0FDUGc5M2YzdGVhRVNvY0daZ1JaeFdCV0I3dlhkQ24yQm04MnkxRGxobXQxQ3VGdWo4ZXZOeG1oUWZhdENjVlhObE9QcnVaYVcwcG1QRUtpN3Z4cDBnRWRMSlFpQWhaOGFSOHRXWUR1aWJEM3k1ZFhCQWZfWDU1eHN1LUI1Q1JyY0p5TTliRkw1eV9qb0VxUFR1RHBoZHpmcnR0T19qUF8taURSVjJQR1phSkFpdDg4YVA0UTd2YkhlMFgzdW9rNg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1be5c930b0ce",
-      "title": "Peliasiantuntija valitsi vuoden parhaat videopelit – Kaksi kolmesta on kotimaisia: ”Ei voi kuin kateellisena katsoa” - Kainuun Sanomat",
-      "published": "2026-12-28T08:00:00+00:00",
-      "summary": "Peliasiantuntija valitsi vuoden parhaat videopelit – Kaksi kolmesta on kotimaisia: ”Ei voi kuin kateellisena katsoa”&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWGw4LWdieVZ2Vy1XalRIaVNaRTlyTnZFZ05kN0xDUjZNU1o4QmdSNm9nbTlzMjJ1a1JWWjhISzV1dnlENFY2a0tIR09ZMXUtQTNraDU2QUg3aUJOLUpsWGx1YU5qOGdHVWZ0bDNyeHJyNHFpX0dydGxKLUphUldJSXJaSm9CbnRZQ0FIdmNFbmdLaldkTTBLOVpLMExISHRpZmFaTWhWZTlrZFg5VkJhWjFSRnVvWlZ6aFE3MUZRVzFabzIyNzRLVEUxaFpmbzlGNlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "451866ae43ec",
-      "title": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta",
-      "published": "2026-12-27T18:00:00+00:00",
-      "summary": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1QtX3ppeGhXeUtmMmN0Q3VxTEI4VTNBdVM5Ym00ZThsd2dqSmlZWUxXbjNzbS1SUC1lanB1UmhSeHc1RWV6ZlBxRzU0SncyVTNPVFZOdmp3RzEyRHNYbGljZF9RRXJsZlVlLWtvLVJRTnZnX0ZBZlFPSXpJVTgwczJDc0VsSm11c19pOXNvUExNNU1SWTdFbUhTUllzeDNqNDVmd2E2RUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0ca45a0217bc",
-      "title": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen - Kainuun Sanomat",
-      "published": "2026-12-27T10:17:21+00:00",
-      "summary": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWU9tYkVCcUxfcnh6OEpnLUl4aHNXOWt3UFBLVlQ2OUNjX1RJNndlczNsMXF2ZFFUSUw5OTR1TWc2R2puME9sNC16ZmZqVkd6bmZnVDItTmUzXy1VN19tV0RTcldVeTNBclI2TUZHcXNzeEZONnd3TXV1YXl3Z0p1U0l1S3J3b2JlS1dsandmNjktclhGelY3Yk96T2NjdEhjUTlhYl9GS3pyS2pFYXl1alJsQ3FvMndQaVVtaw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "968f68c7bdb9",
-      "title": "Joulu sujui rauhallisesti poliisin näkökulmasta – Suomussalmella ulosajo alkoholin takia - Kainuun Sanomat",
-      "published": "2026-12-26T10:02:41+00:00",
-      "summary": "Joulu sujui rauhallisesti poliisin näkökulmasta – Suomussalmella ulosajo alkoholin takia&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU0l1TllvU2YxWFNaOUxEVXpqWTFJT0ZnUy1sRDVrVkxyQVdYWllDd0lZUEtlVUZKNUhjNG1ZS0ZnVU9wVjdfMjNyUjNIZHdodFh2dlRWMDlLZE9tdmRXdWQ2cWlJLTlHNjEta1lUbXZJbU5meE9pM3E3VEpXVzFZRXpTMHVkZ056MENfRnpZdXZpMDNLR0d5TEZWSDI3RUVFWHhHNWNuT0tOck51S091WVRkVUIzYTFvcldFcFBHN3lpbmRh?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "58e33858984c",
-      "title": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\" - Kainuun Sanomat",
-      "published": "2026-12-26T09:53:55+00:00",
-      "summary": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\"&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREZwTmFmbVE1SDhGckowZnNtek12bkxmLTZMQXJjcGFmTWlpVHNLUzZ0dVJ1U3lINF9kYzhNS0U3c2R6cjI4SXBYRVJvRmZRanZLa2Z4XzhaNTJxWm5yUTlXUWJ0V0swMEhsTmVsUVpMVkt0Sk1ZRmdKdEtPNzZrRk1pZXI3eHpoUG90RVRid3Yxd1BjZ3duVkpQM0VzQmNOal9EU05yemNXZ040eGVFd0d1RUhrWkJ4Z0xURUx5R2lGb0JEQkdKTUZMd21ONy1W?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7de4569a7e72",
-      "title": "Tässä ovat vuoden 2026 parhaat elokuvat ‒ Kriitikon lista on kansainvälinen - Kainuun Sanomat",
-      "published": "2026-12-26T09:00:00+00:00",
-      "summary": "Tässä ovat vuoden 2026 parhaat elokuvat ‒ Kriitikon lista on kansainvälinen&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQUY2VGdTdUd3TklkT01oOTNkOGJRNElkV2ZETEZoWUtfaHlNMTB2UUtaYmlqZ2ZTOXUtUkxpODlYS0dNWk1wLXluWXktaXNWWU5GdkJJS1BRMzJCaDlWTmRWVEVUcUlGak12YXhxamE1RUxxNEtndjJiV2xER1QxRS1wRFlsd2ZETUJGSXgtU0hoYkdJaEZ3WFhPMHhrdUlxTmNDUFJ6eTZ2S1o4T0RGU1JsSlZRLWowZ2FmUEp4UmQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b2bf7fff6e81",
-      "title": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen",
-      "published": "2026-12-25T14:00:00+00:00",
-      "summary": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEhPZEF5bklac3hRYkRKa19IS3FGaXRySnk3bzVYMEd4X1VQWW5BM3drXzhCRHpRN1JWNmhRT2VVS1gyZTdqX0Y4blU2ODZfV1pIa2ZxNjhGS2tFQkQ5N1BmdFdlRUZWV18tRDJaWXh2em5zdXBUSFpfbVQzamxkZGZHcFNYMXdRRTZGdFctVW1wa0cwV0F4d2ZyOExOVXNfdmVPM254dGhvS1EwRjRlM1FONlJSamxz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d3be00216e75",
-      "title": "Lukijan mielipide: Kuntayhtiöiden avoimuus on turvattava - Kainuun Sanomat",
-      "published": "2026-12-23T10:00:00+00:00",
-      "summary": "Lukijan mielipide: Kuntayhtiöiden avoimuus on turvattava&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb190MTVOQV92MWVpVDZ4N3FVQ2E2NzhGYWdYaG00N1NYV3NPODlZYnpjV1NLYzlxS1VieVk0dUphTlFZdlYzdmdKMWtHdE13MERPbUUwUkF5elRlRVBoRXN0ZlNacnpSTi0wTW9GRDlrRW0xT3V4VmpsQjhFNFRCSF9TYnRfcnU1NUZybGgwbk0yN1l6UlJZbFZ3Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e5fafab2064d",
-      "title": "Heille influenssa on vaarallisin",
-      "published": "2026-12-23T09:00:00+00:00",
-      "summary": "Heille influenssa on vaarallisin&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fVTY2TjFNZlhmSVNnQ01nbldDUWV0N21YUGtBMDE5V2o5WVpzVDV4WmRVN3lwVy1iMnhnblhtU2N4RkRlWUdoTjRaX3I3NE9ZWEpKV09VZlNmeGFB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "be203ae4be02",
-      "title": "Kainuu vielä Mersun musta aukko – lähin merkkihuolto Oulussa - Kainuun Sanomat",
-      "published": "2026-12-22T15:00:00+00:00",
-      "summary": "Kainuu vielä Mersun musta aukko – lähin merkkihuolto Oulussa&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkRqVkNvaldDYXV6NUVaY1lSNlE4QkZxMGdpRzBEVVpXQU9NRzFoaXZudjQtc2xaNTJFN29SWTBxVnc5NHA3U1pVRmFjcEVsTnhFX25veU1mNFRESWFkc0dQVEFGTXNKZkMtWjJycDRWMlB0ZzFLYWNlNXYzRkV5Z2JkYm5zX0c0ZEVKOS0tUzVOMVkzRFRv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7dae3150679b",
-      "title": "Uusia nimityksiä Terrafamen johtoon - Kainuun Sanomat",
-      "published": "2026-12-22T13:15:00+00:00",
-      "summary": "Uusia nimityksiä Terrafamen johtoon&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQXzFPZ3NBU1VmV2pDdXlNNi1sRHFXYzR3RDY5SmJqek9IWGxMdGJLX3JGZFlabm1rR3dZbW5FUVZUQVp6YnJRMWExNzF6aXVBaWFWRGxzZ1RYUG1YV0hJWGY3azJXWHR3M2M0X2hZcVFjS3N1RWJzV2wzbzczOEEtXw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4d9d09fc6710",
-      "title": "Pitäisikö kolesterolilääke ottaa aamulla vai illalla? - Hyvä Terveys",
-      "published": "2026-12-22T12:38:18+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Hyvä Terveys",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeVExTE4tVHZNM0hwNlQyYVpoTGlhVWxLRzYtRHZmRGJaemYzeDI3TWE4RE0wWVhLNnB3UUQ1QktIZkMzbkZieHpkMXVwSEtFaWtjZ0xkcWhWdW1hVkIyZlllT3prZ3FRQUc0WUthWTJlb285LUxzdnZQVElGalhpUnNTc0t3cHNTaHFhYnR5Vi12aEl5R2NIMmJkTFp2UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fe5a096ef8a4",
-      "title": "Heille influenssa on erityisen vaarallinen – Näistä oireista heti lääkäriin",
-      "published": "2026-12-22T07:53:48+00:00",
-      "summary": "Heille influenssa on erityisen vaarallinen – Näistä oireista heti lääkäriin&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOG1ud1FhcTQ3emk5cmFHME9QS3hsUHFoRV96eU42X0tNbkU5RGotZnpuTEp2Smkyc3BEeHdrZk8yRTBRUkJtTEZsaElOUUozQTl5MWl2bENNa0Q1ek1hSUJ0dG1hdUR6S0hWSVl4U1lDVVBsUk1wcS1tbzY1Q2txTHJXSWc?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkh4RTVqZF9uRmJkd1puY2d3eDJpdHpCT01SWG5fTUJjcW5yZ0dJSUlqODY3bG9fQkhpa2o2NHJoQXNhWVRqZl9Fc1JXZldhb0I4R0F4cFJLSG9wWEtHRlM2SEozNE9JLTJ4VjY1ZUZWTy02Z29QWU5uemtlZ25ybzRXelJXWXpzSDVMR0UtZ2FENGtHTXBnWVhiSm12QQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1294,25 +1125,6 @@
           "type": "indication",
           "name": "multiple sclerosis",
           "keyword": "MS-tauti"
-        }
-      ]
-    },
-    {
-      "id": "325f081cde6c",
-      "title": "Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää - Järviseudun sanomat",
-      "published": "2026-11-29T06:53:02+00:00",
-      "summary": "Elämää kivun ehdoilla – migreeni vie enemmän kuin moni ymmärtää&nbsp;&nbsp;Järviseudun sanomat",
-      "sources": [
-        {
-          "name": "Järviseudun sanomat",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzItaFdmclBBX0JGenFVbExjU09TTU5uRG1kM3VRTWxnbXhiUVY5R2pKOFNpQ1NxZTZra3UteWtnc2xYUjE2S3Y2c2J0b2tTR3RoS2JFLVEyTFlYVmNraGllTGFleVdwbjZIbG00c0FFMFBnTlRTbXY0TW5FLTRwOTFWcHRWeGgzQzlxak9oNnpnV0tqbFp5cVNVMjl4Z3ZZazNrOVFZcERvUjRreTBrQ1R1XzlGZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "Migreeni"
         }
       ]
     },

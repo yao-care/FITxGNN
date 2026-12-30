@@ -1,78 +1,46 @@
 {
-  "last_updated": "2026-12-29T21:36:28.436937+00:00",
-  "total_count": 66,
+  "last_updated": "2026-12-30T02:16:49.877468+00:00",
+  "total_count": 65,
   "matched_count": 57,
   "news": [
     {
-      "id": "ee7832600992",
-      "title": "Älä missaa neurologisten ja aivohalvaustapausten hätätilanteiden kultaista ikkunaa, kun sää kylmenee.",
-      "published": "2026-12-29T03:57:07+00:00",
-      "summary": "Älä missaa neurologisten ja aivohalvaustapausten hätätilanteiden kultaista ikkunaa, kun sää kylmenee.&nbsp;&nbsp;Vietnam.vn",
+      "id": "485a939e64cb",
+      "title": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin&nbsp;&nbsp;Anna.fi",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1hSQ09JZmJNZ25RTzVWcnp6UGlsbldPNkJ2dmV5eUtwaWhIbVBlTmw1bWhYQXVHcEdoWXFoYnp0cE4xVjRvYUkxSmkzS2dmUmZkNjdfTndrazdIc1J1eWI2YllJZTExVlNWdDBPT29hVUJMMFU5Y1g4dXpEUE10MUM1YjVyNG9FNHd6M3R0WFVpdkZubGZOSUxybUkyX1hJSmI2TG4xS2FTdUQzcmR3V0VOelI?oc=5"
+          "name": "Anna.fi",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qeDBGUlhENTdCTkItS21vemZlaXdPbGhkTGlseDFvbUctQUhEcUp5VWdBeDVNdmVfMUM4bnctQTNCZzVnUDlITkI2c2dwR0hJRm1sRzVPTTlUcWJqdUVqRDlKZkQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b77313bc8678",
-      "title": "Aivohalvauksen jälkeiset mielenterveyshäiriöt: Älä ymmärrä väärin!",
-      "published": "2026-12-29T02:42:03+00:00",
-      "summary": "Aivohalvauksen jälkeiset mielenterveyshäiriöt: Älä ymmärrä väärin!&nbsp;&nbsp;Vietnam.vn",
+      "id": "d5de1d631ce4",
+      "title": "Duc Minhin kunnassa sijaitsevan Phu Quyn leipomossa havaittiin leivästä ruokamyrkytyksiä aiheuttavia bakteereja.",
+      "published": "2026-12-25T07:22:14+00:00",
+      "summary": "Duc Minhin kunnassa sijaitsevan Phu Quyn leipomossa havaittiin leivästä ruokamyrkytyksiä aiheuttavia bakteereja.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uclVkbFVLZ2lBandEbWVoRG1TemZ2dXpyelVObUxIM1pTM0xPNndZS0t1SGtkanVCLVBZODFkbDh6OHlHaFVyV1FjTU12VGlkYXIxdXprTFRVQVpjODJiUjIwbXpHYlZZRWZMb0ZvaUtQSVBPakI4SmdB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVR4STNNaGVfR3Y0V0lTOVVnNlBUZkhxa2VGdVYzcHpUSVI5Mm9xOGk4N2lXaF9VdzVTekJfZWF2RlNWS0Vqc2JWV1lOT3NRc0NTTmVWOE5PTUpZOFZDejZuUVRBYXpfdklQanRqU0NsMFFYbzBtUkFKVGpaWXlhS3BCejBBSUR1d1JBWWV4MTZhdXJJai1TOFdqRl9KVHk3a2NZ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "105e0a9cbc86",
-      "title": "Aivohalvaustapausten lisääntyminen voimakkaan kylmyyden aikana.",
-      "published": "2026-12-28T05:03:59+00:00",
-      "summary": "Aivohalvaustapausten lisääntyminen voimakkaan kylmyyden aikana.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4941d130ade6",
+      "title": "Simo Rahkon vastaus kiteyttää olennaisen suomalaisesta yrittäjäasenteesta - Maaseudun Tulevaisuus",
+      "published": "2026-12-23T04:03:29+00:00",
+      "summary": "Simo Rahkon vastaus kiteyttää olennaisen suomalaisesta yrittäjäasenteesta&nbsp;&nbsp;Maaseudun Tulevaisuus",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2lJbFdqV3VUaVZsNnVhV0tySHVkd1BZWUlBZUFQaGRvY2dPZTlQcEMxMktOdDAxenh5YmY0WWl5bnFGeGpkU0dQdGc1TVN3akwtbWt6bTVXT3ZwZkRvWWthVV9HSHo2cExfRVZEbVBkTlZuSG9WQVFHNzRMbEJOUDVLbw?oc=5"
+          "name": "Maaseudun Tulevaisuus",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHBDanJkUmJzUW5YVE9YQ1Q4MWZwWjVYTnJYZGdmUkNMaWdsajlWXzVOVy05S2ZIZEczU1RSeXNHaVVVUjg0RUVNVFdPcUR4MVJ2WjZYRkptYUZpbThMVVEyMl85YmIxNUNoWEJZUjBvczdiN1RLdW1hQnV6eGhXTmdRSE96TW5tN1hpcVFR?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "9223eb8d54f1",
-      "title": "Brad Pittin salaisuus kuntonsa ylläpitämiseen 60-vuotiaana.",
-      "published": "2026-12-26T20:32:36+00:00",
-      "summary": "Brad Pittin salaisuus kuntonsa ylläpitämiseen 60-vuotiaana.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdFRxWU10YTRSblpGYjBTbE4ydy1TbmdqR0lMaUxoRE9YTi1UVGNmTEJWajk1bEV3UlFXaUstdldXcjBxZVA4ZHZBdF9WWEdHMEFJZF80OE9VRmh4WDZrVmN3MFd5RFhOOTd1eE1OcGxFeVJQWEVHSmE4ckFHblczUEZ5MHNwSVpQcGtF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "000d3af38c8a",
-      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "aivoinfarkti"
-        }
-      ]
     },
     {
       "id": "88ace6fa9d2a",
@@ -138,6 +106,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "000d3af38c8a",
+      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "aivoinfarkti"
+        }
+      ]
     },
     {
       "id": "2748393bd6ab",

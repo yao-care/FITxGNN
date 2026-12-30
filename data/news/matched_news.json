@@ -1,43 +1,30 @@
 {
-  "last_updated": "2026-12-30T02:16:49.877468+00:00",
-  "total_count": 65,
+  "last_updated": "2026-12-30T09:55:35.429665+00:00",
+  "total_count": 64,
   "matched_count": 57,
   "news": [
     {
-      "id": "485a939e64cb",
-      "title": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin",
-      "published": "2026-12-27T10:00:00+00:00",
-      "summary": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin&nbsp;&nbsp;Anna.fi",
+      "id": "ebac98bcc158",
+      "title": "Terveys ja hyvinvointi eivät ole luksustuotteita – miksi täyttynyt lääkekatto on syytä hyödyntää?",
+      "published": "2026-12-29T13:34:33+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qeDBGUlhENTdCTkItS21vemZlaXdPbGhkTGlseDFvbUctQUhEcUp5VWdBeDVNdmVfMUM4bnctQTNCZzVnUDlITkI2c2dwR0hJRm1sRzVPTTlUcWJqdUVqRDlKZkQ?oc=5"
+          "name": "Puheenvuoro",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUFsMEU3Z3ZLYWZacm5qUVhFclQtcHlUVnhyeFkwemNYSm9jc3lLSGxKSzJJOE5YYnB0MVR2b3FPVFp2TmhIelk2Zzl2ZmI0OWxXcmV4M3JVM1ZtMHhjTndtS0cyc3hDT1FSUUJjVEc2RXpnbW1kRWJfR3VScXhKdkNselJHSjR4OV84Y01CTS03MVJFN3lBZmpsRjd4ZVJqV21COUdpd1c0aVk5UklFV1lGRkcyb0xJV2tfeVp3QXJZVFNRQjl4M3dmLVJZMjh0Qk50c2ZBQUU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d5de1d631ce4",
-      "title": "Duc Minhin kunnassa sijaitsevan Phu Quyn leipomossa havaittiin leivästä ruokamyrkytyksiä aiheuttavia bakteereja.",
-      "published": "2026-12-25T07:22:14+00:00",
-      "summary": "Duc Minhin kunnassa sijaitsevan Phu Quyn leipomossa havaittiin leivästä ruokamyrkytyksiä aiheuttavia bakteereja.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d24640f3d1b0",
+      "title": "Lääkäri varoittaa pyhien vaaroista: ”Päivystykseen on lähdettävä heti”",
+      "published": "2026-12-28T12:09:25+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVR4STNNaGVfR3Y0V0lTOVVnNlBUZkhxa2VGdVYzcHpUSVI5Mm9xOGk4N2lXaF9VdzVTekJfZWF2RlNWS0Vqc2JWV1lOT3NRc0NTTmVWOE5PTUpZOFZDejZuUVRBYXpfdklQanRqU0NsMFFYbzBtUkFKVGpaWXlhS3BCejBBSUR1d1JBWWV4MTZhdXJJai1TOFdqRl9KVHk3a2NZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4941d130ade6",
-      "title": "Simo Rahkon vastaus kiteyttää olennaisen suomalaisesta yrittäjäasenteesta - Maaseudun Tulevaisuus",
-      "published": "2026-12-23T04:03:29+00:00",
-      "summary": "Simo Rahkon vastaus kiteyttää olennaisen suomalaisesta yrittäjäasenteesta&nbsp;&nbsp;Maaseudun Tulevaisuus",
-      "sources": [
-        {
-          "name": "Maaseudun Tulevaisuus",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHBDanJkUmJzUW5YVE9YQ1Q4MWZwWjVYTnJYZGdmUkNMaWdsajlWXzVOVy05S2ZIZEczU1RSeXNHaVVVUjg0RUVNVFdPcUR4MVJ2WjZYRkptYUZpbThMVVEyMl85YmIxNUNoWEJZUjBvczdiN1RLdW1hQnV6eGhXTmdRSE96TW5tN1hpcVFR?oc=5"
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORHU2UmxLSWdnM05CbmNDeXZvdElsR0ZvVDRHY092dzlXTXpKMnItTGxGMGhHa2R0empMLXdHc3ZXeDdzLWhVbGE5dkhIdTdpanY4SXJ6blB4VFducDBSZU9vQ2hUU2VacXEtT3R6RGNtU2c3R1dfRURSOWJybnNKZ1ZyRGs?oc=5"
         }
       ],
       "matched_keywords": []

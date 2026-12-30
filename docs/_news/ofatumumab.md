@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Ofatumumab liittyvät terveysuutiset. 4 ennustettua käyttöaihetta."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ofatumumab – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Ofatumumab on?">
-Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>20 uutista</strong> ja 4 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Ofatumumab</strong> on tällä hetkellä <strong>19 uutista</strong> ja 4 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Tämä sivu yhdistää lääkkeen Ofatumumab tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (20)
+## Aiheeseen liittyvät uutiset (19)
 
 ### [Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5)
 
@@ -225,16 +225,6 @@ Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk5Jem
 <span class="news-basis">Yhteys: “syöpä” → ennustettu käyttöaihe ”Follikulaarinen lymfooma (follicular lymphoma)” (L2)</span>
 
 Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanJzUnlOc19FWFFyYlp6b3EzMWEzY2l0MkZoQVY1bE5WSHB1R2tJdElWd3NlbGJFR1Z3ZzlwNmtDcFUxRlE1VDNBaVNKZjF2SzFDdGZMaU9pUGlob0x2X24xRnhHMnBjQjY0bHFfMHNaZUEwak5yTXhBcG5kczNSOTBRQWJDOTFyUjBfYTV6OEtXelFVakdjUldrQmZLdUVMbVNF?oc=5)
-
----
-
-### [Saija Varjuksen luultiin olevan humalassa keikoilla – todellisuudessa oireiden taustalla oli MS-tauti](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzN2eGRWaFZWX3hZMnVZRlFzcm9uWFNjM2JrdmR0UE03dmNYUDdROWE5Y0NnbVVSajJhRGpqSVpJX1dJeXhpMDZXdUJIaWhMS0ZfR2dzQTdZSE00ZDM5WG93d2R5RmhxTm5KSFBlSTZ0MHQ4QTBESnZZSVhtZkFIWXZnZGRjQ2pMMVV1TW45a3NVUVk5WkNhYmJXNzhXM1J3b1FNSFJmZEV4ZTBhYUtwREZBQnlIY2UyR0Ezd1A1SDBDMDFQS2paV2tSc2ZQajNnbVBITDROb0RwMkk?oc=5)
-
-2026-11-30 <span class="news-indication-tag">MS-tauti</span>
-
-<span class="news-basis">Yhteys: “MS-tauti” → alkuperäinen käyttöaihe</span>
-
-Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzN2eGRWaFZWX3hZMnVZRlFzcm9uWFNjM2JrdmR0UE03dmNYUDdROWE5Y0NnbVVSajJhRGpqSVpJX1dJeXhpMDZXdUJIaWhMS0ZfR2dzQTdZSE00ZDM5WG93d2R5RmhxTm5KSFBlSTZ0MHQ4QTBESnZZSVhtZkFIWXZnZGRjQ2pMMVV1TW45a3NVUVk5WkNhYmJXNzhXM1J3b1FNSFJmZEV4ZTBhYUtwREZBQnlIY2UyR0Ezd1A1SDBDMDFQS2paV2tSc2ZQajNnbVBITDROb0RwMkk?oc=5)
 
 ---
 

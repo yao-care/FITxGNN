@@ -87,12 +87,12 @@
     {
       "url": "/news/cladribine/",
       "title": "Cladribine – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "MS-tauti (multiple sclerosis) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/clofarabine/": [
@@ -511,12 +511,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Natalizumab – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "MS-tauti (multiple sclerosis) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/niraparib/": [
@@ -535,19 +535,19 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "Ocrelizumab – uutiset",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "MS-tauti (multiple sclerosis) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
       "title": "Ofatumumab – uutiset",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/cancer/",
@@ -557,7 +557,7 @@
     {
       "url": "/news/multiple-sclerosis/",
       "title": "MS-tauti (multiple sclerosis) – uutiset",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/oxybutynin/": [

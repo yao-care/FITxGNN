@@ -1,32 +1,7 @@
 {
-  "generated": "2026-12-30T18:05:50.414126+00:00",
-  "count": 56,
+  "generated": "2026-12-31T00:05:52.151635+00:00",
+  "count": 54,
   "news": [
-    {
-      "id": "000d3af38c8a",
-      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
-      "published": "2026-12-24T06:00:00+00:00",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "aivoinfarkti",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "2748393bd6ab",
       "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",
@@ -67,6 +42,31 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "000d3af38c8a",
+      "title": "Aivoinfarkti muutti Ben Zyskowiczin elämän – näistä asioista hän on joutunut luopumaan",
+      "published": "2026-12-24T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTQ18wNFdEdHExUU5VcElzR29KOUFlZDhwYTdBUmZrLThxdnNKZW9WaktkTTAyZWRwZUkwbEQ1WHBrUVdkYjNYNFJxcXRxZk5RSkptaXdoampGRFlsaWtCOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "aivoinfarkti",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -2535,25 +2535,6 @@
       ]
     },
     {
-      "id": "8e5500733b07",
-      "title": "Tyly linjaus Alzheimer-hoidoista",
-      "published": "2026-11-30T18:29:40+00:00",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnNsdzJwWmhyTEZ1a05RLWlxX2dmZGgzc1Z5aWxlVk9Ub2I0UU5zS2dwVUZxMXFadm9ycTFMVjJhdHgxZUdRY0FjcGZ1Mm5GbTNtTWxKWUVoSUtFckM5dWxsSDlzM3lMOWlYRVU5cElPRWYzcmpZbXU5b25ZbkVmN0JQTmw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "Alzheimer",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "a43fbda07388",
       "title": "Yli 3 000 aivokuvauksen jälkeen: Tutkijat tekivät sensaatiomaisen havainnon ADHD:n ja autismin syistä - Tieteen Kuvalehti",
       "published": "2026-12-05T08:00:49+00:00",
@@ -2948,66 +2929,6 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7abc9a8bc69d",
-      "title": "Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto",
-      "published": "2026-12-01T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "HS.fi",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "unihäiriö",
-          "related_drugs": [
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "linaclotide",
-              "name": "Linaclotide",
-              "url": "/drugs/linaclotide/"
-            },
-            {
-              "slug": "midazolam",
-              "name": "Midazolam",
-              "url": "/drugs/midazolam/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "remimazolam",
-              "name": "Remimazolam",
-              "url": "/drugs/remimazolam/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            },
-            {
-              "slug": "tasimelteon",
-              "name": "Tasimelteon",
-              "url": "/drugs/tasimelteon/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
             }
           ]
         }

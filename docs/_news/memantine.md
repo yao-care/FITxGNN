@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Memantine liittyvät terveysuutiset. 4 ennustettua käyttöaihetta."
 permalink: /news/memantine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Memantine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Memantine on?">
-Lääkkeestä <strong>Memantine</strong> on tällä hetkellä <strong>2 uutista</strong> ja 4 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Memantine</strong> on tällä hetkellä <strong>1 uutista</strong> ja 4 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Tämä sivu yhdistää lääkkeen Memantine tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/memantine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (2)
+## Aiheeseen liittyvät uutiset (1)
 
 ### [Lukijan kirjoitus | Migreeni on muutakin kuin päänsärkyä](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
 
@@ -45,16 +45,6 @@ Tämä sivu yhdistää lääkkeen Memantine tekoälyn ennustamat käyttöaiheet 
 <span class="news-basis">Yhteys: “Migreeni” → ennustettu käyttöaihe ”Migreeni (migraine disorder)” (L5)</span>
 
 Lähde: [Ylä-Karjala](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBWTWVvZlVZejI0Y1hIOFhLXzJESDFRbzRmUE84ZmFRVDNlNlZMUkRBN2NYYU1URHBiSlZEUFNMWTVoendlSkFPZy1kZmljb1lpbU13Qlk5QWpvZ1hQWkZQN2dfN3Va?oc=5)
-
----
-
-### [Tyly linjaus Alzheimer-hoidoista](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnNsdzJwWmhyTEZ1a05RLWlxX2dmZGgzc1Z5aWxlVk9Ub2I0UU5zS2dwVUZxMXFadm9ycTFMVjJhdHgxZUdRY0FjcGZ1Mm5GbTNtTWxKWUVoSUtFckM5dWxsSDlzM3lMOWlYRVU5cElPRWYzcmpZbXU5b25ZbkVmN0JQTmw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Alzheimer</span>
-
-<span class="news-basis">Yhteys: “Alzheimer” → alkuperäinen käyttöaihe</span>
-
-Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbnNsdzJwWmhyTEZ1a05RLWlxX2dmZGgzc1Z5aWxlVk9Ub2I0UU5zS2dwVUZxMXFadm9ycTFMVjJhdHgxZUdRY0FjcGZ1Mm5GbTNtTWxKWUVoSUtFckM5dWxsSDlzM3lMOWlYRVU5cElPRWYzcmpZbXU5b25ZbkVmN0JQTmw?oc=5)
 
 ---
 

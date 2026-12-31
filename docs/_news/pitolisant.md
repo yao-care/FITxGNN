@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Pitolisant liittyvät terveysuutiset. 3 ennustettua käyttöaihetta."
 permalink: /news/pitolisant/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Pitolisant – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Pitolisant on?">
-Lääkkeestä <strong>Pitolisant</strong> on tällä hetkellä <strong>14 uutista</strong> ja 3 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Pitolisant</strong> on tällä hetkellä <strong>13 uutista</strong> ja 3 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Tämä sivu yhdistää lääkkeen Pitolisant tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/pitolisant/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (14)
+## Aiheeseen liittyvät uutiset (13)
 
 ### [Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5)
 
@@ -164,16 +164,6 @@ Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5
 <span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Lähde: [OP Media](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5)
-
----
-
-### [Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
-
-2026-12-01 <span class="news-indication-tag">unihäiriö</span>
-
-<span class="news-basis">Yhteys: “unihäiriö” → ennustettu käyttöaihe ”Unettomuus (insomnia) (insomnia (disease))” (L5)</span>
-
-Lähde: [HS.fi](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Lacosamide liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Lacosamide – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Lacosamide on?">
-Lääkkeestä <strong>Lacosamide</strong> on tällä hetkellä <strong>4 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Lacosamide</strong> on tällä hetkellä <strong>3 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Tämä sivu yhdistää lääkkeen Lacosamide tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (4)
+## Aiheeseen liittyvät uutiset (3)
 
 ### [Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H](https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5)
 
@@ -71,16 +71,6 @@ Lähde: [Ylä-Karjala](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FZzBW
 <span class="news-basis">Yhteys: “mania” → ennustettu käyttöaihe ”Manian kaksisuuntainen mielialahäiriö (manic bipolar affective disorder)” (L5)</span>
 
 Lähde: [365Scores](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0xaZEs1QVd4LXpzOW1QTHhSWVAtVHlOSVUtWHZXcW43dFFpZnRja0tWTHF0Q2pFeGI5WmhodWxzcnBQNTIxTE9PbjMwWXhVaVY3azAyZWNqY2E1end3RjFzZVlxZkNnTWxoN1V2ck54WExKN2JQRGhRd1k5WFNUbFFubHZ3VjZGYWlrX1dRNEFnc1NERXVzUDBqWTlJNUkwRXJfTzNmQU1udEZtdjRwNkdUUWdNYXRl?oc=5)
-
----
-
-### [Jääkiekko | Syy unettomuuuten on useimmiten ihan muu kuin unihäiriö, sanoo Henri Tuomilehto](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
-
-2026-12-01 <span class="news-indication-tag">unihäiriö</span>
-
-<span class="news-basis">Yhteys: “unihäiriö” → ennustettu käyttöaihe ”Unettomuus (insomnia) (insomnia (disease))” (L5)</span>
-
-Lähde: [HS.fi](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcTZha1lsc3YwWXppdnhiRFFIN25JMU9yYjFFSW5QbjJiZDJfN0o4SnJWa3NncVVqanZuNzJtNG1FTngydzlleW41T2JER1E2aUctZ0QzUG1UdEsz?oc=5)
 
 ---
 

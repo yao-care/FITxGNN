@@ -1,213 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-30T18:05:01.097859+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-31T00:05:03.629171+00:00",
+  "count": 4,
   "queries": [
-    "Hyvänlaatuinen kielen kasvain",
-    "Häntäluun hypermobiliteetti",
-    "IBR-tauti",
-    "Ientenfibromatoosi",
-    "Ikenen fibromatoosi",
-    "Imeväisiän hyvänlaatuinen kohtauksittainen kierokaula",
-    "Immuunituhoon liittyvä trombosytopenia",
-    "Infektion jälkeinen vaskuliitti",
-    "Juveeli parkinsonismi",
-    "K-vitamiininpuutoksen aiheuttama verenvuoto",
-    "Kaliumin puutostila",
-    "Kallonsisäinen valtimokovettumatauti",
-    "Kaposi's sarcoma",
-    "Keuhkoputkentulehdus",
-    "Keuhkoputkisairaus",
-    "Keuhkoverenpainetauti",
-    "Kilpirauhasen liikatoiminta",
-    "Kissan hankinnainen immuunikatooireyhtymä",
-    "Kohdun PEComa",
-    "Kohdunsiteen adenokarsinooma",
-    "Kohonnut plasman sinkki",
-    "Kolesteryyliesterisiirtoproteiinin puutos",
-    "Korsakoffin oireyhtymä",
-    "Krabben tauti",
-    "Krooninen atrofinen akrodermatiitti",
-    "Krooninen hepatiitti C -virusinfektio",
-    "Kuivasilmäisyys",
-    "Kystinen neoplasia",
-    "LAL-puutos",
-    "Langerhansin solujen histiosytoosi",
-    "Lapsuusiän refraktaarinen sytopenia",
-    "Laubry-Pezzin oireyhtymä",
-    "Lepra",
-    "Lesch-Nyhanin oireyhtymä",
-    "Levottomien jalkojen oireyhtymä",
-    "Lewyn kappale -dementia",
-    "Lewyn kappale -tauti",
-    "Lewyn kappaleiden tauti",
-    "Liposarkooma",
-    "Luminaalinen A- tai B-rintakasvain",
-    "Luokittelematon munuaissolusyöpä",
-    "Lymen tauti",
-    "Lääkkeen aiheuttama osteoporoosi",
-    "MALS",
-    "MEN-oireyhtymä",
-    "MGUS",
-    "MS-tauti",
-    "Maksainfarkti",
-    "Maksaporfyria",
-    "Maligni hypertensiivinen munuaissairaus",
-    "Manian kaksisuuntainen mielialahäiriö",
-    "Matala HDL-kolesteroli",
-    "Matomainen ihoatrofia",
-    "May-Thurnerin oireyhtymä",
-    "Migreeni",
-    "Mitokondrion oksidatiivisen fosforylaation häiriö",
-    "Monirauhasneoplasia",
-    "Multippeli endokriininen neoplasia",
-    "Munuaisluustotauti",
-    "Munuaisperäinen hypourikemia"
+    "lavantauti",
+    "levottomat jalat",
+    "levyepiteelisyöpä",
+    "lihastulehdus",
+    "liikakarvaisuus",
+    "liikehäiriösairaus",
+    "lisämunuaisen hyvänlaatuinen kasvain",
+    "luminaalinen rintasyöpä",
+    "luomirakkula",
+    "luun Pagetin tauti",
+    "lymfangiektasia",
+    "lymfangioleiomyomatoosi",
+    "lymfosarkooma",
+    "läppäsairaus",
+    "läppävika",
+    "mahahaava",
+    "mahalaukun halvaus",
+    "maksamato",
+    "maksan angiosarkooma",
+    "maksan sarkooma",
+    "maksan veno-okklusiivinen tauti",
+    "mania",
+    "manttelisolulymfooma",
+    "megaloblastic anemia",
+    "melanooma",
+    "melanoomat",
+    "meningokokin aiheuttama aivokalvontulehdus",
+    "meningokokki",
+    "meningokokki-infektio",
+    "meningokokkisepsis",
+    "metakromaattinen leukodystrofia",
+    "metastaasi",
+    "migreenikohtaus",
+    "monoklonaalinen gammopatia",
+    "mononukleoosi",
+    "monosyyttileukemia",
+    "multippeli systeemiatrofia",
+    "multippeliskleroosi",
+    "munanjohdinraskaus",
+    "munuaisaltaan syöpä",
+    "munuaisaltaan tulehdus",
+    "munuaissyöpä",
+    "munuaistiehyiden asidoosi",
+    "munuaistulehdus",
+    "myeliitti",
+    "myeloinen leukemia",
+    "mykoplasma",
+    "mykoplasmakeuhkokuume",
+    "myofaskiaalinen kipuoireyhtymä",
+    "myosiitti",
+    "märkärupi",
+    "naudan tarttuva rinotrakeiitti",
+    "nefrogeeninen diabetes insipidus",
+    "nefroosi",
+    "nefroottinen oireyhtymä",
+    "neovaskulaarinen glaukooma",
+    "neuroblastooma",
+    "neuroosi",
+    "neurotrofinen keratopatia",
+    "nuha"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "033bfc4571d7",
-      "title": "TSH yhä matala radiojodihoidon jälkeen? Miksi - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-28T08:45:27+00:00",
-      "summary": "TSH yhä matala radiojodihoidon jälkeen? Miksi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQnBUa3JtRGpSLU0yOVJSRU5ENzRaSklObjZnaDMxWS1QYXhTSVlTNmhyd3FyNmlDSEY5SFZOU0Z4elpxQ3c3all6dG95R2wzcjBNd1VfRlFCa2kwalNwQVZqSlVXNjVZRDNEUHRfN1FCTnNiY1RuZVhpRmpXUDktTXlMY1J2RWNBeWlSdktMUjBwcV9oc3ZF?oc=5"
-        }
-      ],
-      "query": "Kilpirauhasen liikatoiminta"
-    },
-    {
-      "id": "857de8d4060a",
-      "title": "Uutta tietoa MS-taudin etenemisestä - Ilta-Sanomat",
-      "published": "2026-12-30T10:11:00+00:00",
-      "summary": "Uutta tietoa MS-taudin etenemisestä&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JRC1vSWNUeVh5QWtNY0MwN0lXeXR4YmpnVTJlakJMakpJOXl3bTRmNXV3ZjFKV0dFVmNIWjJud2pTUlN3UVlhUlFmbVFBTGZKNkhuazlxNW43Nkk5?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "5067a9b48292",
-      "title": "Virpi Tunnisesta tuntuu ”kuin kahlaisi vyötäröä myöten vedessä” – näin 50 elektrodia sisältävä puku auttaa - Yle",
-      "published": "2026-12-29T03:30:35+00:00",
-      "summary": "Virpi Tunnisesta tuntuu ”kuin kahlaisi vyötäröä myöten vedessä” – näin 50 elektrodia sisältävä puku auttaa&nbsp;&nbsp;Yle",
-      "sources": [
-        {
-          "name": "Yle",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1OXzhFcHNEQXBPWklXV1VjVk12UDNHTkpOMTFYdi1YMGpkS3RQRFUyV2xVQnlnOER6OGV4b3pOMGxrQQ?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "ec9a026b71bb",
-      "title": "Unelmahäät Pe 22.01.2027 klo 18.05 - Ilta-Sanomat",
-      "published": "2026-12-28T13:13:32+00:00",
-      "summary": "Unelmahäät Pe 22.01.2027 klo 18.05&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zYUJOcGd1Qk5GUmF2ZDlxWlI2SzA5NEJwTG5CbWV1Rm9SZXBIakVtbGNIeHJiTnpxd2wtdGNsTHBZY0NhN3ZMREpVMEIyam9HZDFsN0hQT184SnJNUjRrSTFR?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "c845f476645c",
-      "title": "Bruce Willis ei pysty sanomaan enää legendaarista repliikkiään – vaimolta hätähuuto kongressille - mtvuutiset.fi",
-      "published": "2026-12-26T09:37:54+00:00",
-      "summary": "Bruce Willis ei pysty sanomaan enää legendaarista repliikkiään – vaimolta hätähuuto kongressille&nbsp;&nbsp;mtvuutiset.fi",
+      "id": "8ac11782b2a8",
+      "title": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua - mtvuutiset.fi",
+      "published": "2026-12-25T09:32:00+00:00",
+      "summary": "Närästystä vai sydänkohtaus? Lääkäri kertoo, milloin pitää huolestua&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
           "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdFllaVY0RUoxYmVsREF0bmZJaFh3OFdjUnlTS3JBbmlFNzNvWl9SaHFxY0d1S0lta1VyanZsblhkX09jQ3lBMU5MQUVNci1LYmJZVFN2OVg3dnUwdUhiMWJxUFBsT3dxT2tzNWtGbUt0QXlVMzFzMnR6VTdKWkZhcjI5UUF3cVFvU3AxT1VQOWdjVDFSbDBobGZpbjlmblBwVkJkZFFQYlFQNXBFQnJRV09ST2F4MkZESFlkMlV1QWJZd0NCeFlpbXhKcVNwOGFrelRGTw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFNFRWRuQi0wOXNjcGp0WEJtemNIa0xfX0tWbFZlN2NVOHRndjRJTHdYRGdyaDRBY0M0WW45TlU5TTY1MTU4NGU2Q0lyVWktMWxjR2Y4SE05b2tpaHo3Q0RrdUttTDB3R3lGR1hndXl0QVhvakZtNWtWczZja1QxTTdYU042a3R1Mk9FQXVQTmR0RENjaTlzXy14WGNWUzVxeXNSQm9NOVZIWU51anBB?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "71e261fd56fb",
-      "title": "Puolustusvoimat räjäytti ohjuksen Pyhäjärvellä – Alueen eristys ja lentokielto edelleen voimassa - Ilkka-Pohjalainen",
-      "published": "2026-12-25T16:37:52+00:00",
-      "summary": "Puolustusvoimat räjäytti ohjuksen Pyhäjärvellä – Alueen eristys ja lentokielto edelleen voimassa&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "id": "8cff836ed014",
+      "title": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen - mtvuutiset.fi",
+      "published": "2026-12-24T07:45:45+00:00",
+      "summary": "Lääkäri kertoo, kenelle jouluähky voi olla vaarallinen&nbsp;&nbsp;mtvuutiset.fi",
       "sources": [
         {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVRNSmxWd1RrOGtxVHljNmdZeVBXZTZCaDlMbXk3UjMtX013MURaVV9qTFQ2RndLbEhYLUlUZEZhaVdjXzktd3VMTi1NNEdKQ3I5VmVrTXVlYWJoS1dMMXhLeDIyOTNLX1FqdXZlRjhxSjJySUJMNDlYazFjLWs4TmdUakI0X20xVGxmbHJLdVl6aV9SQmc?oc=5"
+          "name": "mtvuutiset.fi",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkh4RTVqZF9uRmJkd1puY2d3eDJpdHpCT01SWG5fTUJjcW5yZ0dJSUlqODY3bG9fQkhpa2o2NHJoQXNhWVRqZl9Fc1JXZldhb0I4R0F4cFJLSG9wWEtHRlM2SEozNE9JLTJ4VjY1ZUZWTy02Z29QWU5uemtlZ25ybzRXelJXWXpzSDVMR0UtZ2FENGtHTXBnWVhiSm12QQ?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "levottomat jalat"
     },
     {
-      "id": "bb388bcb41e7",
-      "title": "Kurikan lakkitehtaan yrittäjät sulkevat Härmän Ratin Järvenpäässä – Toiminta keskittyy nyt Etelä-Pohjanmaalle - Ilkka-Pohjalainen",
-      "published": "2026-12-25T03:00:00+00:00",
-      "summary": "Kurikan lakkitehtaan yrittäjät sulkevat Härmän Ratin Järvenpäässä – Toiminta keskittyy nyt Etelä-Pohjanmaalle&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "id": "03689dc4adcf",
+      "title": "Kolme Peteriä ja kosmiset voimat: mitä Spider-Manille voi tapahtua Avengers: Secret Warsissa? - Findance.com",
+      "published": "2026-12-30T06:30:00+00:00",
+      "summary": "Kolme Peteriä ja kosmiset voimat: mitä Spider-Manille voi tapahtua Avengers: Secret Warsissa?&nbsp;&nbsp;Findance.com",
       "sources": [
         {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlZmX2VacG9ZaGt2WS02ak9MNzlxTFZUY090SVEzQnNjOWtrTkEtY1NsVkFSZWdpQ1cwaDIwS1lsWjU1Yng1UWd5YlQtTXdsYmduVmpZVXUzUFdOcFVqdnpaRVZLWTNaSmMtWWgwUURXTEhuSFpKNWc1THVvZ2JFUUU0T203Xy04MnlGXy1JTEotTTZ1T0E?oc=5"
+          "name": "Findance.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVTk5WlpiRUZVbHhjbjhuRzh3WXljQ1duZnRiTGppb0JNcmVpbGJFZE1GclNja29KQllUTmlHNW9WS0oxaWhrYlM0V1llY1hkcm04QXlRUk1ZODZabTBGWl8yQ1pRX0I2c2ZKUVVMZkJHRE5yX3BVNnV1ZEZlNkF5Ulc4NU1mdC1HbHlQbFVNWmRkcWNsb3RUNXJkWkV4bDVCeFA0aGpUS3dwQjQ4QmJYMHZQUkMzQnlpWHM1TXItdFBVYmE3M0lYcjN0NA?oc=5"
         }
       ],
-      "query": "MS-tauti"
+      "query": "mania"
     },
     {
-      "id": "d5ac6cd11f98",
-      "title": "Häkkänen: Eilinen tapaus oli aiempia tapauksia vakavampi - Ilkka-Pohjalainen",
-      "published": "2026-12-24T10:41:41+00:00",
-      "summary": "Häkkänen: Eilinen tapaus oli aiempia tapauksia vakavampi&nbsp;&nbsp;Ilkka-Pohjalainen",
+      "id": "2748393bd6ab",
+      "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H - 365Scores",
+      "published": "2026-12-27T08:29:53+00:00",
+      "summary": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
       "sources": [
         {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbU5VUVhxdWM3eEV5djhfR3FLWUhaTHIzTmtvRXMxQWhDUFZnSTdlUkNIdC1KX1pHNzc3NFo5X2xMd1BGeUxvMkNEVm1YSTBybndDVFFaSnVTMnJXZlFBalBsbUtFc2lVZ2xKcEYtZjdRQVlWOVVmSkpTUU8wWnlxeWNCV0dBQUYwRnBMNklwZl9hNUpqUlE?oc=5"
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5"
         }
       ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "64b5741dfc18",
-      "title": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon - Ilkka-Pohjalainen",
-      "published": "2026-12-24T09:04:26+00:00",
-      "summary": "Zelenskyi toivoo aselevon pidentämistä kahteen viikkoon&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3NUbnA1Z2NtODFqMDRNSUo4NjFibjhnTTlRdkFNc3FQQmNSZlNfVjd1X1hmLXZROFZqdXpsR0VhNTkwejJrYUM1NmNWa013NUx6UnZrUjRDNzg2b0k0QmZQbERSOGQ1WURmSnI1TWd4c2dERHppem9zYmNyR1RTNVZHTWpIc3M2Y2pOcHp3ZlIxOWhUbGc?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "06302a0e76eb",
-      "title": "Rajavartiolaitos: seuraavaksi tutkinnassa selvitetään koneen tyyppi ja alkuperä, maastosta löytyneet kappaleet tehdään vaarattomiksi - Ilkka-Pohjalainen",
-      "published": "2026-12-24T08:56:44+00:00",
-      "summary": "Rajavartiolaitos: seuraavaksi tutkinnassa selvitetään koneen tyyppi ja alkuperä, maastosta löytyneet kappaleet tehdään vaarattomiksi&nbsp;&nbsp;Ilkka-Pohjalainen",
-      "sources": [
-        {
-          "name": "Ilkka-Pohjalainen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTF1cmdGRVIxWnd4NXcwWURMM2NIdTdPZC1VeEJOSlR0bVlLS1d3Nzl1VGxUMnkwaGRmeVNleHpLNFMwazdIZGZPY3ZZN1Y0MlRUSU15TnN5Ti1WWjVKX2pocGhnUVN1Zzk0QTRXeG5GVHJOa2h2OHp4QlZCbzh6LW42eTVnd2hyQjZtZHJzRDJfVjR1aVE?oc=5"
-        }
-      ],
-      "query": "MS-tauti"
-    },
-    {
-      "id": "29ae332d5b0c",
-      "title": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas” - Ilta-Sanomat",
-      "published": "2026-12-24T07:30:00+00:00",
-      "summary": "Jasmine Harkimo elää piinallisen sairauden kanssa – lääkkeiden teho loppui yllättäen: ”Silloin olen täysin vuodepotilas”&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZFFXOTdRWmxoQXdSRlJkMG4ydnVpS2hWTzNpNDNGcEdFMm1DVzFDTzFlRVJYUmFRMWl4ZmNweXo4U2tWRlJUajJ2ZGFVbzNTVDlPQ2ZHektkcjA?oc=5"
-        }
-      ],
-      "query": "Migreeni"
+      "query": "mania"
     }
   ]
 }

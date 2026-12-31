@@ -1,7 +1,137 @@
 {
-  "generated": "2026-12-31T15:47:34.602539+00:00",
-  "count": 54,
+  "generated": "2026-12-31T22:16:21.685355+00:00",
+  "count": 55,
   "news": [
+    {
+      "id": "d4798d5c79c0",
+      "title": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.",
+      "published": "2026-12-30T05:35:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjZoM0V0SXVrcU0tanVXZ1RoaXMxekJGWHRlbFlzRnNhNmkzS3pQSFl5Qk5YaTRqQ294Tk9XNXlydFJ3ZTdPOV9ZSnloRzlKNlZhLTR1ZkswVWRhNEViQmxROHZSU19MOGxBY19NcndMUXlHTk1EMWp6N29OckJINXl4QU56MkZwUTctaVhMelF4YW9KMHJvQmR2UEtEQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29c6cbeed32c",
+      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
+      "published": "2026-12-26T13:50:23+00:00",
+      "sources": [
+        {
+          "name": "shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2748393bd6ab",
       "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",
@@ -67,36 +197,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "29c6cbeed32c",
-      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
-      "published": "2026-12-26T13:50:23+00:00",
-      "sources": [
-        {
-          "name": "shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "insomnia",
-          "related_drugs": [
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
             }
           ]
         }

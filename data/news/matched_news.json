@@ -1,17 +1,153 @@
 {
-  "last_updated": "2026-12-31T15:47:34.504462+00:00",
-  "total_count": 62,
-  "matched_count": 54,
+  "last_updated": "2026-12-31T22:16:21.534185+00:00",
+  "total_count": 72,
+  "matched_count": 55,
   "news": [
     {
-      "id": "6e5fb8561a74",
-      "title": "Lähestyvien kokeiden stressaantunut miesopiskelija joutui sairaalaan vatsan puhkeamisen vuoksi.",
-      "published": "2026-12-29T03:57:09+00:00",
-      "summary": "Lähestyvien kokeiden stressaantunut miesopiskelija joutui sairaalaan vatsan puhkeamisen vuoksi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "321cb8a2e004",
+      "title": "Lääketiede | Tekoäly törmäsi ihmiseen - Satakunnan Kansa",
+      "published": "2026-12-31T17:27:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Satakunnan Kansa",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtZlJiSGpISTUzOHN5YXQ0M3Vkdm9MTXhiNDhlVlQ1STEtbmVpbG51aW4xRjlMQnJUeTNCRHNrQkJiWmZfTXFSdmwwbWZPa3F4T3NxQnI2ZzNOMnl1aWhJMjZmdjdOR3p3emd4VEt3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7a67d4ac86b6",
+      "title": "Bach Main sairaalan asiantuntijat: Useat syövät liittyvät tupakansavuun.",
+      "published": "2026-12-30T18:27:25+00:00",
+      "summary": "Bach Main sairaalan asiantuntijat: Useat syövät liittyvät tupakansavuun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjNfVjJLV2VJR1hobnI3eElhZk03Y084bi0zNjROcXJ1OTdyTG54LTlzUmNkNUF5azAwaFp6aEpKZVFjcGRvV3RxbGJtWHNpQTlZUGtlRGlJTWhQbFlZRmZVT3BWNDBNVnBsamdRdkZCLVNhSlNwel9nQV9fUUR5d2FIRmhVSmZkRkZDQ2lR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWtOelFRbTBFTGU1WnNKc2k1WUJTdC1Rb1NBaktoNjFkbVFQX08tMzVIUU9jQzhoZjE0RDRVd0huUElEenk1MnpEZ0NiM05WWXU4YThzblRMR0pKbnBRaEFCZVA2dFNpU1ZMak9BMVB4SmlwNDVMMlFlTUpiSzJXTElRTktfcGVwYU5lUlFJOEdyZTdWWDk5TUVqODh6UGtu?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d4798d5c79c0",
+      "title": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.",
+      "published": "2026-12-30T05:35:36+00:00",
+      "summary": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjZoM0V0SXVrcU0tanVXZ1RoaXMxekJGWHRlbFlzRnNhNmkzS3pQSFl5Qk5YaTRqQ294Tk9XNXlydFJ3ZTdPOV9ZSnloRzlKNlZhLTR1ZkswVWRhNEViQmxROHZSU19MOGxBY19NcndMUXlHTk1EMWp6N29OckJINXl4QU56MkZwUTctaVhMelF4YW9KMHJvQmR2UEtEQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain"
+        }
+      ]
+    },
+    {
+      "id": "043ba69ee01b",
+      "title": "Auri Kanasen aivolisäkekasvain leikattiin – positiivisia vaikutuksia alkoi näkyä heti",
+      "published": "2026-12-29T18:40:07+00:00",
+      "summary": "Auri Kanasen aivolisäkekasvain leikattiin – positiivisia vaikutuksia alkoi näkyä heti&nbsp;&nbsp;Voice.fi",
+      "sources": [
+        {
+          "name": "Voice.fi",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWi1JSWozVXVmNFVpNTBxaF9wLU9QVjJORWQ0Q3BZMm03WVBkMXpHb0V4c0NmRTk2alpfbHVCeVozVEM5cWJrVG1TR3pITTVuMHBuTXdLdVhPeUFqazdGWlZSdDdNQXhaTXF3dzk0a1poWHNOay10Z21LN0E3NVlLWXQtdDRyTnBLdUpxbFV3X3JjWHNPT19STnRxbDdVVEFkVURkd1JwWkQwMDBwSXZIdA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "57249d870e71",
+      "title": "Auri Salminen leikattiin – Julkaisi kuvia sairaalasta",
+      "published": "2026-12-29T12:56:18+00:00",
+      "summary": "Auri Salminen leikattiin – Julkaisi kuvia sairaalasta&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFdzZ09EUF9pRmJTbjQ3MVhjdDNVeGFsWHpVdGltWkdCTEs4WnJib1EwcUhnOElTMkJfQVNnQVBDeUt0STF2X3hpUFpaYXc0WW50bDVXYnFpSjk2MlJqQ0xhbXMyN0dwY0pUSV9nNWcxNnhGT0ZQUnlVODZ0UC1lTHFRaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f56232001efb",
+      "title": "Aivokasvaimen saanut Auri Kananen leikattiin – julkaisi kuvan sairaalavuoteelta",
+      "published": "2026-12-29T11:52:00+00:00",
+      "summary": "Aivokasvaimen saanut Auri Kananen leikattiin – julkaisi kuvan sairaalavuoteelta&nbsp;&nbsp;Ilta-Sanomat",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCN29LaW40WHNlU1QyVGtsb3BHc3RMVmNUQUZaVlF0ZXhJN09teDNyTDFrRS1aMnJIeTM2bUlxZWRBR3k2NnFmOWk0Y0FzWXdNX1U1WjFtaDdlcGM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8f2a7792adc3",
+      "title": "Auri Kananen julkaisi kuvan sairaalasta: \"Elossa\"",
+      "published": "2026-12-29T10:04:27+00:00",
+      "summary": "Auri Kananen julkaisi kuvan sairaalasta: \"Elossa\"&nbsp;&nbsp;Seiska.fi",
+      "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGtaR3gxWHJ5REFVTDdTTzl4dDdEMDlSdGNtbDJlRHFyYVdaOUpYaGtiNkNkNzJlU2tqcEpzWHRQbmtUazA4bHNKWW5CVkNUNmVwMEJPS1dJclRqcGo3Y3hheDR3WG9UTS1uOVkxUEQxdVNsWDlBbHBJSkFQb25TVjYtSHRkazJZTUh3WQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "35d0a63e19de",
+      "title": "Kahdeksanvuotias poika, harteillaan itseään suurempi reppu, astuu K-sairaalaan: \"Äiti, minä menen kemoterapiaan!\"",
+      "published": "2026-12-29T08:00:00+00:00",
+      "summary": "Kahdeksanvuotias poika, harteillaan itseään suurempi reppu, astuu K-sairaalaan: \"Äiti, minä menen kemoterapiaan!\"&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3VGd0JZbnFidUZleVlsNEVvOTJHcGxtcEgxRkxDNHdkUG5pTEhqdzNyVjNxXzZOY1NwUkFfQ0hKLS1VZHJuLWRfTUJlT2lhaHBYTzFYX2hObDRPeFVUZ2Zib193SWU4TEtNR3ZZUHJwOTZ5NE9TRUVoQmJyVDZJbG8wN3R3WnB3ZkcyaWxZNmV4WFNBXzFzamxmakVJQnc1NVZHdWpIYlZ2WmdBN0xBaQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "21f33544d259",
+      "title": "Podcast: Tätä syöpää Kimmo Vehviläisen Peppi-tytär sairastaa",
+      "published": "2026-12-29T04:01:48+00:00",
+      "summary": "Podcast: Tätä syöpää Kimmo Vehviläisen Peppi-tytär sairastaa&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcERVU0t4c0Y5eGUxUU9uVERoVE1tTERXVS1mOGVha0Q1MmE0endPejg0NEVCT2JwVzVySEtDaVltM0llQlE1LTk4UU9CM1BtbWtWQXNyajBXcXdicVNtV0FOSmNPZTdoVzdVR1pyd2tqQVhoZFl4SmREUHU0ZHlCc0stTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0de432d3d1a1",
+      "title": "Joka yö 55-vuotias mies kärsi kivusta toisessa jalassa, mikä jätti hänet tyrmistyneeksi, kun lääkärit kertoivat hänelle sairastavansa vaarallista sairautta.",
+      "published": "2026-12-28T21:50:14+00:00",
+      "summary": "Joka yö 55-vuotias mies kärsi kivusta toisessa jalassa, mikä jätti hänet tyrmistyneeksi, kun lääkärit kertoivat hänelle sairastavansa vaarallista sairautta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXBGSWxNbHUtNFBzSm5aalVwZllNa2x1TFEtSENEd0gyUVV2WUxUeE1GM3ItMWc4MTBBc2xQaDloNENvbjBjY1IxLU56Znp1ZW5jU0pEOHFvX0I3TlJRZ1I1SGgzRWN0UnoyNmJPME03dzhGMmVHcUp6dEVGc0FSdEhJM05FZEMzVXpfQjhJTFVhaWlGOU9CWHhLRkgtQ0NzWURObVdyRFRYN2FIQUFDdTlsZ19sY3FsZG1SdTdydw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2798ad723d1c",
+      "title": "Jenni Mustajärvi: Synkkä julkaisu",
+      "published": "2026-12-28T14:30:00+00:00",
+      "summary": "Jenni Mustajärvi: Synkkä julkaisu&nbsp;&nbsp;Seiska.fi",
+      "sources": [
+        {
+          "name": "Seiska.fi",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnMmNKbHJtUlA5V3lQZVpGMGxDYWlNWWJjNzJiNERpcGpsR1JvV01wcXQ5dENndmNSR1pfeTNYeTF1SUQtVlFYQkdER3RyRmRGNjJKVVBYRDB5b0pLcnE5M252SUp3QURidXhGRnJScDNLZmdHNzdHNWlB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,30 +166,36 @@
       "matched_keywords": []
     },
     {
-      "id": "0ca45a0217bc",
-      "title": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen - Kainuun Sanomat",
-      "published": "2026-12-27T10:17:21+00:00",
-      "summary": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen&nbsp;&nbsp;Kainuun Sanomat",
+      "id": "de3dda77eb61",
+      "title": "3 paksusuolen syövän merkkiä, jotka erehtyvät helposti peräpukamiin.",
+      "published": "2026-12-27T21:48:22+00:00",
+      "summary": "3 paksusuolen syövän merkkiä, jotka erehtyvät helposti peräpukamiin.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWU9tYkVCcUxfcnh6OEpnLUl4aHNXOWt3UFBLVlQ2OUNjX1RJNndlczNsMXF2ZFFUSUw5OTR1TWc2R2puME9sNC16ZmZqVkd6bmZnVDItTmUzXy1VN19tV0RTcldVeTNBclI2TUZHcXNzeEZONnd3TXV1YXl3Z0p1U0l1S3J3b2JlS1dsandmNjktclhGelY3Yk96T2NjdEhjUTlhYl9GS3pyS2pFYXl1alJsQ3FvMndQaVVtaw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1RXdVZBaXQxTndPN0J3Tmd5VnlYSjRyanItU0ZxWGp6b0w4SmJ6N0ZrZGdZVVBwd0JLZnV2YXY1TFJpTmU5N2ozYkJTTnBhUFR6THR3ZTRmdW9MbHNRNDVKS294MzlINE1xWGVqbThQSldHRGdpSTlmZ2JaT3E4aXBySkI1ejZPSWFr?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "58e33858984c",
-      "title": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\" - Kainuun Sanomat",
-      "published": "2026-12-26T09:53:55+00:00",
-      "summary": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\"&nbsp;&nbsp;Kainuun Sanomat",
+      "id": "29c6cbeed32c",
+      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
+      "published": "2026-12-26T13:50:23+00:00",
+      "summary": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk&nbsp;&nbsp;shattered.io",
       "sources": [
         {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREZwTmFmbVE1SDhGckowZnNtek12bkxmLTZMQXJjcGFmTWlpVHNLUzZ0dVJ1U3lINF9kYzhNS0U3c2R6cjI4SXBYRVJvRmZRanZLa2Z4XzhaNTJxWm5yUTlXUWJ0V0swMEhsTmVsUVpMVkt0Sk1ZRmdKdEtPNzZrRk1pZXI3eHpoUG90RVRid3Yxd1BjZ3duVkpQM0VzQmNOal9EU05yemNXZ040eGVFd0d1RUhrWkJ4Z0xURUx5R2lGb0JEQkdKTUZMd21ONy1W?oc=5"
+          "name": "shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "insomnia"
+        }
+      ]
     },
     {
       "id": "88ace6fa9d2a",
@@ -90,6 +232,19 @@
         {
           "name": "Iltalehti",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EaGxMeDE1Nl9IZmo2Z1VYSUZybGNxWXlmWUt1eEVZV0UxakZaSHltS0syTXJsTmVMbU15OXlFbFk4Ry1GclBVNG1pUTBNTkhIcXB4VlFVclh4dmNyNGFJcTM1RGstYXJpcWF4Q014TG9TYjMwU25hUGV1WFlMZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7d8a632d7428",
+      "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYXQyR2NpNHZfemQxeVBmWnlXWDNicTdvc1g4ZmNxaWM5NVJvZHhRcEF6YWdxMnlJYmNHVFRXd2Y4WnFtb0F1dGsyMS1uUEJSbXpSMW1aOXpaVzND?oc=5"
         }
       ],
       "matched_keywords": []
@@ -142,25 +297,6 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "aivoinfarkti"
-        }
-      ]
-    },
-    {
-      "id": "29c6cbeed32c",
-      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
-      "published": "2026-12-26T13:50:23+00:00",
-      "summary": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk&nbsp;&nbsp;shattered.io",
-      "sources": [
-        {
-          "name": "shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "insomnia"
         }
       ]
     },

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "syöpä (cancer) – uutiset"
+title: "kasvain (cancer) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta syöpä (cancer). 18 uutista, 17 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta kasvain (cancer). 19 uutista, 17 liittyvää lääkettä."
 permalink: /news/cancer/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
-# syöpä (cancer) – uutiset
+# kasvain (cancer) – uutiset
 
 [← Takaisin uutiskatsaukseen]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Mitä uutisia lääkkeestä syöpä (cancer) on?">
-Aiheesta <strong>syöpä (cancer)</strong> on tällä hetkellä <strong>18 uutista</strong> ja 17 siihen liittyvää lääkettä.
+<p class="key-answer" data-question="Mitä uutisia lääkkeestä kasvain (cancer) on?">
+Aiheesta <strong>kasvain (cancer)</strong> on tällä hetkellä <strong>19 uutista</strong> ja 17 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
-Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa erikseen FITxGNN-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu, sekä lääkkeet, joiden alkuperäinen käyttöaihe mainitsee sen.
+Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”kasvain” ja listaa erikseen FITxGNN-tietokannan lääkkeet, joiden ennustettuihin käyttöaiheisiin tämä sairaus kuuluu, sekä lääkkeet, joiden alkuperäinen käyttöaihe mainitsee sen.
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”syöpä” ja listaa er
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (18)
+## Aiheeseen liittyvät uutiset (19)
+
+### [Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.](https://news.google.com/rss/articles/CBMingFBVV95cUxOMjZoM0V0SXVrcU0tanVXZ1RoaXMxekJGWHRlbFlzRnNhNmkzS3pQSFl5Qk5YaTRqQ294Tk9XNXlydFJ3ZTdPOV9ZSnloRzlKNlZhLTR1ZkswVWRhNEViQmxROHZSU19MOGxBY19NcndMUXlHTk1EMWp6N29OckJINXl4QU56MkZwUTctaVhMelF4YW9KMHJvQmR2UEtEQQ?oc=5)
+
+2026-12-30
+
+Lähde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOMjZoM0V0SXVrcU0tanVXZ1RoaXMxekJGWHRlbFlzRnNhNmkzS3pQSFl5Qk5YaTRqQ294Tk9XNXlydFJ3ZTdPOV9ZSnloRzlKNlZhLTR1ZkswVWRhNEViQmxROHZSU19MOGxBY19NcndMUXlHTk1EMWp6N29OckJINXl4QU56MkZwUTctaVhMelF4YW9KMHJvQmR2UEtEQQ?oc=5)
+
+---
 
 ### [Kivuton tumma läiskä kantapäässä, syöpä löydettiin vuotta myöhemmin.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEgxUXJac3BRSXJOdE1SMmRIQjZ1ODRuZ3ZXMWpmMW16S0p6cVh0NWVsQlJuaGtTY1RiUmYyemxWZVVfQXZRVGpwZXhXdHVJMmtvZjBtZGxnc2xSS2daLXJQclIzX1Fxby1BV0lSVm5hMVdDRjNQUWp2Y3o4VUJYVk9PcHB3M1VQY2dHTQ?oc=5)
 

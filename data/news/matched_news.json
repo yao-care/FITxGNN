@@ -1,21 +1,8 @@
 {
-  "last_updated": "2027-01-01T11:53:27.303260+00:00",
-  "total_count": 67,
+  "last_updated": "2027-01-01T20:31:50.654100+00:00",
+  "total_count": 64,
   "matched_count": 57,
   "news": [
-    {
-      "id": "2d7917704c8e",
-      "title": "Kansalliskokouksen puheenjohtaja Tran Thanh Man osallistuu Tam Vun lukion entisten oppilaiden tapaamiseen.",
-      "published": "2027-01-01T08:43:13+00:00",
-      "summary": "Kansalliskokouksen puheenjohtaja Tran Thanh Man osallistuu Tam Vun lukion entisten oppilaiden tapaamiseen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWs5Y3pZUnIyRU1ENF96V0FBWDczQV9CWHRDdmVBRzhObHdVenVsRkdYazhpRzZhUW5GWmRSeEFrQkhqUmNMMm1QbUlLS3A3WEQzVENZQlg4UmNyZFZ4TWdBUUlxRnhzRWFqMnZyaEd5RnJMQy1pMDhMaXJTZnhrcDVsSkM2dzZZOUJTY1BheVdpMlIwZnE4YWF3SXRwRExzSkRR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
     {
       "id": "321cb8a2e004",
       "title": "Lääketiede | Tekoäly törmäsi ihmiseen - Satakunnan Kansa",
@@ -30,27 +17,14 @@
       "matched_keywords": []
     },
     {
-      "id": "712ebddd042c",
-      "title": "Suomiräpin supertähti Sexmane tekee paluun uudella albumilla $ex",
-      "published": "2026-12-31T16:33:12+00:00",
-      "summary": "Suomiräpin supertähti Sexmane tekee paluun uudella albumilla $ex&nbsp;&nbsp;Amusa.fi",
+      "id": "01a40cd4f602",
+      "title": "Kotihoidossa 50 000 lääkehoidon vaaratilannetta – lääkkeitä jää antamatta tai annetaan väärin - Savon Sanomat",
+      "published": "2026-12-29T03:00:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Amusa.fi",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGkzRFlCOVhLcmpKWWo0b2VUdVlZallOd2swX2NtX1BvVzQ1WUZkQWs3YU9fVmZ4OFctUkZ4dFhFU1VXWWtQRFVZTlREZjFKRjlYSFJSd2VFZjZQa2V6bUt0RWxUVzJnakZBdTJjNXlackV4cWttVi1aSFZQUDU0MTJ5VGliLUdBX2ZFNQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "03689dc4adcf",
-      "title": "Kolme Peteriä ja kosmiset voimat: mitä Spider-Manille voi tapahtua Avengers: Secret Warsissa?",
-      "published": "2026-12-30T06:30:00+00:00",
-      "summary": "Kolme Peteriä ja kosmiset voimat: mitä Spider-Manille voi tapahtua Avengers: Secret Warsissa?&nbsp;&nbsp;Findance.com",
-      "sources": [
-        {
-          "name": "Findance.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVTk5WlpiRUZVbHhjbjhuRzh3WXljQ1duZnRiTGppb0JNcmVpbGJFZE1GclNja29KQllUTmlHNW9WS0oxaWhrYlM0V1llY1hkcm04QXlRUk1ZODZabTBGWl8yQ1pRX0I2c2ZKUVVMZkJHRE5yX3BVNnV1ZEZlNkF5Ulc4NU1mdC1HbHlQbFVNWmRkcWNsb3RUNXJkWkV4bDVCeFA0aGpUS3dwQjQ4QmJYMHZQUkMzQnlpWHM1TXItdFBVYmE3M0lYcjN0NA?oc=5"
+          "name": "Savon Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MRXFJVmEtbmMxbkdQOW5NR2ZkbzlFbHNydUlhSmd2b1dqQ0wzY1VjWHFEcTF2Q3ZEZzE5MVVzUUZsaTRmVUpPaGRRQ1I5MzlMMXZIQk00RTJ0QUJx?oc=5"
         }
       ],
       "matched_keywords": []
@@ -67,25 +41,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "2748393bd6ab",
-      "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",
-      "published": "2026-12-27T08:29:53+00:00",
-      "summary": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
-      "sources": [
-        {
-          "name": "365Scores",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "manic bipolar affective disorder",
-          "keyword": "mania"
-        }
-      ]
     },
     {
       "id": "88ace6fa9d2a",
@@ -127,19 +82,6 @@
       "matched_keywords": []
     },
     {
-      "id": "7d8a632d7428",
-      "title": "Ozempicin kaltainen teho suoraan purkista – yksi tabletti päivässä riittää: ”Kiistatonta näyttöä on”",
-      "published": "2026-12-06T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wYXQyR2NpNHZfemQxeVBmWnlXWDNicTdvc1g4ZmNxaWM5NVJvZHhRcEF6YWdxMnlJYmNHVFRXd2Y4WnFtb0F1dGsyMS1uUEJSbXpSMW1aOXpaVzND?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "1cd2a0f1102f",
       "title": "Mitä haittoja sisältyy masennuslääkkeen käyttöön? - Hyvä Terveys",
       "published": "2026-12-04T08:00:00+00:00",
@@ -151,6 +93,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "2748393bd6ab",
+      "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",
+      "published": "2026-12-27T08:29:53+00:00",
+      "summary": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
+      "sources": [
+        {
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "mania"
+        }
+      ]
     },
     {
       "id": "8dbcf812e277",

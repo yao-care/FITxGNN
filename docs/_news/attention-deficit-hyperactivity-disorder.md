@@ -3,7 +3,7 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta ADHD (attention deficit-hyperactivity disorder). 16 uutista, 4 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta ADHD (attention deficit-hyperactivity disorder). 15 uutista, 4 liittyvää lääkettä."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä ADHD (attention deficit-hyperactivity disorder) on?">
-Aiheesta <strong>ADHD (attention deficit-hyperactivity disorder)</strong> on tällä hetkellä <strong>16 uutista</strong> ja 4 siihen liittyvää lääkettä.
+Aiheesta <strong>ADHD (attention deficit-hyperactivity disorder)</strong> on tällä hetkellä <strong>15 uutista</strong> ja 4 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”ADHD” ja listaa eriks
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (16)
+## Aiheeseen liittyvät uutiset (15)
 
 ### [ADHD:sta paljastui huolestuttava yhteys](https://news.google.com/rss/articles/CBMihAFBVV95cUxQanB4bWZQUGc4c1Q0SXJOTGFnWnJmNDBHY1d1SEZHN3hGUEMzT0ptN2RWbUt6Uy1acjRUZjZFYllFYjRUUlJIZnhRVE9EZ1dIdVE3d0JObWNpZmVQc2otbW14TkpnLWNTX3NoVkdSSTBmTEl4MlZxdW5zLWlzVnhHb3h2WWk?oc=5)
 
@@ -152,14 +152,6 @@ Lähde: [Mun Oulu](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWl3NlJ3
 2026-12-03
 
 Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5)
-
----
-
-### [ADHD-diagnoosit räjähtivät kasvuun – miksi niin kävi? - OP Media](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5)
-
-2026-12-02
-
-Lähde: [OP Media](https://news.google.com/rss/articles/CBMid0FVX3lxTE5BU0JENTItSzcwOURFUC1wcldEY0tXRUtwZUtRXzJxLVFfajViMUlFQ045UEhyN2lGNXBaVmRDc3hJTW1Ua1ctQnBiUVNfckZiTTlWa1VlV2s1VVp6bnhjZEViNFpCaTB2a3JhcnZiM1dvN3pjZ0dJ?oc=5)
 
 ---
 

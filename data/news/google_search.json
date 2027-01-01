@@ -1,252 +1,122 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T03:17:12.783087+00:00",
-  "count": 14,
+  "fetched_at": "2027-01-01T11:52:34.440430+00:00",
+  "count": 4,
   "queries": [
-    "uroteelikarsinooma",
-    "vaihdevuosien jälkeinen osteoporoosi",
-    "vaikea synnynnäinen neutropenia",
-    "valkosormisuus",
-    "vanhuuden kaihi",
-    "vartalon silsa",
-    "vasospastinen angina",
-    "vastasyntyneen hemokromatoosi",
-    "vastasyntyneen hemolyyttinen tauti",
-    "vastasyntyneen keuhkoverenpainetauti",
-    "vastasyntyneen verenvuototauti",
-    "vatsakalvon mesoteliooma",
-    "vatsakalvontulehdus",
-    "vatsakalvotulehdus",
-    "verenvuototauti",
-    "verihiutaleniukkuus",
-    "veriryhmäimmunisaatio",
-    "verisuonisairaus",
-    "verisuonitaudit",
-    "verisuonitauti",
-    "veritulppataipumus",
-    "verkkokalvotulehdus",
-    "vibrioinfektio",
-    "viherkaihi",
-    "virtsa- ja sukuelintuberkuloosi",
-    "virtsarakkotulehdus",
-    "virtsarakon skistosomiaasi",
-    "virtsarakon tulehdus",
-    "virtsatieinfektiot",
-    "virtsatietulehdus",
-    "viruksen aiheuttama aivokalvontulehdus",
-    "virusmeningiitti",
-    "vitamiinin puutos",
-    "vitamiininpuutos",
-    "von Gierken tauti",
-    "vulvar melanoma",
-    "vulvovaginaalinen kandidiaasi",
-    "vuotavat ruokatorven suonikohjut",
-    "välimerenkuume",
-    "xanthomatosis",
-    "äkillinen glaukooma",
-    "ärtyvä suoli",
-    "ärtyvän suolen oireyhtymä",
-    "äänihuulipolyyppi",
-    "16p11.2-mikrodeleetio",
-    "22q13-deleetio-oireyhtymä",
-    "A-hepatiitti",
-    "A-hepatiittivirus",
-    "ADA-puutos",
-    "ADHD",
-    "AL-amyloidoosi",
-    "ALCAPA",
-    "ALS-tauti",
-    "Aarskogin oireyhtymä",
-    "Agorafobia",
-    "Aikuisten polyglukosaanikappaletauti",
-    "Aivorunkoauraan liittyvä migreeni",
-    "Aivorunkoauraiseen migreeni",
-    "Aivorunkoinfarkti",
-    "Akne"
+    "kylmänokkosihottuma",
+    "kylmäurtikaria",
+    "kystiitti",
+    "kystinoosi",
+    "lagoftalmus",
+    "lannerangan ahtauma",
+    "lannerangan spinaalistenoosi",
+    "lantion laskimolaajentumat",
+    "lantion suonikohjut",
+    "laryngiitti",
+    "laryngotrakeiitti",
+    "lasiaisen irtauma",
+    "lasiaisirtauma",
+    "laskimosairaus",
+    "laskimotauti",
+    "laskimotromboembolia",
+    "laskimotukokset",
+    "laskimotukos",
+    "lavantauti",
+    "levottomat jalat",
+    "levyepiteelisyöpä",
+    "lihastulehdus",
+    "liikakarvaisuus",
+    "liikehäiriösairaus",
+    "lisämunuaisen hyvänlaatuinen kasvain",
+    "luminaalinen rintasyöpä",
+    "luomirakkula",
+    "luun Pagetin tauti",
+    "lymfangiektasia",
+    "lymfangioleiomyomatoosi",
+    "lymfosarkooma",
+    "läppäsairaus",
+    "läppävika",
+    "mahahaava",
+    "mahalaukun halvaus",
+    "maksamato",
+    "maksan angiosarkooma",
+    "maksan sarkooma",
+    "maksan veno-okklusiivinen tauti",
+    "mania",
+    "manttelisolulymfooma",
+    "megaloblastic anemia",
+    "melanooma",
+    "melanoomat",
+    "meningokokin aiheuttama aivokalvontulehdus",
+    "meningokokki",
+    "meningokokki-infektio",
+    "meningokokkisepsis",
+    "metakromaattinen leukodystrofia",
+    "metastaasi",
+    "migreenikohtaus",
+    "monoklonaalinen gammopatia",
+    "mononukleoosi",
+    "monosyyttileukemia",
+    "multippeli systeemiatrofia",
+    "multippeliskleroosi",
+    "munanjohdinraskaus",
+    "munuaisaltaan syöpä",
+    "munuaisaltaan tulehdus",
+    "munuaissyöpä"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "451866ae43ec",
-      "title": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta - Apu360",
-      "published": "2026-12-27T18:00:00+00:00",
-      "summary": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1QtX3ppeGhXeUtmMmN0Q3VxTEI4VTNBdVM5Ym00ZThsd2dqSmlZWUxXbjNzbS1SUC1lanB1UmhSeHc1RWV6ZlBxRzU0SncyVTNPVFZOdmp3RzEyRHNYbGljZF9RRXJsZlVlLWtvLVJRTnZnX0ZBZlFPSXpJVTgwczJDc0VsSm11c19pOXNvUExNNU1SWTdFbUhTUllzeDNqNDVmd2E2RUQ?oc=5"
-        }
-      ],
-      "query": "verisuonitaudit"
-    },
-    {
-      "id": "b2bf7fff6e81",
-      "title": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen - Apu360",
-      "published": "2026-12-25T14:00:00+00:00",
-      "summary": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEhPZEF5bklac3hRYkRKa19IS3FGaXRySnk3bzVYMEd4X1VQWW5BM3drXzhCRHpRN1JWNmhRT2VVS1gyZTdqX0Y4blU2ODZfV1pIa2ZxNjhGS2tFQkQ5N1BmdFdlRUZWV18tRDJaWXh2em5zdXBUSFpfbVQzamxkZGZHcFNYMXdRRTZGdFctVW1wa0cwV0F4d2ZyOExOVXNfdmVPM254dGhvS1EwRjRlM1FONlJSamxz?oc=5"
-        }
-      ],
-      "query": "verisuonitaudit"
-    },
-    {
-      "id": "0ca45a0217bc",
-      "title": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen - Kainuun Sanomat",
-      "published": "2026-12-27T10:17:21+00:00",
-      "summary": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWU9tYkVCcUxfcnh6OEpnLUl4aHNXOWt3UFBLVlQ2OUNjX1RJNndlczNsMXF2ZFFUSUw5OTR1TWc2R2puME9sNC16ZmZqVkd6bmZnVDItTmUzXy1VN19tV0RTcldVeTNBclI2TUZHcXNzeEZONnd3TXV1YXl3Z0p1U0l1S3J3b2JlS1dsandmNjktclhGelY3Yk96T2NjdEhjUTlhYl9GS3pyS2pFYXl1alJsQ3FvMndQaVVtaw?oc=5"
-        }
-      ],
-      "query": "vitamiinin puutos"
-    },
-    {
-      "id": "58e33858984c",
-      "title": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\" - Kainuun Sanomat",
-      "published": "2026-12-26T09:53:55+00:00",
-      "summary": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\"&nbsp;&nbsp;Kainuun Sanomat",
-      "sources": [
-        {
-          "name": "Kainuun Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREZwTmFmbVE1SDhGckowZnNtek12bkxmLTZMQXJjcGFmTWlpVHNLUzZ0dVJ1U3lINF9kYzhNS0U3c2R6cjI4SXBYRVJvRmZRanZLa2Z4XzhaNTJxWm5yUTlXUWJ0V0swMEhsTmVsUVpMVkt0Sk1ZRmdKdEtPNzZrRk1pZXI3eHpoUG90RVRid3Yxd1BjZ3duVkpQM0VzQmNOal9EU05yemNXZ040eGVFd0d1RUhrWkJ4Z0xURUx5R2lGb0JEQkdKTUZMd21ONy1W?oc=5"
-        }
-      ],
-      "query": "vitamiinin puutos"
-    },
-    {
-      "id": "d1ddafb179b1",
-      "title": "Ina Mikkola julkaisi itkuisen videon – kommenttikenttä täyttyi: ”Halaus” - Ilta-Sanomat",
-      "published": "2026-12-31T16:24:00+00:00",
-      "summary": "Ina Mikkola julkaisi itkuisen videon – kommenttikenttä täyttyi: ”Halaus”&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KYzVlbW5vVVZySkFueS1naTJfYjJUeWNCVGlPNWRKazRHRTZ0SG5OTE44X3V4cEU1cEZGZmtTRmlCN2dKeDM2bk92d2RUelZtSWVGazNLTDduX1pKc182ay1vbnVqZw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "7090f59bd815",
-      "title": "Annen poika kotiutettiin sairaalasta, vaikka hän kertoi surmaavansa itsensä - Apu360",
-      "published": "2026-12-31T03:00:00+00:00",
-      "summary": "Annen poika kotiutettiin sairaalasta, vaikka hän kertoi surmaavansa itsensä&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSWcyTjJZM1hheUZYNHNLQzYwZjhvS0tjZ04xZVFhOU40eTU1WWFMQ25JenlZNG5NQ2hlNWUybWhvMjhFQmZzQTd4ek5BSG5DQzhxamdyeTdWZzZYdXBCbEpzNHJWaDRFcktwc29IdHNnaHJCWnVKZGduNThWRzR0Ymg0VzBCZTRaUW84TWljU1IzXzJrU0xVLTJuYUdfQzBCNlVTTFNDaVJpRGxaM193OGhvWjJOY3FmTkdMVXdTTElOTFU5TTNQTERoUHFzQUNidFlTUEZ4cnFMS3o4QXdUNkRfS2U1UUU2cmQ0czg1X2JOM0xkU0E?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "e25c00b6e261",
-      "title": "Yrittäjän tarina | Milla Lehtisellä oli K-kauppa, kaksi lasta ja 300-neliöinen koti – sitten elämä meni täysin uusiksi - Helsingin Uutiset",
-      "published": "2026-12-29T18:15:00+00:00",
-      "summary": "Yrittäjän tarina | Milla Lehtisellä oli K-kauppa, kaksi lasta ja 300-neliöinen koti – sitten elämä meni täysin uusiksi&nbsp;&nbsp;Helsingin Uutiset",
-      "sources": [
-        {
-          "name": "Helsingin Uutiset",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YZlBqOGxyVFVha2dBRG1aVzB3ZG9Hd3plaHJqVlNycGVNQk1TdG5icDVmWTdXX1NBTFAyWE5mYVFiUlhKdTBMQXdzVlhkYlh2SDNWeWtNTG9ZSmQyNHc?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "522a8d0bd39f",
-      "title": "Yksi tietokirja jyllää edelleen varaustilastossa – Katso Moron listoilta, mitä Pirkanmaalla oikeasti luetaan - Aamulehti",
-      "published": "2026-12-29T07:36:00+00:00",
-      "summary": "Yksi tietokirja jyllää edelleen varaustilastossa – Katso Moron listoilta, mitä Pirkanmaalla oikeasti luetaan&nbsp;&nbsp;Aamulehti",
-      "sources": [
-        {
-          "name": "Aamulehti",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbFpLdDM2ckNlTEJYS0ZYME42T2xmMXhubkVsRFF3V2VIQjl4Z1hmOHBrSjBadk9SYlNUUXpaTVVURUFQcldYMkI5UUNUS3J4ZEZfa2lJSTI1Y0J1azQ2bXRB?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "8dbcf812e277",
-      "title": "ADHD:sta paljastui huolestuttava yhteys - Iltalehti",
-      "published": "2026-12-29T04:30:28+00:00",
-      "summary": "ADHD:sta paljastui huolestuttava yhteys&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanB4bWZQUGc4c1Q0SXJOTGFnWnJmNDBHY1d1SEZHN3hGUEMzT0ptN2RWbUt6Uy1acjRUZjZFYllFYjRUUlJIZnhRVE9EZ1dIdVE3d0JObWNpZmVQc2otbW14TkpnLWNTX3NoVkdSSTBmTEl4MlZxdW5zLWlzVnhHb3h2WWk?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "b9b0822a6f9f",
-      "title": "Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta? - Ylä-Karjala",
-      "published": "2026-12-28T04:19:00+00:00",
-      "summary": "Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?&nbsp;&nbsp;Ylä-Karjala",
-      "sources": [
-        {
-          "name": "Ylä-Karjala",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RThWdjRrbXpLUVExRUdiZlF0RVRJMzlnRXpJNElmR0hPUjQzRUJIODhibVVTTmd5R3BhUkNVdFUxaW9wQTlZN1lSQUtRSUl0R1JfMlNpcV9kUQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "c1635f3c6515",
-      "title": "Parisuhteessa ADHD-piirteisen kanssa on tietty kaava: “Haasteita” - Iltalehti",
-      "published": "2026-12-27T11:07:04+00:00",
-      "summary": "Parisuhteessa ADHD-piirteisen kanssa on tietty kaava: “Haasteita”&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZZVN2c1V0ZmQ3NllZc2E1NE1TVDI1N0tnX05MMW5JZHQ2RGxVcDNHYzNqQTFKeUJnMUtoTHpLRG91TWhZRmJWR3p2ODZYdlZxYmJkR3VqVkJNVVZQNDF4MVUtSElIVTZCZEwwZExWamdoeHdHN0RraA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "31e36b72da64",
-      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
-      "published": "2026-12-26T08:00:02+00:00",
-      "summary": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa&nbsp;&nbsp;Tieteen Kuvalehti",
-      "sources": [
-        {
-          "name": "Tieteen Kuvalehti",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "ab8b7ca80f95",
-      "title": "4 hyvää tapaa, jotka auttavat pitämään munuaisesi terveinä; lääkäri korostaa tärkeintä. - Vietnam.vn",
-      "published": "2026-12-28T02:20:35+00:00",
-      "summary": "4 hyvää tapaa, jotka auttavat pitämään munuaisesi terveinä; lääkäri korostaa tärkeintä.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2d7917704c8e",
+      "title": "Kansalliskokouksen puheenjohtaja Tran Thanh Man osallistuu Tam Vun lukion entisten oppilaiden tapaamiseen. - Vietnam.vn",
+      "published": "2027-01-01T08:43:13+00:00",
+      "summary": "Kansalliskokouksen puheenjohtaja Tran Thanh Man osallistuu Tam Vun lukion entisten oppilaiden tapaamiseen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMlRSVUx5NnF3RDlaWDRZSUcyREszMmdVd2E5ajNTY3RSNmRfaFU1UjE1d044VU9TX0o5blY0OVFaZDVGN2ItcGM0cG9EX1NhV3p6MWZLRXN0bWJIRjBncVF5djd2dS04WkZTc3VkZVI0MzdQTHEwUGk4UnluQkdBQTdjUjRLeE9CcER1cDF5bmp6alVK?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWs5Y3pZUnIyRU1ENF96V0FBWDczQV9CWHRDdmVBRzhObHdVenVsRkdYazhpRzZhUW5GWmRSeEFrQkhqUmNMMm1QbUlLS3A3WEQzVENZQlg4UmNyZFZ4TWdBUUlxRnhzRWFqMnZyaEd5RnJMQy1pMDhMaXJTZnhrcDVsSkM2dzZZOUJTY1BheVdpMlIwZnE4YWF3SXRwRExzSkRR?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "mania"
     },
     {
-      "id": "c1bd5bfe6a63",
-      "title": "Lääkärit varoittavat yllättävästä kehityksestä, kun 25-vuotiaalla miehellä on \"maitomaista valkoista verta\". - Vietnam.vn",
-      "published": "2026-12-25T23:39:52+00:00",
-      "summary": "Lääkärit varoittavat yllättävästä kehityksestä, kun 25-vuotiaalla miehellä on \"maitomaista valkoista verta\".&nbsp;&nbsp;Vietnam.vn",
+      "id": "712ebddd042c",
+      "title": "Suomiräpin supertähti Sexmane tekee paluun uudella albumilla $ex - Amusa.fi",
+      "published": "2026-12-31T16:33:12+00:00",
+      "summary": "Suomiräpin supertähti Sexmane tekee paluun uudella albumilla $ex&nbsp;&nbsp;Amusa.fi",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHl4cFV0Tl8zRHJHWlhUbzExUFc2RWVXUEEtSlFENTl3clJTR29BNFRxTzlFc2tOQ0RocWN3enozNTRJQ3VuWjFLZ3R6NENWNTY1TWpsOEFQQnZBdE5yM3dxUXk3TTI3LVRmZlRtRy0tWUhsejVsaXEtQUNibGlna1c5YnM1X2xpR0F6VmVmY0ZWdzRnMGxoRHJ5ZXFreTZ2S3JvNw?oc=5"
+          "name": "Amusa.fi",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGkzRFlCOVhLcmpKWWo0b2VUdVlZallOd2swX2NtX1BvVzQ1WUZkQWs3YU9fVmZ4OFctUkZ4dFhFU1VXWWtQRFVZTlREZjFKRjlYSFJSd2VFZjZQa2V6bUt0RWxUVzJnakZBdTJjNXlackV4cWttVi1aSFZQUDU0MTJ5VGliLUdBX2ZFNQ?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "mania"
+    },
+    {
+      "id": "03689dc4adcf",
+      "title": "Kolme Peteriä ja kosmiset voimat: mitä Spider-Manille voi tapahtua Avengers: Secret Warsissa? - Findance.com",
+      "published": "2026-12-30T06:30:00+00:00",
+      "summary": "Kolme Peteriä ja kosmiset voimat: mitä Spider-Manille voi tapahtua Avengers: Secret Warsissa?&nbsp;&nbsp;Findance.com",
+      "sources": [
+        {
+          "name": "Findance.com",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVTk5WlpiRUZVbHhjbjhuRzh3WXljQ1duZnRiTGppb0JNcmVpbGJFZE1GclNja29KQllUTmlHNW9WS0oxaWhrYlM0V1llY1hkcm04QXlRUk1ZODZabTBGWl8yQ1pRX0I2c2ZKUVVMZkJHRE5yX3BVNnV1ZEZlNkF5Ulc4NU1mdC1HbHlQbFVNWmRkcWNsb3RUNXJkWkV4bDVCeFA0aGpUS3dwQjQ4QmJYMHZQUkMzQnlpWHM1TXItdFBVYmE3M0lYcjN0NA?oc=5"
+        }
+      ],
+      "query": "mania"
+    },
+    {
+      "id": "2748393bd6ab",
+      "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H - 365Scores",
+      "published": "2026-12-27T08:29:53+00:00",
+      "summary": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H&nbsp;&nbsp;365Scores",
+      "sources": [
+        {
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakpodThHRERPRzdjVlpGbkhJS0ljeXhWSVM5TENXNWlQRnM2WUhkUlRkWkZKYUptcjdZVzFvb2JmOUxlZ2FxMnB6RkdId1AwaGFzOWlkTS1RWU81Q3pKUjdibmZRTE1mSllzS1A0dzVNaktDNUhRRWlSRVJQd2g3dWVsSm1MaVBGU0FIRDBLdVJtLUt4SS1ZVnNEYW1rV3JldVpLMjZWRQ?oc=5"
+        }
+      ],
+      "query": "mania"
     }
   ]
 }

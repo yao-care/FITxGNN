@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Bupropion liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Bupropion – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Bupropion on?">
-Lääkkeestä <strong>Bupropion</strong> on tällä hetkellä <strong>13 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Bupropion</strong> on tällä hetkellä <strong>16 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Tämä sivu yhdistää lääkkeen Bupropion tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (13)
+## Aiheeseen liittyvät uutiset (16)
+
+### [ADHD:sta paljastui huolestuttava yhteys](https://news.google.com/rss/articles/CBMihAFBVV95cUxQanB4bWZQUGc4c1Q0SXJOTGFnWnJmNDBHY1d1SEZHN3hGUEMzT0ptN2RWbUt6Uy1acjRUZjZFYllFYjRUUlJIZnhRVE9EZ1dIdVE3d0JObWNpZmVQc2otbW14TkpnLWNTX3NoVkdSSTBmTEl4MlZxdW5zLWlzVnhHb3h2WWk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMihAFBVV95cUxQanB4bWZQUGc4c1Q0SXJOTGFnWnJmNDBHY1d1SEZHN3hGUEMzT0ptN2RWbUt6Uy1acjRUZjZFYllFYjRUUlJIZnhRVE9EZ1dIdVE3d0JObWNpZmVQc2otbW14TkpnLWNTX3NoVkdSSTBmTEl4MlZxdW5zLWlzVnhHb3h2WWk?oc=5)
+
+---
+
+### [Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?](https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RThWdjRrbXpLUVExRUdiZlF0RVRJMzlnRXpJNElmR0hPUjQzRUJIODhibVVTTmd5R3BhUkNVdFUxaW9wQTlZN1lSQUtRSUl0R1JfMlNpcV9kUQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Ylä-Karjala](https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RThWdjRrbXpLUVExRUdiZlF0RVRJMzlnRXpJNElmR0hPUjQzRUJIODhibVVTTmd5R3BhUkNVdFUxaW9wQTlZN1lSQUtRSUl0R1JfMlNpcV9kUQ?oc=5)
+
+---
+
+### [Parisuhteessa ADHD-piirteisen kanssa on tietty kaava: “Haasteita”](https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZZVN2c1V0ZmQ3NllZc2E1NE1TVDI1N0tnX05MMW5JZHQ2RGxVcDNHYzNqQTFKeUJnMUtoTHpLRG91TWhZRmJWR3p2ODZYdlZxYmJkR3VqVkJNVVZQNDF4MVUtSElIVTZCZEwwZExWamdoeHdHN0RraA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L1)</span>
+
+Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZZVN2c1V0ZmQ3NllZc2E1NE1TVDI1N0tnX05MMW5JZHQ2RGxVcDNHYzNqQTFKeUJnMUtoTHpLRG91TWhZRmJWR3p2ODZYdlZxYmJkR3VqVkJNVVZQNDF4MVUtSElIVTZCZEwwZExWamdoeHdHN0RraA?oc=5)
+
+---
 
 ### [Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5)
 

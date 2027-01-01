@@ -1,7 +1,167 @@
 {
-  "generated": "2026-12-31T22:16:21.685355+00:00",
-  "count": 55,
+  "generated": "2027-01-01T03:18:04.089947+00:00",
+  "count": 58,
   "news": [
+    {
+      "id": "8dbcf812e277",
+      "title": "ADHD:sta paljastui huolestuttava yhteys",
+      "published": "2026-12-29T04:30:28+00:00",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanB4bWZQUGc4c1Q0SXJOTGFnWnJmNDBHY1d1SEZHN3hGUEMzT0ptN2RWbUt6Uy1acjRUZjZFYllFYjRUUlJIZnhRVE9EZ1dIdVE3d0JObWNpZmVQc2otbW14TkpnLWNTX3NoVkdSSTBmTEl4MlZxdW5zLWlzVnhHb3h2WWk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9b0822a6f9f",
+      "title": "Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?",
+      "published": "2026-12-28T04:19:00+00:00",
+      "sources": [
+        {
+          "name": "Ylä-Karjala",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RThWdjRrbXpLUVExRUdiZlF0RVRJMzlnRXpJNElmR0hPUjQzRUJIODhibVVTTmd5R3BhUkNVdFUxaW9wQTlZN1lSQUtRSUl0R1JfMlNpcV9kUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1635f3c6515",
+      "title": "Parisuhteessa ADHD-piirteisen kanssa on tietty kaava: “Haasteita”",
+      "published": "2026-12-27T11:07:04+00:00",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZZVN2c1V0ZmQ3NllZc2E1NE1TVDI1N0tnX05MMW5JZHQ2RGxVcDNHYzNqQTFKeUJnMUtoTHpLRG91TWhZRmJWR3p2ODZYdlZxYmJkR3VqVkJNVVZQNDF4MVUtSElIVTZCZEwwZExWamdoeHdHN0RraA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31e36b72da64",
+      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
+      "published": "2026-12-26T08:00:02+00:00",
+      "sources": [
+        {
+          "name": "Tieteen Kuvalehti",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d4798d5c79c0",
       "title": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.",
@@ -377,46 +537,6 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31e36b72da64",
-      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
-      "published": "2026-12-26T08:00:02+00:00",
-      "sources": [
-        {
-          "name": "Tieteen Kuvalehti",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

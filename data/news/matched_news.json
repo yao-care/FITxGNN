@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31T22:16:21.534185+00:00",
-  "total_count": 72,
-  "matched_count": 55,
+  "last_updated": "2027-01-01T03:18:04.058536+00:00",
+  "total_count": 75,
+  "matched_count": 58,
   "news": [
     {
       "id": "321cb8a2e004",
@@ -17,140 +17,75 @@
       "matched_keywords": []
     },
     {
-      "id": "7a67d4ac86b6",
-      "title": "Bach Main sairaalan asiantuntijat: Useat syövät liittyvät tupakansavuun.",
-      "published": "2026-12-30T18:27:25+00:00",
-      "summary": "Bach Main sairaalan asiantuntijat: Useat syövät liittyvät tupakansavuun.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d1ddafb179b1",
+      "title": "Ina Mikkola julkaisi itkuisen videon – kommenttikenttä täyttyi: ”Halaus”",
+      "published": "2026-12-31T16:24:00+00:00",
+      "summary": "Ina Mikkola julkaisi itkuisen videon – kommenttikenttä täyttyi: ”Halaus”&nbsp;&nbsp;Ilta-Sanomat",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWtOelFRbTBFTGU1WnNKc2k1WUJTdC1Rb1NBaktoNjFkbVFQX08tMzVIUU9jQzhoZjE0RDRVd0huUElEenk1MnpEZ0NiM05WWXU4YThzblRMR0pKbnBRaEFCZVA2dFNpU1ZMak9BMVB4SmlwNDVMMlFlTUpiSzJXTElRTktfcGVwYU5lUlFJOEdyZTdWWDk5TUVqODh6UGtu?oc=5"
+          "name": "Ilta-Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KYzVlbW5vVVZySkFueS1naTJfYjJUeWNCVGlPNWRKazRHRTZ0SG5OTE44X3V4cEU1cEZGZmtTRmlCN2dKeDM2bk92d2RUelZtSWVGazNLTDduX1pKc182ay1vbnVqZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d4798d5c79c0",
-      "title": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.",
-      "published": "2026-12-30T05:35:36+00:00",
-      "summary": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7090f59bd815",
+      "title": "Annen poika kotiutettiin sairaalasta, vaikka hän kertoi surmaavansa itsensä",
+      "published": "2026-12-31T03:00:00+00:00",
+      "summary": "Annen poika kotiutettiin sairaalasta, vaikka hän kertoi surmaavansa itsensä&nbsp;&nbsp;Apu360",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjZoM0V0SXVrcU0tanVXZ1RoaXMxekJGWHRlbFlzRnNhNmkzS3pQSFl5Qk5YaTRqQ294Tk9XNXlydFJ3ZTdPOV9ZSnloRzlKNlZhLTR1ZkswVWRhNEViQmxROHZSU19MOGxBY19NcndMUXlHTk1EMWp6N29OckJINXl4QU56MkZwUTctaVhMelF4YW9KMHJvQmR2UEtEQQ?oc=5"
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSWcyTjJZM1hheUZYNHNLQzYwZjhvS0tjZ04xZVFhOU40eTU1WWFMQ25JenlZNG5NQ2hlNWUybWhvMjhFQmZzQTd4ek5BSG5DQzhxamdyeTdWZzZYdXBCbEpzNHJWaDRFcktwc29IdHNnaHJCWnVKZGduNThWRzR0Ymg0VzBCZTRaUW84TWljU1IzXzJrU0xVLTJuYUdfQzBCNlVTTFNDaVJpRGxaM193OGhvWjJOY3FmTkdMVXdTTElOTFU5TTNQTERoUHFzQUNidFlTUEZ4cnFMS3o4QXdUNkRfS2U1UUU2cmQ0czg1X2JOM0xkU0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e25c00b6e261",
+      "title": "Yrittäjän tarina | Milla Lehtisellä oli K-kauppa, kaksi lasta ja 300-neliöinen koti – sitten elämä meni täysin uusiksi - Helsingin Uutiset",
+      "published": "2026-12-29T18:15:00+00:00",
+      "summary": "Yrittäjän tarina | Milla Lehtisellä oli K-kauppa, kaksi lasta ja 300-neliöinen koti – sitten elämä meni täysin uusiksi&nbsp;&nbsp;Helsingin Uutiset",
+      "sources": [
+        {
+          "name": "Helsingin Uutiset",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YZlBqOGxyVFVha2dBRG1aVzB3ZG9Hd3plaHJqVlNycGVNQk1TdG5icDVmWTdXX1NBTFAyWE5mYVFiUlhKdTBMQXdzVlhkYlh2SDNWeWtNTG9ZSmQyNHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "522a8d0bd39f",
+      "title": "Yksi tietokirja jyllää edelleen varaustilastossa – Katso Moron listoilta, mitä Pirkanmaalla oikeasti luetaan",
+      "published": "2026-12-29T07:36:00+00:00",
+      "summary": "Yksi tietokirja jyllää edelleen varaustilastossa – Katso Moron listoilta, mitä Pirkanmaalla oikeasti luetaan&nbsp;&nbsp;Aamulehti",
+      "sources": [
+        {
+          "name": "Aamulehti",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbFpLdDM2ckNlTEJYS0ZYME42T2xmMXhubkVsRFF3V2VIQjl4Z1hmOHBrSjBadk9SYlNUUXpaTVVURUFQcldYMkI5UUNUS3J4ZEZfa2lJSTI1Y0J1azQ2bXRB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8dbcf812e277",
+      "title": "ADHD:sta paljastui huolestuttava yhteys",
+      "published": "2026-12-29T04:30:28+00:00",
+      "summary": "ADHD:sta paljastui huolestuttava yhteys&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanB4bWZQUGc4c1Q0SXJOTGFnWnJmNDBHY1d1SEZHN3hGUEMzT0ptN2RWbUt6Uy1acjRUZjZFYllFYjRUUlJIZnhRVE9EZ1dIdVE3d0JObWNpZmVQc2otbW14TkpnLWNTX3NoVkdSSTBmTEl4MlZxdW5zLWlzVnhHb3h2WWk?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "kasvain"
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "043ba69ee01b",
-      "title": "Auri Kanasen aivolisäkekasvain leikattiin – positiivisia vaikutuksia alkoi näkyä heti",
-      "published": "2026-12-29T18:40:07+00:00",
-      "summary": "Auri Kanasen aivolisäkekasvain leikattiin – positiivisia vaikutuksia alkoi näkyä heti&nbsp;&nbsp;Voice.fi",
-      "sources": [
-        {
-          "name": "Voice.fi",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWi1JSWozVXVmNFVpNTBxaF9wLU9QVjJORWQ0Q3BZMm03WVBkMXpHb0V4c0NmRTk2alpfbHVCeVozVEM5cWJrVG1TR3pITTVuMHBuTXdLdVhPeUFqazdGWlZSdDdNQXhaTXF3dzk0a1poWHNOay10Z21LN0E3NVlLWXQtdDRyTnBLdUpxbFV3X3JjWHNPT19STnRxbDdVVEFkVURkd1JwWkQwMDBwSXZIdA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "57249d870e71",
-      "title": "Auri Salminen leikattiin – Julkaisi kuvia sairaalasta",
-      "published": "2026-12-29T12:56:18+00:00",
-      "summary": "Auri Salminen leikattiin – Julkaisi kuvia sairaalasta&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFdzZ09EUF9pRmJTbjQ3MVhjdDNVeGFsWHpVdGltWkdCTEs4WnJib1EwcUhnOElTMkJfQVNnQVBDeUt0STF2X3hpUFpaYXc0WW50bDVXYnFpSjk2MlJqQ0xhbXMyN0dwY0pUSV9nNWcxNnhGT0ZQUnlVODZ0UC1lTHFRaw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f56232001efb",
-      "title": "Aivokasvaimen saanut Auri Kananen leikattiin – julkaisi kuvan sairaalavuoteelta",
-      "published": "2026-12-29T11:52:00+00:00",
-      "summary": "Aivokasvaimen saanut Auri Kananen leikattiin – julkaisi kuvan sairaalavuoteelta&nbsp;&nbsp;Ilta-Sanomat",
-      "sources": [
-        {
-          "name": "Ilta-Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCN29LaW40WHNlU1QyVGtsb3BHc3RMVmNUQUZaVlF0ZXhJN09teDNyTDFrRS1aMnJIeTM2bUlxZWRBR3k2NnFmOWk0Y0FzWXdNX1U1WjFtaDdlcGM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8f2a7792adc3",
-      "title": "Auri Kananen julkaisi kuvan sairaalasta: \"Elossa\"",
-      "published": "2026-12-29T10:04:27+00:00",
-      "summary": "Auri Kananen julkaisi kuvan sairaalasta: \"Elossa\"&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGtaR3gxWHJ5REFVTDdTTzl4dDdEMDlSdGNtbDJlRHFyYVdaOUpYaGtiNkNkNzJlU2tqcEpzWHRQbmtUazA4bHNKWW5CVkNUNmVwMEJPS1dJclRqcGo3Y3hheDR3WG9UTS1uOVkxUEQxdVNsWDlBbHBJSkFQb25TVjYtSHRkazJZTUh3WQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "35d0a63e19de",
-      "title": "Kahdeksanvuotias poika, harteillaan itseään suurempi reppu, astuu K-sairaalaan: \"Äiti, minä menen kemoterapiaan!\"",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Kahdeksanvuotias poika, harteillaan itseään suurempi reppu, astuu K-sairaalaan: \"Äiti, minä menen kemoterapiaan!\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3VGd0JZbnFidUZleVlsNEVvOTJHcGxtcEgxRkxDNHdkUG5pTEhqdzNyVjNxXzZOY1NwUkFfQ0hKLS1VZHJuLWRfTUJlT2lhaHBYTzFYX2hObDRPeFVUZ2Zib193SWU4TEtNR3ZZUHJwOTZ5NE9TRUVoQmJyVDZJbG8wN3R3WnB3ZkcyaWxZNmV4WFNBXzFzamxmakVJQnc1NVZHdWpIYlZ2WmdBN0xBaQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "21f33544d259",
-      "title": "Podcast: Tätä syöpää Kimmo Vehviläisen Peppi-tytär sairastaa",
-      "published": "2026-12-29T04:01:48+00:00",
-      "summary": "Podcast: Tätä syöpää Kimmo Vehviläisen Peppi-tytär sairastaa&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcERVU0t4c0Y5eGUxUU9uVERoVE1tTERXVS1mOGVha0Q1MmE0endPejg0NEVCT2JwVzVySEtDaVltM0llQlE1LTk4UU9CM1BtbWtWQXNyajBXcXdicVNtV0FOSmNPZTdoVzdVR1pyd2tqQVhoZFl4SmREUHU0ZHlCc0stTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0de432d3d1a1",
-      "title": "Joka yö 55-vuotias mies kärsi kivusta toisessa jalassa, mikä jätti hänet tyrmistyneeksi, kun lääkärit kertoivat hänelle sairastavansa vaarallista sairautta.",
-      "published": "2026-12-28T21:50:14+00:00",
-      "summary": "Joka yö 55-vuotias mies kärsi kivusta toisessa jalassa, mikä jätti hänet tyrmistyneeksi, kun lääkärit kertoivat hänelle sairastavansa vaarallista sairautta.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXBGSWxNbHUtNFBzSm5aalVwZllNa2x1TFEtSENEd0gyUVV2WUxUeE1GM3ItMWc4MTBBc2xQaDloNENvbjBjY1IxLU56Znp1ZW5jU0pEOHFvX0I3TlJRZ1I1SGgzRWN0UnoyNmJPME03dzhGMmVHcUp6dEVGc0FSdEhJM05FZEMzVXpfQjhJTFVhaWlGOU9CWHhLRkgtQ0NzWURObVdyRFRYN2FIQUFDdTlsZ19sY3FsZG1SdTdydw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2798ad723d1c",
-      "title": "Jenni Mustajärvi: Synkkä julkaisu",
-      "published": "2026-12-28T14:30:00+00:00",
-      "summary": "Jenni Mustajärvi: Synkkä julkaisu&nbsp;&nbsp;Seiska.fi",
-      "sources": [
-        {
-          "name": "Seiska.fi",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnMmNKbHJtUlA5V3lQZVpGMGxDYWlNWWJjNzJiNERpcGpsR1JvV01wcXQ5dENndmNSR1pfeTNYeTF1SUQtVlFYQkdER3RyRmRGNjJKVVBYRDB5b0pLcnE5M252SUp3QURidXhGRnJScDNLZmdHNzdHNWlB?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "d24640f3d1b0",
@@ -166,36 +101,139 @@
       "matched_keywords": []
     },
     {
-      "id": "de3dda77eb61",
-      "title": "3 paksusuolen syövän merkkiä, jotka erehtyvät helposti peräpukamiin.",
-      "published": "2026-12-27T21:48:22+00:00",
-      "summary": "3 paksusuolen syövän merkkiä, jotka erehtyvät helposti peräpukamiin.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b9b0822a6f9f",
+      "title": "Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?",
+      "published": "2026-12-28T04:19:00+00:00",
+      "summary": "Miksi Pohjois-​Karjalassa todetaan niin paljon adhd:ta?&nbsp;&nbsp;Ylä-Karjala",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1RXdVZBaXQxTndPN0J3Tmd5VnlYSjRyanItU0ZxWGp6b0w4SmJ6N0ZrZGdZVVBwd0JLZnV2YXY1TFJpTmU5N2ozYkJTTnBhUFR6THR3ZTRmdW9MbHNRNDVKS294MzlINE1xWGVqbThQSldHRGdpSTlmZ2JaT3E4aXBySkI1ejZPSWFr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "29c6cbeed32c",
-      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
-      "published": "2026-12-26T13:50:23+00:00",
-      "summary": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk&nbsp;&nbsp;shattered.io",
-      "sources": [
-        {
-          "name": "shattered.io",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
+          "name": "Ylä-Karjala",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RThWdjRrbXpLUVExRUdiZlF0RVRJMzlnRXpJNElmR0hPUjQzRUJIODhibVVTTmd5R3BhUkNVdFUxaW9wQTlZN1lSQUtRSUl0R1JfMlNpcV9kUQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "disease",
-          "keyword": "insomnia"
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
         }
       ]
+    },
+    {
+      "id": "ab8b7ca80f95",
+      "title": "4 hyvää tapaa, jotka auttavat pitämään munuaisesi terveinä; lääkäri korostaa tärkeintä.",
+      "published": "2026-12-28T02:20:35+00:00",
+      "summary": "4 hyvää tapaa, jotka auttavat pitämään munuaisesi terveinä; lääkäri korostaa tärkeintä.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMlRSVUx5NnF3RDlaWDRZSUcyREszMmdVd2E5ajNTY3RSNmRfaFU1UjE1d044VU9TX0o5blY0OVFaZDVGN2ItcGM0cG9EX1NhV3p6MWZLRXN0bWJIRjBncVF5djd2dS04WkZTc3VkZVI0MzdQTHEwUGk4UnluQkdBQTdjUjRLeE9CcER1cDF5bmp6alVK?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "451866ae43ec",
+      "title": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta",
+      "published": "2026-12-27T18:00:00+00:00",
+      "summary": "Ummetus voi lisätä sydänriskejä – Vaikuttaa mahdollisesti verenpaineen kautta&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1QtX3ppeGhXeUtmMmN0Q3VxTEI4VTNBdVM5Ym00ZThsd2dqSmlZWUxXbjNzbS1SUC1lanB1UmhSeHc1RWV6ZlBxRzU0SncyVTNPVFZOdmp3RzEyRHNYbGljZF9RRXJsZlVlLWtvLVJRTnZnX0ZBZlFPSXpJVTgwczJDc0VsSm11c19pOXNvUExNNU1SWTdFbUhTUllzeDNqNDVmd2E2RUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c1635f3c6515",
+      "title": "Parisuhteessa ADHD-piirteisen kanssa on tietty kaava: “Haasteita”",
+      "published": "2026-12-27T11:07:04+00:00",
+      "summary": "Parisuhteessa ADHD-piirteisen kanssa on tietty kaava: “Haasteita”&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZZVN2c1V0ZmQ3NllZc2E1NE1TVDI1N0tnX05MMW5JZHQ2RGxVcDNHYzNqQTFKeUJnMUtoTHpLRG91TWhZRmJWR3p2ODZYdlZxYmJkR3VqVkJNVVZQNDF4MVUtSElIVTZCZEwwZExWamdoeHdHN0RraA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "0ca45a0217bc",
+      "title": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen - Kainuun Sanomat",
+      "published": "2026-12-27T10:17:21+00:00",
+      "summary": "Pyhäjärven Havukkamäen eristys on purettu ja tutkinnat alueella saatu päätökseen&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWU9tYkVCcUxfcnh6OEpnLUl4aHNXOWt3UFBLVlQ2OUNjX1RJNndlczNsMXF2ZFFUSUw5OTR1TWc2R2puME9sNC16ZmZqVkd6bmZnVDItTmUzXy1VN19tV0RTcldVeTNBclI2TUZHcXNzeEZONnd3TXV1YXl3Z0p1U0l1S3J3b2JlS1dsandmNjktclhGelY3Yk96T2NjdEhjUTlhYl9GS3pyS2pFYXl1alJsQ3FvMndQaVVtaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "58e33858984c",
+      "title": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\" - Kainuun Sanomat",
+      "published": "2026-12-26T09:53:55+00:00",
+      "summary": "Asiantuntija venäläisohjuksesta Suomessa: \"Tilanne oli ja on vakava\"&nbsp;&nbsp;Kainuun Sanomat",
+      "sources": [
+        {
+          "name": "Kainuun Sanomat",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREZwTmFmbVE1SDhGckowZnNtek12bkxmLTZMQXJjcGFmTWlpVHNLUzZ0dVJ1U3lINF9kYzhNS0U3c2R6cjI4SXBYRVJvRmZRanZLa2Z4XzhaNTJxWm5yUTlXUWJ0V0swMEhsTmVsUVpMVkt0Sk1ZRmdKdEtPNzZrRk1pZXI3eHpoUG90RVRid3Yxd1BjZ3duVkpQM0VzQmNOal9EU05yemNXZ040eGVFd0d1RUhrWkJ4Z0xURUx5R2lGb0JEQkdKTUZMd21ONy1W?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "31e36b72da64",
+      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
+      "published": "2026-12-26T08:00:02+00:00",
+      "summary": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa&nbsp;&nbsp;Tieteen Kuvalehti",
+      "sources": [
+        {
+          "name": "Tieteen Kuvalehti",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "c1bd5bfe6a63",
+      "title": "Lääkärit varoittavat yllättävästä kehityksestä, kun 25-vuotiaalla miehellä on \"maitomaista valkoista verta\".",
+      "published": "2026-12-25T23:39:52+00:00",
+      "summary": "Lääkärit varoittavat yllättävästä kehityksestä, kun 25-vuotiaalla miehellä on \"maitomaista valkoista verta\".&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUHl4cFV0Tl8zRHJHWlhUbzExUFc2RWVXUEEtSlFENTl3clJTR29BNFRxTzlFc2tOQ0RocWN3enozNTRJQ3VuWjFLZ3R6NENWNTY1TWpsOEFQQnZBdE5yM3dxUXk3TTI3LVRmZlRtRy0tWUhsejVsaXEtQUNibGlna1c5YnM1X2xpR0F6VmVmY0ZWdzRnMGxoRHJ5ZXFreTZ2S3JvNw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b2bf7fff6e81",
+      "title": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen",
+      "published": "2026-12-25T14:00:00+00:00",
+      "summary": "Mistä verenpaineen vaihtelu päivän aikana kertoo? – Asiantuntija antaa niksit mittaamiseen&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEhPZEF5bklac3hRYkRKa19IS3FGaXRySnk3bzVYMEd4X1VQWW5BM3drXzhCRHpRN1JWNmhRT2VVS1gyZTdqX0Y4blU2ODZfV1pIa2ZxNjhGS2tFQkQ5N1BmdFdlRUZWV18tRDJaWXh2em5zdXBUSFpfbVQzamxkZGZHcFNYMXdRRTZGdFctVW1wa0cwV0F4d2ZyOExOVXNfdmVPM254dGhvS1EwRjRlM1FONlJSamxz?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "88ace6fa9d2a",
@@ -261,6 +299,44 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "d4798d5c79c0",
+      "title": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.",
+      "published": "2026-12-30T05:35:36+00:00",
+      "summary": "Neljän päivän ikäisellä vauvalla on jättimäinen kasvain, joka painaa yli puolet vauvan painosta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjZoM0V0SXVrcU0tanVXZ1RoaXMxekJGWHRlbFlzRnNhNmkzS3pQSFl5Qk5YaTRqQ294Tk9XNXlydFJ3ZTdPOV9ZSnloRzlKNlZhLTR1ZkswVWRhNEViQmxROHZSU19MOGxBY19NcndMUXlHTk1EMWp6N29OckJINXl4QU56MkZwUTctaVhMelF4YW9KMHJvQmR2UEtEQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kasvain"
+        }
+      ]
+    },
+    {
+      "id": "29c6cbeed32c",
+      "title": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk",
+      "published": "2026-12-26T13:50:23+00:00",
+      "summary": "Postman vs Bruno vs Insomnia: 0–45 $/käyttäjä/kk&nbsp;&nbsp;shattered.io",
+      "sources": [
+        {
+          "name": "shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVZWRkVk9DOXcySE1ZaldMLTltdThSSERFaFBUSXJkem9pREtRRHhYZ0lmS3NibDFkMnpaZUhiNDllNHhuMUpPQ3pOdkw1X3lra212ajB2OGtBX2Uyd0t3WUVmVEhDc1l4emZaZVBUMGQ5ZGNq?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "insomnia"
+        }
+      ]
     },
     {
       "id": "2748393bd6ab",
@@ -335,25 +411,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "syöpä"
-        }
-      ]
-    },
-    {
-      "id": "31e36b72da64",
-      "title": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa - Tieteen Kuvalehti",
-      "published": "2026-12-26T08:00:02+00:00",
-      "summary": "Yhä useammalla naisella diagnosoidaan ADHD. Professori on nähnyt, miten ”totaalinen myrsky” iskee tietyssä elämänvaiheessa&nbsp;&nbsp;Tieteen Kuvalehti",
-      "sources": [
-        {
-          "name": "Tieteen Kuvalehti",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQTVJV1hXV3BXV2wzbTA4U3V6REcybkN1VzBkVlBaMERWOGxTaXZrTWZHM0FTU2RLZkIzS3RUbTVvYm9uTmhzWE42WndkQy1uZVRBaURGWFBDRDhxYjNRb05pS2NMMFNtZWhZMm4yeUpXQUxqN0Z5SUJFbFIwVC1heGcyT0U1RHdTanhkWkVubHNTT0lGQ1FxLW82d3dOeF9fRC1DZnZwOGJhbUdzQmY3MXhuUHlabXkta1k1clQ5ZC1NTWZmbkMwcTIyT1hmWEM4M1AwZEcyOGlRVDQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
         }
       ]
     },

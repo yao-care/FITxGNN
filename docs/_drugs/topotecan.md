@@ -143,9 +143,15 @@ Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut käytettävissä, jo
 **Tietämysgraafista johdetut vasta-aiheisiin liittyvät sairaudet** (eivät ole valmisteyhteenvedon tekstiä): trombosytopenia, neutropenia, agranulosytoosi, anemia, makrosyyttinen anemia, interstitiaalinen keuhkosairaus, ripuli, munuaisten vajaatoiminta, keuhkofibroosi ja tulehduksen jälkeinen keuhkofibroosi.
 
 **Lääkeyhteisvaikutukset** (yhteensä 100 kirjattua; esimerkkejä):
-- **Merkittävä (Major):** deferipronі, samarium (153Sm) leksidronaami
+- **Merkittävä (Major):** deferiproni, samarium (153Sm) leksidronaami
 - **Kohtalainen (Moderate):** eliglustaatti, rolapitantti, jobenguaani (I-131), palifermiini, strontiumkloridi Sr-89, ibritumomabitiuksetaani
 - **Lievä (Minor):** levofloksasiini, kofeiini
+
+<!-- review:begin fi-lang-20270101-topotecan-1 -->
+
+> **Tarkistuskorjaus (2027-01-01)**: Alun perin tässä luki: ”**Merkittävä (Major):** deferipronі, samarium (153Sm) leksidronaami” Korjaus: Tekstissä oli toisenkielisiä sanoja, jotka tulivat mukaan raporttia luotaessa. Vain sanamuotoa on muutettu; tiedot, mallin ennuste, näytön taso ja päätös ovat ennallaan. Lähde: [本站語言設定 FITxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/FITxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end fi-lang-20270101-topotecan-1 -->
 
 Useiden lääkkeiden (mm. omepratsoli, ondansetroni, deksametasoni, morfiini) yhteisvaikutuksen vakavuutta ei ole luokiteltu.
 
@@ -195,6 +201,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Taulukko: 3 myyntilupaa (Potactasol (EMEA/H/C/002282), Topotecan Hospira (EMEA/H/C/001192), Hycamtin (EMEA/H/C/000123)) ovat voimassa, ei peruutettuja | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Hycamtin (topotecan) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b23b46f5-c276-47f5-8bbd-940680b3f579) |
 | 2026-12-25 | Hycamtin-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Hycamtin — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/hycamtin-epar-product-information_fi.pdf) |
+| 2027-01-01 | **Merkittävä (Major):** deferipronі, samarium (153Sm) leksidronaami | Korjattu | [本站語言設定 FITxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/FITxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

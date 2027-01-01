@@ -124,9 +124,15 @@ Valmisteyhteenvedon varoituksia ja vasta-aiheita ei ole saatavilla tässä ainei
 
 **Lääkeyhteisvaikutukset:** Yhteisvaikutushaku on tehty, ja yhteensä 100 yhteisvaikutusta löytyi. Alla on esimerkkejä toimitetusta otoksesta (20 ensimmäistä):
 
-- **Merkittävä (Major):** deferipronі
+- **Merkittävä (Major):** deferiproni
 - **Kohtalainen (Moderate):** simvastatiini, apiksabaani, varfariini, rivaroksabaani, dikumaroli, lidokaiini, hydrokodoni, teofylliini, roflumilasti, aminofylliini, oksitrofylliini, takrolimuusi, fentanyyli, tetanustoksoidirokote, nifedipiini
 - **Vähäinen (Minor):** sinkkisulfaatti, sinkkiasetaatti, sinkkiglukonaatti, sinkkikloridi
+
+<!-- review:begin fi-lang-20270101-siltuximab-1 -->
+
+> **Tarkistuskorjaus (2027-01-01)**: Alun perin tässä luki: ”**Merkittävä (Major):** deferipronі” Korjaus: Tekstissä oli toisenkielisiä sanoja, jotka tulivat mukaan raporttia luotaessa. Vain sanamuotoa on muutettu; tiedot, mallin ennuste, näytön taso ja päätös ovat ennallaan. Lähde: [本站語言設定 FITxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/FITxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end fi-lang-20270101-siltuximab-1 -->
 
 Huomionarvoista on, että IL-6:n esto voi palauttaa tiettyjen CYP450-entsyymien aktiivisuutta, mikä selittää todennäköisesti monia kohtalaisia yhteisvaikutuksia kapean terapeuttisen alueen lääkkeiden (esim. varfariini, takrolimuusi, teofylliini) kanssa.
 
@@ -171,6 +177,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-06 | Poistettu: ”koska voimassa olevaa myyntilupaa ei ole” | Korjattu (päivitetty 2026-11-24; aiempi versio tallessa lokissa) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Sylvant (siltuximab) prescribing information, Recordati Rare Diseases, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d663642-f52e-49c0-a023-2da083fdfc0b) |
 | 2026-12-25 | Sylvant-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Sylvant — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/sylvant-epar-product-information_fi.pdf) |
+| 2027-01-01 | **Merkittävä (Major):** deferipronі | Korjattu | [本站語言設定 FITxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/FITxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

@@ -145,7 +145,13 @@ Seurantakohteet perustuvat tietämysgraafin kontraindikaatioihin (ks. alla).
 
 Valmisteyhteenvedon varoitus- ja vasta-aihetietoja ei ollut saatavilla; ne tulee tarkistaa valmisteyhteenvedosta.
 
-**Tietämysgraafiin (PrimeKG) perustuvat vasta-aiheet** (eivät ole valmisteyhteenvedon tekstiä): hypertensio, pitkä QT -oireyhtymä ja torsades de pointes, maksan vajaatoiminta ja lääkeaiheutteinen maksavaurio, hypotyreoosi, sydäninfarkti ja sepelvaltimotrombоosi, aivoverenvuoto, haimatulehdus, aktiivinen mahahaava, proteinuria, hyperbilirubinemia (mm. Gilbertin oireyhtymä), ripuli, hyperkalsemia, kaliumin puutos sekä fosforiaineenvaihdunnan häiriöt.
+**Tietämysgraafiin (PrimeKG) perustuvat vasta-aiheet** (eivät ole valmisteyhteenvedon tekstiä): hypertensio, pitkä QT -oireyhtymä ja torsades de pointes, maksan vajaatoiminta ja lääkeaiheutteinen maksavaurio, hypotyreoosi, sydäninfarkti ja sepelvaltimotromboosi, aivoverenvuoto, haimatulehdus, aktiivinen mahahaava, proteinuria, hyperbilirubinemia (mm. Gilbertin oireyhtymä), ripuli, hyperkalsemia, kaliumin puutos sekä fosforiaineenvaihdunnan häiriöt.
+
+<!-- review:begin fi-lang-20270101-pazopanib-1 -->
+
+> **Tarkistuskorjaus (2027-01-01)**: Alun perin tässä luki: ”**Tietämysgraafiin (PrimeKG) perustuvat vasta-aiheet** (eivät ole valmisteyhteenvedon tekstiä): hypertensio, pitkä QT -oireyhtymä ja torsades de pointes, maksan vajaatoiminta ja lääkeaiheutteinen maksavaurio, hypotyreoosi, sydäninfarkti ja sepelvaltimotrombоosi, aivoverenvuoto, haimatulehdus, aktiivinen mahahaava, proteinuria, hyperbilirubinemia (mm. Gilbertin oireyhtymä), ripuli, hyperkalsemia, kaliumin puutos sekä fosforiaineenvaihdunnan häiriöt.” Korjaus: Tekstissä oli toisenkielisiä sanoja, jotka tulivat mukaan raporttia luotaessa. Vain sanamuotoa on muutettu; tiedot, mallin ennuste, näytön taso ja päätös ovat ennallaan. Lähde: [本站語言設定 FITxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/FITxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end fi-lang-20270101-pazopanib-1 -->
 
 **Lääkeyhteisvaikutukset** (yhteensä 100 löydöstä, tärkeimmät):
 - **Merkittävä (Major):** famotidiini, ranitidiini, simetidiini, omepratsoli, esomepratsoli, rabepratsoli, deksalansopratsoli (happolääkkeet, jotka voivat heikentää imeytymistä), klaritromysiini ja dolasetroni
@@ -191,6 +197,7 @@ Alla on tämän sivun tarkistusloki: väitteet, jotka on tarkistettu virallisist
 | 2026-11-12 | Taulukko: Votrient (EMEA/H/C/001141) on voimassa, ei peruutettu | Korvattu ohjelmallisesti tuotetulla myyntilupataulukolla (aiemmin: Korjattu) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Lause ”vaikutusmekanismitietoja ei ole saatavilla” korvattu otteella yhdysvaltalaisesta valmistetiedosta | Lause puuttuvista vaikutusmekanismitiedoista korvattu lähteellisellä otteella | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
 | 2026-12-25 | Votrient-valmisteen suomenkielisen valmisteyhteenvedon kohta 4.1 Käyttöaiheet lisätty lainauksena | Lähteistetty osio lisätty | [Votrient — valmisteyhteenveto (EMA)](https://www.ema.europa.eu/fi/documents/product-information/votrient-epar-product-information_fi.pdf) |
+| 2027-01-01 | **Tietämysgraafiin (PrimeKG) perustuvat vasta-aiheet** (eivät ole valmisteyhteenvedon tekstiä): hypertensio, pitkä QT -oireyhtymä ja torsades de pointes, maksan vajaatoiminta ja lääkeaiheutteinen maksavaurio, hypotyreoosi, sydäninfarkti ja sepelvaltimotrombоosi, aivoverenvuoto, haimatulehdus, aktiivinen mahahaava, proteinuria, hyperbilirubinemia (mm. Gilbertin oireyhtymä), ripuli, hyperkalsemia, kaliumin puutos sekä fosforiaineenvaihdunnan häiriöt. | Korjattu | [本站語言設定 FITxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/FITxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

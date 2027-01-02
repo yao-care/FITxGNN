@@ -1,7 +1,32 @@
 {
-  "generated": "2027-01-01T20:31:50.765858+00:00",
-  "count": 57,
+  "generated": "2027-01-02T01:43:14.636467+00:00",
+  "count": 58,
   "news": [
+    {
+      "id": "500cc9af166e",
+      "title": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän",
+      "published": "2026-12-29T11:06:36+00:00",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sydänsairaus",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2748393bd6ab",
       "title": "Elase vs Vôlei Mania Itaquá: live-tulokset, kokoonpanot & H2H",

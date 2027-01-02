@@ -3,9 +3,9 @@ layout: default
 title: "sydänsairaus (heart disease) – uutiset"
 parent: Terveysuutiset
 nav_exclude: true
-description: "Terveysuutiset aiheesta sydänsairaus (heart disease). 1 uutista, 1 liittyvää lääkettä."
+description: "Terveysuutiset aiheesta sydänsairaus (heart disease). 2 uutista, 1 liittyvää lääkettä."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-02
 ---
 
 # sydänsairaus (heart disease) – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä sydänsairaus (heart disease) on?">
-Aiheesta <strong>sydänsairaus (heart disease)</strong> on tällä hetkellä <strong>1 uutista</strong> ja 1 siihen liittyvää lääkettä.
+Aiheesta <strong>sydänsairaus (heart disease)</strong> on tällä hetkellä <strong>2 uutista</strong> ja 1 siihen liittyvää lääkettä.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Tämä sivu kokoaa tuoreimmat terveysuutiset aiheesta ”sydänsairaus” ja lis
 </ul>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (2)
+
+### [Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän](https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5)
+
+2026-12-29
+
+Lähde: [Kotiliesi.fi](https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5)
+
+---
 
 ### [Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5)
 

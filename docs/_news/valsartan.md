@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Valsartan liittyvät terveysuutiset. 6 ennustettua käyttöaihetta."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-19
+last_modified_at: 2027-01-02
 ---
 
 # Valsartan – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Valsartan on?">
-Lääkkeestä <strong>Valsartan</strong> on tällä hetkellä <strong>1 uutista</strong> ja 6 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Valsartan</strong> on tällä hetkellä <strong>2 uutista</strong> ja 6 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Tämä sivu yhdistää lääkkeen Valsartan tekoälyn ennustamat käyttöaiheet 
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (1)
+## Aiheeseen liittyvät uutiset (2)
+
+### [Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän](https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sydänsairaus</span>
+
+<span class="news-basis">Yhteys: “sydänsairaus” → ennustettu käyttöaihe ”chronic pulmonary heart disease” (L4)</span>
+
+Lähde: [Kotiliesi.fi](https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5)
+
+---
 
 ### [Sydänsairaus pysäytti Heikki ja Catherine Kovalaisen elämän: Mies meni terveenä lääkäriin ja palasi kotiin odottamaan leikkausta](https://news.google.com/rss/articles/CBMib0FVX3lxTE5qWDd1cEJERnRmaTRZQXl3cl80Y2FWVHdyaHRRMng1MGIwQ1RtN1BqYmc1WE9UY1hYLUJ0Rm1XVFBveUlKcEdBZEl0amU5bVBVOWwxM2E2WVVVVzF1RjBxcmlXZ0gxbjk5Zk9rNExqYw?oc=5)
 

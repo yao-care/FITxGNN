@@ -1,8 +1,21 @@
 {
-  "last_updated": "2027-01-01T20:31:50.654100+00:00",
-  "total_count": 64,
-  "matched_count": 57,
+  "last_updated": "2027-01-02T01:43:14.468130+00:00",
+  "total_count": 68,
+  "matched_count": 58,
   "news": [
+    {
+      "id": "1eaa29004ce6",
+      "title": "Paino putoaa, mutta vyötärö kasvaa – Tutkimuksessa paljastui vakava riski",
+      "published": "2027-01-01T11:17:28+00:00",
+      "summary": "Paino putoaa, mutta vyötärö kasvaa – Tutkimuksessa paljastui vakava riski&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qdGdzQUJ4X0VaUVdhR0VnalhEQkk0TVl2cjh5TWRSYnpyRF90VTJkcTlCbVdXYnc3U1ZaX0ZBWlUyUkNDWENwZDJrY3JWVC1rZ2w5NElLSEE0Q0hoNHVYNnhtaVJEWTNSUExaRjcwUzR1aDFxX3RfcHZrdVUtZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "321cb8a2e004",
       "title": "Lääketiede | Tekoäly törmäsi ihmiseen - Satakunnan Kansa",
@@ -17,14 +30,33 @@
       "matched_keywords": []
     },
     {
-      "id": "01a40cd4f602",
-      "title": "Kotihoidossa 50 000 lääkehoidon vaaratilannetta – lääkkeitä jää antamatta tai annetaan väärin - Savon Sanomat",
-      "published": "2026-12-29T03:00:00+00:00",
-      "summary": "",
+      "id": "500cc9af166e",
+      "title": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän",
+      "published": "2026-12-29T11:06:36+00:00",
+      "summary": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän&nbsp;&nbsp;Kotiliesi.fi",
       "sources": [
         {
-          "name": "Savon Sanomat",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MRXFJVmEtbmMxbkdQOW5NR2ZkbzlFbHNydUlhSmd2b1dqQ0wzY1VjWHFEcTF2Q3ZEZzE5MVVzUUZsaTRmVUpPaGRRQ1I5MzlMMXZIQk00RTJ0QUJx?oc=5"
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sydänsairaus"
+        }
+      ]
+    },
+    {
+      "id": "de086b0a9343",
+      "title": "Voiko alhaisesta verenpaineesta koitua haittaa? – Sydänliiton ylilääkäri kertoo, onko huoleen aihetta",
+      "published": "2026-12-29T06:00:00+00:00",
+      "summary": "Voiko alhaisesta verenpaineesta koitua haittaa? – Sydänliiton ylilääkäri kertoo, onko huoleen aihetta&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1dPRnJuNFZ0WGxoRXF0Q0N4YlhWLWFEQngwN1NVTEZ4VU5NZlFLOW5BSmhTQ2JvaTk2LVp0M1FMcHhVNXFmUkVxVXZyRmNnd1ZPeDNkZlNxQnJscWh2V2NQSDAzbXhCN201bjZzWmxlamplS1ZGMHduNkhMcUlIcDYzRE93czM5YXpVbDFic1hPTDR3T0hIMWM2MzlBVWo1UDlETjZOVXdIdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -38,6 +70,32 @@
         {
           "name": "Iltalehti",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORHU2UmxLSWdnM05CbmNDeXZvdElsR0ZvVDRHY092dzlXTXpKMnItTGxGMGhHa2R0empMLXdHc3ZXeDdzLWhVbGE5dkhIdTdpanY4SXJ6blB4VFducDBSZU9vQ2hUU2VacXEtT3R6RGNtU2c3R1dfRURSOWJybnNKZ1ZyRGs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ad6f854039c9",
+      "title": "Tumman virtsan syyt: kuivuminen, lääkkeet, hälytysmerkit - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "Tumman virtsan syyt: kuivuminen, lääkkeet, hälytysmerkit&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYVNhVzRiTGt0UkhiOVo2bVl0S3J4cE1RMkozb2pLWVphaWlXeGtXbGlPZmJTNzgzcGZybWhBNE55X2lCUnJ1NG1BOFJKcWVpdUUtTUFGdGZRdFJtQWtPQ2NOd3l6SGZicEZ0SFJJei1peElIcHhPV2RKVW4xeWZEOUxwZmdlWUJ2M2NFcXhxcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "485a939e64cb",
+      "title": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin&nbsp;&nbsp;Anna.fi",
+      "sources": [
+        {
+          "name": "Anna.fi",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qeDBGUlhENTdCTkItS21vemZlaXdPbGhkTGlseDFvbUctQUhEcUp5VWdBeDVNdmVfMUM4bnctQTNCZzVnUDlITkI2c2dwR0hJRm1sRzVPTTlUcWJqdUVqRDlKZkQ?oc=5"
         }
       ],
       "matched_keywords": []

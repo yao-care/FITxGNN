@@ -1,69 +1,135 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T20:31:01.863892+00:00",
-  "count": 0,
+  "fetched_at": "2027-01-02T01:42:16.457574+00:00",
+  "count": 5,
   "queries": [
-    "angiolipooma",
-    "angioödeema",
-    "antisyntetaasioireyhtymä",
-    "arginaasin puutos",
-    "artroosi",
-    "atooppinen sidekalvotulehdus",
-    "atrofoderma vermiculata",
-    "autoimmuunitrombosytopenia",
-    "avokulmaglaukooma",
-    "bakteeriartriitti",
-    "bakteerimeningiitti",
-    "bakteerin aiheuttama aivokalvontulehdus",
-    "bakteeriperäinen niveltulehdus",
-    "borrelia",
-    "borrelioosi",
-    "botulismi",
-    "bronchial neoplasm",
-    "bronkiitti",
-    "bulloosi impetigo",
-    "central core -myopatia",
-    "congenital Horner syndrome",
-    "cor pulmonale",
-    "delirium tremens",
-    "dermatofibrosarkooma",
-    "diabeettinen munuaistauti",
-    "diabeettinen nefropatia",
-    "diabeettinen retinopatia",
-    "diabeettiset silmänpohjamuutokset",
-    "dystymia",
-    "ekinokokkoosi",
-    "eksokriininen haiman vajaatoiminta",
-    "ekstrapyramidaalioireet",
-    "emätinsieni",
-    "emättimen hiivatulehdus",
-    "endogeeninen depressio",
-    "endogeeninen masennus",
-    "endometriumpolyyppi",
-    "enkondrooma",
-    "eosinofilia-myalgiaoireyhtymä",
-    "epideeminen keratokonjunktiviitti",
-    "epiglottiitti",
-    "epäluuloinen persoonallisuushäiriö",
-    "erectile dysfunction",
-    "eristäytyvä persoonallisuushäiriö",
-    "esisyöpä",
-    "etäpesäke",
-    "etäpesäkkeet",
-    "exanthem",
-    "falciparum-malaria",
-    "familiaalinen välimerenkuume",
-    "familiaalinen yhdistynyt hyperlipidemia",
-    "faskioliaasi",
-    "fibroepiteliaalinen polyyppi",
-    "fototoksinen ihottuma",
-    "fototoksinen reaktio",
-    "galaktosemia",
-    "ganglioneuroblastoma",
-    "glykogeenikertymätauti",
-    "glykogenoosi",
-    "gonorrea"
+    "rhabdomyosarcoma",
+    "riniitti",
+    "rintasyövän normaalin kaltainen alatyyppi",
+    "ruokatorven haava",
+    "ruokatorven haavauma",
+    "ruokatorven kandidiaasi",
+    "ruokatorven sairaus",
+    "ruokatorven sammas",
+    "ruokatorven suonikohjut",
+    "ruokatorven suonikohjuvuoto",
+    "salmonella",
+    "salmonellatartunta",
+    "salmonelloosi",
+    "sappirefluksi",
+    "scleroderma",
+    "seborrooinen dermatiitti",
+    "seborrooinen ihottuma",
+    "seborrooinen keratoosi",
+    "selkäydinkanavan ahtauma",
+    "selkäydintulehdus",
+    "sentronukleaarinen myopatia",
+    "sepelvaltimoahtauma",
+    "sepelvaltimon spontaani dissekaatio",
+    "sepelvaltimotauti",
+    "septinen artriitti",
+    "sidekalvotulehdus",
+    "siirtymäepiteelikarsinooma",
+    "sikiön erytroblastoosi",
+    "silmäkuopan selluliitti",
+    "silmänpainetauti",
+    "silmävyöruusu",
+    "sinuiitti",
+    "sirppisoluanemia",
+    "sirppisolutauti",
+    "sisäänpäinkarsastus",
+    "sivuontelotulehdus",
+    "skitsofrenia",
+    "skitsoidi persoonallisuushäiriö",
+    "skitsotyyppinen persoonallisuushäiriö",
+    "spitaali",
+    "spondylartriitti",
+    "spondyliitti",
+    "stafylokokki-infektio",
+    "stafylokokkikeuhkokuume",
+    "stiff person -oireyhtymä",
+    "strongyloidiaasi",
+    "subarachnoid hemorrhage",
+    "suolentukkeuma",
+    "suolitukos",
+    "suonikohjut",
+    "suonikohjutauti",
+    "suun sieni-infektio",
+    "sydämen vajaatoiminta",
+    "sydänkasvain",
+    "sydänlihaksen hapenpuute",
+    "sydänlihasiskemia",
+    "sydänläppävika",
+    "sydänsairaus",
+    "sydäntauti",
+    "syklinen neutropenia"
   ],
-  "failed": 13,
-  "news": []
+  "failed": 2,
+  "news": [
+    {
+      "id": "485a939e64cb",
+      "title": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin - Anna.fi",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin&nbsp;&nbsp;Anna.fi",
+      "sources": [
+        {
+          "name": "Anna.fi",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qeDBGUlhENTdCTkItS21vemZlaXdPbGhkTGlseDFvbUctQUhEcUp5VWdBeDVNdmVfMUM4bnctQTNCZzVnUDlITkI2c2dwR0hJRm1sRzVPTTlUcWJqdUVqRDlKZkQ?oc=5"
+        }
+      ],
+      "query": "seborrooinen ihottuma"
+    },
+    {
+      "id": "1eaa29004ce6",
+      "title": "Paino putoaa, mutta vyötärö kasvaa – Tutkimuksessa paljastui vakava riski - Iltalehti",
+      "published": "2027-01-01T11:17:28+00:00",
+      "summary": "Paino putoaa, mutta vyötärö kasvaa – Tutkimuksessa paljastui vakava riski&nbsp;&nbsp;Iltalehti",
+      "sources": [
+        {
+          "name": "Iltalehti",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qdGdzQUJ4X0VaUVdhR0VnalhEQkk0TVl2cjh5TWRSYnpyRF90VTJkcTlCbVdXYnc3U1ZaX0ZBWlUyUkNDWENwZDJrY3JWVC1rZ2w5NElLSEE0Q0hoNHVYNnhtaVJEWTNSUExaRjcwUzR1aDFxX3RfcHZrdVUtZw?oc=5"
+        }
+      ],
+      "query": "sydämen vajaatoiminta"
+    },
+    {
+      "id": "ad6f854039c9",
+      "title": "Tumman virtsan syyt: kuivuminen, lääkkeet, hälytysmerkit - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "Tumman virtsan syyt: kuivuminen, lääkkeet, hälytysmerkit&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYVNhVzRiTGt0UkhiOVo2bVl0S3J4cE1RMkozb2pLWVphaWlXeGtXbGlPZmJTNzgzcGZybWhBNE55X2lCUnJ1NG1BOFJKcWVpdUUtTUFGdGZRdFJtQWtPQ2NOd3l6SGZicEZ0SFJJei1peElIcHhPV2RKVW4xeWZEOUxwZmdlWUJ2M2NFcXhxcw?oc=5"
+        }
+      ],
+      "query": "sydämen vajaatoiminta"
+    },
+    {
+      "id": "500cc9af166e",
+      "title": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän - Kotiliesi.fi",
+      "published": "2026-12-29T11:06:36+00:00",
+      "summary": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän&nbsp;&nbsp;Kotiliesi.fi",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5"
+        }
+      ],
+      "query": "sydänsairaus"
+    },
+    {
+      "id": "de086b0a9343",
+      "title": "Voiko alhaisesta verenpaineesta koitua haittaa? – Sydänliiton ylilääkäri kertoo, onko huoleen aihetta - Apu360",
+      "published": "2026-12-29T06:00:00+00:00",
+      "summary": "Voiko alhaisesta verenpaineesta koitua haittaa? – Sydänliiton ylilääkäri kertoo, onko huoleen aihetta&nbsp;&nbsp;Apu360",
+      "sources": [
+        {
+          "name": "Apu360",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1dPRnJuNFZ0WGxoRXF0Q0N4YlhWLWFEQngwN1NVTEZ4VU5NZlFLOW5BSmhTQ2JvaTk2LVp0M1FMcHhVNXFmUkVxVXZyRmNnd1ZPeDNkZlNxQnJscWh2V2NQSDAzbXhCN201bjZzWmxlamplS1ZGMHduNkhMcUlIcDYzRE93czM5YXpVbDFic1hPTDR3T0hIMWM2MzlBVWo1UDlETjZOVXdIdw?oc=5"
+        }
+      ],
+      "query": "sydänsairaus"
+    }
+  ]
 }

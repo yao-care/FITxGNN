@@ -51,12 +51,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion – uutiset",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/carfilzomib/": [
@@ -294,16 +294,16 @@
     {
       "url": "/news/guanfacine/",
       "title": "Guanfacine – uutiset",
-      "count": 6
-    },
-    {
-      "url": "/news/restless-legs-syndrome/",
-      "title": "levottomat jalat (restless legs syndrome) – uutiset",
       "count": 4
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "mania (manic bipolar affective disorder) – uutiset",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "levottomat jalat (restless legs syndrome) – uutiset",
       "count": 2
     }
   ],
@@ -530,12 +530,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Oxybutynin – uutiset",
-      "count": 4
+      "count": 2
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 4
+      "count": 2
     }
   ],
   "/drugs/palonosetron/": [
@@ -607,12 +607,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Pitolisant – uutiset",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/plerixafor/": [
@@ -701,17 +701,17 @@
     {
       "url": "/news/rotigotine/",
       "title": "Rotigotine – uutiset",
-      "count": 19
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 4
+      "count": 2
     }
   ],
   "/drugs/selpercatinib/": [
@@ -747,12 +747,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Solriamfetol – uutiset",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) – uutiset",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
@@ -824,12 +824,12 @@
     {
       "url": "/news/tryptophan/",
       "title": "Tryptophan – uutiset",
-      "count": 4
+      "count": 2
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "levottomat jalat (restless legs syndrome) – uutiset",
-      "count": 4
+      "count": 2
     }
   ],
   "/drugs/tyrosine/": [

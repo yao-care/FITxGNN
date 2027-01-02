@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T01:43:14.636467+00:00",
-  "count": 58,
+  "generated": "2027-01-02T08:33:51.980174+00:00",
+  "count": 55,
   "news": [
     {
       "id": "500cc9af166e",
@@ -2900,46 +2900,6 @@
       ]
     },
     {
-      "id": "0b7c5b38aba5",
-      "title": "”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus",
-      "published": "2026-12-03T05:10:13+00:00",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "45fa1cddb0a9",
       "title": "Kimmo Vehviläinen – syöpä! – Myös omalla tyttärellä syöpä!",
       "published": "2026-12-05T08:40:56+00:00",
@@ -3185,41 +3145,6 @@
       ]
     },
     {
-      "id": "4b65e1793fd4",
-      "title": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo",
-      "published": "2026-12-03T08:05:00+00:00",
-      "sources": [
-        {
-          "name": "MTV Katsomo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat",
-          "related_drugs": [
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "14e0a3ce8d78",
       "title": "Kimmo Vehviläiseltä leikattiin syöpä, myös tytär sairastui: ”Kaksi syöpää 10 minuutissa”",
       "published": "2026-12-04T19:07:00+00:00",
@@ -3414,41 +3339,6 @@
               "slug": "sunitinib",
               "name": "Sunitinib",
               "url": "/drugs/sunitinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "588fadd9dadf",
-      "title": "Levottomat jalat riivaavat öisin – mikä avuksi?",
-      "published": "2026-12-03T08:05:00+00:00",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat",
-          "related_drugs": [
-            {
-              "slug": "guanfacine",
-              "name": "Guanfacine",
-              "url": "/drugs/guanfacine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
             }
           ]
         }

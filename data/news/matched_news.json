@@ -1,17 +1,56 @@
 {
-  "last_updated": "2027-01-02T01:43:14.468130+00:00",
-  "total_count": 68,
-  "matched_count": 58,
+  "last_updated": "2027-01-02T08:33:51.882110+00:00",
+  "total_count": 67,
+  "matched_count": 55,
   "news": [
     {
-      "id": "1eaa29004ce6",
-      "title": "Paino putoaa, mutta vyötärö kasvaa – Tutkimuksessa paljastui vakava riski",
-      "published": "2027-01-01T11:17:28+00:00",
-      "summary": "Paino putoaa, mutta vyötärö kasvaa – Tutkimuksessa paljastui vakava riski&nbsp;&nbsp;Iltalehti",
+      "id": "a808441956fe",
+      "title": "Ha Tinhin yleissairaala laajentaa kapasiteettiaan 1 650 vuodepaikkaan.",
+      "published": "2027-01-01T08:08:00+00:00",
+      "summary": "Ha Tinhin yleissairaala laajentaa kapasiteettiaan 1 650 vuodepaikkaan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qdGdzQUJ4X0VaUVdhR0VnalhEQkk0TVl2cjh5TWRSYnpyRF90VTJkcTlCbVdXYnc3U1ZaX0ZBWlUyUkNDWENwZDJrY3JWVC1rZ2w5NElLSEE0Q0hoNHVYNnhtaVJEWTNSUExaRjcwUzR1aDFxX3RfcHZrdVUtZw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjl5Nlp0Qks4T3dKaFpfNVc2Y2h4cE0ycXd0WHlDZGFLWURGMmg0UmRVVVFkZDhhY3l1YVF6TmlCZWVLT094MGs4TGVMek5Nal9mX1RjVllqVVdGaFJwOUlqa1gwSl9oaVhVVDFISHZLTTFwcXk5VGoyVW9YX2VHNW5PYkF1eE5sWkk4czZn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "990a580f37ee",
+      "title": "Onkivapa sotkeutui sähköjohtoihin – nuori mies sai kolmannen ja neljännen asteen palovammoja.",
+      "published": "2027-01-01T08:06:02+00:00",
+      "summary": "Onkivapa sotkeutui sähköjohtoihin – nuori mies sai kolmannen ja neljännen asteen palovammoja.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT2JJRGhKcHF4YTgtdWFYSEV0azFFeDlHbHNZTnFaUGtRemRhT1FPWWdPSjhCVVlxWHZLWTFUeUJPRW05N25PRjM2M0sxQ20yV3dQVGt4S0JJcU1jZUppZmwzcTZxSGdITzJGY1JkcENYQ1VHVkNQRTh6VU9jalhWYlNKcHBsMFZFekE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a2d511e8fb78",
+      "title": "Ensimmäiset vauvat syntyvät vuonna 2027.",
+      "published": "2027-01-01T04:46:41+00:00",
+      "summary": "Ensimmäiset vauvat syntyvät vuonna 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51ekF1X3lXeEZBeE5FMF9SdjQtNFVRUHBIR0hISFhyNkNsZDV5NjlJSEVBMWRGczVjSG1jM01JMHA1ckdEeWF0WGtwc2M4U3NVcGhfM3FzZzBFblg5SlEzdU9nMl8wX0pTMERtR0VhS05jUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dc4a5e600b66",
+      "title": "Hanoi kehottaa ihmisiä pysymään lämpimänä ja suojelemaan terveyttään kovien kylmien ja pakkasisten päivien aikana.",
+      "published": "2027-01-01T04:46:38+00:00",
+      "summary": "Hanoi kehottaa ihmisiä pysymään lämpimänä ja suojelemaan terveyttään kovien kylmien ja pakkasisten päivien aikana.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUVsZ19rNTRKU0RvRGdHVDRVbTdUUVlfTTZrRkR0YkZIck9PVHB3RXl6eEYzRW9RV0gtb2phT2d6U0hwb2lJaUhXSllXSHJKQXMyb01TUVVqYVpQZmtTbWgyaGRFZVJOOXBuRW44ZW1DMUI1YzhJQmpwSElGRGo0WHlsbk5XMExxZXVBQXRqZ1ZMZzdxYVR6VEd5Wk4yMzBJYnlqOUo1M3Vja0Fz?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,33 +69,14 @@
       "matched_keywords": []
     },
     {
-      "id": "500cc9af166e",
-      "title": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän",
-      "published": "2026-12-29T11:06:36+00:00",
-      "summary": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän&nbsp;&nbsp;Kotiliesi.fi",
+      "id": "2bc8a8788364",
+      "title": "Tuhansia verivalmisteita toimitettiin sairaaloihin joulun ja vuodenvaihteen aikana",
+      "published": "2026-12-31T14:27:31+00:00",
+      "summary": "Tuhansia verivalmisteita toimitettiin sairaaloihin joulun ja vuodenvaihteen aikana&nbsp;&nbsp;Veripalvelu",
       "sources": [
         {
-          "name": "Kotiliesi.fi",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "sydänsairaus"
-        }
-      ]
-    },
-    {
-      "id": "de086b0a9343",
-      "title": "Voiko alhaisesta verenpaineesta koitua haittaa? – Sydänliiton ylilääkäri kertoo, onko huoleen aihetta",
-      "published": "2026-12-29T06:00:00+00:00",
-      "summary": "Voiko alhaisesta verenpaineesta koitua haittaa? – Sydänliiton ylilääkäri kertoo, onko huoleen aihetta&nbsp;&nbsp;Apu360",
-      "sources": [
-        {
-          "name": "Apu360",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1dPRnJuNFZ0WGxoRXF0Q0N4YlhWLWFEQngwN1NVTEZ4VU5NZlFLOW5BSmhTQ2JvaTk2LVp0M1FMcHhVNXFmUkVxVXZyRmNnd1ZPeDNkZlNxQnJscWh2V2NQSDAzbXhCN201bjZzWmxlamplS1ZGMHduNkhMcUlIcDYzRE93czM5YXpVbDFic1hPTDR3T0hIMWM2MzlBVWo1UDlETjZOVXdIdw?oc=5"
+          "name": "Veripalvelu",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVEtMzVPbHIzQ0NibER5RHgwT1hobkxFTXNTNG0zZTgwdE84WjRxYmkwb1Bwc0VVRGFOYjdDQjJLZngyMU5HOS02TjluaTQwOHVNZHVFWlJXVjhtanpGYzR5YlRVeUdDYWQxaURmVEhPaEpnaVhCMVVDZUZpNUJWdmxPcWRfbWNkbHZ5ckxYdUlhb3ZrV2xwNXYyckMyZnJ3S1l1X1JZR3g3UWlqcHIw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -83,19 +103,6 @@
         {
           "name": "Kantesti - AI Blood Test Analyzer",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYVNhVzRiTGt0UkhiOVo2bVl0S3J4cE1RMkozb2pLWVphaWlXeGtXbGlPZmJTNzgzcGZybWhBNE55X2lCUnJ1NG1BOFJKcWVpdUUtTUFGdGZRdFJtQWtPQ2NOd3l6SGZicEZ0SFJJei1peElIcHhPV2RKVW4xeWZEOUxwZmdlWUJ2M2NFcXhxcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "485a939e64cb",
-      "title": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin",
-      "published": "2026-12-27T10:00:00+00:00",
-      "summary": "Kutiseva hiuspohja johtuu usein ihosairaudesta – ja moni pesee sitä liian harvoin&nbsp;&nbsp;Anna.fi",
-      "sources": [
-        {
-          "name": "Anna.fi",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qeDBGUlhENTdCTkItS21vemZlaXdPbGhkTGlseDFvbUctQUhEcUp5VWdBeDVNdmVfMUM4bnctQTNCZzVnUDlITkI2c2dwR0hJRm1sRzVPTTlUcWJqdUVqRDlKZkQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -151,6 +158,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "500cc9af166e",
+      "title": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän",
+      "published": "2026-12-29T11:06:36+00:00",
+      "summary": "Yllättäen löytynyt vakava sydänsairaus pysäytti Heikki Kovalaisen elämän&nbsp;&nbsp;Kotiliesi.fi",
+      "sources": [
+        {
+          "name": "Kotiliesi.fi",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekJISkhUTU9XMWE0Zk92TGpJcnk5eUlJdGNKSlZUeWRxa2Zha2lySnhxOE1rZ25VMUd3S0RjTDN4RmM4MWhKTE5tUWRvblRGU1ZuRGlfaG9SWHZaVUVaaUU4SGxucjZGQzI0QnpxZThaZEpmc1lBb2hfY3Z1MkJrZllSNWJTTnU3blUxSUpEbEIyeFl0R3Ywc0tWTQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sydänsairaus"
+        }
+      ]
     },
     {
       "id": "2748393bd6ab",
@@ -1092,25 +1118,6 @@
       ]
     },
     {
-      "id": "0b7c5b38aba5",
-      "title": "”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus",
-      "published": "2026-12-03T05:10:13+00:00",
-      "summary": "”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus&nbsp;&nbsp;Iltalehti",
-      "sources": [
-        {
-          "name": "Iltalehti",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
-    },
-    {
       "id": "45fa1cddb0a9",
       "title": "Kimmo Vehviläinen – syöpä! – Myös omalla tyttärellä syöpä!",
       "published": "2026-12-05T08:40:56+00:00",
@@ -1168,25 +1175,6 @@
       ]
     },
     {
-      "id": "4b65e1793fd4",
-      "title": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo",
-      "published": "2026-12-03T08:05:00+00:00",
-      "summary": "Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s&nbsp;&nbsp;MTV Katsomo",
-      "sources": [
-        {
-          "name": "MTV Katsomo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat"
-        }
-      ]
-    },
-    {
       "id": "14e0a3ce8d78",
       "title": "Kimmo Vehviläiseltä leikattiin syöpä, myös tytär sairastui: ”Kaksi syöpää 10 minuutissa”",
       "published": "2026-12-04T19:07:00+00:00",
@@ -1221,25 +1209,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "syöpä"
-        }
-      ]
-    },
-    {
-      "id": "588fadd9dadf",
-      "title": "Levottomat jalat riivaavat öisin – mikä avuksi?",
-      "published": "2026-12-03T08:05:00+00:00",
-      "summary": "Levottomat jalat riivaavat öisin – mikä avuksi?&nbsp;&nbsp;mtvuutiset.fi",
-      "sources": [
-        {
-          "name": "mtvuutiset.fi",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "levottomat jalat"
         }
       ]
     }

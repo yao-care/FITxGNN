@@ -5,7 +5,7 @@ parent: Terveysuutiset
 nav_exclude: true
 description: "Lääkkeeseen Rotigotine liittyvät terveysuutiset. 10 ennustettua käyttöaihetta."
 permalink: /news/rotigotine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Rotigotine – uutiset
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Mitä uutisia lääkkeestä Rotigotine on?">
-Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>19 uutista</strong> ja 10 ennustettua käyttöaihetta.
+Lääkkeestä <strong>Rotigotine</strong> on tällä hetkellä <strong>16 uutista</strong> ja 10 ennustettua käyttöaihetta.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Tämä sivu yhdistää lääkkeen Rotigotine tekoälyn ennustamat käyttöaiheet
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Katso koko lääkeraportti →</a></p>
 </div>
 
-## Aiheeseen liittyvät uutiset (19)
+## Aiheeseen liittyvät uutiset (16)
 
 ### [ADHD:sta paljastui huolestuttava yhteys](https://news.google.com/rss/articles/CBMihAFBVV95cUxQanB4bWZQUGc4c1Q0SXJOTGFnWnJmNDBHY1d1SEZHN3hGUEMzT0ptN2RWbUt6Uy1acjRUZjZFYllFYjRUUlJIZnhRVE9EZ1dIdVE3d0JObWNpZmVQc2otbW14TkpnLWNTX3NoVkdSSTBmTEl4MlZxdW5zLWlzVnhHb3h2WWk?oc=5)
 
@@ -203,36 +203,6 @@ Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMibkFVX3lxTE1uQ0V5Wnh
 <span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Lähde: [Mun Oulu](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWl3NlJ3Uk1pVjhWWGhVNFJWSEV0cEo1REVzakVZNDVzMTdYdjNYX1Awa0NJcVdhTDBHTk5CeW94R3NLZzJmOTdYTTk4TlFoTElzS2QzV0dRcnI0MzktcG1mTnZkNi1wYUE3WlZHNmlGaFB3R090cFdVM01hcUYyeFY5aVdRV3ZuTHQtd1VKdVJkLUJHeVl0b0hkX25vTGJNWDQtVTVlZ2k?oc=5)
-
----
-
-### [Levottomat jalat riivaavat öisin – mikä avuksi? 9 min 29 s - MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">levottomat jalat</span>
-
-<span class="news-basis">Yhteys: “levottomat jalat” → alkuperäinen käyttöaihe</span>
-
-Lähde: [MTV Katsomo](https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpfZ3JkRWxncjM5cEo1cFE2MGhoNVotYUZjWFZOTmlCb2VYV3hMOUNfLU95NEYtNTNuSTFPQ3pqQ2szZEtnMzBIdHpKQnZGSGJqeHBEY1g3WHE1eHNtTVRCM1lDQzlBckN4bTAxbjRnWWd3aW80WXZJdmVPSVppQXhZQzVYVUxpcTZuYVJmQmZiNjdNR1dtMElDSjlYdw?oc=5)
-
----
-
-### [Levottomat jalat riivaavat öisin – mikä avuksi?](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">levottomat jalat</span>
-
-<span class="news-basis">Yhteys: “levottomat jalat” → alkuperäinen käyttöaihe</span>
-
-Lähde: [mtvuutiset.fi](https://news.google.com/rss/articles/CBMicEFVX3lxTFBlTjBIb0hodHB5RWYtamQ1V0hvbUZ4b2hLZExVU1JQb2xqTXFUNnlMbXp1SHg5Z2ZBSnlxWW9HZWkwbWdIVDkwbzM1emI0dnc5dTk3dzJObk91aW1pUk9qcnhRZnZsbEtHZFpJOFVZQzY?oc=5)
-
----
-
-### [”Olin koko ikäni saanut kuulla olevani laiska” – ADHD-diagnoosi oli Emilialle helpotus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Yhteys: “ADHD” → ennustettu käyttöaihe ”Tarkkaavaisuus- ja ylivilkkaushäiriö (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Lähde: [Iltalehti](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZTdhYk5KeDFIQ2pmTUxjcThXSFM0TjJKYXpvNGJ1ektkU1QxNDFOMTd2TGtibWFmc3lrdERhdW5wNGhnczMyNkJMdzVURDBXdUd5N05yV1V3U3ZYUXdkMm9kN0tRbk5NZG1GejJWb0ttQnR4YUhtajJMM045a2VxZDVVYXhYRWNCZ1VFaUt5M3d2SzZoejJHMGhKLWpmSk9ORmpQY0tHemlvYjhtb1cxSDFxLXRTN01xSERUd0hmeEFvQ1UySFVGZUdob25NQndY?oc=5)
 
 ---
 
